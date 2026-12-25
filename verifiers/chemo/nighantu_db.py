@@ -291,6 +291,215 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    "guggulu": {
+        "classical_term_iast": "guggulu",
+        "classical_term_slp1": "guggulu",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Commiphora wightii",
+                "plant_part": "oleo_gum_resin",
+                "probability": 0.78,
+                "region": "Rajasthan / Gujarat arid belt (Indian bdellium)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 32-45",
+                    "Dhanvantari Nighaṇṭu Candanādi Varga",
+                ),
+                "taxon_or_db_id": "IMPPAT:Commiphora_wightii",
+            },
+            {
+                "scientific_name": "Commiphora myrrha",
+                "plant_part": "oleo_gum_resin",
+                "probability": 0.22,
+                "region": "Western trade / historical Nighaṇṭu substitute (Bola/Guggulu overlap)",
+                "nighantu_citations": ("Kaiyadeva Nighaṇṭu Oṣadhi Varga",),
+                "taxon_or_db_id": "IMPPAT:Commiphora_myrrha",
+            },
+        ],
+    },
+    "punarnava": {
+        "classical_term_iast": "punarnavā",
+        "classical_term_slp1": "punarnavA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Boerhavia diffusa",
+                "plant_part": "root",
+                "probability": 0.65,
+                "region": "Pan-Indian (Rakta-punarnavā)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 231-235",
+                    "Rāja Nighaṇṭu Parpaṭādi Varga",
+                ),
+                "taxon_or_db_id": "IMPPAT:Boerhavia_diffusa",
+            },
+            {
+                "scientific_name": "Trianthema portulacastrum",
+                "plant_part": "whole_plant",
+                "probability": 0.35,
+                "region": "North & Central India (Śveta-punarnavā / Varṣābhū overlap)",
+                "nighantu_citations": ("Dhanvantari Nighaṇṭu Guḍūcyādi Varga",),
+                "taxon_or_db_id": "IMPPAT:Trianthema_portulacastrum",
+            },
+        ],
+    },
+    "rasna": {
+        "classical_term_iast": "rāsnā",
+        "classical_term_slp1": "rAsnA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Pluchea lanceolata",
+                "plant_part": "leaf",
+                "probability": 0.50,
+                "region": "North & Northwest India (Rāsnā standard API)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 162",),
+                "taxon_or_db_id": "IMPPAT:Pluchea_lanceolata",
+            },
+            {
+                "scientific_name": "Alpinia galanga",
+                "plant_part": "rhizome",
+                "probability": 0.35,
+                "region": "Kerala Aṣṭavaidya & South India (Sthūla-elā / Rāsnā usage)",
+                "nighantu_citations": ("Sahasrayogam & Kerala Aṣṭavaidya tradition",),
+                "taxon_or_db_id": "IMPPAT:Alpinia_galanga",
+            },
+            {
+                "scientific_name": "Vanda tessellata",
+                "plant_part": "root",
+                "probability": 0.15,
+                "region": "Eastern India / Bengal (Vṛkṣādanī-Rāsnā regional usage)",
+                "nighantu_citations": ("Rāja Nighaṇṭu Śatāhvādi Varga",),
+                "taxon_or_db_id": "IMPPAT:Vanda_tessellata",
+            },
+        ],
+    },
+    "bhallataka": {
+        "classical_term_iast": "bhallātaka",
+        "classical_term_slp1": "BallAtaka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Semecarpus anacardium",
+                "plant_part": "nut",
+                "probability": 1.0,
+                "region": "Pan-Indian (Agni-mukhī / Marking nut; requires Śodhana)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 228-232",
+                    "Rasataraṅgiṇī Ch. 24 Bhallātaka Śodhana",
+                ),
+                "taxon_or_db_id": "IMPPAT:Semecarpus_anacardium",
+            }
+        ],
+    },
+    "gunja": {
+        "classical_term_iast": "guñjā",
+        "classical_term_slp1": "guYjA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Abrus precatorius",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Upaviṣa; requires thermal Śodhana to denature abrin)",
+                "nighantu_citations": (
+                    "Rasaratnasamuccaya Ch. 28 Upaviṣa Varga",
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 125",
+                ),
+                "taxon_or_db_id": "IMPPAT:Abrus_precatorius",
+            }
+        ],
+    },
+    "katuki": {
+        "classical_term_iast": "kaṭukī",
+        "classical_term_slp1": "kawukI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Picrorhiza kurroa",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Alpine Himalayas (Kaṭurohiṇī / Tiktā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 151",),
+                "taxon_or_db_id": "IMPPAT:Picrorhiza_kurroa",
+            }
+        ],
+    },
+    "nimba": {
+        "classical_term_iast": "nimba",
+        "classical_term_slp1": "nimba",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Azadirachta indica",
+                "plant_part": "stem_bark_and_leaf",
+                "probability": 1.0,
+                "region": "Pan-Indian (Picumarda)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 93-96",),
+                "taxon_or_db_id": "IMPPAT:Azadirachta_indica",
+            }
+        ],
+    },
+    "vasa": {
+        "classical_term_iast": "vāsā",
+        "classical_term_slp1": "vAsA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Justicia adhatoda",
+                "plant_part": "leaf",
+                "probability": 1.0,
+                "region": "Pan-Indian (Vāsaka / Āṭarūṣaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 88-90",),
+                "taxon_or_db_id": "IMPPAT:Justicia_adhatoda",
+            }
+        ],
+    },
+    "tulasi": {
+        "classical_term_iast": "tulasī",
+        "classical_term_slp1": "tulasI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Ocimum tenuiflorum",
+                "plant_part": "leaf",
+                "probability": 1.0,
+                "region": "Pan-Indian (Surasā / Holy Basil)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Puṣpa Varga 62",),
+                "taxon_or_db_id": "IMPPAT:Ocimum_tenuiflorum",
+            }
+        ],
+    },
+    "citraka": {
+        "classical_term_iast": "citraka",
+        "classical_term_slp1": "citraka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Plumbago zeylanica",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Agnika / Dahana)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 70",),
+                "taxon_or_db_id": "IMPPAT:Plumbago_zeylanica",
+            }
+        ],
+    },
+    "bakuci": {
+        "classical_term_iast": "bākucī",
+        "classical_term_slp1": "bAkucI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cullen corylifolium",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Avalguja / Somarājī)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 206",),
+                "taxon_or_db_id": "IMPPAT:Cullen_corylifolium",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -553,28 +762,265 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "targets": ("ACHE", "NFKB1", "CYP3A4", "SOD1"),
         }
     ],
+    "Commiphora wightii": [
+        {
+            "compound_name": "guggulsterone",
+            "smiles": "CC=C1C(=O)CC2C1(CCC3C2CCC4=CC(=O)CCC34C)C",
+            "pubchem_cid": 6450278,
+            "chembl_id": "CHEMBL410683",
+            "targets": ("NR1H4", "NFKB1", "STAT3", "LDLR", "TNF"),
+            "bioavailability_role": "FXR (NR1H4) antagonist modulating hepatic cholesterol/bile-acid homeostasis & NF-κB suppression",
+        }
+    ],
+    "Commiphora myrrha": [
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CCC(CCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("LDLR", "NFKB1", "PTGS2", "IL6"),
+        }
+    ],
+    "Boerhavia diffusa": [
+        {
+            "compound_name": "boeravinone_b",
+            "smiles": "CC1=C(C2=C(C=C1O)OC3=C(C2=O)C4=CC=CC=C4OC3O)O",
+            "pubchem_cid": 14018348,
+            "chembl_id": "CHEMBL376240",
+            "targets": ("ABCB1", "PTGS2", "NFKB1", "IL6", "TNF"),
+        },
+        {
+            "compound_name": "eupalitin",
+            "smiles": "COC1=C(C(=C2C(=C1)OC(=C(C2=O)O)C3=CC=C(C=C3)O)O)OC",
+            "pubchem_cid": 5748611,
+            "chembl_id": None,
+            "targets": ("NFKB1", "IL6", "TNF"),
+        },
+    ],
+    "Trianthema portulacastrum": [
+        {
+            "compound_name": "quercetin",
+            "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+            "pubchem_cid": 5280343,
+            "chembl_id": "CHEMBL50",
+            "targets": ("NFKB1", "PTGS2", "AKT1", "IL6", "SOD1"),
+        }
+    ],
+    "Pluchea lanceolata": [
+        {
+            "compound_name": "quercetin",
+            "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+            "pubchem_cid": 5280343,
+            "chembl_id": "CHEMBL50",
+            "targets": ("NFKB1", "PTGS2", "AKT1", "IL6", "TNF"),
+        },
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CCC(CCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("PTGS2", "NFKB1", "IL6"),
+        },
+    ],
+    "Alpinia galanga": [
+        {
+            "compound_name": "galangin",
+            "smiles": "C1=CC=C(C=C1)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O",
+            "pubchem_cid": 5281616,
+            "chembl_id": "CHEMBL309490",
+            "targets": ("NFKB1", "PTGS2", "MAPK14", "AKT1", "IL6"),
+        }
+    ],
+    "Vanda tessellata": [
+        {
+            "compound_name": "luteolin",
+            "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280445,
+            "chembl_id": "CHEMBL151",
+            "targets": ("NFKB1", "PTGS2", "TNF", "IL6", "MAPK14"),
+        }
+    ],
+    "Semecarpus anacardium": [
+        {
+            "compound_name": "anacardic_acid",
+            "smiles": "CCCCCCCCCCCCCCCC1=C(C(=CC=C1)O)C(=O)O",
+            "pubchem_cid": 167551,
+            "chembl_id": "CHEMBL33778",
+            "targets": ("NFKB1", "PTGS2", "STAT3", "CASP3"),
+            "toxicity_class": "Vesicant salicylic alkylphenol fraction; brick-powder adsorption + milk/coconut-oil Śodhana reduces caustic oil load & promotes decarboxylation",
+        },
+        {
+            "compound_name": "cardanol",
+            "smiles": "C=CCC=CCC=CCCCCCCCC1=CC(=CC=C1)O",
+            "pubchem_cid": 11266523,
+            "chembl_id": "CHEMBL470680",
+            "targets": ("PTGS2", "NFKB1", "AKT1"),
+            "toxicity_class": "Decarboxylated phenolic fraction post-thermal Śodhana (significantly lower vesicant allergenicity than raw catechol/urushiol oil)",
+        },
+    ],
+    "Abrus precatorius": [
+        {
+            "compound_name": "abrine",
+            "smiles": "CNC(CC1=CNC2=CC=CC=C21)C(=O)O",
+            "pubchem_cid": 160511,
+            "chembl_id": "CHEMBL552941",
+            "targets": ("TNF", "IL6", "CASP3"),
+            "toxicity_class": "N-methyltryptophan marker co-occurring with heat-labile RIP lectin abrin (denatured by 3–6 h 98°C godugdha/kāñjika dolāyantra Śodhana)",
+        },
+        {
+            "compound_name": "luteolin",
+            "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280445,
+            "chembl_id": "CHEMBL151",
+            "targets": ("NFKB1", "PTGS2", "IL6"),
+        },
+    ],
+    "Picrorhiza kurroa": [
+        {
+            "compound_name": "picroside_i",
+            "smiles": "C1=CC=C(C=C1)C=CC(=O)OCC2C(C(C(C(O2)OC3C4C(C=CO3)C(C5C4(O5)CO)O)O)O)O",
+            "pubchem_cid": 6440892,
+            "chembl_id": "CHEMBL454577",
+            "targets": ("NFKB1", "TNF", "IL6", "SOD1"),
+        },
+        {
+            "compound_name": "picroside_ii",
+            "smiles": "COC1=C(C=CC(=C1)C(=O)OC2C3C=COC(C3C4(C2O4)CO)OC5C(C(C(C(O5)CO)O)O)O)O",
+            "pubchem_cid": 11944602,
+            "chembl_id": "CHEMBL510404",
+            "targets": ("NFKB1", "CASP3", "AKT1", "SOD1"),
+        },
+        {
+            "compound_name": "apocynin",
+            "smiles": "CC(=O)C1=CC(=C(C=C1)O)OC",
+            "pubchem_cid": 2214,
+            "chembl_id": "CHEMBL346919",
+            "targets": ("CYBB", "SOD1", "NFKB1", "TNF"),
+            "bioavailability_role": "Classic NADPH oxidase (NOX2/CYBB) assembly inhibitor excavated from Picrorhiza kurroa",
+        },
+    ],
+    "Azadirachta indica": [
+        {
+            "compound_name": "nimbolide",
+            "smiles": "CC1=C2C(CC1C3=COC=C3)OC4C2(C(C5(C6C4OC(=O)C6(C=CC5=O)C)C)CC(=O)OC)C",
+            "pubchem_cid": 12313376,
+            "chembl_id": "CHEMBL426690",
+            "targets": ("NFKB1", "STAT3", "CASP3", "AKT1", "TNF"),
+        },
+        {
+            "compound_name": "quercetin",
+            "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+            "pubchem_cid": 5280343,
+            "chembl_id": "CHEMBL50",
+            "targets": ("NFKB1", "PTGS2", "IL6", "SOD1"),
+        },
+    ],
+    "Justicia adhatoda": [
+        {
+            "compound_name": "vasicine",
+            "smiles": "C1CN2CC3=CC=CC=C3N=C2C1O",
+            "pubchem_cid": 667496,
+            "chembl_id": "CHEMBL2163791",
+            "targets": ("ADRB2", "ACHE", "PTGS2", "TNF"),
+            "bioavailability_role": "Quinazoline bronchodilator lead scaffold (historical precursor of bromhexine & ambroxol)",
+        },
+        {
+            "compound_name": "vasicinone",
+            "smiles": "C1CN2C(=NC3=CC=CC=C3C2=O)C1O",
+            "pubchem_cid": 442935,
+            "chembl_id": None,
+            "targets": ("ADRB2", "IL6", "TNF"),
+        },
+    ],
+    "Ocimum tenuiflorum": [
+        {
+            "compound_name": "eugenol",
+            "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+            "pubchem_cid": 3314,
+            "chembl_id": "CHEMBL42710",
+            "targets": ("PTGS2", "TRPV1", "NFKB1", "TNF"),
+        },
+        {
+            "compound_name": "ursolic_acid",
+            "smiles": "CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O",
+            "pubchem_cid": 64945,
+            "chembl_id": "CHEMBL169",
+            "targets": ("STAT3", "NFKB1", "AKT1", "CASP3", "IL6"),
+        },
+    ],
+    "Plumbago zeylanica": [
+        {
+            "compound_name": "plumbagin",
+            "smiles": "CC1=CC(=O)C2=C(C1=O)C=CC=C2O",
+            "pubchem_cid": 10205,
+            "chembl_id": "CHEMBL295316",
+            "targets": ("STAT3", "NFKB1", "AKT1", "CASP3", "CYBB"),
+        }
+    ],
+    "Cullen corylifolium": [
+        {
+            "compound_name": "psoralen",
+            "smiles": "C1=CC(=O)OC2=CC3=C(C=CO3)C=C21",
+            "pubchem_cid": 6199,
+            "chembl_id": "CHEMBL164660",
+            "targets": ("CYP3A4", "NFKB1", "IL6", "TNF"),
+        },
+        {
+            "compound_name": "bavachin",
+            "smiles": "CC(=CCC1=CC2=C(C=C1O)OC(CC2=O)C3=CC=C(C=C3)O)C",
+            "pubchem_cid": 14236566,
+            "chembl_id": "CHEMBL469444",
+            "targets": ("NFKB1", "IL6", "PTGS2", "AKT1"),
+        },
+    ],
 }
 
-# Curated human PPI edges (STRING high-confidence >= 0.700) for offline deterministic synergy scoring
+# Curated human PPI edges (live STRING v12 high-confidence >= 0.700) for deterministic synergy scoring
 SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("NFKB1", "TNF", 0.999),
-    ("NFKB1", "PTGS2", 0.995),
-    ("NFKB1", "STAT3", 0.985),
-    ("NFKB1", "MAPK14", 0.952),
-    ("NFKB1", "HSP90AA1", 0.968),
-    ("TNF", "PTGS2", 0.978),
+    ("MAPK14", "AKT1", 0.999),
+    ("NFKB1", "IL6", 0.998),
+    ("NFKB1", "STAT3", 0.997),
+    ("STAT3", "IL6", 0.995),
+    ("IL6", "TNF", 0.995),
+    ("UGT1A1", "CYP3A4", 0.992),
+    ("NFKB1", "AKT1", 0.990),
     ("TNF", "MAPK14", 0.989),
-    ("STAT3", "MAPK14", 0.941),
     ("STAT3", "HSP90AA1", 0.982),
-    ("CYP3A4", "ABCB1", 0.964),
-    ("CYP3A4", "UGT1A1", 0.922),
-    ("BDNF", "GRIN1", 0.976),
-    ("BDNF", "ACHE", 0.742),
-    ("BDNF", "SOD1", 0.812),
-    ("ACHE", "MAOB", 0.785),
+    ("STAT3", "AKT1", 0.972),
+    ("CASP3", "AKT1", 0.971),
+    ("NFKB1", "HSP90AA1", 0.968),
+    ("NFKB1", "PTGS2", 0.961),
+    ("PTGS2", "IL6", 0.959),
+    ("STAT3", "TNF", 0.952),
+    ("TNF", "AKT1", 0.950),
+    ("STAT3", "PTGS2", 0.949),
+    ("CASP3", "TNF", 0.937),
+    ("MAPK14", "CASP3", 0.936),
+    ("PTGS2", "TNF", 0.919),
     ("PRKAA1", "NFKB1", 0.892),
+    ("STAT3", "CASP3", 0.890),
+    ("IL6", "AKT1", 0.880),
+    ("MAPK14", "STAT3", 0.875),
+    ("CASP3", "IL6", 0.871),
+    ("ABCB1", "CYP3A4", 0.867),
     ("PRKAA1", "LDLR", 0.865),
+    ("NFKB1", "CASP3", 0.857),
     ("SOD1", "NFKB1", 0.854),
+    ("BDNF", "GRIN1", 0.976),
+    ("BDNF", "SOD1", 0.812),
+    ("SOD1", "CYBB", 0.806),
+    ("CYBB", "AKT1", 0.799),
+    ("MAPK14", "CYBB", 0.787),
+    ("ACHE", "MAOB", 0.785),
+    ("NFKB1", "MAPK14", 0.784),
+    ("PTGS2", "AKT1", 0.764),
+    ("MAPK14", "IL6", 0.757),
+    ("ADRB2", "AKT1", 0.750),
+    ("BDNF", "ACHE", 0.742),
+    ("CASP3", "PTGS2", 0.736),
+    ("CYBB", "TNF", 0.720),
+    ("IL6", "CYP3A4", 0.719),
 )
 
 

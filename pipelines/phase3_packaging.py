@@ -56,6 +56,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "guggulsterone FXR NR1H4 Commiphora",
+                max_results=2,
+                extra_keywords=["guggulsterone", "NR1H4", "Commiphora"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "Picrorhiza kurroa picroside apocynin hepatoprotective",
+                max_results=2,
+                extra_keywords=["Picrorhiza", "picroside", "apocynin"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -168,7 +182,7 @@ Generated: {manifest["generated_at"]}
 
 ## Summary
 - **Machine-Verified Lean 4 Derivations:** {len(a1_records)} (zero `sorry`, zero external axioms, Lean `v4.14.0`)
-- **NASA JPL DE441 Historical Indian Eclipses Verified:** {len(a2_records)} (496 CE – 1868 CE)
+- **NASA JPL DE441 Historical Indian Eclipses Verified:** {len(a2_records)} (496 CE – 1898 CE, with Morrison–Stephenson ΔT diagnostics)
 - **Provenance Standard:** Every entry carries an immutable SHA-256 provenance chain and `SIDDHANTA` *Pūrvapakṣa* clearance.
 
 ## Reproduce Lean 4 Verification
@@ -182,7 +196,7 @@ lake build
         f"- `{r['claim_id']}` — **{r['title']}** (`{r['verse_or_folio_ref']}`, digest `{r['provenance_digest'][:12]}...`)"
         for r in sorted(a1_records, key=lambda x: x["claim_id"])
     ) + "\n\n## Included JPL DE441 Eclipses\n" + "\n".join(
-        f"- `{r['claim_id']}` — **{r['title']}** (sep={r['de441_verification'].get('min_separation_deg')}°, digest `{r['provenance_digest'][:12]}...`)"
+        f"- `{r['claim_id']}` — **{r['title']}** (sep={r['de441_verification'].get('min_separation_deg')}°, ΔT={r['de441_verification'].get('delta_t_sec')}s, digest `{r['provenance_digest'][:12]}...`)"
         for r in sorted(a2_records, key=lambda x: x["claim_id"])
     )
     (out_dir / "README.md").write_text(readme, encoding="utf-8")
@@ -196,6 +210,9 @@ def export_engine_b_dossiers(
 ) -> dict[str, Any]:
     """Export Engine B structured wet-lab validation dossiers (JSON + Markdown per formulation)."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    for stale_md in out_dir.glob("*.md"):
+        stale_md.unlink()
+
     full_dossiers: list[dict[str, Any]] = []
 
     for rank, d in enumerate(ranked_dossiers, start=1):
@@ -233,7 +250,7 @@ def export_engine_b_dossiers(
 - **Unique Human Targets ({len(d['unique_targets'])}):** {', '.join(d['unique_targets'])}
 - **High-Confidence PPI Edges:** {d['ppi_edge_count']}
 - **Mean RDKit QED:** {d['avg_qed']}
-- **RDKit Śodhana Ester Hydrolysis Verified:** {d['shodhana_hydrolysis_verified']}
+- **RDKit Śodhana Chemical Detoxification Verified:** {d['shodhana_hydrolysis_verified']}
 
 ## Recommended Wet-Lab Ablation Controls
 """ + "\n".join(f"{i}. {ctrl}" for i, ctrl in enumerate(d["ablation_controls"], start=1)) + "\n"
@@ -254,6 +271,9 @@ def build_ui_snapshot_data(
     store: KnowledgeGraphStore,
     ranked_dossiers: list[dict[str, Any]],
     watcher_plans: list[WatcherTriggerPlan],
+    *,
+    discovery_ledger: dict[str, Any] | None = None,
+    mining_report: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Assemble JSON snapshot payload embedded in the interactive Provenance Explorer UI."""
     trap_report = run_concordism_trap_eval()
@@ -306,6 +326,8 @@ def build_ui_snapshot_data(
         "claims": sorted(claims_full, key=lambda x: x["claim_id"]),
         "edges": edges,
         "ranked_dossiers": ranked_dossiers,
+        "discovery_ledger": discovery_ledger or {"total_discoveries": 0, "discoveries": []},
+        "corpus_mining": mining_report or {},
         "concordism_trap_eval": {
             "total_traps": trap_report["total_traps"],
             "rejected_count": trap_report["rejected_count"],

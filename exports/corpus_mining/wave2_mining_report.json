@@ -1,0 +1,1206 @@
+{
+  "corpus_mining": {
+    "total_text_units_scanned": 11039,
+    "corpora_scanned": {
+      "Rasaratnasamuccaya": 3052,
+      "Bhāvaprakāśa": 1317,
+      "Suśrutasaṃhitā": 1209,
+      "Dhanvantarinighaṇṭu": 1062,
+      "Madanapālanighaṇṭu": 977,
+      "Carakasaṃhitā": 936,
+      "Yogaratnākara": 848,
+      "Śārṅgadharasaṃhitā": 812,
+      "Aṣṭāṅgahṛdayasaṃhitā": 315,
+      "Kaiyadevanighaṇṭu": 297,
+      "Rājanighaṇṭu": 183,
+      "Śārṅgadharasaṃhitādīpikā": 31
+    },
+    "top_dravyas": [
+      {
+        "dravya": "marica",
+        "mentions": 99
+      },
+      {
+        "dravya": "pippali",
+        "mentions": 94
+      },
+      {
+        "dravya": "sunthi",
+        "mentions": 86
+      },
+      {
+        "dravya": "haridra",
+        "mentions": 63
+      },
+      {
+        "dravya": "gunja",
+        "mentions": 58
+      },
+      {
+        "dravya": "haritaki",
+        "mentions": 52
+      },
+      {
+        "dravya": "guduci",
+        "mentions": 44
+      },
+      {
+        "dravya": "amalaki",
+        "mentions": 41
+      },
+      {
+        "dravya": "vasa",
+        "mentions": 41
+      },
+      {
+        "dravya": "citraka",
+        "mentions": 39
+      },
+      {
+        "dravya": "daruharidra",
+        "mentions": 32
+      },
+      {
+        "dravya": "punarnava",
+        "mentions": 27
+      },
+      {
+        "dravya": "nimba",
+        "mentions": 24
+      },
+      {
+        "dravya": "guggulu",
+        "mentions": 23
+      },
+      {
+        "dravya": "rasna",
+        "mentions": 16
+      },
+      {
+        "dravya": "vatsanabha",
+        "mentions": 14
+      },
+      {
+        "dravya": "tulasi",
+        "mentions": 13
+      },
+      {
+        "dravya": "bibhitaka",
+        "mentions": 10
+      },
+      {
+        "dravya": "bhallataka",
+        "mentions": 9
+      },
+      {
+        "dravya": "katuki",
+        "mentions": 8
+      },
+      {
+        "dravya": "bakuci",
+        "mentions": 8
+      },
+      {
+        "dravya": "kupilu",
+        "mentions": 8
+      },
+      {
+        "dravya": "asvagandha",
+        "mentions": 7
+      },
+      {
+        "dravya": "yastimadhu",
+        "mentions": 7
+      },
+      {
+        "dravya": "brahmi",
+        "mentions": 7
+      },
+      {
+        "dravya": "sankhapuspi",
+        "mentions": 4
+      }
+    ],
+    "top_herb_pairs": [
+      {
+        "herb_a": "marica",
+        "herb_b": "pippali",
+        "cooccurrence_count": 17,
+        "pmi_bits": 4.334,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#65",
+            "text": "granthikaṃ pippalīmūlamūṣaṇaṃ caṭakāśiraḥ"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#67",
+            "text": "tryūṣaṇaṃ sakaṇāmūlaṃ kathitaṃ caturūṣaṇam"
+          }
+        ]
+      },
+      {
+        "herb_a": "pippali",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 11,
+        "pmi_bits": 3.909,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34",
+            "text": "sindhūtthaśarkarāśuṇṭhīkaṇāmadhuguḍaiḥ kramāt"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73",
+            "text": "pippalī pippalīmūlaṃ cavyacitrakanāgaraiḥ"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "pippali",
+        "cooccurrence_count": 9,
+        "pmi_bits": 4.76,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73",
+            "text": "pippalī pippalīmūlaṃ cavyacitrakanāgaraiḥ"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#18",
+            "text": "pippalīpippalīmūlacavyacitrakanāgaraiḥ"
+          }
+        ]
+      },
+      {
+        "herb_a": "daruharidra",
+        "herb_b": "haridra",
+        "cooccurrence_count": 8,
+        "pmi_bits": 5.453,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#203",
+            "text": "dārvī dāruharidrā ca parjanyā parjanīti ca"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#204",
+            "text": "dārvī niśāguṇā kiṃtu netrakarṇāsyaroganut"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 6,
+        "pmi_bits": 4.304,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73",
+            "text": "pippalī pippalīmūlaṃ cavyacitrakanāgaraiḥ"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#18",
+            "text": "pippalīpippalīmūlacavyacitrakanāgaraiḥ"
+          }
+        ]
+      },
+      {
+        "herb_a": "haritaki",
+        "herb_b": "pippali",
+        "cooccurrence_count": 6,
+        "pmi_bits": 3.76,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#29",
+            "text": "abhayāpippalīmūlaviśvair vātānulomanī"
+          },
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0012-RRS, 13-1871.conllu#56",
+            "text": "tribhāgā pippalī grāhyā caturbhāgā harītakī"
+          }
+        ]
+      },
+      {
+        "herb_a": "haridra",
+        "herb_b": "pippali",
+        "cooccurrence_count": 6,
+        "pmi_bits": 3.483,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+            "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          }
+        ]
+      },
+      {
+        "herb_a": "marica",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 6,
+        "pmi_bits": 2.96,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#45",
+            "text": "ūṣaṇaṃ kaṭubhadraṃ ca śṛṅgaveraṃ mahauṣadham"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          }
+        ]
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "pippali",
+        "cooccurrence_count": 4,
+        "pmi_bits": 3.518,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
+          }
+        ]
+      },
+      {
+        "herb_a": "guduci",
+        "herb_b": "pippali",
+        "cooccurrence_count": 4,
+        "pmi_bits": 3.416,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#14",
+            "text": "jambvāmrapallavamātuluṅgāmlabadaradāḍimayavayaṣṭikośīramṛllājā iti daśemāni chardinigrahaṇāni bhavanti nāgaradhanvayavāsakamustaparpaṭakacandanakirātatiktakaguḍūcīhrīveradhānyakapaṭolānīti daśemāni tṛṣṇānigrahaṇāni bhava"
+          }
+        ]
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "punarnava",
+        "cooccurrence_count": 3,
+        "pmi_bits": 4.903,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#16",
+            "text": "drākṣābhayāmalakapippalīdurālabhāśṛṅgīkaṇṭakārikāvṛścīrapunarnavātāmalakya iti daśemāni kāsaharāṇi bhavanti śaṭīpuṣkaramūlāmlavetasailāhiṅgvagurusurasātāmalakījīvantīcaṇḍā iti daśemāni śvāsaharāṇi bhavanti pāṭalāgnimanth"
+          }
+        ]
+      },
+      {
+        "herb_a": "punarnava",
+        "herb_b": "vasa",
+        "cooccurrence_count": 3,
+        "pmi_bits": 4.903,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0001-RRS, 2-1321.conllu#48",
+            "text": "tataḥ punarnavāvāsārasaiḥ kāñjikamiśritaiḥ"
+          },
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0014-RRS, 15-4085.conllu#64",
+            "text": "caturvāraṃ ca varṣābhūvāsāmatsyākṣikārasaiḥ"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "haridra",
+        "cooccurrence_count": 3,
+        "pmi_bits": 3.753,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+            "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          }
+        ]
+      },
+      {
+        "herb_a": "guduci",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 3,
+        "pmi_bits": 3.13,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#12",
+            "text": "vīraṇaśāliṣaṣṭikekṣuvālikādarbhakuśakāśagundretkaṭakattṛṇamūlānīti daśemāni stanyajananāni bhavanti pāṭhāmahauṣadhasuradārumustamūrvāguḍūcīvatsakaphalakirātatiktakakaṭurohiṇīsārivā iti daśemāni stanyaśodhanāni bhavanti j"
+          }
+        ]
+      },
+      {
+        "herb_a": "pippali",
+        "herb_b": "vasa",
+        "cooccurrence_count": 3,
+        "pmi_bits": 3.103,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#14",
+            "text": "jambvāmrapallavamātuluṅgāmlabadaradāḍimayavayaṣṭikośīramṛllājā iti daśemāni chardinigrahaṇāni bhavanti nāgaradhanvayavāsakamustaparpaṭakacandanakirātatiktakaguḍūcīhrīveradhānyakapaṭolānīti daśemāni tṛṣṇānigrahaṇāni bhava"
+          },
+          {
+            "corpus": "Yogaratnākara",
+            "ref": "Yogaratnākara-0000-YRā, Dh.-4509.conllu#86",
+            "text": "vāsakaḥ pippalī drākṣā lohaṃ ca madhunā saha"
+          }
+        ]
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "marica",
+        "cooccurrence_count": 3,
+        "pmi_bits": 3.028,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
+          }
+        ]
+      },
+      {
+        "herb_a": "kupilu",
+        "herb_b": "nimba",
+        "cooccurrence_count": 2,
+        "pmi_bits": 6.845,
+        "witnesses": [
+          {
+            "corpus": "Dhanvantarinighaṇṭu",
+            "ref": "Dhanvantarinighaṇṭu-0000-DhanvNigh, 1-5209.conllu#30",
+            "text": "mahānimbaḥ smṛto drekī kārmuko viṣamuṣṭikaḥ"
+          },
+          {
+            "corpus": "Madanapālanighaṇṭu",
+            "ref": "Madanapālanighaṇṭu-0000-MPālNigh, Abhayādivarga-2430.conllu#132",
+            "text": "mahānimbo nimbavaraḥ kārmuko viṣamuṣṭikaḥ"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "nimba",
+        "cooccurrence_count": 2,
+        "pmi_bits": 4.56,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Śārṅgadharasaṃhitā",
+            "ref": "Śārṅgadharasaṃhitā-0002-ŚdhSaṃh, 2, 12-3788.conllu#181",
+            "text": "triphalā ca mahānimbaścitrakaśca śilājatu"
+          }
+        ]
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "nimba",
+        "cooccurrence_count": 2,
+        "pmi_bits": 4.488,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0117-Su, Ka., 6-3658.conllu#3",
+            "text": "dhavāśvakarṇaśirīṣatiniśapalāśapicumardapāṭalipāribhadrakāmrodumbarakarahāṭakārjunakakubhasarjakapītanaśleṣmātakāṅkoṭhāmalakapragrahakuṭajaśamīkapitthāśmantakārkacirabilvamahāvṛkṣāruṣkarāralumadhukamadhuśigruśākagojīmūrv"
+          }
+        ]
+      },
+      {
+        "herb_a": "guduci",
+        "herb_b": "guggulu",
+        "cooccurrence_count": 2,
+        "pmi_bits": 4.447,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0013-RRS, 14-1914.conllu#13",
+            "text": "guḍūcītriphalākvāthaiḥ saṃskṛto guggulurvaraḥ"
+          },
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0013-RRS, 14-1914.conllu#27",
+            "text": "guḍūcītriphalākvāthaiḥ saṃskṛtaṃ gugguluṃ tathā"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "daruharidra",
+        "cooccurrence_count": 2,
+        "pmi_bits": 4.145,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+            "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          }
+        ]
+      },
+      {
+        "herb_a": "haridra",
+        "herb_b": "nimba",
+        "cooccurrence_count": 2,
+        "pmi_bits": 3.868,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0117-Su, Ka., 6-3658.conllu#3",
+            "text": "dhavāśvakarṇaśirīṣatiniśapalāśapicumardapāṭalipāribhadrakāmrodumbarakarahāṭakārjunakakubhasarjakapītanaśleṣmātakāṅkoṭhāmalakapragrahakuṭajaśamīkapitthāśmantakārkacirabilvamahāvṛkṣāruṣkarāralumadhukamadhuśigruśākagojīmūrv"
+          }
+        ]
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "guduci",
+        "cooccurrence_count": 2,
+        "pmi_bits": 3.685,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#17",
+            "text": "lājācandanakāśmaryaphalamadhūkaśarkarānīlotpalośīrasārivāguḍūcīhrīverāṇīti daśemāni dāhapraśamanāni bhavanti tagarāgurudhānyakaśṛṅgaverabhūtīkavacākaṇṭakāryagnimanthaśyonākapippalya iti daśemāni śītapraśamanāni bhavanti "
+          }
+        ]
+      },
+      {
+        "herb_a": "guduci",
+        "herb_b": "vasa",
+        "cooccurrence_count": 2,
+        "pmi_bits": 3.613,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0002-Ca, Sū., 3-3425.conllu#3",
+            "text": "āragvadhaḥ saiḍagajaḥ karañjo vāsā guḍūcī madanaṃ haridre"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#14",
+            "text": "jambvāmrapallavamātuluṅgāmlabadaradāḍimayavayaṣṭikośīramṛllājā iti daśemāni chardinigrahaṇāni bhavanti nāgaradhanvayavāsakamustaparpaṭakacandanakirātatiktakaguḍūcīhrīveradhānyakapaṭolānīti daśemāni tṛṣṇānigrahaṇāni bhava"
+          }
+        ]
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "guduci",
+        "cooccurrence_count": 2,
+        "pmi_bits": 3.613,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#18",
+            "text": "madhumadhukarudhiramocarasamṛtkapālalodhragairikapriyaṅguśarkarālājā iti daśemāni śoṇitasthāpanāni bhavanti śālakaṭphalakadambapadmakatumbamocarasaśirīṣavañjulailavālukāśokā iti daśemāni vedanāsthāpanāni bhavanti hiṅguka"
+          }
+        ]
+      }
+    ],
+    "top_anupana_associations": [
+      {
+        "herb": "pippali",
+        "anupana": "madhu",
+        "count": 23
+      },
+      {
+        "herb": "marica",
+        "anupana": "madhu",
+        "count": 11
+      },
+      {
+        "herb": "sunthi",
+        "anupana": "madhu",
+        "count": 9
+      },
+      {
+        "herb": "gunja",
+        "anupana": "ghrta",
+        "count": 9
+      },
+      {
+        "herb": "amalaki",
+        "anupana": "madhu",
+        "count": 7
+      },
+      {
+        "herb": "haridra",
+        "anupana": "madhu",
+        "count": 6
+      },
+      {
+        "herb": "punarnava",
+        "anupana": "madhu",
+        "count": 5
+      },
+      {
+        "herb": "vasa",
+        "anupana": "madhu",
+        "count": 5
+      },
+      {
+        "herb": "gunja",
+        "anupana": "madhu",
+        "count": 5
+      },
+      {
+        "herb": "guduci",
+        "anupana": "madhu",
+        "count": 4
+      },
+      {
+        "herb": "marica",
+        "anupana": "ghrta",
+        "count": 4
+      },
+      {
+        "herb": "daruharidra",
+        "anupana": "godugdha",
+        "count": 3
+      },
+      {
+        "herb": "pippali",
+        "anupana": "godugdha",
+        "count": 3
+      },
+      {
+        "herb": "citraka",
+        "anupana": "madhu",
+        "count": 3
+      },
+      {
+        "herb": "sunthi",
+        "anupana": "godugdha",
+        "count": 3
+      },
+      {
+        "herb": "amalaki",
+        "anupana": "godugdha",
+        "count": 3
+      },
+      {
+        "herb": "bibhitaka",
+        "anupana": "madhu",
+        "count": 3
+      },
+      {
+        "herb": "bhallataka",
+        "anupana": "madhu",
+        "count": 2
+      },
+      {
+        "herb": "nimba",
+        "anupana": "taila",
+        "count": 2
+      },
+      {
+        "herb": "daruharidra",
+        "anupana": "madhu",
+        "count": 2
+      },
+      {
+        "herb": "katuki",
+        "anupana": "godugdha",
+        "count": 2
+      },
+      {
+        "herb": "punarnava",
+        "anupana": "godugdha",
+        "count": 2
+      },
+      {
+        "herb": "rasna",
+        "anupana": "godugdha",
+        "count": 2
+      },
+      {
+        "herb": "yastimadhu",
+        "anupana": "madhu",
+        "count": 2
+      },
+      {
+        "herb": "pippali",
+        "anupana": "ghrta",
+        "count": 2
+      }
+    ],
+    "top_vessel_associations": [
+      {
+        "herb": "pippali",
+        "vessel": "loha_iron",
+        "count": 3
+      },
+      {
+        "herb": "citraka",
+        "vessel": "loha_iron",
+        "count": 2
+      },
+      {
+        "herb": "haridra",
+        "vessel": "loha_iron",
+        "count": 2
+      },
+      {
+        "herb": "vasa",
+        "vessel": "tamra_copper",
+        "count": 1
+      },
+      {
+        "herb": "marica",
+        "vessel": "tamra_copper",
+        "count": 1
+      },
+      {
+        "herb": "sunthi",
+        "vessel": "loha_iron",
+        "count": 1
+      },
+      {
+        "herb": "guduci",
+        "vessel": "loha_iron",
+        "count": 1
+      },
+      {
+        "herb": "pippali",
+        "vessel": "tamra_copper",
+        "count": 1
+      },
+      {
+        "herb": "marica",
+        "vessel": "loha_iron",
+        "count": 1
+      },
+      {
+        "herb": "amalaki",
+        "vessel": "loha_iron",
+        "count": 1
+      },
+      {
+        "herb": "nimba",
+        "vessel": "loha_iron",
+        "count": 1
+      },
+      {
+        "herb": "vasa",
+        "vessel": "loha_iron",
+        "count": 1
+      }
+    ],
+    "top_shodhana_contexts": [
+      {
+        "herb": "vasa",
+        "count": 2,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0007-Ca, Sū., 8-3429.conllu#20",
+            "text": "nāratnapāṇir nāsnāto nopahatavāsā nājapitvā nāhutvā devatābhyo nānirūpya pitṛbhyo nādattvā gurubhyo nātithibhyo nopāśritebhyo nāpuṇyagandho nāmālī nāprakṣālitapāṇipādavadano nāśuddhamukho nodaṅmukho na vimanā nābhaktāśiṣ"
+          },
+          {
+            "corpus": "Śārṅgadharasaṃhitā",
+            "ref": "Śārṅgadharasaṃhitā-0002-ŚdhSaṃh, 2, 12-3788.conllu#145",
+            "text": "bhāvanāṃ gavyadugdhena rasairghṛṣṭvāṭarūṣakaiḥ"
+          }
+        ]
+      },
+      {
+        "herb": "pippali",
+        "count": 2,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0011-RRS, 12-1748.conllu#104",
+            "text": "śuddhaṃ sūtaṃ viṣaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ kaṇām"
+          },
+          {
+            "corpus": "Śārṅgadharasaṃhitā",
+            "ref": "Śārṅgadharasaṃhitā-0002-ŚdhSaṃh, 2, 12-3788.conllu#131",
+            "text": "śuddhaṃ sūtaṃ viṣaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ kaṇām"
+          }
+        ]
+      },
+      {
+        "herb": "marica",
+        "count": 2,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0011-RRS, 12-1748.conllu#104",
+            "text": "śuddhaṃ sūtaṃ viṣaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ kaṇām"
+          },
+          {
+            "corpus": "Śārṅgadharasaṃhitā",
+            "ref": "Śārṅgadharasaṃhitā-0002-ŚdhSaṃh, 2, 12-3788.conllu#131",
+            "text": "śuddhaṃ sūtaṃ viṣaṃ gandhaṃ maricaṃ ṭaṅkaṇaṃ kaṇām"
+          }
+        ]
+      },
+      {
+        "herb": "amalaki",
+        "count": 2,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0011-RRS, 12-1748.conllu#111",
+            "text": "pratyekaṃ rasagandhayor dvipalayoḥ kṛtvā maṣīṃ śuddhayor ramyāṃ mlecchalulāyalocanamanodhātrīprakuñcatrayam"
+          },
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0011-RRS, 12-1748.conllu#112",
+            "text": "bhūdhātrīvijayāsaritpatiphalaṃ jvālāmukhīmārkavaiḥ pratyekaṃ vidadhīta niścalamatiḥ sapta kramād bhāvanāḥ"
+          }
+        ]
+      },
+      {
+        "herb": "haridra",
+        "count": 1,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#8",
+            "text": "pañcāśanmahākaṣāyā iti yaduktaṃ tadanuvyākhyāsyāmaḥ tadyathā jīvanīyo bṛṃhaṇīyo lekhanīyo bhedanīyaḥ saṃdhānīyo dīpanīya iti ṣaṭkaḥ kaṣāyavargaḥ balyo varṇyaḥ kaṇṭhyo hṛdya iti catuṣkaḥ kaṣāyavargaḥ tṛptighno 'rśoghnaḥ k"
+          }
+        ]
+      },
+      {
+        "herb": "citraka",
+        "count": 1,
+        "witnesses": [
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0013-RRS, 14-1914.conllu#23",
+            "text": "śuddhagandhakaniṣkau dvau cūrṇayitvā citrakadravaiḥ"
+          }
+        ]
+      },
+      {
+        "herb": "sunthi",
+        "count": 1,
+        "witnesses": [
+          {
+            "corpus": "Śārṅgadharasaṃhitā",
+            "ref": "Śārṅgadharasaṃhitā-0001-ŚdhSaṃh, 2, 11-3358.conllu#66",
+            "text": "śuddhaṃ dhānyābhrakaṃ mustaṃ śuṇṭhīṣaḍbhāgayojitam"
+          }
+        ]
+      }
+    ]
+  },
+  "minimal_synergistic_cocktails": [
+    {
+      "formulation": "Haridrā + Trikaṭu",
+      "full_herbs": [
+        "haridra",
+        "pippali",
+        "marica",
+        "sunthi"
+      ],
+      "minimal_cocktail": [
+        "haridra",
+        "pippali"
+      ],
+      "herb_reduction_pct": 50.0,
+      "target_coverage_ratio": 1.0,
+      "full_target_count": 10,
+      "minimal_target_count": 10,
+      "full_ppi_edges": 11,
+      "minimal_ppi_edges": 11,
+      "cross_herb_synergy_edge_lift": 2
+    },
+    {
+      "formulation": "Medhya Rasāyana Quartet",
+      "full_herbs": [
+        "sankhapuspi",
+        "brahmi",
+        "guduci",
+        "yastimadhu"
+      ],
+      "minimal_cocktail": [
+        "sankhapuspi",
+        "brahmi",
+        "guduci"
+      ],
+      "herb_reduction_pct": 25.0,
+      "target_coverage_ratio": 0.9,
+      "full_target_count": 10,
+      "minimal_target_count": 9,
+      "full_ppi_edges": 7,
+      "minimal_ppi_edges": 7,
+      "cross_herb_synergy_edge_lift": 3
+    },
+    {
+      "formulation": "Triphalā Guggulu",
+      "full_herbs": [
+        "haritaki",
+        "bibhitaka",
+        "amalaki",
+        "pippali",
+        "guggulu"
+      ],
+      "minimal_cocktail": [
+        "pippali",
+        "guggulu"
+      ],
+      "herb_reduction_pct": 60.0,
+      "target_coverage_ratio": 0.8571,
+      "full_target_count": 14,
+      "minimal_target_count": 12,
+      "full_ppi_edges": 18,
+      "minimal_ppi_edges": 13,
+      "cross_herb_synergy_edge_lift": 3
+    },
+    {
+      "formulation": "Ārogyavardhinī Core Botanicals",
+      "full_herbs": [
+        "katuki",
+        "nimba",
+        "haritaki",
+        "bibhitaka",
+        "amalaki",
+        "citraka"
+      ],
+      "minimal_cocktail": [
+        "katuki",
+        "amalaki"
+      ],
+      "herb_reduction_pct": 66.7,
+      "target_coverage_ratio": 1.0,
+      "full_target_count": 10,
+      "minimal_target_count": 10,
+      "full_ppi_edges": 32,
+      "minimal_ppi_edges": 32,
+      "cross_herb_synergy_edge_lift": 18
+    },
+    {
+      "formulation": "Punarnavādi Maṇḍūra Botanicals",
+      "full_herbs": [
+        "punarnava",
+        "haridra",
+        "daruharidra",
+        "pippali",
+        "sunthi",
+        "citraka"
+      ],
+      "minimal_cocktail": [
+        "punarnava",
+        "daruharidra",
+        "pippali",
+        "citraka"
+      ],
+      "herb_reduction_pct": 33.3,
+      "target_coverage_ratio": 0.9412,
+      "full_target_count": 17,
+      "minimal_target_count": 16,
+      "full_ppi_edges": 37,
+      "minimal_ppi_edges": 30,
+      "cross_herb_synergy_edge_lift": 19
+    },
+    {
+      "formulation": "Rāsnā-Śuṇṭhī-Guḍūcī-Guggulu",
+      "full_herbs": [
+        "rasna",
+        "sunthi",
+        "guduci",
+        "guggulu"
+      ],
+      "minimal_cocktail": [
+        "rasna",
+        "guduci",
+        "guggulu"
+      ],
+      "herb_reduction_pct": 25.0,
+      "target_coverage_ratio": 0.9231,
+      "full_target_count": 13,
+      "minimal_target_count": 12,
+      "full_ppi_edges": 23,
+      "minimal_ppi_edges": 23,
+      "cross_herb_synergy_edge_lift": 9
+    },
+    {
+      "formulation": "Vāsā-Tulasī-Pippalī-Yaṣṭimadhu",
+      "full_herbs": [
+        "vasa",
+        "tulasi",
+        "pippali",
+        "yastimadhu"
+      ],
+      "minimal_cocktail": [
+        "vasa",
+        "tulasi",
+        "pippali"
+      ],
+      "herb_reduction_pct": 25.0,
+      "target_coverage_ratio": 0.9333,
+      "full_target_count": 15,
+      "minimal_target_count": 14,
+      "full_ppi_edges": 26,
+      "minimal_ppi_edges": 25,
+      "cross_herb_synergy_edge_lift": 4
+    },
+    {
+      "formulation": "Niśāmalakī + Dāruharidrā",
+      "full_herbs": [
+        "haridra",
+        "amalaki",
+        "daruharidra"
+      ],
+      "minimal_cocktail": [
+        "amalaki",
+        "daruharidra"
+      ],
+      "herb_reduction_pct": 33.3,
+      "target_coverage_ratio": 1.0,
+      "full_target_count": 8,
+      "minimal_target_count": 8,
+      "full_ppi_edges": 12,
+      "minimal_ppi_edges": 12,
+      "cross_herb_synergy_edge_lift": 2
+    }
+  ],
+  "top_mined_synergistic_dyads": [
+    {
+      "herb_a": "citraka",
+      "herb_b": "sunthi",
+      "corpus_cooccurrences": 6,
+      "pmi_bits": 4.304,
+      "combined_targets": 9,
+      "ppi_edges": 23,
+      "synergy_edge_lift": 16,
+      "sample_witness": {
+        "corpus": "Bhāvaprakāśa",
+        "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73",
+        "text": "pippalī pippalīmūlaṃ cavyacitrakanāgaraiḥ"
+      }
+    },
+    {
+      "herb_a": "citraka",
+      "herb_b": "haridra",
+      "corpus_cooccurrences": 3,
+      "pmi_bits": 3.753,
+      "combined_targets": 8,
+      "ppi_edges": 23,
+      "synergy_edge_lift": 14,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+        "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
+      }
+    },
+    {
+      "herb_a": "amalaki",
+      "herb_b": "punarnava",
+      "corpus_cooccurrences": 3,
+      "pmi_bits": 4.903,
+      "combined_targets": 9,
+      "ppi_edges": 21,
+      "synergy_edge_lift": 10,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+        "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
+      }
+    },
+    {
+      "herb_a": "pippali",
+      "herb_b": "vasa",
+      "corpus_cooccurrences": 3,
+      "pmi_bits": 3.103,
+      "combined_targets": 12,
+      "ppi_edges": 13,
+      "synergy_edge_lift": 10,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#14",
+        "text": "jambvāmrapallavamātuluṅgāmlabadaradāḍimayavayaṣṭikośīramṛllājā iti daśemāni chardinigrahaṇāni bhavanti nāgaradhanvayavāsakamustaparpaṭakacandanakirātatiktakaguḍūcīhrīveradhānyakapaṭolānīti daśemāni tṛṣṇānigrahaṇāni bhava"
+      }
+    },
+    {
+      "herb_a": "pippali",
+      "herb_b": "sunthi",
+      "corpus_cooccurrences": 11,
+      "pmi_bits": 3.909,
+      "combined_targets": 10,
+      "ppi_edges": 11,
+      "synergy_edge_lift": 8,
+      "sample_witness": {
+        "corpus": "Bhāvaprakāśa",
+        "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34",
+        "text": "sindhūtthaśarkarāśuṇṭhīkaṇāmadhuguḍaiḥ kramāt"
+      }
+    },
+    {
+      "herb_a": "guduci",
+      "herb_b": "pippali",
+      "corpus_cooccurrences": 4,
+      "pmi_bits": 3.416,
+      "combined_targets": 11,
+      "ppi_edges": 7,
+      "synergy_edge_lift": 4,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+        "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+      }
+    },
+    {
+      "herb_a": "guduci",
+      "herb_b": "sunthi",
+      "corpus_cooccurrences": 3,
+      "pmi_bits": 3.13,
+      "combined_targets": 8,
+      "ppi_edges": 7,
+      "synergy_edge_lift": 4,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+        "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirābhayāmalakaharidrāru"
+      }
+    },
+    {
+      "herb_a": "citraka",
+      "herb_b": "pippali",
+      "corpus_cooccurrences": 9,
+      "pmi_bits": 4.76,
+      "combined_targets": 10,
+      "ppi_edges": 9,
+      "synergy_edge_lift": 2,
+      "sample_witness": {
+        "corpus": "Bhāvaprakāśa",
+        "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73",
+        "text": "pippalī pippalīmūlaṃ cavyacitrakanāgaraiḥ"
+      }
+    },
+    {
+      "herb_a": "daruharidra",
+      "herb_b": "haridra",
+      "corpus_cooccurrences": 8,
+      "pmi_bits": 5.453,
+      "combined_targets": 7,
+      "ppi_edges": 11,
+      "synergy_edge_lift": 2,
+      "sample_witness": {
+        "corpus": "Bhāvaprakāśa",
+        "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#203",
+        "text": "dārvī dāruharidrā ca parjanyā parjanīti ca"
+      }
+    },
+    {
+      "herb_a": "haritaki",
+      "herb_b": "pippali",
+      "corpus_cooccurrences": 6,
+      "pmi_bits": 3.76,
+      "combined_targets": 10,
+      "ppi_edges": 9,
+      "synergy_edge_lift": 2,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#29",
+        "text": "abhayāpippalīmūlaviśvair vātānulomanī"
+      }
+    },
+    {
+      "herb_a": "haridra",
+      "herb_b": "pippali",
+      "corpus_cooccurrences": 6,
+      "pmi_bits": 3.483,
+      "combined_targets": 10,
+      "ppi_edges": 11,
+      "synergy_edge_lift": 2,
+      "sample_witness": {
+        "corpus": "Carakasaṃhitā",
+        "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+        "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
+      }
+    },
+    {
+      "herb_a": "marica",
+      "herb_b": "sunthi",
+      "corpus_cooccurrences": 6,
+      "pmi_bits": 2.96,
+      "combined_targets": 7,
+      "ppi_edges": 4,
+      "synergy_edge_lift": 2,
+      "sample_witness": {
+        "corpus": "Bhāvaprakāśa",
+        "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#45",
+        "text": "ūṣaṇaṃ kaṭubhadraṃ ca śṛṅgaveraṃ mahauṣadham"
+      }
+    }
+  ]
+}

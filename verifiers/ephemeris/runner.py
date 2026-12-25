@@ -167,6 +167,10 @@ class EphemerisVerifier:
 
             residual_minutes = (best_jd - target_jd) * 1440.0
             best_utc = jd_to_iso_utc(best_jd)
+            best_time = self._ts.ut1_jd(best_jd)
+            delta_t_sec = float(best_time.delta_t)
+            # Earth rotates 360° per 86400 s -> 1/240 deg/s (0.0041667°/s)
+            delta_t_lon_shift_deg = delta_t_sec / 240.0
 
             out_payload: dict[str, Any] = {
                 "kernel_file": kernel_file,
@@ -176,6 +180,8 @@ class EphemerisVerifier:
                 "best_syzygy_utc": best_utc,
                 "time_residual_minutes": round(residual_minutes, 2),
                 "min_separation_deg": round(min_sep_deg, 5),
+                "delta_t_sec": round(delta_t_sec, 1),
+                "delta_t_longitude_shift_deg": round(delta_t_lon_shift_deg, 3),
                 "observer": observer.name,
                 **detail_extra,
             }

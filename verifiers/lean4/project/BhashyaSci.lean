@@ -1,4 +1,5 @@
 import BhashyaSci.Phase1Derivations
+import BhashyaSci.Wave2Derivations
 
 /-
   Living Bhāṣya Engine (Engine A1) — Baseline Lean 4 Formalization Smoke Suite

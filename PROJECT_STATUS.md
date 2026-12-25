@@ -1,54 +1,44 @@
 # Living Bhāṣya Engine (`bhashya-sci`) — Project Status
 
 **Last Updated:** 2026-12-25  
-**Current Status:** **ALL PHASES (0, 1, 2, 3) EXECUTED & EXIT GATES PASSED**  
-**Repository:** https://github.com/abvnyr/bhashya-sci
+**Current Status:** **WAVE 2 COMPLETE — ALL PHASES (0–3) + DEEP EXCAVATION + DISCOVERY & VALUE LEDGER LIVE**  
+**Repository:** https://github.com/abvnyr/bhashya-sci  
+**Living Discovery & Value Ledger:** [`ledger/DISCOVERY_LEDGER.md`](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json`, SQLite `discovery_ledger`)
 
 ---
 
-## 1. End-to-End Roadmap Exit Gate Scoreboard
+## 1. End-to-End Roadmap & Wave 2 Exit Gate Scoreboard
 
-| Phase | Hard Exit Gate | Achieved Result | Status |
+| Phase / Wave | Target / Hard Exit Gate | Achieved Result | Status |
 | --- | --- | --- | --- |
-| **Phase 0: Foundation** | All verifier harnesses pass smoke tests; CI rejects broken provenance; `purvapaksha` rejects 100% of concordism traps | Lean 4 + SymPy + JPL DE440/DE441 + RDKit/NetworkX + live PubChem/ChEMBL/STRING verified; SQLite `CHECK` & immutable audit triggers active; **18 / 18 (100%)** concordism traps pruned | **PASSED** |
-| **Phase 1: Engine A Calibration** | ≥ 5 non-trivial derivations formally compiled in Lean 4 and ≥ 10 historical eclipse records validated against JPL DE441 with full provenance | **10 / 10 non-trivial Lean 4 proofs** (zero `sorry`/axioms) + **12 / 12 historical Indian eclipses (496 CE–1868 CE)** verified on **NASA JPL DE441** (`de441_part-1.bsp`) | **PASSED** |
-| **Phase 2: Engine B Discovery** | Structured protocol graph live; top ranked minimal-synergy and *Śodhana*/*Anupāna* dossiers cleared by *Pūrvapakṣa* with explicit species-uncertainty bounds | **8 / 8 directed Protocol Graphs** grounded in DCS CoNLL-U Sanskrit texts, verified with RDKit + live STRING v12 PPI networks, ranked into wet-lab dossiers with explicit species entropy & uncertainty bounds | **PASSED** |
-| **Phase 3: Continuous Organism & Packaging** | End-to-end watcher re-triggers subgraphs on new papers; exportable academic benchmark repo & structured lab dossiers + provenance explorer UI | Live PubMed & arXiv watcher triggered **5 / 5** relevant literature alerts; Engine A Lean 4 benchmark (`exports/engine_a_lean4_benchmark/`), Engine B dossiers (`exports/engine_b_lab_dossiers/`), and interactive UI (`ui/provenance_explorer.html`) generated | **PASSED** |
+| **Phase 0: Foundation** | All verifier harnesses pass; CI enforces provenance; `purvapaksha` rejects 100% of concordism traps | Lean 4.14.0 + SymPy + JPL DE440/DE441 + RDKit + STRING v12 + PubChem/ChEMBL verified; SQLite `CHECK` & immutable audit triggers active; **18 / 18 (100%)** concordism traps pruned | **PASSED** |
+| **Phase 1 + Wave 2: Engine A** | Formal Lean 4 derivations (≥ 18 zero-axiom) + historical Indian eclipses validated on JPL DE441 (≥ 20 with $\Delta T$) | **18 / 18 non-trivial Lean 4 proofs** (0 `sorry`, 0 external axioms) + **24 / 24 historical Indian eclipses (496 CE – 1898 CE)** verified on **NASA JPL DE441** with Morrison–Stephenson $\Delta T$ diagnostics | **PASSED** |
+| **Phase 2 + Wave 2: Engine B** | Directed Protocol Graphs + empirical DCS/GRETIL co-occurrence mining + minimal cocktail ablation + RDKit/STRING dossiers (≥ 14) | **16 / 16 directed Protocol Graphs** grounded in **65 DCS CoNLL-U files (11,039 parsed Sanskrit units)** & GRETIL texts; **26 *Nighaṇṭu* *dravyas***; **8 minimal synergistic cocktail ablations**; **2 RDKit-verified *Śodhana* transforms** (ester hydrolysis + thermal decarboxylation) | **PASSED** |
+| **Phase 3 + Wave 2: Ledger & Organism** | Permanent Discovery & Value Ledger + live PubMed/arXiv watcher + standalone exports & interactive UI | **62 valued discoveries** (`mean CVI 77.67/100`; 8 Tier-1 High Commercial IP, 10 Tier-2 Translational Biotech, 19 Tier-3 Academic Benchmark, 25 Tier-4 Archaeoastronomy); **6 / 6** live PubMed/arXiv triggers; updated `ui/provenance_explorer.html` with Discovery & Value Ledger tab | **PASSED** |
 
 ---
 
 ## 2. Live Quantitative Metrics (`data/bhashya_sci.db`)
 
-### (1) Corpora Ingested & Parsed
-- **GRETIL Critical HTML/TEI:** *Āryabhaṭīya* (`aryabhatiya.htm`), *Āryabhaṭīya + Bhāskara I / Someśvara Commentary* (`aryabhatiya_comm.htm`), *Sūryasiddhānta* (`suryasiddhanta.htm`), *Caraka Saṃhitā* (`caraka.htm`), *Rasahṛdayatantra* (`rasahrdayatantra.htm`), *Rasaratnākara* (`rasaratnakara.htm`).
-- **Digital Corpus of Sanskrit (DCS CoNLL-U, 35 chapters / 4,760+ parsed sentences):** *Śārṅgadharasaṃhitā*, *Śārṅgadharasaṃhitādīpikā*, *Rasaratnasamuccaya*, *Bhāvaprakāśa*, *Rājanighaṇṭu*, *Suśrutasaṃhitā*, *Carakasaṃhitā*, *Aṣṭāṅgahṛdayasaṃhitā*, *Sūryasiddhānta*.
-- **NASA JPL SPK Ephemeris Kernels Live:** `de441_part-1.bsp` (1.6 GB, −13200 to +1969 CE), `de440.bsp` (115 MB), `de440s.bsp` (32 MB).
+### (1) Corpora Ingested & Empirically Mined
+- **Digital Corpus of Sanskrit (DCS CoNLL-U, 65 chapters across 13 classical treatises, 11,039 mined text units):** *Rasaratnasamuccaya* (15), *Suśrutasaṃhitā* (12), *Carakasaṃhitā* (8), *Śārṅgadharasaṃhitādīpikā* (5), *Bhāvaprakāśa* (4), *Dhanvantarinighaṇṭu* (4), *Rājanighaṇṭu* (4), *Aṣṭāṅgahṛdayasaṃhitā* (3), *Madanapālanighaṇṭu* (3), *Śārṅgadharasaṃhitā* (3), *Sūryasiddhānta* (2), *Kaiyadevanighaṇṭu* (1), *Yogaratnākara* (1).
+- **GRETIL Critical HTML/TEI:** *Āryabhaṭīya*, *Āryabhaṭīyabhāṣya* (Bhāskara I & Someśvara), *Sūryasiddhānta*, *Caraka Saṃhitā*, *Rasahṛdayatantra*, *Rasaratnākara*.
+- **NASA JPL SPK Ephemeris Kernels:** `de441_part-1.bsp` (1.6 GB, −13200 to +1969 CE), `de440.bsp` (115 MB), `de440s.bsp` (32 MB).
 
-### (2) Engine A1 Lean 4 Formalizations (10 Admitted, `SIDDHANTA`)
-1. `a1_aryabhata_01_ap_sum` — *Āryabhaṭīya* 2.19 Arithmetic Progression Sum
-2. `a1_aryabhata_02_sankalita` — *Āryabhaṭīya* 2.21a Triangular Sum ($2 \sum k = n(n+1)$)
-3. `a1_aryabhata_03_citighana` — *Āryabhaṭīya* 2.21b Tetrahedral Sum ($6 \sum T_k = n(n+1)(n+2) = (n+1)^3 - (n+1)$)
-4. `a1_aryabhata_04_vargacitighana` — *Āryabhaṭīya* 2.22a Sum of Squares ($6 \sum k^2 = n(n+1)(2n+1)$)
-5. `a1_aryabhata_05_ghanacitighana` — *Āryabhaṭīya* 2.22b Sum of Cubes ($\sum k^3 = (\sum k)^2$)
-6. `a1_aryabhata_06_polarization` — *Āryabhaṭīya* 2.23 Polarization Identity
-7. `a1_aryabhata_07_product_difference` — *Āryabhaṭīya* 2.24 Product-Difference Recovery
-8. `a1_aryabhata_08_sarvadhana` — *Āryabhaṭīya* 2.29 *Sarvadhana* Pairwise-Omitted Sum Identity
-9. `a1_brahmagupta_09_bhavana` — *Brāhmasphuṭasiddhānta* 18.64–65 Brahmagupta *Bhāvanā* Composition Law
-10. `a1_kerala_10_yuktibhasa_geom_series` — Kerala School (*Yuktibhāṣā* / Nīlakaṇṭha) Finite Geometric Series Telescoping Identity + *Kaṭapayādi*/*Bhūtasaṅkhyā* $\pi$ control decoding
+### (2) Engine A1 Lean 4 Formalizations (18 Admitted, `SIDDHANTA`, Zero `sorry`/Axioms)
+- **Wave 1 (1–10):** *Āryabhaṭīya* 2.19 (AP sum), 2.21a (*Saṅkalita*), 2.21b (*Citi-ghana* tetrahedral & cube-minus-root), 2.22a (sum of squares), 2.22b (sum of cubes), 2.23 (polarization), 2.24 (product-difference recovery), 2.29 (*Sarvadhana*), *Brāhmasphuṭasiddhānta* 18.64–65 (Brahmagupta *Bhāvanā*), Kerala *Yuktibhāṣā* finite geometric telescoping lemma + *Kaṭapayādi*/*Bhūtasaṅkhyā* $\pi$ decoding.
+- **Wave 2 (11–18):** *Āryabhaṭīya* 2.17 (*Śara-saṃvarga* sagitta–chord), 2.27 (*Savarṇatva* cross-multiplication rational equivalence), 2.30 (*Gulikā-mūlya* linear balance & uniqueness), 2.32–33 (***Kuṭṭaka* Euclidean pulverizer lifting invariant**), *Brāhmasphuṭasiddhānta* 18.64–65 (*Antarabhāvanā* & Pell solution doubling), 12.33 (parametric Pythagorean triple generator), Kerala *Yuktibhāṣā* Ch. 6 (Mādhava alternating series identity for $1/(1+t^2)$), and *Yuktibhāṣā* Ch. 7 (Discrete Fundamental Theorem of Calculus).
 
-### (3) Engine A2 Historical Indian Eclipses Verified on NASA JPL DE441 (12 Admitted)
-- 496 CE Oct 22 (Ujjain, sep 0.073°), 627 CE Apr 21 (Pulakeśin II Kurtakoti Grant, sep 0.017°), 754 CE Jun 25 (Bādāmi, sep 0.004°), 993 CE Aug 20 (Karnataka, sep 0.018°), 1134 CE Jul 23 (Deccan, sep 0.006°), 1268 CE Nov 06 (Karnataka, sep 0.015°), 1322 CE Dec 09 (Karnataka annular, sep 0.015°), 1367 CE Jan 16 (*Ekanāthakaraṇa* lunar, sep 0.151°), 1369 CE Jun 05 (*Ekanāthakaraṇa* solar, sep 0.201°), 1422 CE Jan 23 (Parameśvara Malabar *Siddhāntadīpikā*, sep 0.471°), 1580 CE Jan 31 (Ujjain lunar, sep 0.395°), 1868 CE Aug 18 (Great Indian Guntur solar, sep 0.00058°).
+### (3) Engine A2 NASA JPL DE441 Indian Eclipses & $\Delta T$ Atlas (24 Admitted, 496–1898 CE)
+- **Ancient & Medieval Epigraphy / Siddhāntas:** 496 CE Ujjain ($\Delta T = 5616.5\text{ s}$), 627 CE Pulakeśin II Kurtakoti Grant, 754 CE Bādāmi, 761 CE Pallava/Early Chola Thanjavur, 817 CE Ujjain lunar, 993 CE Karnataka, 1134 CE Deccan, 1268 CE Karnataka, 1322 CE Karnataka annular, 1367 & 1369 CE *Ekanāthakaraṇa*, 1502 CE Vijayanagara Hampi, 1580 CE Ujjain lunar.
+- **Parameśvara Malabar Observational Series (Alattur, Kerala, 1408–1432 CE):** 6 verified eclipses (solar: 1408, 1422, 1432 CE; lunar: 1414, 1418, 1425 CE; $\Delta T \approx 408\text{–}466\text{ s}$) anchoring his *Dṛggaṇita* (1431 CE) astronomical reform.
+- **Early Modern & Colonial Observatory Anchors:** Sawai Jai Singh II Jaipur Jantar Mantar (1734, 1748 CE; $\Delta T \approx 13.6\text{ s}$), 1868 CE Great Indian Guntur total solar, 1871 CE Nilgiri/Ooty total solar, 1898 CE Varanasi total solar.
 
-### (4) Engine B Ranked Hypothesis Dossiers (8 Admitted, Live STRING v12 PPI + RDKit)
-1. **#1 `b1_dossier_01_haridra_trikatu_ghrta`** (Score `0.9280`, 10 targets, 12 PPI edges) — Dual CYP3A4/UGT1A1 + lipid *ghṛta* curcuminoid bioavailability
-2. **#2 `b1_dossier_04_asvagandharista_sandhana`** (Score `0.8916`, 11 targets, 13 PPI edges) — *Sandhāna* hydro-alcoholic withaferin A + piperine fermentation
-3. **#3 `b1_dossier_02_nisamalaki_daruharidra_berberine`** (Score `0.8007`, bounds `[0.35, 0.65]`) — Chemotaxonomic convergence of *Berberis aristata* and *Coscinium fenestratum* on berberine/PRKAA1
-4. **#4 `b1_dossier_05_brahmi_ghrta_snehapaka`** (Score `0.7889`, bounds `[0.40, 0.60]`) — *Bacopa monnieri* / *Centella asiatica* neurotrophic lipid extraction
-5. **#5 `b1_dossier_03_triphala_kvatha_polyphenol`** (Score `0.7716`, 6 targets, 9 PPI edges) — Iron-vessel *Triphalā* polyphenol-tannin synergy
-6. **#6 `b1_dossier_06_medhya_rasayana_quartet`** (Score `0.7310`, bounds `[0.20, 0.50]`) — 3-taxon *Śaṅkhapuṣpī* + 2-taxon *Brāhmī* uncertainty propagation
-7. **#7 `b2_dossier_07_vatsanabha_shodhana`** (Score `0.6575`, bounds `[0.15, 0.60]`, **RDKit Ester Hydrolysis Verified**) — Aconitine → benzoylaconine (ΔMW = -42.04 Da, -1 ester)
-8. **#8 `b2_dossier_08_kupilu_shodhana`** (Score `0.5338`) — *Strychnos nux-vomica* milk boiling + iron-vessel *ghṛta* roasting
-
-### (5) Live Watcher Triggers & Adversarial Prunes
-- **Live PubMed & arXiv Watcher Hits:** `PMID:42964084` (piperine bioenhancer), `PMID:40213934` (herbal bioenhancers), `arXiv:1002.3409v1` (*Aryabhata's Mathematics*), `arXiv:0110029v1` (*On Aryabhata's Planetary Constants*), `arXiv:2201.07743v4` (*Brahmagupta*).
-- **Adversarial Traps Pruned:** 18 / 18 (8 concordism, 3 botanical species collapse, 4 missing process variables, 3 broken provenance/failed verifier).
+### (4) Engine B Ranked Lab Dossiers (16 Admitted) & Minimal-Cocktail Breakthroughs
+- **Top 5 Flagship Discovery Value Index (CVI) Engine B & Mining Leads:**
+  1. **Minimal Synergistic Cocktail Compression** (`CVI 91.80`, Tier 1) — 50–67% herb reduction retaining 85–100% PPI coverage across 8 formulations.
+  2. **Ārogyavardhinī Core Botanicals** (`CVI 90.88`, Tier 1) — 6 → 2 herb minimal core (`kaṭukī + āmalakī`, NOX2/`CYBB` + `NFKB1`/`STAT3`, 100% of 32 PPI edges, +18 synergy lift).
+  3. **Bhallātaka (*Semecarpus anacardium*) *Śodhana*** (`CVI 90.68`, Tier 1) — RDKit-verified exact thermal decarboxylation (`anacardic_acid → 3-pentadecylphenol`, $\Delta\text{MW} = -44.009\text{ Da}$, $-1\text{ COOH}$).
+  4. **Vāsā + Tulasī + Pippalī + Madhu** (`CVI 88.31`, Tier 1) — Quinazoline (`vasicine`, lead scaffold of bromhexine/ambroxol) + `eugenol`/`ursolic acid` + `piperine` (26 PPI edges).
+  5. **Pañcakola Core (*Citraka* + *Pippalī* + *Śuṇṭhī*)** (`CVI 87.71`, Tier 2) — Empirically mined #3 highest-PMI pair (`4.76 bits`) across 11,039 DCS sentences.
+- **Additional Wave 2 Dossiers:** *Triphalā Guggulu* (FXR/`NR1H4` + piperine; 5→2 minimal core), *Punarnavādi Maṇḍūra* (17 targets, 37 PPI edges, dual-species uncertainty), *Rāsnā-Guḍūcī-Guggulu* (3-taxon regional *Rāsnā* convergence, $H=1.44\text{ bits}$), *Guñjā* (*Abrus precatorius*) *Śodhana* (thermal denaturation of lethal lectin abrin).

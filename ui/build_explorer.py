@@ -1,4 +1,4 @@
-"""Generate the standalone interactive Provenance Explorer & Hypothesis Dossier Viewer HTML."""
+"""Generate the standalone interactive Provenance Explorer & Discovery Value Ledger HTML."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Living Bhāṣya Engine (bhashya-sci) — Provenance Explorer &amp; Dossier Viewer</title>
+  <title>Living Bhāṣya Engine (bhashya-sci) — Discovery &amp; Value Ledger + Provenance Explorer</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     .tablist {
@@ -106,31 +106,119 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.1</span>
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">Phases 0–3 Exit Gates Passed</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.2 (Wave 2)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">100% SIDDHANTA · 18/18 Traps Pruned</span>
         </div>
-        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Provenance Explorer &amp; Hypothesis Dossier Viewer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Adversarially verified knowledge graph spanning Engine A (Lean 4 + NASA JPL DE441) and Engine B (Directed Protocol Graphs + RDKit + STRING PPI).</p>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning Lean 4 proofs, NASA JPL DE441 ΔT eclipses, DCS/GRETIL co-occurrence mining, and RDKit/STRING lab dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>
 
     <!-- KPI Strip -->
-    <section aria-label="Knowledge graph metrics" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3" id="kpi-strip"></section>
+    <section aria-label="Knowledge graph and discovery ledger metrics" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3" id="kpi-strip"></section>
 
     <!-- Accessible Single-Row Tablist -->
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
       <div role="tablist" aria-label="Living Bhāṣya Engine views" class="tablist border-b border-[var(--border)] px-3 pt-1 gap-1">
-        <button type="button" role="tab" id="tab-overview" aria-selected="true" tabindex="0" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Canonical Graph (30)</button>
+        <button type="button" role="tab" id="tab-ledger" aria-selected="true" tabindex="0" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Discovery &amp; Value Ledger</button>
+        <button type="button" role="tab" id="tab-overview" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Canonical Graph</button>
         <button type="button" role="tab" id="tab-engine-a" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Engine A: Lean 4 &amp; DE441</button>
         <button type="button" role="tab" id="tab-engine-b" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Engine B: Lab Dossiers</button>
-        <button type="button" role="tab" id="tab-purvapaksha" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Pūrvapakṣa Gate (18/18)</button>
+        <button type="button" role="tab" id="tab-purvapaksha" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Pūrvapakṣa Gate</button>
         <button type="button" role="tab" id="tab-watcher" aria-selected="false" tabindex="-1" class="px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Live Watcher Feed</button>
       </div>
 
       <div class="panels-grid">
+        <!-- Panel 0: Discovery & Value Ledger -->
+        <div role="tabpanel" id="panel-ledger" aria-labelledby="tab-ledger" tabindex="0">
+          <div class="p-4 sm:p-5 space-y-6">
+            <!-- Valuation Tier Summary Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="ledger-tier-cards"></div>
+
+            <!-- Interactive Ledger Explorer -->
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center gap-3 justify-between">
+                <div class="flex flex-wrap items-center gap-2">
+                  <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5">
+                    Tier
+                    <select id="ledger-filter-tier" class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)]">
+                      <option value="ALL">All Value Tiers</option>
+                      <option value="TIER_1_HIGH_COMMERCIAL_IP">Tier 1 — High Commercial IP</option>
+                      <option value="TIER_2_TRANSLATIONAL_BIOTECH">Tier 2 — Translational Biotech</option>
+                      <option value="TIER_3_ACADEMIC_BENCHMARK">Tier 3 — Academic Benchmark</option>
+                      <option value="TIER_4_ARCHAEOASTRONOMY_CALIBRATION">Tier 4 — Archaeoastronomy ΔT</option>
+                    </select>
+                  </label>
+                  <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5">
+                    Engine
+                    <select id="ledger-filter-engine" class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)]">
+                      <option value="ALL">All Engines</option>
+                      <option value="B1">B1 — Synergy / Bioenhancement</option>
+                      <option value="B2">B2 — Śodhana Detoxification</option>
+                      <option value="A1">A1 — Lean 4 Formal Proofs</option>
+                      <option value="A2">A2 — DE441 Eclipses</option>
+                      <option value="CORPUS_MINING">Corpus Mining &amp; Cocktails</option>
+                    </select>
+                  </label>
+                  <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5">
+                    Search
+                    <input id="ledger-filter-search" type="search" placeholder="FXR, Kuṭṭaka, Bhallātaka, minimal..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
+                  </label>
+                </div>
+                <span class="text-xs text-[var(--muted-foreground)]" id="ledger-count-label"></span>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                <div class="lg:col-span-7 space-y-2 max-h-[580px] overflow-y-auto pr-1" id="ledger-list"></div>
+                <aside class="lg:col-span-5 bg-[var(--background)] border border-[var(--border)] rounded-lg p-4 space-y-3" id="ledger-inspector"></aside>
+              </div>
+            </div>
+
+            <!-- Minimal Synergistic Cocktail Ablation & Empirical Corpus Mining -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <section class="space-y-2.5">
+                <h2 class="text-sm sm:text-base font-semibold">Minimal Synergistic Cocktail IP Portfolio (PPI Subset Ablation)</h2>
+                <div tabindex="0" role="region" aria-labelledby="cocktail-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
+                  <table class="responsive-grid text-xs">
+                    <caption id="cocktail-caption" class="sr-only">Minimal Synergistic Cocktails</caption>
+                    <thead>
+                      <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                        <th scope="col" class="p-2">Formulation</th>
+                        <th scope="col" class="p-2">Cut</th>
+                        <th scope="col" class="p-2">Minimal Core</th>
+                        <th scope="col" class="p-2">Retain</th>
+                        <th scope="col" class="p-2">Lift</th>
+                      </tr>
+                    </thead>
+                    <tbody id="cocktail-tbody" class="divide-y divide-[var(--border)]"></tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="space-y-2.5">
+                <h2 class="text-sm sm:text-base font-semibold" id="mining-heading">Empirical DCS/GRETIL Botanical Co-Occurrences (PMI)</h2>
+                <div tabindex="0" role="region" aria-labelledby="mining-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
+                  <table class="responsive-grid text-xs">
+                    <caption id="mining-caption" class="sr-only">Empirical Herb Pair Co-Occurrences</caption>
+                    <thead>
+                      <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                        <th scope="col" class="p-2">Herb Pair</th>
+                        <th scope="col" class="p-2">Count</th>
+                        <th scope="col" class="p-2">PMI (bits)</th>
+                        <th scope="col" class="p-2">Primary Witness</th>
+                      </tr>
+                    </thead>
+                    <tbody id="mining-tbody" class="divide-y divide-[var(--border)]"></tbody>
+                  </table>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+
         <!-- Panel 1: Canonical Graph Explorer -->
-        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" hidden="until-found">
           <div class="p-4 sm:p-5 space-y-4">
             <div class="flex flex-wrap items-center gap-3 justify-between">
               <div class="flex flex-wrap items-center gap-2">
@@ -165,11 +253,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <div role="tabpanel" id="panel-engine-a" aria-labelledby="tab-engine-a" hidden="until-found">
           <div class="p-4 sm:p-5 space-y-6">
             <section class="space-y-3">
-              <h2 class="text-base font-semibold">Engine A1 — Machine-Verified Lean 4 Derivations (Zero Sorry / Zero Axioms)</h2>
+              <h2 class="text-base font-semibold" id="lean4-heading">Engine A1 — Machine-Verified Lean 4 Derivations (Zero Sorry / Zero Axioms)</h2>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="lean4-cards"></div>
             </section>
             <section class="space-y-3">
-              <h2 class="text-base font-semibold">Engine A2 — Historical Indian Eclipses Verified on NASA JPL DE441 (496 CE – 1868 CE)</h2>
+              <h2 class="text-base font-semibold" id="eclipse-heading">Engine A2 — Historical Indian Eclipses Verified on NASA JPL DE441 (496 CE – 1898 CE)</h2>
               <div tabindex="0" role="region" aria-labelledby="eclipse-table-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
                 <table class="responsive-grid text-xs">
                   <caption id="eclipse-table-caption" class="sr-only">NASA JPL DE441 Verified Historical Indian Eclipses</caption>
@@ -178,9 +266,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                       <th scope="col" class="p-2.5">Historical Event</th>
                       <th scope="col" class="p-2.5">Type</th>
                       <th scope="col" class="p-2.5">Observer Site</th>
-                      <th scope="col" class="p-2.5">DE441 Syzygy JD</th>
                       <th scope="col" class="p-2.5">Min Sep (°)</th>
-                      <th scope="col" class="p-2.5">Altitude (°)</th>
+                      <th scope="col" class="p-2.5">Alt (°)</th>
+                      <th scope="col" class="p-2.5">ΔT (s)</th>
+                      <th scope="col" class="p-2.5">Lon Shift (°)</th>
                       <th scope="col" class="p-2.5">Verdict</th>
                     </tr>
                   </thead>
@@ -195,7 +284,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <div role="tabpanel" id="panel-engine-b" aria-labelledby="tab-engine-b" hidden="until-found">
           <div class="p-4 sm:p-5 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h2 class="text-base font-semibold">Engine B — Ranked Wet-Lab Validation Dossiers (Protocol Graphs + Species Uncertainty + STRING PPI)</h2>
+              <h2 class="text-base font-semibold" id="dossiers-heading">Engine B — Ranked Wet-Lab Validation Dossiers (Protocol Graphs + Species Uncertainty + STRING PPI)</h2>
               <span class="text-xs text-[var(--muted-foreground)]">Sorted by Composite Discovery Score</span>
             </div>
             <div class="space-y-4" id="dossiers-container"></div>
@@ -291,16 +380,27 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       panel.addEventListener("beforematch", () => selectTab(tabs[i]));
     });
 
-    // Header & KPI Strip
-    document.getElementById("generated-at").textContent = "Snapshot: " + DATA.generated_at.slice(0, 19).replace("T", " ") + " UTC";
+    // Dynamic Tab Labels + Header & KPI Strip
+    const ledgerData = DATA.discovery_ledger || { total_discoveries: 0, mean_composite_value_index: 0, count_by_tier: {}, discoveries: [] };
+    const ledgerEntries = ledgerData.discoveries || [];
     const byEng = DATA.analytics.claims_by_engine || {};
+    const totalB = (byEng.B1 || 0) + (byEng.B2 || 0);
+    const totalUnits = DATA.corpus_mining?.corpus_mining?.total_text_units_scanned || 0;
+
+    document.getElementById("tab-ledger").textContent = `Discovery & Value Ledger (${ledgerEntries.length})`;
+    document.getElementById("tab-overview").textContent = `Canonical Graph (${DATA.claims.length})`;
+    document.getElementById("tab-engine-a").textContent = `Engine A (${byEng.A1 || 0} Lean 4 · ${byEng.A2 || 0} DE441)`;
+    document.getElementById("tab-engine-b").textContent = `Engine B (${totalB} Dossiers)`;
+    document.getElementById("tab-purvapaksha").textContent = `Pūrvapakṣa (${DATA.concordism_trap_eval.rejected_count}/${DATA.concordism_trap_eval.total_traps})`;
+    document.getElementById("generated-at").textContent = "Snapshot: " + DATA.generated_at.slice(0, 19).replace("T", " ") + " UTC";
+
     const kpis = [
-      { label: "Canonical Claims", value: DATA.analytics.total_canonical_claims, sub: "100% SIDDHANTA" },
+      { label: "Ledger Discoveries", value: ledgerEntries.length, sub: `Mean CVI ${ledgerData.mean_composite_value_index || 0}/100` },
+      { label: "Tier 1 High-IP", value: (ledgerData.count_by_tier || {}).TIER_1_HIGH_COMMERCIAL_IP || 0, sub: "Commercial / Patentable" },
       { label: "Lean 4 Proofs (A1)", value: byEng.A1 || 0, sub: "0 sorry / 0 axioms" },
-      { label: "DE441 Eclipses (A2)", value: byEng.A2 || 0, sub: "496–1868 CE" },
-      { label: "Pharma Dossiers (B)", value: (byEng.B1 || 0) + (byEng.B2 || 0), sub: "RDKit + STRING PPI" },
-      { label: "Traps Pruned", value: `${DATA.concordism_trap_eval.rejected_count}/${DATA.concordism_trap_eval.total_traps}`, sub: "100% anti-concordism" },
-      { label: "Live Watcher Hits", value: DATA.watcher_plans.filter(w => w.matched_claim_ids.length).length, sub: "PubMed & arXiv" },
+      { label: "DE441 Eclipses (A2)", value: byEng.A2 || 0, sub: "496–1898 CE (+ΔT)" },
+      { label: "Pharma Dossiers (B)", value: totalB, sub: "RDKit + STRING PPI" },
+      { label: "Sanskrit Units Mined", value: totalUnits.toLocaleString(), sub: "65 DCS + GRETIL texts" },
     ];
     document.getElementById("kpi-strip").innerHTML = kpis.map(k => `
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1">
@@ -308,6 +408,158 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <div class="text-2xl font-bold tabular-nums">${escapeHtml(k.value)}</div>
         <div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(k.sub)}</div>
       </div>
+    `).join("");
+
+    // Panel 0: Discovery & Value Ledger
+    const tierDefs = [
+      { key: "TIER_1_HIGH_COMMERCIAL_IP", label: "Tier 1 · High Commercial IP", desc: "Minimal cocktails, Śodhana process/QC IP, bioenhancement" },
+      { key: "TIER_2_TRANSLATIONAL_BIOTECH", label: "Tier 2 · Translational Biotech", desc: "Multi-target leads, regional chemotaxonomy, PMI atlas" },
+      { key: "TIER_3_ACADEMIC_BENCHMARK", label: "Tier 3 · Academic Benchmark", desc: "Zero-axiom Lean 4 formal math proofs & ATP evals" },
+      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: "NASA JPL DE441 1,402-yr Indian eclipse calibration" },
+    ];
+    document.getElementById("ledger-tier-cards").innerHTML = tierDefs.map(td => {
+      const grp = ledgerEntries.filter(e => e.value_tier === td.key);
+      const mean = grp.length ? (grp.reduce((a, b) => a + b.composite_value_index, 0) / grp.length).toFixed(1) : "0.0";
+      return `
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3 space-y-1">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-semibold">${escapeHtml(td.label)}</span>
+            <span class="font-mono font-bold text-[var(--primary)]">${grp.length}</span>
+          </div>
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">Mean CVI: ${mean} / 100</div>
+          <div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(td.desc)}</div>
+        </div>
+      `;
+    }).join("");
+
+    let selectedDiscId = ledgerEntries[0]?.discovery_id || null;
+
+    function scoreBar(label, val, maxVal) {
+      const pct = Math.min(100, Math.max(0, (val / maxVal) * 100)).toFixed(0);
+      return `
+        <div class="space-y-0.5">
+          <div class="flex justify-between text-xs">
+            <span class="text-[var(--muted-foreground)]">${escapeHtml(label)}</span>
+            <span class="font-mono font-semibold tabular-nums">${val}${maxVal === 10 ? "/10" : ""}</span>
+          </div>
+          <div class="h-1.5 rounded-full bg-[var(--secondary)] overflow-hidden">
+            <div class="h-full bg-[var(--primary)]" style="width:${pct}%"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLedgerInspector(item) {
+      const box = document.getElementById("ledger-inspector");
+      if (!item) {
+        box.innerHTML = `<p class="text-xs text-[var(--muted-foreground)]">Select any discovery to inspect its valuation breakdown, IP/publication pathway, and SHA-256 provenance.</p>`;
+        return;
+      }
+      box.innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-1.5 text-xs">
+              <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-mono font-semibold">${escapeHtml(item.engine)}</span>
+              <span class="px-2 py-0.5 rounded border border-[var(--border)] font-mono">${escapeHtml(item.wave)}</span>
+            </div>
+            <h3 class="text-sm font-bold">${escapeHtml(item.title)}</h3>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="text-xs text-[var(--muted-foreground)]">CVI</div>
+            <div class="text-2xl font-bold font-mono tabular-nums text-[var(--primary)]">${item.composite_value_index.toFixed(1)}</div>
+          </div>
+        </div>
+        <div class="text-xs font-mono text-[var(--success)]">${escapeHtml(item.value_tier)}</div>
+        <div class="space-y-2 border-y border-[var(--border)] py-3">
+          ${scoreBar("Academic / Prestige Value", item.academic_prestige_score.toFixed(1), 10)}
+          ${scoreBar("Scientific / Mechanistic Novelty", item.scientific_novelty_score.toFixed(1), 10)}
+          ${scoreBar("Commercial / Translational IP", item.commercial_ip_score.toFixed(1), 10)}
+          ${scoreBar("Epistemic Confidence (Verifier)", (item.epistemic_confidence * 100).toFixed(1) + "%", 100)}
+        </div>
+        <div class="space-y-2 text-xs">
+          <div><span class="font-semibold">Value Thesis:</span> <p class="text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.value_thesis)}</p></div>
+          <div><span class="font-semibold">IP / Publication Path:</span> <p class="text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.monetization_or_publication_path)}</p></div>
+          <div><span class="font-semibold">Next Validation Milestone:</span> <p class="text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.next_validation_milestone)}</p></div>
+          <div><span class="font-semibold">Verified Evidence:</span> <p class="font-mono text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.evidence_summary)}</p></div>
+          <div class="pt-1 border-t border-[var(--border)]"><span class="font-semibold">SHA-256 Provenance:</span> <span class="font-mono break-all text-[var(--muted-foreground)]">${escapeHtml(item.provenance_digest)}</span></div>
+        </div>
+      `;
+    }
+
+    function renderLedgerList() {
+      const tier = document.getElementById("ledger-filter-tier").value;
+      const eng = document.getElementById("ledger-filter-engine").value;
+      const q = document.getElementById("ledger-filter-search").value.trim().toLowerCase();
+      const filtered = ledgerEntries.filter(e => {
+        if (tier !== "ALL" && e.value_tier !== tier) return false;
+        if (eng !== "ALL" && e.engine !== eng) return false;
+        if (q && !(e.title + " " + e.value_thesis + " " + e.monetization_or_publication_path + " " + e.discovery_id).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById("ledger-count-label").textContent = `Showing ${filtered.length} of ${ledgerEntries.length} valued discoveries`;
+      const listEl = document.getElementById("ledger-list");
+      listEl.innerHTML = filtered.map((e, idx) => {
+        const isSel = e.discovery_id === selectedDiscId;
+        const shortTier = e.value_tier.replace("TIER_", "T").split("_").slice(0, 3).join("_");
+        return `
+          <button type="button" data-disc-id="${escapeHtml(e.discovery_id)}" class="w-full text-left p-3 rounded-lg border transition ${isSel ? "border-[var(--primary)] bg-[var(--secondary)]" : "border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]"}">
+            <div class="flex items-center justify-between gap-2 text-xs mb-1">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span class="font-mono font-bold text-[var(--primary)]">#${idx + 1}</span>
+                <span class="px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] font-mono">${escapeHtml(e.engine)}</span>
+                <span class="font-mono text-[var(--muted-foreground)] truncate">${escapeHtml(shortTier)}</span>
+              </div>
+              <span class="font-mono font-bold tabular-nums shrink-0">CVI ${e.composite_value_index.toFixed(1)}</span>
+            </div>
+            <div class="text-xs sm:text-sm font-semibold">${escapeHtml(e.title)}</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5 flex flex-wrap gap-x-3">
+              <span>A:${e.academic_prestige_score.toFixed(1)}</span>
+              <span>N:${e.scientific_novelty_score.toFixed(1)}</span>
+              <span>C:${e.commercial_ip_score.toFixed(1)}</span>
+              <span>Conf:${(e.epistemic_confidence * 100).toFixed(0)}%</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+      listEl.querySelectorAll("button[data-disc-id]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedDiscId = btn.dataset.discId;
+          renderLedgerList();
+          renderLedgerInspector(ledgerEntries.find(x => x.discovery_id === selectedDiscId));
+        });
+      });
+      if (filtered.length && !filtered.some(x => x.discovery_id === selectedDiscId)) {
+        selectedDiscId = filtered[0].discovery_id;
+      }
+      renderLedgerInspector(ledgerEntries.find(x => x.discovery_id === selectedDiscId));
+    }
+
+    document.getElementById("ledger-filter-tier").addEventListener("change", renderLedgerList);
+    document.getElementById("ledger-filter-engine").addEventListener("change", renderLedgerList);
+    document.getElementById("ledger-filter-search").addEventListener("input", renderLedgerList);
+    renderLedgerList();
+
+    // Minimal Cocktails & Empirical Mining Tables
+    const cocktails = DATA.corpus_mining?.minimal_synergistic_cocktails || [];
+    document.getElementById("cocktail-tbody").innerHTML = cocktails.map(c => `
+      <tr>
+        <th scope="row" class="p-2 font-medium">${escapeHtml(c.formulation)}</th>
+        <td data-label="Cut" class="p-2 font-mono tabular-nums text-[var(--success)]">${c.full_herbs.length}→${c.minimal_cocktail.length} (-${c.herb_reduction_pct}%)</td>
+        <td data-label="Minimal Core" class="p-2 font-mono">${escapeHtml(c.minimal_cocktail.join(", "))}</td>
+        <td data-label="Retain" class="p-2 font-mono tabular-nums">${(c.target_coverage_ratio * 100).toFixed(0)}%</td>
+        <td data-label="Lift" class="p-2 font-mono tabular-nums text-[var(--primary)]">+${c.cross_herb_synergy_edge_lift}</td>
+      </tr>
+    `).join("");
+
+    const topPairs = DATA.corpus_mining?.corpus_mining?.top_herb_pairs || [];
+    document.getElementById("mining-heading").textContent = `Empirical DCS/GRETIL Herb Co-Occurrences (${totalUnits.toLocaleString()} Units)`;
+    document.getElementById("mining-tbody").innerHTML = topPairs.slice(0, 12).map(p => `
+      <tr>
+        <th scope="row" class="p-2 font-mono">${escapeHtml(p.herb_a)} + ${escapeHtml(p.herb_b)}</th>
+        <td data-label="Count" class="p-2 font-mono tabular-nums">${p.cooccurrence_count}</td>
+        <td data-label="PMI" class="p-2 font-mono tabular-nums text-[var(--primary)]">${p.pmi_bits.toFixed(2)}</td>
+        <td data-label="Witness" class="p-2">${escapeHtml((p.witnesses && p.witnesses[0]) ? p.witnesses[0].corpus : "DCS")}</td>
+      </tr>
     `).join("");
 
     // Panel 1: Canonical Graph List + Inspector
@@ -412,8 +664,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     document.getElementById("filter-search").addEventListener("input", renderClaimsList);
     renderClaimsList();
 
-    // Panel 2: Engine A Lean 4 Cards + DE441 Eclipse Table
+    // Panel 2: Engine A Lean 4 Cards + DE441 Eclipse Table (with ΔT)
     const a1Claims = DATA.claims.filter(c => c.engine === "A1");
+    document.getElementById("lean4-heading").textContent = `Engine A1 — ${a1Claims.length} Machine-Verified Lean 4 Derivations (Zero Sorry / Zero Axioms)`;
     document.getElementById("lean4-cards").innerHTML = a1Claims.map(c => {
       const d = c.domain_payload?.derivation || {};
       const decoded = (c.domain_payload?.decoded_quantities || []).map(q => `${q.encoding}: ${q.decoded_value}`).join(" · ");
@@ -432,6 +685,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }).join("");
 
     const a2Claims = DATA.claims.filter(c => c.engine === "A2");
+    document.getElementById("eclipse-heading").textContent = `Engine A2 — ${a2Claims.length} Historical Indian Eclipses Verified on NASA JPL DE441 (496 CE – 1898 CE)`;
     document.getElementById("eclipse-tbody").innerHTML = a2Claims.map(c => {
       const jpl = (c.verifiers.find(v => v.verifier === "JPL_EPHEMERIS") || {}).payload || {};
       const alt = jpl.topocentric_sun_altitude_deg ?? jpl.observer_moon_altitude_deg ?? "—";
@@ -440,15 +694,17 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <th scope="row" class="p-2.5 font-medium">${escapeHtml(c.title)}</th>
           <td data-label="Type" class="p-2.5 font-mono">${escapeHtml(jpl.kind || "—")}</td>
           <td data-label="Observer" class="p-2.5">${escapeHtml(jpl.observer || "—")}</td>
-          <td data-label="Syzygy JD" class="p-2.5 font-mono tabular-nums">${escapeHtml(jpl.best_syzygy_jd ?? "—")}</td>
           <td data-label="Min Sep (°)" class="p-2.5 font-mono tabular-nums">${escapeHtml(jpl.min_separation_deg ?? "—")}</td>
-          <td data-label="Altitude (°)" class="p-2.5 font-mono tabular-nums">${escapeHtml(alt)}</td>
+          <td data-label="Alt (°)" class="p-2.5 font-mono tabular-nums">${escapeHtml(alt)}</td>
+          <td data-label="ΔT (s)" class="p-2.5 font-mono tabular-nums">${escapeHtml(jpl.delta_t_sec ?? "—")}</td>
+          <td data-label="Lon Shift (°)" class="p-2.5 font-mono tabular-nums">${escapeHtml(jpl.delta_t_longitude_shift_deg ?? "—")}</td>
           <td data-label="Verdict" class="p-2.5 font-mono text-[var(--success)]">${escapeHtml(c.purvapaksha_status)}</td>
         </tr>
       `;
     }).join("");
 
     // Panel 3: Engine B Ranked Dossiers
+    document.getElementById("dossiers-heading").textContent = `Engine B — ${DATA.ranked_dossiers.length} Ranked Wet-Lab Validation Dossiers (Protocol Graphs + Species Uncertainty + STRING PPI)`;
     document.getElementById("dossiers-container").innerHTML = DATA.ranked_dossiers.map((d, idx) => {
       const claim = DATA.claims.find(c => c.claim_id === d.claim_id);
       const pg = claim?.domain_payload?.protocol_graph;
@@ -484,7 +740,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                 <span class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-bold">Rank #${idx + 1}</span>
                 <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-mono">${escapeHtml(d.hypothesis_type)}</span>
                 <span class="font-mono text-[var(--muted-foreground)]">${escapeHtml(d.formulation_class)}</span>
-                ${d.shodhana_hydrolysis_verified ? `<span class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--success)] font-mono">RDKit Ester Hydrolysis Verified</span>` : ""}
+                ${d.shodhana_hydrolysis_verified ? `<span class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--success)] font-mono">RDKit Śodhana Verified</span>` : ""}
               </div>
               <h3 class="text-sm sm:text-base font-bold mt-1.5">${escapeHtml(d.title)}</h3>
             </div>
@@ -565,7 +821,6 @@ def build_explorer_html(
 ) -> str:
     """Render self-contained interactive HTML explorer from a live UI snapshot JSON."""
     snapshot_text = snapshot_path.read_text(encoding="utf-8")
-    # Escape closing script tags defensively inside JSON payload
     safe_json = snapshot_text.replace("</", "<\\/")
     html = HTML_TEMPLATE.replace("__BHASHYA_SNAPSHOT_JSON__", safe_json)
     output_path.parent.mkdir(parents=True, exist_ok=True)

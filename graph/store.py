@@ -352,10 +352,89 @@ class KnowledgeGraphStore:
         )
         self._conn.commit()
 
+    def upsert_discovery_ledger_entry(self, entry: dict[str, Any]) -> None:
+        """Persist or update a provenance-backed Discovery & Value Ledger entry."""
+        self._conn.execute(
+            """
+            INSERT INTO discovery_ledger (
+                discovery_id, claim_id, wave, engine, title, value_tier,
+                academic_prestige_score, scientific_novelty_score,
+                commercial_ip_score, epistemic_confidence, composite_value_index,
+                value_thesis, monetization_or_publication_path,
+                next_validation_milestone, evidence_summary, metadata_json,
+                provenance_digest, recorded_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(discovery_id) DO UPDATE SET
+                claim_id = excluded.claim_id,
+                wave = excluded.wave,
+                engine = excluded.engine,
+                title = excluded.title,
+                value_tier = excluded.value_tier,
+                academic_prestige_score = excluded.academic_prestige_score,
+                scientific_novelty_score = excluded.scientific_novelty_score,
+                commercial_ip_score = excluded.commercial_ip_score,
+                epistemic_confidence = excluded.epistemic_confidence,
+                composite_value_index = excluded.composite_value_index,
+                value_thesis = excluded.value_thesis,
+                monetization_or_publication_path = excluded.monetization_or_publication_path,
+                next_validation_milestone = excluded.next_validation_milestone,
+                evidence_summary = excluded.evidence_summary,
+                metadata_json = excluded.metadata_json,
+                provenance_digest = excluded.provenance_digest,
+                recorded_at = excluded.recorded_at
+            """,
+            (
+                entry["discovery_id"],
+                entry.get("claim_id"),
+                entry["wave"],
+                entry["engine"],
+                entry["title"],
+                entry["value_tier"],
+                float(entry["academic_prestige_score"]),
+                float(entry["scientific_novelty_score"]),
+                float(entry["commercial_ip_score"]),
+                float(entry["epistemic_confidence"]),
+                float(entry["composite_value_index"]),
+                entry["value_thesis"],
+                entry["monetization_or_publication_path"],
+                entry["next_validation_milestone"],
+                entry["evidence_summary"],
+                json.dumps(entry.get("metadata", {}), sort_keys=True, ensure_ascii=False),
+                entry["provenance_digest"],
+                entry.get("recorded_at") or datetime.now(UTC).isoformat(),
+            ),
+        )
+        self._conn.commit()
+
+    def list_discovery_ledger(
+        self,
+        *,
+        value_tier: str | None = None,
+        engine: str | None = None,
+    ) -> list[dict[str, Any]]:
+        """Query Discovery & Value Ledger entries sorted by composite value index descending."""
+        query = "SELECT * FROM discovery_ledger WHERE 1=1"
+        params: list[Any] = []
+        if value_tier:
+            query += " AND value_tier = ?"
+            params.append(value_tier)
+        if engine:
+            query += " AND engine = ?"
+            params.append(engine)
+        query += " ORDER BY composite_value_index DESC, discovery_id ASC"
+        rows = self._conn.execute(query, params).fetchall()
+        results: list[dict[str, Any]] = []
+        for r in rows:
+            item = dict(r)
+            item["metadata"] = json.loads(item.pop("metadata_json", "{}"))
+            results.append(item)
+        return results
+
     def analytics_summary(self) -> dict[str, Any]:
-        """Compute aggregate graph & audit statistics using DuckDB over exported rows."""
+        """Compute aggregate graph, audit & discovery ledger statistics using DuckDB."""
         claims = self.list_claims()
         audits = self.get_audit_history()
+        ledger = self.list_discovery_ledger()
 
         con = duckdb.connect(":memory:")
         try:
@@ -383,11 +462,17 @@ class KnowledgeGraphStore:
             by_verdict = dict(
                 con.execute("SELECT status, COUNT(*) FROM audits GROUP BY status").fetchall()
             )
+            by_tier: dict[str, int] = {}
+            for item in ledger:
+                t = item["value_tier"]
+                by_tier[t] = by_tier.get(t, 0) + 1
             return {
                 "total_canonical_claims": len(claims),
                 "claims_by_engine": by_engine,
                 "total_purvapaksha_audits": len(audits),
                 "audits_by_status": by_verdict,
+                "total_ledger_discoveries": len(ledger),
+                "ledger_by_tier": by_tier,
             }
         finally:
             con.close()

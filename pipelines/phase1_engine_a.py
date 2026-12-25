@@ -13,6 +13,10 @@ from typing import Any
 from agents import BranchingOrchestrator, OrchestratorRunResult, RawPassageInput
 from corpora.ingest.parsers import extract_gretil_commentary_snippet, parse_gretil_html_verses
 from graph import KnowledgeGraphStore
+from pipelines.wave2_engine_a import (
+    build_wave2_historical_eclipses,
+    build_wave2_math_derivations,
+)
 from schemas.math_astro import (
     EclipseKind,
     EclipseRecord,
@@ -550,7 +554,7 @@ theorem yuktibhasa_geom_series (r : Int) (n : Nat) :
     omega
 """,
         },
-    ]
+    ] + build_wave2_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary)
 
 
 def build_phase1_historical_eclipses() -> list[dict[str, Any]]:
@@ -772,11 +776,11 @@ def build_phase1_historical_eclipses() -> list[dict[str, Any]]:
             "jd": gregorian_to_jd(1868, 8, 18, 5.25),
             "observer": ObserverLocation(name="Guntur, Andhra Pradesh", latitude_deg=16.3067, longitude_deg=80.4365),
         },
-    ]
+    ] + build_wave2_historical_eclipses()
 
 
 def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
-    """Run complete Phase 1 Engine A calibration and verify hard exit gates (>=5 Lean 4, >=10 DE441)."""
+    """Run complete Engine A calibration & Wave 2 expansion (18 Lean 4 proofs + 24 DE441 eclipses)."""
     orchestrator = BranchingOrchestrator(store)
     a1_results: list[OrchestratorRunResult] = []
     a2_results: list[OrchestratorRunResult] = []
@@ -833,6 +837,12 @@ def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
         ("edge_a1_ap_sankalita", "a1_aryabhata_02_sankalita", "a1_aryabhata_01_ap_sum", "DERIVES_FROM"),
         ("edge_a1_pol_proddiff", "a1_aryabhata_07_product_difference", "a1_aryabhata_06_polarization", "DERIVES_FROM"),
         ("edge_a1_kerala_squares", "a1_kerala_10_yuktibhasa_geom_series", "a1_aryabhata_04_vargacitighana", "COMMENTARY_ON"),
+        ("edge_a1_bhavana_antara", "a1_brahmagupta_15_antarabhavana_pell", "a1_brahmagupta_09_bhavana", "DERIVES_FROM"),
+        ("edge_a1_pell_pyth", "a1_brahmagupta_16_pythagorean_triple", "a1_brahmagupta_15_antarabhavana_pell", "DERIVES_FROM"),
+        ("edge_a1_sara_pyth", "a1_aryabhata_11_sarasamvarga", "a1_brahmagupta_16_pythagorean_triple", "VALIDATES"),
+        ("edge_a1_alt_geom", "a1_kerala_17_alternating_series", "a1_kerala_10_yuktibhasa_geom_series", "DERIVES_FROM"),
+        ("edge_a1_ftc_sankalita", "a1_kerala_18_discrete_ftc", "a1_aryabhata_02_sankalita", "COMMENTARY_ON"),
+        ("edge_a1_kuttaka_gulika", "a1_aryabhata_14_kuttaka_step", "a1_aryabhata_13_gulika_mulya", "DERIVES_FROM"),
     ]
     admitted_ids = {r.claim_id for r in a1_results if r.admitted_to_graph and r.claim_id}
     for eid, src, tgt, rel in math_edges:
@@ -879,15 +889,28 @@ def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
         )
         a2_results.append(res)
 
+    admitted_a2 = {r.claim_id for r in a2_results if r.admitted_to_graph and r.claim_id}
+    astro_edges = [
+        ("edge_a2_paramesvara_1408_1422", "a2_eclipse_15_1408ce_paramesvara_solar", "a2_eclipse_10_1422ce_paramesvara_malabar", "VALIDATES"),
+        ("edge_a2_paramesvara_1422_1432", "a2_eclipse_10_1422ce_paramesvara_malabar", "a2_eclipse_19_1432ce_paramesvara_solar", "VALIDATES"),
+        ("edge_a2_paramesvara_lunar_1414_1418", "a2_eclipse_16_1414ce_paramesvara_lunar", "a2_eclipse_17_1418ce_paramesvara_lunar", "VALIDATES"),
+        ("edge_a2_paramesvara_lunar_1418_1425", "a2_eclipse_17_1418ce_paramesvara_lunar", "a2_eclipse_18_1425ce_paramesvara_lunar", "VALIDATES"),
+        ("edge_a2_jaipur_1734_1748", "a2_eclipse_21_1734ce_jaipur_jantar_mantar", "a2_eclipse_22_1748ce_jaipur_observatory", "VALIDATES"),
+        ("edge_a2_guntur_ooty", "a2_eclipse_12_1868ce_guntur_helium", "a2_eclipse_23_1871ce_ooty_nilgiri", "VALIDATES"),
+    ]
+    for eid, src, tgt, rel in astro_edges:
+        if src in admitted_a2 and tgt in admitted_a2:
+            store.add_edge(eid, src, tgt, rel, weight=0.95)
+
     a1_passed = sum(1 for r in a1_results if r.admitted_to_graph)
     a2_passed = sum(1 for r in a2_results if r.admitted_to_graph)
     return {
-        "phase": "Phase 1: Engine A Calibration",
+        "phase": "Phase 1 + Wave 2: Engine A Formal & Ephemeris Suite",
         "lean4_derivations_attempted": len(a1_results),
         "lean4_derivations_admitted": a1_passed,
         "de441_eclipses_attempted": len(a2_results),
         "de441_eclipses_admitted": a2_passed,
-        "exit_gate_passed": (a1_passed >= 5) and (a2_passed >= 10),
+        "exit_gate_passed": (a1_passed >= 18) and (a2_passed >= 20),
         "a1_results": a1_results,
         "a2_results": a2_results,
     }

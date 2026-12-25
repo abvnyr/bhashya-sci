@@ -13,12 +13,13 @@ from schemas.pharmacology import ProtocolGraph
 from schemas.provenance import VerifierArtifact, VerifierKind, VerifierStatus, sha256_canonical
 from verifiers.chemo.connectors import IMPPATConnector, StringPPIConnector
 
-# SMARTS pattern for carboxylate ester functional groups (relevant to alkaloid Śodhana hydrolysis)
+# SMARTS patterns for carboxylate esters & carboxylic acids (Śodhana hydrolysis & decarboxylation)
 _ESTER_SMARTS = Chem.MolFromSmarts("[#6][CX3](=O)[OX2H0][#6]")
+_CARBOXYL_SMARTS = Chem.MolFromSmarts("[CX3](=O)[OX2H1]")
 
 
 class ChemoVerifier:
-    """Verifies phytochemical structures, Śodhana hydrolysis, and uncertainty-weighted PPI networks."""
+    """Verifies phytochemical structures, Śodhana detoxification transforms, and uncertainty-weighted PPI networks."""
 
     def __init__(
         self,
@@ -42,6 +43,7 @@ class ChemoVerifier:
         rot_bonds = int(rdMolDescriptors.CalcNumRotatableBonds(mol))
         qed_score = float(QED.qed(mol))
         ester_matches = mol.GetSubstructMatches(_ESTER_SMARTS) if _ESTER_SMARTS else ()
+        carboxyl_matches = mol.GetSubstructMatches(_CARBOXYL_SMARTS) if _CARBOXYL_SMARTS else ()
 
         lipinski_violations = sum(
             [mw > 500.0, logp > 5.0, hbd > 5, hba > 10]
@@ -59,6 +61,7 @@ class ChemoVerifier:
             "qed": round(qed_score, 4),
             "lipinski_violations": lipinski_violations,
             "ester_group_count": len(ester_matches),
+            "carboxyl_group_count": len(carboxyl_matches),
         }
 
     def verify_shodhana_hydrolysis(
@@ -69,7 +72,7 @@ class ChemoVerifier:
         product_name: str,
         product_smiles: str,
     ) -> VerifierArtifact:
-        """Verify chemically that a Śodhana product reflects de-esterification / mass reduction."""
+        """Verify chemically that a Śodhana product reflects de-esterification or thermal decarboxylation."""
         input_payload = {
             "parent_name": parent_name,
             "parent_smiles": parent_smiles,
@@ -85,26 +88,45 @@ class ChemoVerifier:
 
             mw_delta = round(parent_desc["molecular_weight"] - product_desc["molecular_weight"], 3)
             ester_delta = parent_desc["ester_group_count"] - product_desc["ester_group_count"]
-            passed = (mw_delta > 0.0) and (ester_delta >= 1)
+            carboxyl_delta = parent_desc["carboxyl_group_count"] - product_desc["carboxyl_group_count"]
+
+            is_ester_hydrolysis = (mw_delta > 0.0) and (ester_delta >= 1)
+            is_decarboxylation = (mw_delta > 0.0) and (carboxyl_delta >= 1)
+            passed = is_ester_hydrolysis or is_decarboxylation
+            transform_kind = (
+                "ester_hydrolysis"
+                if is_ester_hydrolysis
+                else ("thermal_decarboxylation" if is_decarboxylation else "unconfirmed")
+            )
 
             out_payload = {
                 "parent": parent_desc,
                 "product": product_desc,
                 "molecular_weight_loss_da": mw_delta,
                 "ester_groups_hydrolyzed": ester_delta,
+                "carboxyl_groups_removed": carboxyl_delta,
+                "transformation_type": transform_kind,
                 "hydrolysis_confirmed": passed,
             }
-            summary = (
-                f"RDKit verified Śodhana ester hydrolysis {parent_name} → {product_name} "
-                f"(ΔMW = -{mw_delta:.2f} Da, -{ester_delta} ester group(s))."
-                if passed
-                else f"RDKit did NOT confirm ester hydrolysis for {parent_name} → {product_name} "
-                f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta})."
-            )
+            if is_ester_hydrolysis:
+                summary = (
+                    f"RDKit verified Śodhana ester hydrolysis {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.2f} Da, -{ester_delta} ester group(s))."
+                )
+            elif is_decarboxylation:
+                summary = (
+                    f"RDKit verified Śodhana thermal decarboxylation {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.3f} Da, -{carboxyl_delta} -COOH group)."
+                )
+            else:
+                summary = (
+                    f"RDKit did NOT confirm ester hydrolysis or decarboxylation for {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta}, carboxyl_delta={carboxyl_delta})."
+                )
             return VerifierArtifact(
                 artifact_id=artifact_id,
                 verifier=VerifierKind.RDKIT_CHEMO,
-                verifier_version="rdkit-chemo-0.1.0",
+                verifier_version="rdkit-chemo-0.2.0",
                 status=VerifierStatus.PASSED if passed else VerifierStatus.FAILED,
                 input_hash=input_hash,
                 output_hash=sha256_canonical(out_payload),

@@ -1,4 +1,4 @@
-"""Master autonomous runner executing Phase 0 + Phase 1 + Phase 2 + Phase 3 end-to-end."""
+"""Master autonomous runner executing Phases 0–3 + Wave 2 Corpus Mining + Discovery & Value Ledger."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ from typing import Any
 
 from evals import run_concordism_trap_eval
 from graph import KnowledgeGraphStore
+from ledger import build_and_persist_discovery_ledger
 from pipelines.phase1_engine_a import run_phase1_pipeline
 from pipelines.phase2_engine_b import run_phase2_pipeline
 from pipelines.phase3_packaging import (
@@ -19,9 +20,11 @@ from pipelines.phase3_packaging import (
     export_engine_b_dossiers,
     run_live_watcher_sweep,
 )
+from pipelines.wave2_corpus_miner import run_corpus_mining_and_cocktail_optimization
 from ui.build_explorer import build_explorer_html
 
 DEFAULT_DB_PATH = REPO_ROOT / "data" / "bhashya_sci.db"
+LEDGER_DIR = REPO_ROOT / "ledger"
 
 
 def run_all_phases(
@@ -29,7 +32,7 @@ def run_all_phases(
     db_path: Path = DEFAULT_DB_PATH,
     allow_network: bool = True,
 ) -> dict[str, Any]:
-    """Execute Phases 0–3 continuously and persist canonical graph, exports, and UI snapshot."""
+    """Execute Phases 0–3 + Wave 2 continuously and persist graph, ledger, exports, and UI."""
     db_path.parent.mkdir(parents=True, exist_ok=True)
     if db_path.exists():
         db_path.unlink()
@@ -44,10 +47,24 @@ def run_all_phases(
         phase2 = run_phase2_pipeline(store, allow_network_ppi=allow_network)
         assert phase2["exit_gate_passed"], f"Phase 2 exit gate failed: {phase2}"
 
+        mining_report = run_corpus_mining_and_cocktail_optimization(EXPORTS_DIR / "corpus_mining")
+        discovery_ledger = build_and_persist_discovery_ledger(
+            store,
+            ranked_dossiers=phase2["ranked_dossiers"],
+            mining_report=mining_report,
+            ledger_dir=LEDGER_DIR,
+        )
+
         watcher_plans = run_live_watcher_sweep(store, allow_network=allow_network)
         bench_a = export_engine_a_benchmark(store)
         dossiers_b = export_engine_b_dossiers(store, phase2["ranked_dossiers"])
-        ui_snapshot = build_ui_snapshot_data(store, phase2["ranked_dossiers"], watcher_plans)
+        ui_snapshot = build_ui_snapshot_data(
+            store,
+            phase2["ranked_dossiers"],
+            watcher_plans,
+            discovery_ledger=discovery_ledger,
+            mining_report=mining_report,
+        )
 
         snapshot_path = EXPORTS_DIR / "ui_snapshot.json"
         snapshot_path.parent.mkdir(parents=True, exist_ok=True)
@@ -64,6 +81,14 @@ def run_all_phases(
             "phase1_de441_eclipses_admitted": phase1["de441_eclipses_admitted"],
             "phase2_formulations_admitted": phase2["formulations_admitted"],
             "phase2_top_dossier": phase2["ranked_dossiers"][0]["claim_id"] if phase2["ranked_dossiers"] else None,
+            "corpus_units_mined": mining_report["corpus_mining"]["total_text_units_scanned"],
+            "minimal_cocktails_computed": len(mining_report["minimal_synergistic_cocktails"]),
+            "ledger_total_discoveries": discovery_ledger["total_discoveries"],
+            "ledger_mean_cvi": discovery_ledger["mean_composite_value_index"],
+            "ledger_top_discovery": discovery_ledger["discoveries"][0]["discovery_id"]
+            if discovery_ledger["discoveries"]
+            else None,
+            "ledger_markdown_path": str(LEDGER_DIR / "DISCOVERY_LEDGER.md"),
             "phase3_watcher_alerts_processed": len(watcher_plans),
             "phase3_watcher_triggered_events": sum(1 for p in watcher_plans if p.matched_claim_ids),
             "phase3_engine_a_benchmark_proofs": bench_a["lean4_proof_count"],
