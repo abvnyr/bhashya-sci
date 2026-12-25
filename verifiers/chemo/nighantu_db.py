@@ -1,0 +1,593 @@
+"""Seed Nighaṇṭu botanical disambiguation & IMPPAT-aligned phytochemical lookup tables."""
+
+from __future__ import annotations
+
+from typing import Any
+
+from schemas.pharmacology import SpeciesCandidate, SpeciesResolution, normalize_sanskrit_key
+
+# Scholarly Nighaṇṭu-grounded botanical resolution distributions (Invariant 3).
+# Ambiguous classical terms preserve regional synonym distributions rather than collapsing.
+NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
+    "brahmi": {
+        "classical_term_iast": "brāhmī",
+        "classical_term_slp1": "brAhmI",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Bacopa monnieri",
+                "plant_part": "whole_plant",
+                "probability": 0.60,
+                "region": "Pan-Indian / Kerala Aṣṭavaidya (Jalabrāhmī)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 279-280",
+                    "Aṣṭāṅgahṛdaya Aruṇadatta gloss on Brāhmī",
+                ),
+                "taxon_or_db_id": "IMPPAT:Bacopa_monnieri",
+            },
+            {
+                "scientific_name": "Centella asiatica",
+                "plant_part": "whole_plant",
+                "probability": 0.40,
+                "region": "North India (Maṇḍūkaparṇī-Brāhmī regional overlap)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 280 (Maṇḍūkaparṇī equivalence note)",
+                    "Rāja Nighaṇṭu Parpaṭādi Varga",
+                ),
+                "taxon_or_db_id": "IMPPAT:Centella_asiatica",
+            },
+        ],
+    },
+    "sankhapuspi": {
+        "classical_term_iast": "śaṅkhapuṣpī",
+        "classical_term_slp1": "SaNKapuzpI",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Convolvulus prostratus",
+                "plant_part": "whole_plant",
+                "probability": 0.50,
+                "region": "North & West India",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 269",),
+                "taxon_or_db_id": "IMPPAT:Convolvulus_prostratus",
+            },
+            {
+                "scientific_name": "Clitoria ternatea",
+                "plant_part": "root",
+                "probability": 0.30,
+                "region": "Kerala Aṣṭavaidya tradition",
+                "nighantu_citations": ("Sahasrayogam Kerala pharmacopoeia usage",),
+                "taxon_or_db_id": "IMPPAT:Clitoria_ternatea",
+            },
+            {
+                "scientific_name": "Evolvulus alsinoides",
+                "plant_part": "whole_plant",
+                "probability": 0.20,
+                "region": "South & Central India",
+                "nighantu_citations": ("Rāja Nighaṇṭu Guḍūcyādi Varga",),
+                "taxon_or_db_id": "IMPPAT:Evolvulus_alsinoides",
+            },
+        ],
+    },
+    "daruharidra": {
+        "classical_term_iast": "dāruharidrā",
+        "classical_term_slp1": "dAruharidrA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Berberis aristata",
+                "plant_part": "stem_bark",
+                "probability": 0.65,
+                "region": "Himalayan & North India",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 201",),
+                "taxon_or_db_id": "IMPPAT:Berberis_aristata",
+            },
+            {
+                "scientific_name": "Coscinium fenestratum",
+                "plant_part": "stem",
+                "probability": 0.35,
+                "region": "Kerala & Western Ghats (Maramanjal)",
+                "nighantu_citations": ("Kerala Aṣṭavaidya regional substitution tradition",),
+                "taxon_or_db_id": "IMPPAT:Coscinium_fenestratum",
+            },
+        ],
+    },
+    "vatsanabha": {
+        "classical_term_iast": "vatsanābha",
+        "classical_term_slp1": "vatsanABa",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Aconitum ferox",
+                "plant_part": "tuberous_root",
+                "probability": 0.60,
+                "region": "Eastern Himalayas",
+                "nighantu_citations": (
+                    "Rasaratnasamuccaya Ch. 28 Viṣa-śodhana",
+                    "Bhāvaprakāśa Nighaṇṭu Dhātvādi Varga",
+                ),
+                "taxon_or_db_id": "IMPPAT:Aconitum_ferox",
+            },
+            {
+                "scientific_name": "Aconitum chasmanthum",
+                "plant_part": "tuberous_root",
+                "probability": 0.25,
+                "region": "Western Himalayas",
+                "nighantu_citations": ("Suśruta Saṃhitā Kalpasthāna Ch. 2 commentary notes",),
+                "taxon_or_db_id": "IMPPAT:Aconitum_chasmanthum",
+            },
+            {
+                "scientific_name": "Aconitum balfourii",
+                "plant_part": "tuberous_root",
+                "probability": 0.15,
+                "region": "Central Himalayas",
+                "nighantu_citations": ("Ayurvedic Pharmacopoeia of India monograph",),
+                "taxon_or_db_id": "IMPPAT:Aconitum_balfourii",
+            },
+        ],
+    },
+    "kupilu": {
+        "classical_term_iast": "kupīlu",
+        "classical_term_slp1": "kupIlu",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Strychnos nux-vomica",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian / Kerala & South India (Viṣamuṣṭi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Āmrādiphala Varga", "Rasataraṅgiṇī Ch. 24"),
+                "taxon_or_db_id": "IMPPAT:Strychnos_nux-vomica",
+            }
+        ],
+    },
+    "haridra": {
+        "classical_term_iast": "haridrā",
+        "classical_term_slp1": "haridrA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Curcuma longa",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 196",),
+                "taxon_or_db_id": "IMPPAT:Curcuma_longa",
+            }
+        ],
+    },
+    "pippali": {
+        "classical_term_iast": "pippalī",
+        "classical_term_slp1": "pippalI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Piper longum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 53",),
+                "taxon_or_db_id": "IMPPAT:Piper_longum",
+            }
+        ],
+    },
+    "marica": {
+        "classical_term_iast": "marica",
+        "classical_term_slp1": "marica",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Piper nigrum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 59",),
+                "taxon_or_db_id": "IMPPAT:Piper_nigrum",
+            }
+        ],
+    },
+    "sunthi": {
+        "classical_term_iast": "śuṇṭhī",
+        "classical_term_slp1": "SuRWI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Zingiber officinale",
+                "plant_part": "dried_rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 44",),
+                "taxon_or_db_id": "IMPPAT:Zingiber_officinale",
+            }
+        ],
+    },
+    "amalaki": {
+        "classical_term_iast": "āmalakī",
+        "classical_term_slp1": "AmalakI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Phyllanthus emblica",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 38",),
+                "taxon_or_db_id": "IMPPAT:Phyllanthus_emblica",
+            }
+        ],
+    },
+    "haritaki": {
+        "classical_term_iast": "harītakī",
+        "classical_term_slp1": "harItakI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Terminalia chebula",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian (Pathyā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 6-43",),
+                "taxon_or_db_id": "IMPPAT:Terminalia_chebula",
+            }
+        ],
+    },
+    "bibhitaka": {
+        "classical_term_iast": "bibhītaka",
+        "classical_term_slp1": "biBItaka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Terminalia bellirica",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian (Vibhītaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 35-43",),
+                "taxon_or_db_id": "IMPPAT:Terminalia_bellirica",
+            }
+        ],
+    },
+    "guduci": {
+        "classical_term_iast": "guḍūcī",
+        "classical_term_slp1": "guqUcI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Tinospora cordifolia",
+                "plant_part": "stem",
+                "probability": 1.0,
+                "region": "Pan-Indian (Amṛtā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 1-10", "Rāja Nighaṇṭu Guḍūcyādi"),
+                "taxon_or_db_id": "IMPPAT:Tinospora_cordifolia",
+            }
+        ],
+    },
+    "asvagandha": {
+        "classical_term_iast": "aśvagandhā",
+        "classical_term_slp1": "aSvaganDA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Withania somnifera",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 189",),
+                "taxon_or_db_id": "IMPPAT:Withania_somnifera",
+            }
+        ],
+    },
+    "yastimadhu": {
+        "classical_term_iast": "yaṣṭimadhu",
+        "classical_term_slp1": "yazwimaDu",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Glycyrrhiza glabra",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Madhuyaṣṭī)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 145",),
+                "taxon_or_db_id": "IMPPAT:Glycyrrhiza_glabra",
+            }
+        ],
+    },
+}
+
+# Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
+SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
+    "Curcuma longa": [
+        {
+            "compound_name": "curcumin",
+            "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+            "pubchem_cid": 969516,
+            "chembl_id": "CHEMBL116438",
+            "targets": ("NFKB1", "PTGS2", "TNF", "STAT3", "MAPK14"),
+        },
+        {
+            "compound_name": "demethoxycurcumin",
+            "smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O",
+            "pubchem_cid": 5469424,
+            "chembl_id": "CHEMBL452081",
+            "targets": ("NFKB1", "PTGS2", "TNF"),
+        },
+    ],
+    "Piper nigrum": [
+        {
+            "compound_name": "piperine",
+            "smiles": "O=C(N1CCCCC1)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+            "pubchem_cid": 638024,
+            "chembl_id": "CHEMBL43185",
+            "targets": ("CYP3A4", "UGT1A1", "ABCB1", "TRPV1"),
+            "bioavailability_role": "Inhibits CYP3A4, hepatic/intestinal glucuronidation (UGT1A1), and P-gp (ABCB1) efflux",
+        }
+    ],
+    "Piper longum": [
+        {
+            "compound_name": "piperine",
+            "smiles": "O=C(N1CCCCC1)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+            "pubchem_cid": 638024,
+            "chembl_id": "CHEMBL43185",
+            "targets": ("CYP3A4", "UGT1A1", "ABCB1", "TRPV1"),
+            "bioavailability_role": "Bioenhancer via CYP3A4/UGT1A1/ABCB1 inhibition",
+        },
+        {
+            "compound_name": "piperlongumine",
+            "smiles": "COC1=CC(=CC(=C1OC)OC)/C=C/C(=O)N2CCC=CC2=O",
+            "pubchem_cid": 637858,
+            "chembl_id": "CHEMBL490511",
+            "targets": ("GSTP1", "NFKB1", "STAT3"),
+        },
+    ],
+    "Zingiber officinale": [
+        {
+            "compound_name": "6-gingerol",
+            "smiles": "CCCCCC(CC(=O)CCC1=CC(=C(C=C1)O)OC)O",
+            "pubchem_cid": 442793,
+            "chembl_id": "CHEMBL126506",
+            "targets": ("PTGS2", "TRPV1", "TNF", "MAPK14"),
+        }
+    ],
+    "Bacopa monnieri": [
+        {
+            "compound_name": "bacoside_a3_aglycone_jujubogenin",
+            "smiles": "CC(=CC1OC2(C)CCC3C(C)(C)C(O)CCC3(C)C2CC1O)C",
+            "pubchem_cid": 15515703,
+            "chembl_id": None,
+            "targets": ("ACHE", "BDNF", "GRIN1", "SOD1"),
+        }
+    ],
+    "Centella asiatica": [
+        {
+            "compound_name": "asiatic_acid",
+            "smiles": "CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)CO)O)O)C)C)C2C1C)C)C(=O)O",
+            "pubchem_cid": 119034,
+            "chembl_id": "CHEMBL263305",
+            "targets": ("BDNF", "NFKB1", "COL1A1", "ACHE"),
+        }
+    ],
+    "Convolvulus prostratus": [
+        {
+            "compound_name": "scopoletin",
+            "smiles": "COC1=C(C=C2C(=C1)C=CC(=O)O2)O",
+            "pubchem_cid": 5280460,
+            "chembl_id": "CHEMBL168416",
+            "targets": ("ACHE", "BDNF", "MAOB", "NFKB1"),
+        }
+    ],
+    "Clitoria ternatea": [
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("ACHE", "BDNF", "NFKB1", "SOD1"),
+        }
+    ],
+    "Evolvulus alsinoides": [
+        {
+            "compound_name": "umbelliferone",
+            "smiles": "C1=CC(=CC2=C1C=CC(=O)O2)O",
+            "pubchem_cid": 5281426,
+            "chembl_id": "CHEMBL6466",
+            "targets": ("ACHE", "MAOB", "SOD1"),
+        }
+    ],
+    "Berberis aristata": [
+        {
+            "compound_name": "berberine",
+            "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+            "pubchem_cid": 2353,
+            "chembl_id": "CHEMBL14449",
+            "targets": ("PRKAA1", "LDLR", "NFKB1", "PTGS2"),
+        }
+    ],
+    "Coscinium fenestratum": [
+        {
+            "compound_name": "berberine",
+            "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+            "pubchem_cid": 2353,
+            "chembl_id": "CHEMBL14449",
+            "targets": ("PRKAA1", "LDLR", "NFKB1", "PTGS2"),
+        }
+    ],
+    "Aconitum ferox": [
+        {
+            "compound_name": "aconitine",
+            "smiles": "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)OC(=O)C)OC)O)OC)OC)COC",
+            "pubchem_cid": 245005,
+            "chembl_id": "CHEMBL484217",
+            "targets": ("SCN5A", "SCN2A", "PTGS2"),
+            "toxicity_class": "Diester diterpenoid alkaloid (cardiotoxic/neurotoxic prior to Śodhana hydrolysis)",
+        },
+        {
+            "compound_name": "benzoylaconine",
+            "smiles": "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)O)OC)O)OC)OC)COC",
+            "pubchem_cid": 441737,
+            "chembl_id": None,
+            "targets": ("PTGS2", "TNF"),
+            "toxicity_class": "Monoester hydrolysis product post-Śodhana (~200-500x lower acute toxicity than aconitine)",
+        },
+        {
+            "compound_name": "aconine",
+            "smiles": "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6O)O)OC)O)OC)OC)COC",
+            "pubchem_cid": 441736,
+            "chembl_id": None,
+            "targets": ("PTGS2",),
+            "toxicity_class": "Alkamine fully hydrolyzed product post-Śodhana (~1000-4000x lower acute toxicity)",
+        },
+    ],
+    "Aconitum chasmanthum": [
+        {
+            "compound_name": "aconitine",
+            "smiles": "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)OC(=O)C)OC)O)OC)OC)COC",
+            "pubchem_cid": 245005,
+            "chembl_id": "CHEMBL484217",
+            "targets": ("SCN5A", "SCN2A"),
+        }
+    ],
+    "Aconitum balfourii": [
+        {
+            "compound_name": "aconitine",
+            "smiles": "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)OC(=O)C)OC)O)OC)OC)COC",
+            "pubchem_cid": 245005,
+            "chembl_id": "CHEMBL484217",
+            "targets": ("SCN5A", "SCN2A"),
+        }
+    ],
+    "Strychnos nux-vomica": [
+        {
+            "compound_name": "strychnine",
+            "smiles": "C1CN2CC3=CCOC4CC(=O)N5C6C4C3CC2C61C7=CC=CC=C75",
+            "pubchem_cid": 441071,
+            "chembl_id": "CHEMBL14998",
+            "targets": ("GLRA1", "PTGS2"),
+            "toxicity_class": "Glycine receptor antagonist neurotoxin; thermal milk/ghṛta Śodhana converts fraction to less toxic isostrychnine/N-oxide & depletes seed coat content",
+        },
+        {
+            "compound_name": "brucine",
+            "smiles": "COC1=C(C=C2C(=C1)C34CCN5C3CC6C7C4N2C(=O)CC7OCC=C6C5)OC",
+            "pubchem_cid": 442021,
+            "chembl_id": "CHEMBL263895",
+            "targets": ("GLRA1", "PTGS2", "TNF"),
+        },
+    ],
+    "Phyllanthus emblica": [
+        {
+            "compound_name": "gallic_acid",
+            "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+            "pubchem_cid": 370,
+            "chembl_id": "CHEMBL288114",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF"),
+        },
+        {
+            "compound_name": "ellagic_acid",
+            "smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+            "pubchem_cid": 5281855,
+            "chembl_id": "CHEMBL6246",
+            "targets": ("NFKB1", "STAT3", "SOD1", "MAPK14"),
+        },
+    ],
+    "Terminalia chebula": [
+        {
+            "compound_name": "chebulinic_acid_aglycone_gallic",
+            "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+            "pubchem_cid": 370,
+            "chembl_id": "CHEMBL288114",
+            "targets": ("NFKB1", "PTGS2", "SOD1"),
+        },
+        {
+            "compound_name": "ellagic_acid",
+            "smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+            "pubchem_cid": 5281855,
+            "chembl_id": "CHEMBL6246",
+            "targets": ("NFKB1", "STAT3", "TNF"),
+        },
+    ],
+    "Terminalia bellirica": [
+        {
+            "compound_name": "gallic_acid",
+            "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+            "pubchem_cid": 370,
+            "chembl_id": "CHEMBL288114",
+            "targets": ("NFKB1", "PTGS2", "SOD1"),
+        },
+        {
+            "compound_name": "ethyl_gallate",
+            "smiles": "CCOC(=O)C1=CC(=C(C(=C1)O)O)O",
+            "pubchem_cid": 13250,
+            "chembl_id": "CHEMBL126992",
+            "targets": ("PTGS2", "TNF", "MAPK14"),
+        },
+    ],
+    "Tinospora cordifolia": [
+        {
+            "compound_name": "berberine",
+            "smiles": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+            "pubchem_cid": 2353,
+            "chembl_id": "CHEMBL14449",
+            "targets": ("PRKAA1", "NFKB1", "TNF"),
+        },
+        {
+            "compound_name": "magnoflorine",
+            "smiles": "C[N+]1(C)CCC2=CC(=C(C3=C2C1CC4=C3C(=C(C=C4)O)OC)O)OC",
+            "pubchem_cid": 73337,
+            "chembl_id": "CHEMBL457463",
+            "targets": ("ACHE", "NFKB1", "SOD1"),
+        },
+    ],
+    "Withania somnifera": [
+        {
+            "compound_name": "withaferin_a",
+            "smiles": "CC1=C(C(=O)OC(C1)C(C)C2CCC3C2(CCC4C3CC5C6(C4(C(=O)C=CC6O)C)O5)C)CO",
+            "pubchem_cid": 265237,
+            "chembl_id": "CHEMBL223228",
+            "targets": ("NFKB1", "HSP90AA1", "STAT3", "TNF", "MAPK14"),
+        }
+    ],
+    "Glycyrrhiza glabra": [
+        {
+            "compound_name": "glabridin",
+            "smiles": "CC1(C=CC2=C(O1)C=CC3=C2OCC(C3)C4=C(C=C(C=C4)O)O)C",
+            "pubchem_cid": 124052,
+            "chembl_id": "CHEMBL408513",
+            "targets": ("ACHE", "NFKB1", "CYP3A4", "SOD1"),
+        }
+    ],
+}
+
+# Curated human PPI edges (STRING high-confidence >= 0.700) for offline deterministic synergy scoring
+SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
+    ("NFKB1", "TNF", 0.999),
+    ("NFKB1", "PTGS2", 0.995),
+    ("NFKB1", "STAT3", 0.985),
+    ("NFKB1", "MAPK14", 0.952),
+    ("NFKB1", "HSP90AA1", 0.968),
+    ("TNF", "PTGS2", 0.978),
+    ("TNF", "MAPK14", 0.989),
+    ("STAT3", "MAPK14", 0.941),
+    ("STAT3", "HSP90AA1", 0.982),
+    ("CYP3A4", "ABCB1", 0.964),
+    ("CYP3A4", "UGT1A1", 0.922),
+    ("BDNF", "GRIN1", 0.976),
+    ("BDNF", "ACHE", 0.742),
+    ("BDNF", "SOD1", 0.812),
+    ("ACHE", "MAOB", 0.785),
+    ("PRKAA1", "NFKB1", 0.892),
+    ("PRKAA1", "LDLR", 0.865),
+    ("SOD1", "NFKB1", 0.854),
+)
+
+
+def lookup_nighantu_resolution(classical_term: str) -> SpeciesResolution | None:
+    """Resolve a classical Sanskrit dravya term to a Nighaṇṭu-grounded SpeciesResolution."""
+    key = normalize_sanskrit_key(classical_term)
+    entry = NIGHANTU_SEED_RESOLUTIONS.get(key)
+    if entry is None:
+        return None
+    candidates = tuple(SpeciesCandidate.model_validate(c) for c in entry["candidates"])
+    return SpeciesResolution(
+        classical_term_iast=entry["classical_term_iast"],
+        classical_term_slp1=entry["classical_term_slp1"],
+        is_known_ambiguous=entry["is_known_ambiguous"],
+        candidates=candidates,
+    )

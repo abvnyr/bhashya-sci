@@ -1,0 +1,2858 @@
+{
+  "generated_at": "2026-12-25T20:09:57.575407+00:00",
+  "total_dossiers": 8,
+  "dossiers": [
+    {
+      "rank": 1,
+      "claim_id": "b1_dossier_01_haridra_trikatu_ghrta",
+      "engine": "B1",
+      "hypothesis_type": "ANUPANA_BIOAVAILABILITY",
+      "title": "Haridrā + Trikaṭu + Ghṛta Anupāna — Dual CYP3A4/UGT1A1 & Lipid Bioavailability System",
+      "formulation_name_iast": "haridrā-trikaṭu-ghṛta",
+      "formulation_class": "Cūrṇa + Ghṛta Anupāna",
+      "composite_discovery_score": 0.928,
+      "unique_targets": [
+        "ABCB1",
+        "CYP3A4",
+        "GSTP1",
+        "MAPK14",
+        "NFKB1",
+        "PTGS2",
+        "STAT3",
+        "TNF",
+        "TRPV1",
+        "UGT1A1"
+      ],
+      "ppi_edge_count": 12,
+      "avg_qed": 0.6398,
+      "species_uncertainty_bounds": [
+        1.0,
+        1.0
+      ],
+      "species_entropies_bits": {
+        "haridrā": -0.0,
+        "pippalī": -0.0,
+        "marica": -0.0,
+        "śuṇṭhī": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Curcuminoid alone (no piperine, no ghṛta lipid)",
+        "Curcuminoid + aqueous vehicle vs ghṛta lipid matrix",
+        "Piperine knockout arm testing CYP3A4/UGT1A1 hepatic clearance"
+      ],
+      "provenance_digest": "339e466ebf1dc2cd9f72b6f31fd06b77427eafac2687d0835b18b05c324de36e",
+      "verse_or_folio_ref": "BhPr 6.2 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Piperine (Piper longum/P. nigrum) inhibits CYP3A4, UGT1A1, and ABCB1 efflux while clarified butter (ghṛta) micellar lipid carrier enhances lipophilic curcuminoid absorption, converging on NFKB1/PTGS2/TNF/STAT3/MAPK14 PPI inflammatory hubs.",
+      "source_text": "sindhūtthaśarkarāśuṇṭhīkaṇāmadhuguḍaiḥ kramāt । haridrā pippalī marica śuṇṭhī cūrṇaṃ mṛt pātre ghṛta anupānena",
+      "critical_edition": "DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34) & Caraka Saṃhitā",
+      "commentaries": [
+        {
+          "commentator": "Cakrapāṇidatta & Āḍhamalla",
+          "title": "Āyurvedadīpikā & Śārṅgadharadīpikā",
+          "role": "BHASYA",
+          "century_ce": 1060,
+          "folio_or_verse_ref": "BhPr 6.2 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34",
+          "text_span": "haridrā pippalī marica śuṇṭhī ghṛta anupānena agnidīpanam",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_01_haridra_trikatu_ghrta",
+        "formulation_name_iast": "haridrā-trikaṭu-ghṛta",
+        "formulation_class": "Cūrṇa + Ghṛta Anupāna",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "haridrā",
+            "classical_term_slp1": "haridrA",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Curcuma longa",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 196"
+                ],
+                "taxon_or_db_id": "IMPPAT:Curcuma_longa"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "pippalī",
+            "classical_term_slp1": "pippalI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Piper longum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 53"
+                ],
+                "taxon_or_db_id": "IMPPAT:Piper_longum"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "marica",
+            "classical_term_slp1": "marica",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Piper nigrum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 59"
+                ],
+                "taxon_or_db_id": "IMPPAT:Piper_nigrum"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "śuṇṭhī",
+            "classical_term_slp1": "SuRWI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Zingiber officinale",
+                "plant_part": "dried_rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 44"
+                ],
+                "taxon_or_db_id": "IMPPAT:Zingiber_officinale"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_pulverize",
+            "operation": "POWDERING_CURNA",
+            "description": "Pulverize dried Curcuma longa rhizome and Trikaṭu (Pippalī, Marica, Śuṇṭhī) in stone khalva.",
+            "input_materials": [
+              "haridrā",
+              "pippalī",
+              "marica",
+              "śuṇṭhī"
+            ],
+            "solvent_or_medium": null,
+            "vessel": "STONE_KHALVA",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": null,
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "trikatu_haridra_curna"
+          },
+          {
+            "node_id": "s2_lipid_anupana",
+            "operation": "CARRIER_MIX_ANUPANA",
+            "description": "Disperse lipophilic cūrṇa in warm clarified butter (ghṛta) inside clay vessel.",
+            "input_materials": [
+              "trikatu_haridra_curna"
+            ],
+            "solvent_or_medium": "ghṛta (clarified butter lipid matrix)",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "mild_mridu",
+              "estimated_temp_c_range": [
+                42.0,
+                50.0
+              ],
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": "ghṛta",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "lipid_bioenhanced_curcuminoid_dose"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_pulverize",
+            "target_node_id": "s2_lipid_anupana",
+            "material_transferred": "trikatu_haridra_curna",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "3 g polyherbal cūrṇa suspended in 10 g warm ghṛta post-prandially"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-4debc69c87",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "e97b6cb4366526243a4adf2e3ef2ecd2d15cd646d7f815f6fe90d8f9c476e13a",
+          "output_hash": "fb4e7e85fc0f8bc2a6a996198755f838048dfb9a727321bd6941fe0e812d59a5",
+          "summary": "Chemo network verified for 'haridrā-trikaṭu-ghṛta': 6 RDKit-valid phytochemical links, 10 targets, 12 PPI edges, uncertainty=[1.0, 1.0].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_01_haridra_trikatu_ghrta",
+            "node_count": 23,
+            "edge_count": 41,
+            "compounds_verified": 6,
+            "unique_targets": [
+              "ABCB1",
+              "CYP3A4",
+              "GSTP1",
+              "MAPK14",
+              "NFKB1",
+              "PTGS2",
+              "STAT3",
+              "TNF",
+              "TRPV1",
+              "UGT1A1"
+            ],
+            "probability_weighted_targets": {
+              "NFKB1": 1.0,
+              "PTGS2": 1.0,
+              "TNF": 1.0,
+              "STAT3": 1.0,
+              "MAPK14": 1.0,
+              "CYP3A4": 1.0,
+              "UGT1A1": 1.0,
+              "ABCB1": 1.0,
+              "TRPV1": 1.0,
+              "GSTP1": 1.0
+            },
+            "ppi_edge_count": 12,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "MAPK14",
+                "score": 0.784
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "PTGS2",
+                "score": 0.961
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "STAT3",
+                "score": 0.997
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "TNF",
+                "score": 0.999
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "STAT3",
+                "score": 0.875
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "TNF",
+                "score": 0.947
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "PTGS2",
+                "score": 0.949
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "TNF",
+                "score": 0.952
+              },
+              {
+                "source": "string_live",
+                "gene_a": "UGT1A1",
+                "gene_b": "CYP3A4",
+                "score": 0.992
+              },
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              },
+              {
+                "source": "string_live",
+                "gene_a": "GSTP1",
+                "gene_b": "CYP3A4",
+                "score": 0.969
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ABCB1",
+                "gene_b": "CYP3A4",
+                "score": 0.867
+              }
+            ],
+            "species_entropies_bits": {
+              "haridrā": -0.0,
+              "pippalī": -0.0,
+              "marica": -0.0,
+              "śuṇṭhī": -0.0
+            },
+            "uncertainty_bounds": [
+              1.0,
+              1.0
+            ],
+            "sample_descriptors": [
+              {
+                "name": "curcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+                "formula": "C21H20O6",
+                "molecular_weight": 368.385,
+                "clogp": 3.37,
+                "tpsa": 93.06,
+                "hbd": 2,
+                "hba": 6,
+                "rotatable_bonds": 8,
+                "qed": 0.5481,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "demethoxycurcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)cc2)ccc1O",
+                "formula": "C20H18O5",
+                "molecular_weight": 338.359,
+                "clogp": 3.361,
+                "tpsa": 83.83,
+                "hbd": 2,
+                "hba": 5,
+                "rotatable_bonds": 7,
+                "qed": 0.5973,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperine",
+                "canonical_smiles": "O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1",
+                "formula": "C17H19NO3",
+                "molecular_weight": 285.343,
+                "clogp": 2.997,
+                "tpsa": 38.77,
+                "hbd": 0,
+                "hba": 3,
+                "rotatable_bonds": 3,
+                "qed": 0.6328,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperlongumine",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)N2CCC=CC2=O)cc(OC)c1OC",
+                "formula": "C17H19NO5",
+                "molecular_weight": 317.341,
+                "clogp": 2.041,
+                "tpsa": 65.07,
+                "hbd": 0,
+                "hba": 5,
+                "rotatable_bonds": 5,
+                "qed": 0.7777,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperine",
+                "canonical_smiles": "O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1",
+                "formula": "C17H19NO3",
+                "molecular_weight": 285.343,
+                "clogp": 2.997,
+                "tpsa": 38.77,
+                "hbd": 0,
+                "hba": 3,
+                "rotatable_bonds": 3,
+                "qed": 0.6328,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper nigrum",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "6-gingerol",
+                "canonical_smiles": "CCCCCC(O)CC(=O)CCc1ccc(O)c(OC)c1",
+                "formula": "C17H26O4",
+                "molecular_weight": 294.391,
+                "clogp": 3.234,
+                "tpsa": 66.76,
+                "hbd": 2,
+                "hba": 4,
+                "rotatable_bonds": 10,
+                "qed": 0.6501,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Zingiber officinale",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:52.134494Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "claim_id": "b1_dossier_04_asvagandharista_sandhana",
+      "engine": "B1",
+      "hypothesis_type": "SAMSKARA_BIOTRANSFORMATION",
+      "title": "Aśvagandhāriṣṭa Sandhāna Fermentation — Self-Generated Hydro-Alcoholic Withanolide Extraction",
+      "formulation_name_iast": "aśvagandhāriṣṭa",
+      "formulation_class": "Ariṣṭa (Fermented Hydro-Alcoholic Decoction)",
+      "composite_discovery_score": 0.8916,
+      "unique_targets": [
+        "ABCB1",
+        "CYP3A4",
+        "GSTP1",
+        "HSP90AA1",
+        "MAPK14",
+        "NFKB1",
+        "PTGS2",
+        "STAT3",
+        "TNF",
+        "TRPV1",
+        "UGT1A1"
+      ],
+      "ppi_edge_count": 13,
+      "avg_qed": 0.6082,
+      "species_uncertainty_bounds": [
+        1.0,
+        1.0
+      ],
+      "species_entropies_bits": {
+        "aśvagandhā": -0.0,
+        "haridrā": -0.0,
+        "pippalī": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Unfermented aqueous Aśvagandhā decoction vs 30-day fermented hydro-alcoholic Ariṣṭa",
+        "HPLC quantification of withaferin A solubility across 0% vs 8% ethanol fermentation gradient"
+      ],
+      "provenance_digest": "abc641d8ae1d4e29d00ca18b6766eaef187c170e6f480d056182320aa1574550",
+      "verse_or_folio_ref": "ŚdhSaṃh Madhyama 10 (Āsava-Ariṣṭa Sandhāna)",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Sequential aqueous decoction followed by anaerobic clay-vessel fermentation (sandhāna, ~5–10% bio-ethanol) co-extracts mid-polar withaferin A, curcuminoids, and piperine, targeting NFKB1/HSP90AA1/STAT3/MAPK14 stress-response hubs.",
+      "source_text": "aśvagandhā haridrā pippalī kvāthaḥ mṛt pātre sandhāna ariṣṭa pākaḥ",
+      "critical_edition": "DCS CC-BY-4.0 Śārṅgadharasaṃhitā (Śārṅgadharasaṃhitā-0001-ŚdhSaṃh, 2, 11-3358.conllu#38) & Madhyama Khaṇḍa Ch. 10",
+      "commentaries": [
+        {
+          "commentator": "Āḍhamalla",
+          "title": "Śārṅgadharasaṃhitādīpikā",
+          "role": "BHASYA",
+          "century_ce": 1350,
+          "folio_or_verse_ref": "ŚdhSaṃh Madhyama 10 (Āsava-Ariṣṭa Sandhāna)",
+          "text_span": "aśvagandhā kvāthaḥ mṛt pātre sandhāna ariṣṭa",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_04_asvagandharista_sandhana",
+        "formulation_name_iast": "aśvagandhāriṣṭa",
+        "formulation_class": "Ariṣṭa (Fermented Hydro-Alcoholic Decoction)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "aśvagandhā",
+            "classical_term_slp1": "aSvaganDA",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Withania somnifera",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 189"
+                ],
+                "taxon_or_db_id": "IMPPAT:Withania_somnifera"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "haridrā",
+            "classical_term_slp1": "haridrA",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Curcuma longa",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 196"
+                ],
+                "taxon_or_db_id": "IMPPAT:Curcuma_longa"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "pippalī",
+            "classical_term_slp1": "pippalI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Piper longum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 53"
+                ],
+                "taxon_or_db_id": "IMPPAT:Piper_longum"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_decoct",
+            "operation": "DECOCTION_KVATHA",
+            "description": "Boil Withania somnifera roots and Curcuma longa in water to 1/4 volume.",
+            "input_materials": [
+              "aśvagandhā",
+              "haridrā"
+            ],
+            "solvent_or_medium": "water",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "moderate_madhyama",
+              "estimated_temp_c_range": [
+                95.0,
+                100.0
+              ],
+              "duration_text": null,
+              "duration_hours": 2.0,
+              "reduction_ratio": "1/4"
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "asvagandha_base_kvatha"
+          },
+          {
+            "node_id": "s2_sandhana_ferment",
+            "operation": "FERMENTATION_SANDHANA",
+            "description": "Inoculate cooled decoction with jaggery + Pippalī prakshepa in sealed earthen pot for 30 days.",
+            "input_materials": [
+              "asvagandha_base_kvatha",
+              "pippalī"
+            ],
+            "solvent_or_medium": "self_generated_hydroalcoholic_5_to_10pct_etoh",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": [
+                25.0,
+                32.0
+              ],
+              "duration_text": "1 māsa (30 days)",
+              "duration_hours": 720.0,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "fermented_asvagandharista"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_decoct",
+            "target_node_id": "s2_sandhana_ferment",
+            "material_transferred": "asvagandha_base_kvatha",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "15–20 ml diluted with equal warm water post-meal"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-8e78bed9e0",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "6b352900cdecd0b043063f4180c1da5c7d273ae93f896fa23cca2f02af9847ae",
+          "output_hash": "3b0dd8a88bb9ed003f4b04a19b35d7910c580cff5cf9d619e1a5f3188ada184a",
+          "summary": "Chemo network verified for 'aśvagandhāriṣṭa': 5 RDKit-valid phytochemical links, 11 targets, 13 PPI edges, uncertainty=[1.0, 1.0].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_04_asvagandharista_sandhana",
+            "node_count": 22,
+            "edge_count": 41,
+            "compounds_verified": 5,
+            "unique_targets": [
+              "ABCB1",
+              "CYP3A4",
+              "GSTP1",
+              "HSP90AA1",
+              "MAPK14",
+              "NFKB1",
+              "PTGS2",
+              "STAT3",
+              "TNF",
+              "TRPV1",
+              "UGT1A1"
+            ],
+            "probability_weighted_targets": {
+              "NFKB1": 1.0,
+              "HSP90AA1": 1.0,
+              "STAT3": 1.0,
+              "TNF": 1.0,
+              "MAPK14": 1.0,
+              "PTGS2": 1.0,
+              "CYP3A4": 1.0,
+              "UGT1A1": 1.0,
+              "ABCB1": 1.0,
+              "TRPV1": 1.0,
+              "GSTP1": 1.0
+            },
+            "ppi_edge_count": 13,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "MAPK14",
+                "score": 0.784
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "PTGS2",
+                "score": 0.961
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "STAT3",
+                "score": 0.997
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "TNF",
+                "score": 0.999
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "STAT3",
+                "score": 0.875
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "TNF",
+                "score": 0.947
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "PTGS2",
+                "score": 0.949
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "TNF",
+                "score": 0.952
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "HSP90AA1",
+                "score": 0.964
+              },
+              {
+                "source": "string_live",
+                "gene_a": "UGT1A1",
+                "gene_b": "CYP3A4",
+                "score": 0.992
+              },
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              },
+              {
+                "source": "string_live",
+                "gene_a": "GSTP1",
+                "gene_b": "CYP3A4",
+                "score": 0.969
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ABCB1",
+                "gene_b": "CYP3A4",
+                "score": 0.867
+              }
+            ],
+            "species_entropies_bits": {
+              "aśvagandhā": -0.0,
+              "haridrā": -0.0,
+              "pippalī": -0.0
+            },
+            "uncertainty_bounds": [
+              1.0,
+              1.0
+            ],
+            "sample_descriptors": [
+              {
+                "name": "withaferin_a",
+                "canonical_smiles": "CC1=C(CO)C(=O)OC(C(C)C2CCC3C4CC5OC56C(O)C=CC(=O)C6(C)C4CCC23C)C1",
+                "formula": "C28H38O6",
+                "molecular_weight": 470.606,
+                "clogp": 3.353,
+                "tpsa": 96.36,
+                "hbd": 2,
+                "hba": 6,
+                "rotatable_bonds": 3,
+                "qed": 0.4851,
+                "lipinski_violations": 0,
+                "ester_group_count": 1,
+                "source_species": "Withania somnifera",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "curcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+                "formula": "C21H20O6",
+                "molecular_weight": 368.385,
+                "clogp": 3.37,
+                "tpsa": 93.06,
+                "hbd": 2,
+                "hba": 6,
+                "rotatable_bonds": 8,
+                "qed": 0.5481,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "demethoxycurcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)cc2)ccc1O",
+                "formula": "C20H18O5",
+                "molecular_weight": 338.359,
+                "clogp": 3.361,
+                "tpsa": 83.83,
+                "hbd": 2,
+                "hba": 5,
+                "rotatable_bonds": 7,
+                "qed": 0.5973,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperine",
+                "canonical_smiles": "O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1",
+                "formula": "C17H19NO3",
+                "molecular_weight": 285.343,
+                "clogp": 2.997,
+                "tpsa": 38.77,
+                "hbd": 0,
+                "hba": 3,
+                "rotatable_bonds": 3,
+                "qed": 0.6328,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperlongumine",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)N2CCC=CC2=O)cc(OC)c1OC",
+                "formula": "C17H19NO5",
+                "molecular_weight": 317.341,
+                "clogp": 2.041,
+                "tpsa": 65.07,
+                "hbd": 0,
+                "hba": 5,
+                "rotatable_bonds": 5,
+                "qed": 0.7777,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:53.291952Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "claim_id": "b1_dossier_02_nisamalaki_daruharidra_berberine",
+      "engine": "B1",
+      "hypothesis_type": "MINIMAL_SYNERGY",
+      "title": "Niśāmalakī + Dāruharidrā Kvātha — Chemotaxonomic Convergence on Berberine/AMPK (PRKAA1)",
+      "formulation_name_iast": "niśāmalakī-dāruharidrā-kvātha",
+      "formulation_class": "Kvātha (Quarter-Reduced Aqueous Decoction)",
+      "composite_discovery_score": 0.8007,
+      "unique_targets": [
+        "LDLR",
+        "MAPK14",
+        "NFKB1",
+        "PRKAA1",
+        "PTGS2",
+        "SOD1",
+        "STAT3",
+        "TNF"
+      ],
+      "ppi_edge_count": 9,
+      "avg_qed": 0.5284,
+      "species_uncertainty_bounds": [
+        0.35,
+        0.65
+      ],
+      "species_entropies_bits": {
+        "haridrā": -0.0,
+        "āmalakī": -0.0,
+        "dāruharidrā": 0.9341
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Berberis aristata vs Coscinium fenestratum head-to-head LC-MS berberine equivalence assay",
+        "Quarter-volume thermal reduction (1/4) vs cold maceration (hima) extraction yield comparison"
+      ],
+      "provenance_digest": "d9ae4446849143c6355d9d3d19db78e200bac1f35fbded389087cefa9a573aa8",
+      "verse_or_folio_ref": "AH Ci 12.5 / Prameha Cikitsā",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Despite regional botanical drift of Dāruharidrā (0.65 Berberis aristata Himalayan vs 0.35 Coscinium fenestratum Kerala), BOTH candidate taxa converge chemically on berberine (PRKAA1/LDLR), synergizing with curcumin and ellagic/gallic acids on NFKB1/PTGS2/STAT3.",
+      "source_text": "haridrā āmalakī dāruharidrā kvāthaḥ caturthāvaśeṣaḥ mṛt pātre madhu anupānena",
+      "critical_edition": "DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26) & Bhāvaprakāśa Nighaṇṭu",
+      "commentaries": [
+        {
+          "commentator": "Aruṇadatta",
+          "title": "Sarvāṅgasundarā on Aṣṭāṅgahṛdaya",
+          "role": "BHASYA",
+          "century_ce": 1220,
+          "folio_or_verse_ref": "AH Ci 12.5 / Prameha Cikitsā",
+          "text_span": "haridrā āmalakī dāruharidrā kvāthaḥ madhu anupānena pramehaghnaḥ",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_02_nisamalaki_daruharidra_berberine",
+        "formulation_name_iast": "niśāmalakī-dāruharidrā-kvātha",
+        "formulation_class": "Kvātha (Quarter-Reduced Aqueous Decoction)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "haridrā",
+            "classical_term_slp1": "haridrA",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Curcuma longa",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 196"
+                ],
+                "taxon_or_db_id": "IMPPAT:Curcuma_longa"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "āmalakī",
+            "classical_term_slp1": "AmalakI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Phyllanthus emblica",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 38"
+                ],
+                "taxon_or_db_id": "IMPPAT:Phyllanthus_emblica"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "dāruharidrā",
+            "classical_term_slp1": "dAruharidrA",
+            "is_known_ambiguous": true,
+            "candidates": [
+              {
+                "scientific_name": "Berberis aristata",
+                "plant_part": "stem_bark",
+                "probability": 0.65,
+                "region": "Himalayan & North India",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 201"
+                ],
+                "taxon_or_db_id": "IMPPAT:Berberis_aristata"
+              },
+              {
+                "scientific_name": "Coscinium fenestratum",
+                "plant_part": "stem",
+                "probability": 0.35,
+                "region": "Kerala & Western Ghats (Maramanjal)",
+                "nighantu_citations": [
+                  "Kerala Aṣṭavaidya regional substitution tradition"
+                ],
+                "taxon_or_db_id": "IMPPAT:Coscinium_fenestratum"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_coarse_mill",
+            "operation": "CLEAN_SORT",
+            "description": "Coarsely crush Curcuma longa, Phyllanthus emblica pericarp, and Dāruharidrā stem bark.",
+            "input_materials": [
+              "haridrā",
+              "āmalakī",
+              "dāruharidrā"
+            ],
+            "solvent_or_medium": null,
+            "vessel": "STONE_KHALVA",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": null,
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "yavakuta_coarse_blend"
+          },
+          {
+            "node_id": "s2_kvatha_decoct",
+            "operation": "DECOCTION_KVATHA",
+            "description": "Decoct in 8 parts water over moderate fire in clay vessel until reduced to 1/4 volume (caturthāvaśeṣa).",
+            "input_materials": [
+              "yavakuta_coarse_blend"
+            ],
+            "solvent_or_medium": "aqueous_decoction_8x_to_1_4",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "moderate_madhyama",
+              "estimated_temp_c_range": [
+                96.0,
+                100.0
+              ],
+              "duration_text": null,
+              "duration_hours": 1.5,
+              "reduction_ratio": "1/4"
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "reduced_berberine_polyphenol_kvatha"
+          },
+          {
+            "node_id": "s3_madhu_anupana",
+            "operation": "CARRIER_MIX_ANUPANA",
+            "description": "Cool to lukewarm and administer with raw honey (madhu) carrier.",
+            "input_materials": [
+              "reduced_berberine_polyphenol_kvatha"
+            ],
+            "solvent_or_medium": "aqueous_decoction",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": [
+                35.0,
+                40.0
+              ],
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": "madhu",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "final_nisamalaki_daruharidra_dose"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_coarse_mill",
+            "target_node_id": "s2_kvatha_decoct",
+            "material_transferred": "yavakuta_coarse_blend",
+            "condition": null
+          },
+          {
+            "source_node_id": "s2_kvatha_decoct",
+            "target_node_id": "s3_madhu_anupana",
+            "material_transferred": "reduced_berberine_polyphenol_kvatha",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "48 ml freshly reduced decoction with 5 g honey (madhu) anupāna"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-87d93b36d4",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "8ad1cb81bf0d9edff91687a59d1cad19227fbf26369b48c39081153a2709dd20",
+          "output_hash": "93e53daf67840dcec8eee047e15ddbe3df8150ae549a48ede5fccc6d688ddc57",
+          "summary": "Chemo network verified for 'niśāmalakī-dāruharidrā-kvātha': 6 RDKit-valid phytochemical links, 8 targets, 9 PPI edges, uncertainty=[0.35, 0.65].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_02_nisamalaki_daruharidra_berberine",
+            "node_count": 20,
+            "edge_count": 39,
+            "compounds_verified": 6,
+            "unique_targets": [
+              "LDLR",
+              "MAPK14",
+              "NFKB1",
+              "PRKAA1",
+              "PTGS2",
+              "SOD1",
+              "STAT3",
+              "TNF"
+            ],
+            "probability_weighted_targets": {
+              "NFKB1": 1.0,
+              "PTGS2": 1.0,
+              "TNF": 1.0,
+              "STAT3": 1.0,
+              "MAPK14": 1.0,
+              "SOD1": 1.0,
+              "PRKAA1": 1.0,
+              "LDLR": 1.0
+            },
+            "ppi_edge_count": 9,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "MAPK14",
+                "score": 0.784
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "PTGS2",
+                "score": 0.961
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "STAT3",
+                "score": 0.997
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "TNF",
+                "score": 0.999
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "STAT3",
+                "score": 0.875
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "TNF",
+                "score": 0.947
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "PTGS2",
+                "score": 0.949
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "TNF",
+                "score": 0.952
+              },
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              }
+            ],
+            "species_entropies_bits": {
+              "haridrā": -0.0,
+              "āmalakī": -0.0,
+              "dāruharidrā": 0.9341
+            },
+            "uncertainty_bounds": [
+              0.35,
+              0.65
+            ],
+            "sample_descriptors": [
+              {
+                "name": "curcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+                "formula": "C21H20O6",
+                "molecular_weight": 368.385,
+                "clogp": 3.37,
+                "tpsa": 93.06,
+                "hbd": 2,
+                "hba": 6,
+                "rotatable_bonds": 8,
+                "qed": 0.5481,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "demethoxycurcumin",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)cc2)ccc1O",
+                "formula": "C20H18O5",
+                "molecular_weight": 338.359,
+                "clogp": 3.361,
+                "tpsa": 83.83,
+                "hbd": 2,
+                "hba": 5,
+                "rotatable_bonds": 7,
+                "qed": 0.5973,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Curcuma longa",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "gallic_acid",
+                "canonical_smiles": "O=C(O)c1cc(O)c(O)c(O)c1",
+                "formula": "C7H6O5",
+                "molecular_weight": 170.12,
+                "clogp": 0.502,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 1,
+                "qed": 0.4599,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Phyllanthus emblica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "ellagic_acid",
+                "canonical_smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+                "formula": "C14H6O8",
+                "molecular_weight": 302.194,
+                "clogp": 1.313,
+                "tpsa": 141.34,
+                "hbd": 4,
+                "hba": 8,
+                "rotatable_bonds": 0,
+                "qed": 0.2163,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Phyllanthus emblica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "berberine",
+                "canonical_smiles": "COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2",
+                "formula": "C20H18NO4+",
+                "molecular_weight": 336.367,
+                "clogp": 3.096,
+                "tpsa": 40.8,
+                "hbd": 0,
+                "hba": 4,
+                "rotatable_bonds": 2,
+                "qed": 0.6745,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Berberis aristata",
+                "propagated_probability": 0.65
+              },
+              {
+                "name": "berberine",
+                "canonical_smiles": "COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2",
+                "formula": "C20H18NO4+",
+                "molecular_weight": 336.367,
+                "clogp": 3.096,
+                "tpsa": 40.8,
+                "hbd": 0,
+                "hba": 4,
+                "rotatable_bonds": 2,
+                "qed": 0.6745,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Coscinium fenestratum",
+                "propagated_probability": 0.35
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:52.517185Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "claim_id": "b1_dossier_05_brahmi_ghrta_snehapaka",
+      "engine": "B1",
+      "hypothesis_type": "ANUPANA_BIOAVAILABILITY",
+      "title": "Brāhmī Ghṛta Snehapāka — Lipid-Phase Neurotrophic Extraction Under Preserved Species Uncertainty",
+      "formulation_name_iast": "brāhmī-ghṛta",
+      "formulation_class": "Ghṛta (Snehapāka Lipid Infusion)",
+      "composite_discovery_score": 0.7889,
+      "unique_targets": [
+        "ABCB1",
+        "ACHE",
+        "BDNF",
+        "COL1A1",
+        "CYP3A4",
+        "GRIN1",
+        "GSTP1",
+        "NFKB1",
+        "SOD1",
+        "STAT3",
+        "TRPV1",
+        "UGT1A1"
+      ],
+      "ppi_edge_count": 6,
+      "avg_qed": 0.6322,
+      "species_uncertainty_bounds": [
+        0.4,
+        0.6
+      ],
+      "species_entropies_bits": {
+        "brāhmī": 0.971,
+        "pippalī": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Bacopa monnieri vs Centella asiatica parallel Snehapāka arms reflecting Nighaṇṭu uncertainty",
+        "Ghṛta lipid vs aqueous svarasa BBB permeability (PAMPA-BBB assay)"
+      ],
+      "provenance_digest": "339d334a758458ee6a43e354a9d56dc08ef669f150882806dfbf0d5811172ce3",
+      "verse_or_folio_ref": "AH Uttarasthāna 6.23",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Mild-heat Snehapāka transfers lipophilic saponins/triterpenes from Brāhmī (retaining 0.60 Bacopa monnieri / 0.40 Centella asiatica Nighaṇṭu distribution, H=0.971 bits) into ghṛta lipid phase targeting BDNF/ACHE/GRIN1/SOD1.",
+      "source_text": "vastir vireko vamanaṃ tathā tailaṃ ghṛtaṃ madhu । brāhmī svarasaṃ pippalī ghṛta pākaḥ mṛdu agninā loha pātre",
+      "critical_edition": "DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26)",
+      "commentaries": [
+        {
+          "commentator": "Aruṇadatta",
+          "title": "Sarvāṅgasundarā",
+          "role": "BHASYA",
+          "century_ce": 1220,
+          "folio_or_verse_ref": "AH Uttarasthāna 6.23",
+          "text_span": "brāhmī svarasaṃ ghṛta pākaḥ mṛdu agninā",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_05_brahmi_ghrta_snehapaka",
+        "formulation_name_iast": "brāhmī-ghṛta",
+        "formulation_class": "Ghṛta (Snehapāka Lipid Infusion)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "brāhmī",
+            "classical_term_slp1": "brAhmI",
+            "is_known_ambiguous": true,
+            "candidates": [
+              {
+                "scientific_name": "Bacopa monnieri",
+                "plant_part": "whole_plant",
+                "probability": 0.6,
+                "region": "Pan-Indian / Kerala Aṣṭavaidya (Jalabrāhmī)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 279-280",
+                  "Aṣṭāṅgahṛdaya Aruṇadatta gloss on Brāhmī"
+                ],
+                "taxon_or_db_id": "IMPPAT:Bacopa_monnieri"
+              },
+              {
+                "scientific_name": "Centella asiatica",
+                "plant_part": "whole_plant",
+                "probability": 0.4,
+                "region": "North India (Maṇḍūkaparṇī-Brāhmī regional overlap)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 280 (Maṇḍūkaparṇī equivalence note)",
+                  "Rāja Nighaṇṭu Parpaṭādi Varga"
+                ],
+                "taxon_or_db_id": "IMPPAT:Centella_asiatica"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "pippalī",
+            "classical_term_slp1": "pippalI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Piper longum",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 53"
+                ],
+                "taxon_or_db_id": "IMPPAT:Piper_longum"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_svarasa",
+            "operation": "CLEAN_SORT",
+            "description": "Express fresh aqueous juice (svarasa) of Brāhmī whole herb.",
+            "input_materials": [
+              "brāhmī"
+            ],
+            "solvent_or_medium": "aqueous_plant_svarasa",
+            "vessel": "STONE_KHALVA",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": null,
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "brahmi_svarasa"
+          },
+          {
+            "node_id": "s2_snehapaka",
+            "operation": "LIPID_INFUSION_SNEHAPAKA",
+            "description": "Simmer Brāhmī svarasa + Pippalī kalka in ghṛta over mild fire in iron vessel to sneha-siddhi.",
+            "input_materials": [
+              "brahmi_svarasa",
+              "pippalī"
+            ],
+            "solvent_or_medium": "ghṛta",
+            "vessel": "IRON_LOHA",
+            "thermal": {
+              "intensity": "mild_mridu",
+              "estimated_temp_c_range": [
+                95.0,
+                105.0
+              ],
+              "duration_text": null,
+              "duration_hours": 4.0,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": "ghṛta",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "brahmi_ghrta_extract"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_svarasa",
+            "target_node_id": "s2_snehapaka",
+            "material_transferred": "brahmi_svarasa",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "10 g lipid extract twice daily"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-782803d99b",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "1402c95d175ea71cdbadfaaa75d6867f784c3358dc1b7a893695a1274ecf09f3",
+          "output_hash": "9536c3162780a3b3dd34b1ede666691634bdda5ca3a0a208eb1c40c3b1a77480",
+          "summary": "Chemo network verified for 'brāhmī-ghṛta': 4 RDKit-valid phytochemical links, 12 targets, 6 PPI edges, uncertainty=[0.4, 0.6].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_05_brahmi_ghrta_snehapaka",
+            "node_count": 21,
+            "edge_count": 28,
+            "compounds_verified": 4,
+            "unique_targets": [
+              "ABCB1",
+              "ACHE",
+              "BDNF",
+              "COL1A1",
+              "CYP3A4",
+              "GRIN1",
+              "GSTP1",
+              "NFKB1",
+              "SOD1",
+              "STAT3",
+              "TRPV1",
+              "UGT1A1"
+            ],
+            "probability_weighted_targets": {
+              "ACHE": 1.0,
+              "BDNF": 1.0,
+              "NFKB1": 1.0,
+              "CYP3A4": 1.0,
+              "UGT1A1": 1.0,
+              "ABCB1": 1.0,
+              "TRPV1": 1.0,
+              "GSTP1": 1.0,
+              "STAT3": 1.0,
+              "GRIN1": 0.6,
+              "SOD1": 0.6,
+              "COL1A1": 0.4
+            },
+            "ppi_edge_count": 6,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "STAT3",
+                "score": 0.997
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ACHE",
+                "gene_b": "BDNF",
+                "score": 0.704
+              },
+              {
+                "source": "string_live",
+                "gene_a": "UGT1A1",
+                "gene_b": "CYP3A4",
+                "score": 0.992
+              },
+              {
+                "source": "string_live",
+                "gene_a": "GRIN1",
+                "gene_b": "BDNF",
+                "score": 0.739
+              },
+              {
+                "source": "string_live",
+                "gene_a": "GSTP1",
+                "gene_b": "CYP3A4",
+                "score": 0.969
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ABCB1",
+                "gene_b": "CYP3A4",
+                "score": 0.867
+              }
+            ],
+            "species_entropies_bits": {
+              "brāhmī": 0.971,
+              "pippalī": -0.0
+            },
+            "uncertainty_bounds": [
+              0.4,
+              0.6
+            ],
+            "sample_descriptors": [
+              {
+                "name": "bacoside_a3_aglycone_jujubogenin",
+                "canonical_smiles": "CC(C)=CC1OC2(C)CCC3C(C)(C)C(O)CCC3(C)C2CC1O",
+                "formula": "C21H36O3",
+                "molecular_weight": 336.516,
+                "clogp": 4.075,
+                "tpsa": 49.69,
+                "hbd": 2,
+                "hba": 3,
+                "rotatable_bonds": 1,
+                "qed": 0.7096,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Bacopa monnieri",
+                "propagated_probability": 0.6
+              },
+              {
+                "name": "asiatic_acid",
+                "canonical_smiles": "CC1CCC2(C(=O)O)CCC3(C)C(=CCC4C5(C)CC(O)C(O)C(C)(CO)C5CCC43C)C2C1C",
+                "formula": "C30H48O5",
+                "molecular_weight": 488.709,
+                "clogp": 5.033,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 2,
+                "qed": 0.4087,
+                "lipinski_violations": 1,
+                "ester_group_count": 0,
+                "source_species": "Centella asiatica",
+                "propagated_probability": 0.4
+              },
+              {
+                "name": "piperine",
+                "canonical_smiles": "O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1",
+                "formula": "C17H19NO3",
+                "molecular_weight": 285.343,
+                "clogp": 2.997,
+                "tpsa": 38.77,
+                "hbd": 0,
+                "hba": 3,
+                "rotatable_bonds": 3,
+                "qed": 0.6328,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "piperlongumine",
+                "canonical_smiles": "COc1cc(/C=C/C(=O)N2CCC=CC2=O)cc(OC)c1OC",
+                "formula": "C17H19NO5",
+                "molecular_weight": 317.341,
+                "clogp": 2.041,
+                "tpsa": 65.07,
+                "hbd": 0,
+                "hba": 5,
+                "rotatable_bonds": 5,
+                "qed": 0.7777,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Piper longum",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:53.717901Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "claim_id": "b1_dossier_03_triphala_kvatha_polyphenol",
+      "engine": "B1",
+      "hypothesis_type": "MINIMAL_SYNERGY",
+      "title": "Triphalā Aqueous Decoction — Polyphenol-Tannin (Gallic/Ellagic/Ethyl Gallate) Network Synergy",
+      "formulation_name_iast": "triphalā-kvātha",
+      "formulation_class": "Kvātha (Iron-Vessel Polyphenol Decoction)",
+      "composite_discovery_score": 0.7716,
+      "unique_targets": [
+        "MAPK14",
+        "NFKB1",
+        "PTGS2",
+        "SOD1",
+        "STAT3",
+        "TNF"
+      ],
+      "ppi_edge_count": 9,
+      "avg_qed": 0.3832,
+      "species_uncertainty_bounds": [
+        1.0,
+        1.0
+      ],
+      "species_entropies_bits": {
+        "harītakī": -0.0,
+        "bibhītaka": -0.0,
+        "āmalakī": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Iron (loha) vs borosilicate glass vessel testing Fe²⁺/Fe³⁺ polyphenol chelation & hydrolysis",
+        "Single-fruit extracts vs 1:1:1 Triphalā synergy on NFKB1/SOD1 reporters"
+      ],
+      "provenance_digest": "73f73712fbb2d7a3bdd676330e69ada1f0a8b5b18ef904d455fc94847648b1aa",
+      "verse_or_folio_ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#43",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Equal-ratio Terminalia chebula, Terminalia bellirica, and Phyllanthus emblica aqueous decoction in iron vessel concentrates gallic acid, ellagic acid, and ethyl gallate converging on NFKB1/PTGS2/TNF/STAT3/MAPK14/SOD1 oxidative-inflammatory networks.",
+      "source_text": "pathyāvibhītadhātrīṇāṃ phalaiḥ syāttriphalāsamaiḥ । harītakī bibhītaka āmalakī kvāthaḥ caturthāvaśeṣaḥ loha pātre madhu anupānena",
+      "critical_edition": "DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#43)",
+      "commentaries": [
+        {
+          "commentator": "Bhāvamiśra & Āḍhamalla",
+          "title": "Bhāvaprakāśa Harītakyādi Varga & Śārṅgadhara Madhyama",
+          "role": "BHASYA",
+          "century_ce": 1550,
+          "folio_or_verse_ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#43",
+          "text_span": "pathyā vibhīta dhātrī triphalā kvāthaḥ loha pātre madhu",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_03_triphala_kvatha_polyphenol",
+        "formulation_name_iast": "triphalā-kvātha",
+        "formulation_class": "Kvātha (Iron-Vessel Polyphenol Decoction)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "harītakī",
+            "classical_term_slp1": "harItakI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Terminalia chebula",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian (Pathyā)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 6-43"
+                ],
+                "taxon_or_db_id": "IMPPAT:Terminalia_chebula"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "bibhītaka",
+            "classical_term_slp1": "biBItaka",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Terminalia bellirica",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian (Vibhītaka)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 35-43"
+                ],
+                "taxon_or_db_id": "IMPPAT:Terminalia_bellirica"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "āmalakī",
+            "classical_term_slp1": "AmalakI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Phyllanthus emblica",
+                "plant_part": "fruit_pericarp",
+                "probability": 1.0,
+                "region": "Pan-Indian",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 38"
+                ],
+                "taxon_or_db_id": "IMPPAT:Phyllanthus_emblica"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_blend_triphala",
+            "operation": "CLEAN_SORT",
+            "description": "Deseed and combine equal parts Harītakī, Bibhītaka, and Āmalakī pericarps.",
+            "input_materials": [
+              "harītakī",
+              "bibhītaka",
+              "āmalakī"
+            ],
+            "solvent_or_medium": null,
+            "vessel": "STONE_KHALVA",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": null,
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "triphala_yavakuta"
+          },
+          {
+            "node_id": "s2_loha_kvatha",
+            "operation": "DECOCTION_KVATHA",
+            "description": "Decoct in iron vessel (loha pātra) over moderate heat to 1/4 volume.",
+            "input_materials": [
+              "triphala_yavakuta"
+            ],
+            "solvent_or_medium": "water",
+            "vessel": "IRON_LOHA",
+            "thermal": {
+              "intensity": "moderate_madhyama",
+              "estimated_temp_c_range": [
+                95.0,
+                100.0
+              ],
+              "duration_text": null,
+              "duration_hours": 1.5,
+              "reduction_ratio": "1/4"
+            },
+            "carrier_anupana": "madhu",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "iron_chelated_triphala_kvatha"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_blend_triphala",
+            "target_node_id": "s2_loha_kvatha",
+            "material_transferred": "triphala_yavakuta",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "50 ml decoction with honey (madhu) anupāna"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-8bea0f7edd",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "966a83372f96a90afac9e20de5300dc6e16ba2095b16ae5bce9a46aa414ad9e9",
+          "output_hash": "9fc9c9068d8969f36b55315ef33ae558c78af6cc2d11551428e4060b2644a34f",
+          "summary": "Chemo network verified for 'triphalā-kvātha': 6 RDKit-valid phytochemical links, 6 targets, 9 PPI edges, uncertainty=[1.0, 1.0].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_03_triphala_kvatha_polyphenol",
+            "node_count": 16,
+            "edge_count": 33,
+            "compounds_verified": 6,
+            "unique_targets": [
+              "MAPK14",
+              "NFKB1",
+              "PTGS2",
+              "SOD1",
+              "STAT3",
+              "TNF"
+            ],
+            "probability_weighted_targets": {
+              "NFKB1": 1.0,
+              "PTGS2": 1.0,
+              "SOD1": 1.0,
+              "STAT3": 1.0,
+              "TNF": 1.0,
+              "MAPK14": 1.0
+            },
+            "ppi_edge_count": 9,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "MAPK14",
+                "score": 0.784
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "PTGS2",
+                "score": 0.961
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "STAT3",
+                "score": 0.997
+              },
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "TNF",
+                "score": 0.999
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "STAT3",
+                "score": 0.875
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAPK14",
+                "gene_b": "TNF",
+                "score": 0.947
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "PTGS2",
+                "score": 0.949
+              },
+              {
+                "source": "string_live",
+                "gene_a": "STAT3",
+                "gene_b": "TNF",
+                "score": 0.952
+              },
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              }
+            ],
+            "species_entropies_bits": {
+              "harītakī": -0.0,
+              "bibhītaka": -0.0,
+              "āmalakī": -0.0
+            },
+            "uncertainty_bounds": [
+              1.0,
+              1.0
+            ],
+            "sample_descriptors": [
+              {
+                "name": "chebulinic_acid_aglycone_gallic",
+                "canonical_smiles": "O=C(O)c1cc(O)c(O)c(O)c1",
+                "formula": "C7H6O5",
+                "molecular_weight": 170.12,
+                "clogp": 0.502,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 1,
+                "qed": 0.4599,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Terminalia chebula",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "ellagic_acid",
+                "canonical_smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+                "formula": "C14H6O8",
+                "molecular_weight": 302.194,
+                "clogp": 1.313,
+                "tpsa": 141.34,
+                "hbd": 4,
+                "hba": 8,
+                "rotatable_bonds": 0,
+                "qed": 0.2163,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Terminalia chebula",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "gallic_acid",
+                "canonical_smiles": "O=C(O)c1cc(O)c(O)c(O)c1",
+                "formula": "C7H6O5",
+                "molecular_weight": 170.12,
+                "clogp": 0.502,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 1,
+                "qed": 0.4599,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Terminalia bellirica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "ethyl_gallate",
+                "canonical_smiles": "CCOC(=O)c1cc(O)c(O)c(O)c1",
+                "formula": "C9H10O5",
+                "molecular_weight": 198.174,
+                "clogp": 0.98,
+                "tpsa": 86.99,
+                "hbd": 3,
+                "hba": 5,
+                "rotatable_bonds": 2,
+                "qed": 0.4867,
+                "lipinski_violations": 0,
+                "ester_group_count": 1,
+                "source_species": "Terminalia bellirica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "gallic_acid",
+                "canonical_smiles": "O=C(O)c1cc(O)c(O)c(O)c1",
+                "formula": "C7H6O5",
+                "molecular_weight": 170.12,
+                "clogp": 0.502,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 1,
+                "qed": 0.4599,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Phyllanthus emblica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "ellagic_acid",
+                "canonical_smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+                "formula": "C14H6O8",
+                "molecular_weight": 302.194,
+                "clogp": 1.313,
+                "tpsa": 141.34,
+                "hbd": 4,
+                "hba": 8,
+                "rotatable_bonds": 0,
+                "qed": 0.2163,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Phyllanthus emblica",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:52.904835Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "claim_id": "b1_dossier_06_medhya_rasayana_quartet",
+      "engine": "B1",
+      "hypothesis_type": "MINIMAL_SYNERGY",
+      "title": "Caraka Medhya Rasāyana Quartet — Multi-Species Uncertainty Propagation Across BDNF/ACHE/MAOB/SOD1",
+      "formulation_name_iast": "medhya-rasāyana-catuṣṭaya",
+      "formulation_class": "Kalka / Svarasa + Godugdha Anupāna",
+      "composite_discovery_score": 0.731,
+      "unique_targets": [
+        "ACHE",
+        "BDNF",
+        "COL1A1",
+        "CYP3A4",
+        "GRIN1",
+        "MAOB",
+        "NFKB1",
+        "PRKAA1",
+        "SOD1",
+        "TNF"
+      ],
+      "ppi_edge_count": 6,
+      "avg_qed": 0.6052,
+      "species_uncertainty_bounds": [
+        0.2,
+        0.5
+      ],
+      "species_entropies_bits": {
+        "śaṅkhapuṣpī": 1.4855,
+        "brāhmī": 0.971,
+        "guḍūcī": -0.0,
+        "yaṣṭimadhu": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "3-taxon Śaṅkhapuṣpī factorial matrix (Convolvulus prostratus vs Clitoria ternatea vs Evolvulus alsinoides)",
+        "Aqueous vs milk-emulsion (godugdha) delivery of glabridin + scopoletin + bacosides"
+      ],
+      "provenance_digest": "3c9be6fa1a2c0c10c20bfed4613b4fed3b508631acfb8ea879b9b002f83765a0",
+      "verse_or_folio_ref": "CS Ci 1.3.30–31 (Medhya Rasāyana)",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Propagates full Nighaṇṭu botanical distributions for BOTH Śaṅkhapuṣpī (3 candidate taxa, H=1.485 bits) and Brāhmī (2 candidate taxa, H=0.971 bits) alongside Guḍūcī and Yaṣṭimadhu in cow-milk anupāna, surfacing convergent ACHE/BDNF/SOD1/NFKB1 neuroprotective signaling.",
+      "source_text": "atrānūpādir asmād avanir atha guḍūcīśatāhvādiko dvau tatprānte parpaṭādis tadupari paṭhitau pippalīmūlakādiḥ । śaṅkhapuṣpī brāhmī guḍūcī yaṣṭimadhu kalkaḥ godugdha anupānena mṛt pātre",
+      "critical_edition": "DCS CC-BY-4.0 Carakasaṃhitā & Rājanighaṇṭu (Rājanighaṇṭu-0001-RājNigh, Gr.-59.conllu#16)",
+      "commentaries": [
+        {
+          "commentator": "Cakrapāṇidatta",
+          "title": "Āyurvedadīpikā on Caraka Cikitsā 1.3",
+          "role": "BHASYA",
+          "century_ce": 1060,
+          "folio_or_verse_ref": "CS Ci 1.3.30–31 (Medhya Rasāyana)",
+          "text_span": "śaṅkhapuṣpī brāhmī guḍūcī yaṣṭimadhu godugdha anupānena medhyam",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b1_dossier_06_medhya_rasayana_quartet",
+        "formulation_name_iast": "medhya-rasāyana-catuṣṭaya",
+        "formulation_class": "Kalka / Svarasa + Godugdha Anupāna",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "śaṅkhapuṣpī",
+            "classical_term_slp1": "SaNKapuzpI",
+            "is_known_ambiguous": true,
+            "candidates": [
+              {
+                "scientific_name": "Convolvulus prostratus",
+                "plant_part": "whole_plant",
+                "probability": 0.5,
+                "region": "North & West India",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 269"
+                ],
+                "taxon_or_db_id": "IMPPAT:Convolvulus_prostratus"
+              },
+              {
+                "scientific_name": "Clitoria ternatea",
+                "plant_part": "root",
+                "probability": 0.3,
+                "region": "Kerala Aṣṭavaidya tradition",
+                "nighantu_citations": [
+                  "Sahasrayogam Kerala pharmacopoeia usage"
+                ],
+                "taxon_or_db_id": "IMPPAT:Clitoria_ternatea"
+              },
+              {
+                "scientific_name": "Evolvulus alsinoides",
+                "plant_part": "whole_plant",
+                "probability": 0.2,
+                "region": "South & Central India",
+                "nighantu_citations": [
+                  "Rāja Nighaṇṭu Guḍūcyādi Varga"
+                ],
+                "taxon_or_db_id": "IMPPAT:Evolvulus_alsinoides"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "brāhmī",
+            "classical_term_slp1": "brAhmI",
+            "is_known_ambiguous": true,
+            "candidates": [
+              {
+                "scientific_name": "Bacopa monnieri",
+                "plant_part": "whole_plant",
+                "probability": 0.6,
+                "region": "Pan-Indian / Kerala Aṣṭavaidya (Jalabrāhmī)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 279-280",
+                  "Aṣṭāṅgahṛdaya Aruṇadatta gloss on Brāhmī"
+                ],
+                "taxon_or_db_id": "IMPPAT:Bacopa_monnieri"
+              },
+              {
+                "scientific_name": "Centella asiatica",
+                "plant_part": "whole_plant",
+                "probability": 0.4,
+                "region": "North India (Maṇḍūkaparṇī-Brāhmī regional overlap)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 280 (Maṇḍūkaparṇī equivalence note)",
+                  "Rāja Nighaṇṭu Parpaṭādi Varga"
+                ],
+                "taxon_or_db_id": "IMPPAT:Centella_asiatica"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "guḍūcī",
+            "classical_term_slp1": "guqUcI",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Tinospora cordifolia",
+                "plant_part": "stem",
+                "probability": 1.0,
+                "region": "Pan-Indian (Amṛtā)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 1-10",
+                  "Rāja Nighaṇṭu Guḍūcyādi"
+                ],
+                "taxon_or_db_id": "IMPPAT:Tinospora_cordifolia"
+              }
+            ]
+          },
+          {
+            "classical_term_iast": "yaṣṭimadhu",
+            "classical_term_slp1": "yazwimaDu",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Glycyrrhiza glabra",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Madhuyaṣṭī)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 145"
+                ],
+                "taxon_or_db_id": "IMPPAT:Glycyrrhiza_glabra"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_kalka_triturate",
+            "operation": "TRITURATION_BHAVANA",
+            "description": "Triturate fresh Śaṅkhapuṣpī, Brāhmī, Guḍūcī stem, and Yaṣṭimadhu root in stone mortar.",
+            "input_materials": [
+              "śaṅkhapuṣpī",
+              "brāhmī",
+              "guḍūcī",
+              "yaṣṭimadhu"
+            ],
+            "solvent_or_medium": null,
+            "vessel": "STONE_KHALVA",
+            "thermal": {
+              "intensity": "ambient",
+              "estimated_temp_c_range": null,
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "medhya_quartet_kalka"
+          },
+          {
+            "node_id": "s2_milk_anupana",
+            "operation": "CARRIER_MIX_ANUPANA",
+            "description": "Emulsify kalka in warm cow milk (godugdha) inside earthen vessel.",
+            "input_materials": [
+              "medhya_quartet_kalka"
+            ],
+            "solvent_or_medium": "godugdha (milk lipid-protein emulsion)",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "mild_mridu",
+              "estimated_temp_c_range": [
+                40.0,
+                50.0
+              ],
+              "duration_text": null,
+              "duration_hours": null,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": "godugdha",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "medhya_milk_emulsion"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_kalka_triturate",
+            "target_node_id": "s2_milk_anupana",
+            "material_transferred": "medhya_quartet_kalka",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": false,
+        "dosage_and_condition": "6 g paste/juice administered with 100 ml warm cow milk (godugdha)"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-23f863a636",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "c98ae648aecea889cc019c54cd231e4c36eaa45cec25853c23a64ea838b193d4",
+          "output_hash": "db61cc6037722ea173ea5dbda5edd0284dbb2149f63de2c3f7d1bc24b1cf9937",
+          "summary": "Chemo network verified for 'medhya-rasāyana-catuṣṭaya': 8 RDKit-valid phytochemical links, 10 targets, 6 PPI edges, uncertainty=[0.2, 0.5].",
+          "payload": {
+            "protocol_id": "proto-b1_dossier_06_medhya_rasayana_quartet",
+            "node_count": 29,
+            "edge_count": 50,
+            "compounds_verified": 8,
+            "unique_targets": [
+              "ACHE",
+              "BDNF",
+              "COL1A1",
+              "CYP3A4",
+              "GRIN1",
+              "MAOB",
+              "NFKB1",
+              "PRKAA1",
+              "SOD1",
+              "TNF"
+            ],
+            "probability_weighted_targets": {
+              "ACHE": 1.0,
+              "BDNF": 1.0,
+              "NFKB1": 1.0,
+              "SOD1": 1.0,
+              "PRKAA1": 1.0,
+              "TNF": 1.0,
+              "CYP3A4": 1.0,
+              "MAOB": 0.7,
+              "GRIN1": 0.6,
+              "COL1A1": 0.4
+            },
+            "ppi_edge_count": 6,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "NFKB1",
+                "gene_b": "TNF",
+                "score": 0.999
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ACHE",
+                "gene_b": "BDNF",
+                "score": 0.704
+              },
+              {
+                "source": "string_live",
+                "gene_a": "ACHE",
+                "gene_b": "MAOB",
+                "score": 0.78
+              },
+              {
+                "source": "string_live",
+                "gene_a": "GRIN1",
+                "gene_b": "BDNF",
+                "score": 0.739
+              },
+              {
+                "source": "string_live",
+                "gene_a": "MAOB",
+                "gene_b": "CYP3A4",
+                "score": 0.95
+              },
+              {
+                "source": "string_live",
+                "gene_a": "TNF",
+                "gene_b": "BDNF",
+                "score": 0.761
+              }
+            ],
+            "species_entropies_bits": {
+              "śaṅkhapuṣpī": 1.4855,
+              "brāhmī": 0.971,
+              "guḍūcī": -0.0,
+              "yaṣṭimadhu": -0.0
+            },
+            "uncertainty_bounds": [
+              0.2,
+              0.5
+            ],
+            "sample_descriptors": [
+              {
+                "name": "scopoletin",
+                "canonical_smiles": "COc1cc2ccc(=O)oc2cc1O",
+                "formula": "C10H8O4",
+                "molecular_weight": 192.17,
+                "clogp": 1.507,
+                "tpsa": 59.67,
+                "hbd": 1,
+                "hba": 4,
+                "rotatable_bonds": 1,
+                "qed": 0.6954,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Convolvulus prostratus",
+                "propagated_probability": 0.5
+              },
+              {
+                "name": "kaempferol",
+                "canonical_smiles": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+                "formula": "C15H10O6",
+                "molecular_weight": 286.239,
+                "clogp": 2.282,
+                "tpsa": 111.13,
+                "hbd": 4,
+                "hba": 6,
+                "rotatable_bonds": 1,
+                "qed": 0.5459,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Clitoria ternatea",
+                "propagated_probability": 0.3
+              },
+              {
+                "name": "umbelliferone",
+                "canonical_smiles": "O=c1ccc2ccc(O)cc2o1",
+                "formula": "C9H6O3",
+                "molecular_weight": 162.144,
+                "clogp": 1.499,
+                "tpsa": 50.44,
+                "hbd": 1,
+                "hba": 3,
+                "rotatable_bonds": 0,
+                "qed": 0.5969,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Evolvulus alsinoides",
+                "propagated_probability": 0.2
+              },
+              {
+                "name": "bacoside_a3_aglycone_jujubogenin",
+                "canonical_smiles": "CC(C)=CC1OC2(C)CCC3C(C)(C)C(O)CCC3(C)C2CC1O",
+                "formula": "C21H36O3",
+                "molecular_weight": 336.516,
+                "clogp": 4.075,
+                "tpsa": 49.69,
+                "hbd": 2,
+                "hba": 3,
+                "rotatable_bonds": 1,
+                "qed": 0.7096,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Bacopa monnieri",
+                "propagated_probability": 0.6
+              },
+              {
+                "name": "asiatic_acid",
+                "canonical_smiles": "CC1CCC2(C(=O)O)CCC3(C)C(=CCC4C5(C)CC(O)C(O)C(C)(CO)C5CCC43C)C2C1C",
+                "formula": "C30H48O5",
+                "molecular_weight": 488.709,
+                "clogp": 5.033,
+                "tpsa": 97.99,
+                "hbd": 4,
+                "hba": 4,
+                "rotatable_bonds": 2,
+                "qed": 0.4087,
+                "lipinski_violations": 1,
+                "ester_group_count": 0,
+                "source_species": "Centella asiatica",
+                "propagated_probability": 0.4
+              },
+              {
+                "name": "berberine",
+                "canonical_smiles": "COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2",
+                "formula": "C20H18NO4+",
+                "molecular_weight": 336.367,
+                "clogp": 3.096,
+                "tpsa": 40.8,
+                "hbd": 0,
+                "hba": 4,
+                "rotatable_bonds": 2,
+                "qed": 0.6745,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Tinospora cordifolia",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:54.108145Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "claim_id": "b2_dossier_07_vatsanabha_shodhana",
+      "engine": "B2",
+      "hypothesis_type": "SHODHANA_DETOXIFICATION",
+      "title": "Vatsanābha Śodhana — Alkaline & Thermal Ester Hydrolysis of Cardiotoxic Aconitine",
+      "formulation_name_iast": "śuddha-vatsanābha",
+      "formulation_class": "Viṣa Śodhana (Alkaloid Ester Hydrolysis)",
+      "composite_discovery_score": 0.6575,
+      "unique_targets": [
+        "PTGS2",
+        "SCN2A",
+        "SCN5A",
+        "TNF"
+      ],
+      "ppi_edge_count": 2,
+      "avg_qed": 0.4437,
+      "species_uncertainty_bounds": [
+        0.15,
+        0.6
+      ],
+      "species_entropies_bits": {
+        "vatsanābha": 1.3527
+      },
+      "shodhana_hydrolysis_verified": true,
+      "ablation_controls": [
+        "Raw vs gomūtra-soaked vs gomūtra+godugdha boiled Aconitum ferox HPLC-MS aconitine/benzoylaconine ratio",
+        "pH-matched alkaline buffer (pH 8.5) vs cow urine vs plain water control"
+      ],
+      "provenance_digest": "25c896a80bb2bfa33f5d33ea0e2d24d2997c74a9360af79ad23916067a1d58f4",
+      "verse_or_folio_ref": "RRS Ch. 28 Viṣa-Śodhana",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Two-stage alkaline cow-urine soaking followed by thermal cow-milk boiling (dolāyantra, clay vessel) hydrolyzes toxic diester diterpenoid alkaloid aconitine (SCN5A blocker) into monoester benzoylaconine (RDKit verified: ΔMW = -42.04 Da, -1 ester) and aconine across all 3 candidate Aconitum species.",
+      "source_text": "avimūtramajāmūtraṃ gomūtraṃ māhiṣaṃ ca yat । vatsanābhaṃ gomūtre kṣiptvā godugdha dolāyantre mṛt pātre pākaḥ śodhanaṃ",
+      "critical_edition": "DCS CC-BY-4.0 Rasaratnasamuccaya & Carakasaṃhitā (Carakasaṃhitā-0000-Ca, Sū., 1-289.conllu#93)",
+      "commentaries": [
+        {
+          "commentator": "Rasaśāstra Traditional Commentary & Suśruta Kalpasthāna",
+          "title": "Rasaratnasamuccayaṭīkā",
+          "role": "BHASYA",
+          "century_ce": 1500,
+          "folio_or_verse_ref": "RRS Ch. 28 Viṣa-Śodhana",
+          "text_span": "vatsanābhaṃ gomūtre godugdha pākaḥ viṣa śodhanaṃ",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b2_dossier_07_vatsanabha_shodhana",
+        "formulation_name_iast": "śuddha-vatsanābha",
+        "formulation_class": "Viṣa Śodhana (Alkaloid Ester Hydrolysis)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "vatsanābha",
+            "classical_term_slp1": "vatsanABa",
+            "is_known_ambiguous": true,
+            "candidates": [
+              {
+                "scientific_name": "Aconitum ferox",
+                "plant_part": "tuberous_root",
+                "probability": 0.6,
+                "region": "Eastern Himalayas",
+                "nighantu_citations": [
+                  "Rasaratnasamuccaya Ch. 28 Viṣa-śodhana",
+                  "Bhāvaprakāśa Nighaṇṭu Dhātvādi Varga"
+                ],
+                "taxon_or_db_id": "IMPPAT:Aconitum_ferox"
+              },
+              {
+                "scientific_name": "Aconitum chasmanthum",
+                "plant_part": "tuberous_root",
+                "probability": 0.25,
+                "region": "Western Himalayas",
+                "nighantu_citations": [
+                  "Suśruta Saṃhitā Kalpasthāna Ch. 2 commentary notes"
+                ],
+                "taxon_or_db_id": "IMPPAT:Aconitum_chasmanthum"
+              },
+              {
+                "scientific_name": "Aconitum balfourii",
+                "plant_part": "tuberous_root",
+                "probability": 0.15,
+                "region": "Central Himalayas",
+                "nighantu_citations": [
+                  "Ayurvedic Pharmacopoeia of India monograph"
+                ],
+                "taxon_or_db_id": "IMPPAT:Aconitum_balfourii"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_gomutra_soak",
+            "operation": "SHODHANA_SOAK",
+            "description": "Soak sliced Vatsanābha tubers in alkaline cow urine (gomūtra) under solar heat for 3 days in clay pot.",
+            "input_materials": [
+              "vatsanābha"
+            ],
+            "solvent_or_medium": "gomūtra (alkaline pH ~8–9)",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "solar_drying",
+              "estimated_temp_c_range": null,
+              "duration_text": "3 days",
+              "duration_hours": 72.0,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "alkaline_prehydrolyzed_vatsanabha"
+          },
+          {
+            "node_id": "s2_godugdha_dolayantra",
+            "operation": "SHODHANA_BOIL",
+            "description": "Boil in cow milk (godugdha) via dolāyantra for 2 yāma (6 h) driving C8-acetyl ester hydrolysis.",
+            "input_materials": [
+              "alkaline_prehydrolyzed_vatsanabha"
+            ],
+            "solvent_or_medium": "godugdha (cow milk aqueous-lipid bath)",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "moderate_madhyama",
+              "estimated_temp_c_range": [
+                95.0,
+                100.0
+              ],
+              "duration_text": "2 yāma",
+              "duration_hours": 6.0,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "suddha_vatsanabha_detoxified"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_gomutra_soak",
+            "target_node_id": "s2_godugdha_dolayantra",
+            "material_transferred": "alkaline_prehydrolyzed_vatsanabha",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": true,
+        "dosage_and_condition": "Detoxified intermediate for micro-dosed formulations only (requires LC-MS aconitine < 0.05% QC)"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-02c8b9e268",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "c3d00a7b3511675f5f80ef80a7b792c9c5815cf9342a652dd962bf4ded9fd792",
+          "output_hash": "23b01f464e11c4c4b1684cf70d18edd268d5efac6bdbe167b90ce3bce42d6476",
+          "summary": "Chemo network verified for 'śuddha-vatsanābha': 5 RDKit-valid phytochemical links, 4 targets, 2 PPI edges, uncertainty=[0.15, 0.6].",
+          "payload": {
+            "protocol_id": "proto-b2_dossier_07_vatsanabha_shodhana",
+            "node_count": 11,
+            "edge_count": 16,
+            "compounds_verified": 5,
+            "unique_targets": [
+              "PTGS2",
+              "SCN2A",
+              "SCN5A",
+              "TNF"
+            ],
+            "probability_weighted_targets": {
+              "SCN5A": 1.0,
+              "SCN2A": 1.0,
+              "PTGS2": 1.0,
+              "TNF": 0.6
+            },
+            "ppi_edge_count": 2,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "SCN5A",
+                "gene_b": "SCN2A",
+                "score": 0.986
+              },
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              }
+            ],
+            "species_entropies_bits": {
+              "vatsanābha": 1.3527
+            },
+            "uncertainty_bounds": [
+              0.15,
+              0.6
+            ],
+            "sample_descriptors": [
+              {
+                "name": "aconitine",
+                "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(OC(C)=O)C2OC(=O)c1ccccc1",
+                "formula": "C34H47NO9",
+                "molecular_weight": 613.748,
+                "clogp": 2.707,
+                "tpsa": 112.99,
+                "hbd": 1,
+                "hba": 10,
+                "rotatable_bonds": 9,
+                "qed": 0.4174,
+                "lipinski_violations": 1,
+                "ester_group_count": 2,
+                "source_species": "Aconitum ferox",
+                "propagated_probability": 0.6
+              },
+              {
+                "name": "benzoylaconine",
+                "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(O)C2OC(=O)c1ccccc1",
+                "formula": "C32H45NO8",
+                "molecular_weight": 571.711,
+                "clogp": 2.136,
+                "tpsa": 106.92,
+                "hbd": 2,
+                "hba": 9,
+                "rotatable_bonds": 8,
+                "qed": 0.4541,
+                "lipinski_violations": 1,
+                "ester_group_count": 1,
+                "source_species": "Aconitum ferox",
+                "propagated_probability": 0.6
+              },
+              {
+                "name": "aconine",
+                "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(O)C2O",
+                "formula": "C25H41NO7",
+                "molecular_weight": 467.603,
+                "clogp": 0.271,
+                "tpsa": 100.85,
+                "hbd": 3,
+                "hba": 8,
+                "rotatable_bonds": 6,
+                "qed": 0.512,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Aconitum ferox",
+                "propagated_probability": 0.6
+              },
+              {
+                "name": "aconitine",
+                "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(OC(C)=O)C2OC(=O)c1ccccc1",
+                "formula": "C34H47NO9",
+                "molecular_weight": 613.748,
+                "clogp": 2.707,
+                "tpsa": 112.99,
+                "hbd": 1,
+                "hba": 10,
+                "rotatable_bonds": 9,
+                "qed": 0.4174,
+                "lipinski_violations": 1,
+                "ester_group_count": 2,
+                "source_species": "Aconitum chasmanthum",
+                "propagated_probability": 0.25
+              },
+              {
+                "name": "aconitine",
+                "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(OC(C)=O)C2OC(=O)c1ccccc1",
+                "formula": "C34H47NO9",
+                "molecular_weight": 613.748,
+                "clogp": 2.707,
+                "tpsa": 112.99,
+                "hbd": 1,
+                "hba": 10,
+                "rotatable_bonds": 9,
+                "qed": 0.4174,
+                "lipinski_violations": 1,
+                "ester_group_count": 2,
+                "source_species": "Aconitum balfourii",
+                "propagated_probability": 0.15
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:54.544293Z"
+        },
+        {
+          "artifact_id": "chemo-shodhana-02a223d088",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-chemo-0.1.0",
+          "status": "PASSED",
+          "input_hash": "3a5bf559c8e6ff735ee247fbe875f5fffda669077032f29aa6e65262ee01f586",
+          "output_hash": "8c4a74edef86179b1dd4dc7758827e56b6fdc9f85d2f57ecda9566f3dc91423b",
+          "summary": "RDKit verified Śodhana ester hydrolysis aconitine → benzoylaconine (ΔMW = -42.04 Da, -1 ester group(s)).",
+          "payload": {
+            "parent": {
+              "name": "aconitine",
+              "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(OC(C)=O)C2OC(=O)c1ccccc1",
+              "formula": "C34H47NO9",
+              "molecular_weight": 613.748,
+              "clogp": 2.707,
+              "tpsa": 112.99,
+              "hbd": 1,
+              "hba": 10,
+              "rotatable_bonds": 9,
+              "qed": 0.4174,
+              "lipinski_violations": 1,
+              "ester_group_count": 2
+            },
+            "product": {
+              "name": "benzoylaconine",
+              "canonical_smiles": "CCN1CC2(COC)CCC(OC)C34C1C(C(OC)C23)C1(O)CC(OC)C2CC4C1(O)C2OC(=O)c1ccccc1",
+              "formula": "C32H45NO8",
+              "molecular_weight": 571.711,
+              "clogp": 2.136,
+              "tpsa": 106.92,
+              "hbd": 2,
+              "hba": 9,
+              "rotatable_bonds": 8,
+              "qed": 0.4541,
+              "lipinski_violations": 1,
+              "ester_group_count": 1
+            },
+            "molecular_weight_loss_da": 42.037,
+            "ester_groups_hydrolyzed": 1,
+            "hydrolysis_confirmed": true
+          },
+          "executed_at": "2026-12-25T20:09:54.554626Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "claim_id": "b2_dossier_08_kupilu_shodhana",
+      "engine": "B2",
+      "hypothesis_type": "SHODHANA_DETOXIFICATION",
+      "title": "Kupīlu (Strychnos nux-vomica) Śodhana — Milk Leaching & Iron-Pan Ghṛta Thermal Depletion",
+      "formulation_name_iast": "śuddha-kupīlu",
+      "formulation_class": "Viṣa Śodhana (Milk Boiling + Ghṛta Roasting)",
+      "composite_discovery_score": 0.5338,
+      "unique_targets": [
+        "GLRA1",
+        "PTGS2",
+        "TNF"
+      ],
+      "ppi_edge_count": 1,
+      "avg_qed": 0.7004,
+      "species_uncertainty_bounds": [
+        1.0,
+        1.0
+      ],
+      "species_entropies_bits": {
+        "kupīlu": -0.0
+      },
+      "shodhana_hydrolysis_verified": false,
+      "ablation_controls": [
+        "Raw seed vs milk-boiled seed vs milk-boiled + ghṛta-roasted seed LC-MS strychnine/brucine/isostrychnine profile",
+        "Embryo/testa removal ablation confirming physical localization of alkaloid load"
+      ],
+      "provenance_digest": "6d29994054c73be1326c6311bfc705a5bfdb5db54c7b9d80c67322e282535b09",
+      "verse_or_folio_ref": "Rasataraṅgiṇī 24.131–137 (Kupīlu Śodhana)",
+      "purvapaksha_status": "SIDDHANTA",
+      "synthesis_statement": "Boiling Strychnos nux-vomica seeds in cow milk followed by seed-coat/embryo removal and ghṛta roasting in an iron pan reduces neurotoxic strychnine/brucine (GLRA1 antagonists) via leaching and thermal degradation/isomerization.",
+      "source_text": "kupīlu bījaṃ godugdha dolāyantre pākaḥ ghṛta bharjanaṃ loha pātre śodhanaṃ",
+      "critical_edition": "DCS CC-BY-4.0 Rasataraṅgiṇī Ch. 24 & Suśruta Saṃhitā Kalpasthāna",
+      "commentaries": [
+        {
+          "commentator": "Sadānanda Śarmā & Rasaśāstra Tradition",
+          "title": "Rasataraṅgiṇī Kupīlu Viṣaśodhana Prakaraṇa",
+          "role": "BHASYA",
+          "century_ce": 1923,
+          "folio_or_verse_ref": "Rasataraṅgiṇī 24.131–137 (Kupīlu Śodhana)",
+          "text_span": "kupīlu bījaṃ godugdha pākaḥ ghṛta bharjanaṃ loha pātre śodhanaṃ",
+          "encoding": "IAST",
+          "semantic_notes": null
+        }
+      ],
+      "protocol_graph": {
+        "protocol_id": "proto-b2_dossier_08_kupilu_shodhana",
+        "formulation_name_iast": "śuddha-kupīlu",
+        "formulation_class": "Viṣa Śodhana (Milk Boiling + Ghṛta Roasting)",
+        "species_resolutions": [
+          {
+            "classical_term_iast": "kupīlu",
+            "classical_term_slp1": "kupIlu",
+            "is_known_ambiguous": false,
+            "candidates": [
+              {
+                "scientific_name": "Strychnos nux-vomica",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian / Kerala & South India (Viṣamuṣṭi)",
+                "nighantu_citations": [
+                  "Bhāvaprakāśa Nighaṇṭu Āmrādiphala Varga",
+                  "Rasataraṅgiṇī Ch. 24"
+                ],
+                "taxon_or_db_id": "IMPPAT:Strychnos_nux-vomica"
+              }
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "node_id": "s1_milk_dolayantra",
+            "operation": "SHODHANA_BOIL",
+            "description": "Boil Kupīlu seeds in cow milk (godugdha) via dolāyantra for 3 h, then strip seed coat and embryo.",
+            "input_materials": [
+              "kupīlu"
+            ],
+            "solvent_or_medium": "godugdha",
+            "vessel": "CLAY_EARTHEN",
+            "thermal": {
+              "intensity": "moderate_madhyama",
+              "estimated_temp_c_range": [
+                95.0,
+                100.0
+              ],
+              "duration_text": null,
+              "duration_hours": 3.0,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": null,
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "peeled_milk_boiled_kupilu"
+          },
+          {
+            "node_id": "s2_ghrta_roast",
+            "operation": "SHODHANA_ROAST",
+            "description": "Roast peeled cotyledons in ghṛta inside an iron vessel (loha pātra) until reddish-brown.",
+            "input_materials": [
+              "peeled_milk_boiled_kupilu"
+            ],
+            "solvent_or_medium": "ghṛta",
+            "vessel": "IRON_LOHA",
+            "thermal": {
+              "intensity": "intense_tivra",
+              "estimated_temp_c_range": [
+                160.0,
+                190.0
+              ],
+              "duration_text": null,
+              "duration_hours": 0.5,
+              "reduction_ratio": null
+            },
+            "carrier_anupana": "ghṛta",
+            "epistemic_tag": "OBSERVABLE_VARIABLE",
+            "output_state_label": "suddha_kupilu_detoxified"
+          }
+        ],
+        "edges": [
+          {
+            "source_node_id": "s1_milk_dolayantra",
+            "target_node_id": "s2_ghrta_roast",
+            "material_transferred": "peeled_milk_boiled_kupilu",
+            "condition": null
+          }
+        ],
+        "requires_shodhana": true,
+        "dosage_and_condition": "Detoxified intermediate only (strict analytical strychnine QC required)"
+      },
+      "verifier_artifacts": [
+        {
+          "artifact_id": "chemo-net-898f5b83c3",
+          "verifier": "RDKIT_CHEMO",
+          "verifier_version": "rdkit-networkx-0.1.0",
+          "status": "PASSED",
+          "input_hash": "331248a8d8cb80f6756fc15b4c5554363dcde096fd2ad9d1fec2bcf6089605f3",
+          "output_hash": "4d5dfbd5e7cfdc3fe8226a4b1719b1d15c3b99a23686637ac2e6200660de373b",
+          "summary": "Chemo network verified for 'śuddha-kupīlu': 2 RDKit-valid phytochemical links, 3 targets, 1 PPI edges, uncertainty=[1.0, 1.0].",
+          "payload": {
+            "protocol_id": "proto-b2_dossier_08_kupilu_shodhana",
+            "node_count": 7,
+            "edge_count": 9,
+            "compounds_verified": 2,
+            "unique_targets": [
+              "GLRA1",
+              "PTGS2",
+              "TNF"
+            ],
+            "probability_weighted_targets": {
+              "GLRA1": 1.0,
+              "PTGS2": 1.0,
+              "TNF": 1.0
+            },
+            "ppi_edge_count": 1,
+            "ppi_edges": [
+              {
+                "source": "string_live",
+                "gene_a": "PTGS2",
+                "gene_b": "TNF",
+                "score": 0.919
+              }
+            ],
+            "species_entropies_bits": {
+              "kupīlu": -0.0
+            },
+            "uncertainty_bounds": [
+              1.0,
+              1.0
+            ],
+            "sample_descriptors": [
+              {
+                "name": "strychnine",
+                "canonical_smiles": "O=C1CC2OCC=C3CN4CCC56c7ccccc7N1C5C2C3CC46",
+                "formula": "C21H22N2O2",
+                "molecular_weight": 334.419,
+                "clogp": 2.092,
+                "tpsa": 32.78,
+                "hbd": 0,
+                "hba": 3,
+                "rotatable_bonds": 0,
+                "qed": 0.6813,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Strychnos nux-vomica",
+                "propagated_probability": 1.0
+              },
+              {
+                "name": "brucine",
+                "canonical_smiles": "COc1cc2c(cc1OC)C13CCN4CC5=CCOC6CC(=O)N2C1C6C5CC43",
+                "formula": "C23H26N2O4",
+                "molecular_weight": 394.471,
+                "clogp": 2.11,
+                "tpsa": 51.24,
+                "hbd": 0,
+                "hba": 5,
+                "rotatable_bonds": 2,
+                "qed": 0.7195,
+                "lipinski_violations": 0,
+                "ester_group_count": 0,
+                "source_species": "Strychnos nux-vomica",
+                "propagated_probability": 1.0
+              }
+            ]
+          },
+          "executed_at": "2026-12-25T20:09:54.948656Z"
+        }
+      ]
+    }
+  ]
+}

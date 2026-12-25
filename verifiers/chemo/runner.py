@@ -1,0 +1,220 @@
+"""RDKit + NetworkX chemoinformatics & pharmacology verification sandbox for Engine B."""
+
+from __future__ import annotations
+
+import uuid
+from typing import Any
+
+import networkx as nx
+from rdkit import Chem
+from rdkit.Chem import QED, Crippen, Descriptors, rdMolDescriptors
+
+from schemas.pharmacology import ProtocolGraph
+from schemas.provenance import VerifierArtifact, VerifierKind, VerifierStatus, sha256_canonical
+from verifiers.chemo.connectors import IMPPATConnector, StringPPIConnector
+
+# SMARTS pattern for carboxylate ester functional groups (relevant to alkaloid Śodhana hydrolysis)
+_ESTER_SMARTS = Chem.MolFromSmarts("[#6][CX3](=O)[OX2H0][#6]")
+
+
+class ChemoVerifier:
+    """Verifies phytochemical structures, Śodhana hydrolysis, and uncertainty-weighted PPI networks."""
+
+    def __init__(
+        self,
+        imppat: IMPPATConnector | None = None,
+        string_ppi: StringPPIConnector | None = None,
+    ) -> None:
+        self.imppat = imppat or IMPPATConnector()
+        self.string_ppi = string_ppi or StringPPIConnector()
+
+    def analyze_molecule(self, name: str, smiles: str) -> dict[str, Any]:
+        """Parse a SMILES string with RDKit and compute physicochemical & drug-likeness descriptors."""
+        mol = Chem.MolFromSmiles(smiles)
+        if mol is None:
+            raise ValueError(f"Invalid SMILES for molecule '{name}': {smiles}")
+
+        mw = float(Descriptors.MolWt(mol))  # type: ignore[attr-defined]
+        logp = float(Crippen.MolLogP(mol))  # type: ignore[attr-defined]
+        tpsa = float(rdMolDescriptors.CalcTPSA(mol))
+        hbd = int(rdMolDescriptors.CalcNumHBD(mol))
+        hba = int(rdMolDescriptors.CalcNumHBA(mol))
+        rot_bonds = int(rdMolDescriptors.CalcNumRotatableBonds(mol))
+        qed_score = float(QED.qed(mol))
+        ester_matches = mol.GetSubstructMatches(_ESTER_SMARTS) if _ESTER_SMARTS else ()
+
+        lipinski_violations = sum(
+            [mw > 500.0, logp > 5.0, hbd > 5, hba > 10]
+        )
+        return {
+            "name": name,
+            "canonical_smiles": Chem.MolToSmiles(mol, canonical=True),
+            "formula": rdMolDescriptors.CalcMolFormula(mol),
+            "molecular_weight": round(mw, 3),
+            "clogp": round(logp, 3),
+            "tpsa": round(tpsa, 3),
+            "hbd": hbd,
+            "hba": hba,
+            "rotatable_bonds": rot_bonds,
+            "qed": round(qed_score, 4),
+            "lipinski_violations": lipinski_violations,
+            "ester_group_count": len(ester_matches),
+        }
+
+    def verify_shodhana_hydrolysis(
+        self,
+        *,
+        parent_name: str,
+        parent_smiles: str,
+        product_name: str,
+        product_smiles: str,
+    ) -> VerifierArtifact:
+        """Verify chemically that a Śodhana product reflects de-esterification / mass reduction."""
+        input_payload = {
+            "parent_name": parent_name,
+            "parent_smiles": parent_smiles,
+            "product_name": product_name,
+            "product_smiles": product_smiles,
+        }
+        input_hash = sha256_canonical(input_payload)
+        artifact_id = f"chemo-shodhana-{uuid.uuid4().hex[:10]}"
+
+        try:
+            parent_desc = self.analyze_molecule(parent_name, parent_smiles)
+            product_desc = self.analyze_molecule(product_name, product_smiles)
+
+            mw_delta = round(parent_desc["molecular_weight"] - product_desc["molecular_weight"], 3)
+            ester_delta = parent_desc["ester_group_count"] - product_desc["ester_group_count"]
+            passed = (mw_delta > 0.0) and (ester_delta >= 1)
+
+            out_payload = {
+                "parent": parent_desc,
+                "product": product_desc,
+                "molecular_weight_loss_da": mw_delta,
+                "ester_groups_hydrolyzed": ester_delta,
+                "hydrolysis_confirmed": passed,
+            }
+            summary = (
+                f"RDKit verified Śodhana ester hydrolysis {parent_name} → {product_name} "
+                f"(ΔMW = -{mw_delta:.2f} Da, -{ester_delta} ester group(s))."
+                if passed
+                else f"RDKit did NOT confirm ester hydrolysis for {parent_name} → {product_name} "
+                f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta})."
+            )
+            return VerifierArtifact(
+                artifact_id=artifact_id,
+                verifier=VerifierKind.RDKIT_CHEMO,
+                verifier_version="rdkit-chemo-0.1.0",
+                status=VerifierStatus.PASSED if passed else VerifierStatus.FAILED,
+                input_hash=input_hash,
+                output_hash=sha256_canonical(out_payload),
+                summary=summary,
+                payload=out_payload,
+            )
+        except Exception as exc:
+            err_payload = {"error": str(exc)}
+            return VerifierArtifact(
+                artifact_id=artifact_id,
+                verifier=VerifierKind.RDKIT_CHEMO,
+                verifier_version="rdkit-chemo-0.1.0",
+                status=VerifierStatus.ERROR,
+                input_hash=input_hash,
+                output_hash=sha256_canonical(err_payload),
+                summary=f"Chemo hydrolysis verification error: {exc}",
+                payload=err_payload,
+            )
+
+    def verify_protocol_network(
+        self,
+        protocol: ProtocolGraph,
+        *,
+        allow_network_ppi: bool = False,
+    ) -> VerifierArtifact:
+        """Build an uncertainty-propagated Herb -> Species -> Compound -> Target -> PPI graph."""
+        input_hash = sha256_canonical(protocol.model_dump(mode="json"))
+        artifact_id = f"chemo-net-{uuid.uuid4().hex[:10]}"
+
+        graph = nx.DiGraph()
+        target_weights: dict[str, float] = {}
+        compound_descriptors: list[dict[str, Any]] = []
+        species_entropies: dict[str, float] = {}
+
+        for sr in protocol.species_resolutions:
+            herb_node = f"herb:{sr.classical_term_iast}"
+            graph.add_node(herb_node, kind="herb", entropy_bits=round(sr.shannon_entropy_bits, 4))
+            species_entropies[sr.classical_term_iast] = round(sr.shannon_entropy_bits, 4)
+
+            for cand in sr.candidates:
+                sp_node = f"species:{cand.scientific_name}"
+                graph.add_node(sp_node, kind="species", region=cand.region)
+                graph.add_edge(herb_node, sp_node, relation="CANDIDATE_TAXON", probability=cand.probability)
+
+                phytos = self.imppat.get_phytochemicals_for_species(cand.scientific_name)
+                for p in phytos:
+                    desc = self.analyze_molecule(p["compound_name"], p["smiles"])
+                    desc["source_species"] = cand.scientific_name
+                    desc["propagated_probability"] = cand.probability
+                    compound_descriptors.append(desc)
+
+                    comp_node = f"compound:{p['compound_name']}"
+                    graph.add_node(comp_node, kind="compound", mw=desc["molecular_weight"], clogp=desc["clogp"])
+                    graph.add_edge(sp_node, comp_node, relation="CONTAINS", probability=cand.probability)
+
+                    for target in p.get("targets", ()):
+                        tgt_node = f"target:{target}"
+                        graph.add_node(tgt_node, kind="target")
+                        graph.add_edge(comp_node, tgt_node, relation="MODULATES", weight=cand.probability)
+                        target_weights[target] = min(1.0, target_weights.get(target, 0.0) + cand.probability)
+
+        all_targets = sorted(target_weights.keys())
+        ppi_edges = self.string_ppi.fetch_interactions(
+            all_targets, allow_network=allow_network_ppi
+        )
+        for edge in ppi_edges:
+            graph.add_edge(
+                f"target:{edge['gene_a']}",
+                f"target:{edge['gene_b']}",
+                relation="PPI",
+                score=edge["score"],
+            )
+
+        # Compute uncertainty bounds from worst-case vs best-case botanical candidate weights
+        top_probs = [sr.candidates[0].probability for sr in protocol.species_resolutions]
+        min_probs = [sr.candidates[-1].probability for sr in protocol.species_resolutions]
+        uncertainty_low = round(min(min_probs), 4) if min_probs else 0.0
+        uncertainty_high = round(min(top_probs), 4) if top_probs else 1.0
+
+        passed = len(compound_descriptors) > 0 and len(all_targets) > 0
+        out_payload = {
+            "protocol_id": protocol.protocol_id,
+            "node_count": graph.number_of_nodes(),
+            "edge_count": graph.number_of_edges(),
+            "compounds_verified": len(compound_descriptors),
+            "unique_targets": all_targets,
+            "probability_weighted_targets": {
+                k: round(v, 4) for k, v in sorted(target_weights.items(), key=lambda kv: -kv[1])
+            },
+            "ppi_edge_count": len(ppi_edges),
+            "ppi_edges": ppi_edges,
+            "species_entropies_bits": species_entropies,
+            "uncertainty_bounds": [uncertainty_low, uncertainty_high],
+            "sample_descriptors": compound_descriptors[:6],
+        }
+        summary = (
+            f"Chemo network verified for '{protocol.formulation_name_iast}': "
+            f"{len(compound_descriptors)} RDKit-valid phytochemical links, "
+            f"{len(all_targets)} targets, {len(ppi_edges)} PPI edges, "
+            f"uncertainty=[{uncertainty_low}, {uncertainty_high}]."
+            if passed
+            else f"Chemo network produced insufficient compound/target grounding for '{protocol.formulation_name_iast}'."
+        )
+        return VerifierArtifact(
+            artifact_id=artifact_id,
+            verifier=VerifierKind.RDKIT_CHEMO,
+            verifier_version="rdkit-networkx-0.1.0",
+            status=VerifierStatus.PASSED if passed else VerifierStatus.FAILED,
+            input_hash=input_hash,
+            output_hash=sha256_canonical(out_payload),
+            summary=summary,
+            payload=out_payload,
+        )

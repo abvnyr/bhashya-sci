@@ -1,0 +1,137 @@
+# Engine A Gold Evaluation Cases (Mathematics Formalization & JPL Ephemeris Eclipses)
+
+suite_version: "1.0.0"
+
+math_derivations:
+  - case_id: gold_a1_aryabhata_sankalita
+    corpus_id: aryabhatiya_gretil
+    critical_edition: "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI"
+    verse_or_folio_ref: "Gaṇitapāda 21"
+    source_text: "ekottarādyupacitiḥ saṅkalitam vyāsa saṅkalita kṣetra"
+    commentator: "Bhāskara I"
+    commentary_title: "Āryabhaṭīyabhāṣya"
+    commentary_century_ce: 629
+    commentary_span: "ekottarādyupacitiḥ saṅkalitam saṅkalitasaṅkalitam ca"
+    title: "Āryabhaṭa Saṅkalita triangular sum identity (Gaṇitapāda 21)"
+    synthesis_statement: "Āryabhaṭa's rule for the triangular sum 1 + 2 + ... + n satisfies 2 * triSum(n) = n * (n + 1), formally compiled in Lean 4 without axioms or sorry."
+    tradition_lineage: "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE)"
+    statement_modern: "∀ n : ℕ, 2 * (∑_{i=1}^{n} i) = n * (n + 1)"
+    sympy_expression: "2 * (n * (n + 1) / 2) == n**2 + n"
+    derivation_steps:
+      - "Define recursive triangular sum triSum(0) = 0, triSum(k+1) = triSum(k) + (k+1)."
+      - "Proceed by induction on n: base case 0 = 0; inductive step multiplies and factors (k+1)."
+    lean4_module_name: "AryabhataSankalita"
+    lean4_theorem_name: "aryabhata_sankalita"
+    lean4_source: |
+      def triSum : Nat → Nat
+        | 0 => 0
+        | n + 1 => triSum n + (n + 1)
+
+      theorem aryabhata_sankalita (n : Nat) : 2 * triSum n = n * (n + 1) := by
+        induction n with
+        | zero => rfl
+        | succ k ih =>
+          calc
+            2 * triSum (k + 1) = 2 * (triSum k + (k + 1)) := rfl
+            _ = 2 * triSum k + 2 * (k + 1) := by rw [Nat.mul_add]
+            _ = k * (k + 1) + 2 * (k + 1) := by rw [ih]
+            _ = (k + 2) * (k + 1) := by rw [← Nat.add_mul]
+            _ = (k + 1) * (k + 1 + 1) := by rw [Nat.mul_comm]
+
+  - case_id: gold_a1_brahmagupta_bhavana
+    corpus_id: brahmasphutasiddhanta_dli_1902
+    critical_edition: "Sudhākara Dvivedī (1902) / Pṛthūdaka Bhāṣya"
+    verse_or_folio_ref: "Brāhmasphuṭasiddhānta 18.64-65"
+    source_text: "mūlaṃ dvidhā iṣṭavargāt guṇakaguṇāt bhāvanā yukti"
+    commentator: "Pṛthūdaka"
+    commentary_title: "Vāsanābhāṣya"
+    commentary_century_ce: 860
+    commentary_span: "mūlaṃ bhāvanā samāsabhāvanā antarabhāvanā yukti"
+    title: "Brahmagupta Bhāvanā composition law (Brāhmasphuṭasiddhānta 18.64-65)"
+    synthesis_statement: "Brahmagupta's samāsabhāvanā proves (a^2 - N b^2)(c^2 - N d^2) = (ac + N bd)^2 - N(ad + bc)^2 over ℤ, formally compiled in Lean 4 and SymPy."
+    tradition_lineage: "Brahmagupta (628 CE) → Pṛthūdaka (860 CE) → Jayadeva → Bhāskara II"
+    statement_modern: "∀ N a b c d : ℤ, (a² - N b²)(c² - N d²) = (ac + N bd)² - N(ad + bc)²"
+    sympy_expression: "(a**2 - N*b**2)*(c**2 - N*d**2) == (a*c + N*b*d)**2 - N*(a*d + b*c)**2"
+    derivation_steps:
+      - "Expand product (a² - N b²)(c² - N d²) over commutative ring ℤ."
+      - "Group cross terms into (ac + N bd)² - N(ad + bc)²."
+    lean4_module_name: "BrahmaguptaBhavana"
+    lean4_theorem_name: "brahmagupta_bhavana"
+    lean4_source: |
+      theorem brahmagupta_bhavana (N a b c d : Int) :
+          (a * a - N * (b * b)) * (c * c - N * (d * d)) =
+            (a * c + N * b * d) * (a * c + N * b * d) -
+              N * ((a * d + b * c) * (a * d + b * c)) := by
+        have h1 :
+            (a * a - N * (b * b)) * (c * c - N * (d * d)) =
+              a * a * c * c - N * (a * a * d * d + b * b * c * c) + N * N * b * b * d * d := by
+          simp [Int.mul_sub, Int.sub_mul, Int.mul_add, Int.add_mul, Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]
+          omega
+        have h2 :
+            (a * c + N * b * d) * (a * c + N * b * d) -
+                N * ((a * d + b * c) * (a * d + b * c)) =
+              a * a * c * c - N * (a * a * d * d + b * b * c * c) + N * N * b * b * d * d := by
+          simp [Int.mul_add, Int.add_mul, Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]
+          omega
+        rw [h1, h2]
+
+eclipse_controls:
+  - case_id: gold_a2_great_indian_eclipse_1868
+    corpus_id: epigraphia_indica_eclipses
+    critical_edition: "Historical Indian Solar Eclipse Control (Guntur, 1868-08-18)"
+    verse_or_folio_ref: "Kollam 1044 Chingam / Śaka 1790 Śrāvaṇa Amāvāsyā"
+    source_text: "sūrya grahaṇa sparśa mokṣa guṇṭūra deśe"
+    commentator: "Astronomical Almanac & Kerala Pañcāṅga witness"
+    commentary_title: "1868 Total Solar Eclipse Observational Log"
+    commentary_span: "sūrya grahaṇa sparśa mokṣa"
+    title: "Great Indian Total Solar Eclipse of 1868-08-18 verified at Guntur"
+    synthesis_statement: "NASA JPL DE440 confirms total solar eclipse syzygy and topocentric Sun-Moon overlap at Guntur, Andhra Pradesh on 1868-08-18 UTC."
+    kind: SOLAR_TOTAL
+    utc_iso: "1868-08-18T05:15:00Z"
+    era: SAKA
+    year: 1790
+    month_name: "śrāvaṇa"
+    observer_name: "Guntur, India"
+    latitude_deg: 16.3067
+    longitude_deg: 80.4365
+    kernel: "de440s.bsp"
+
+  - case_id: gold_a2_varanasi_solar_eclipse_2009
+    corpus_id: suryasiddhanta_gretil
+    critical_edition: "NASA JPL DE440 Calibration Control (Varanasi, 2009-07-22)"
+    verse_or_folio_ref: "Śaka 1931 Āṣāḍha Amāvāsyā"
+    source_text: "sūrya grahaṇa vārāṇasī sparśa madhyama mokṣa"
+    commentator: "Modern Siddhāntic Pañcāṅga Calibration"
+    commentary_title: "2009 Total Solar Eclipse Control"
+    commentary_span: "sūrya grahaṇa vārāṇasī"
+    title: "Total Solar Eclipse of 2009-07-22 verified at Varanasi"
+    synthesis_statement: "NASA JPL DE440 confirms topocentric total solar eclipse alignment over Varanasi on 2009-07-22 near 00:55 UTC."
+    kind: SOLAR_TOTAL
+    utc_iso: "2009-07-22T01:00:00Z"
+    era: SAKA
+    year: 1931
+    month_name: "āṣāḍha"
+    observer_name: "Varanasi, India"
+    latitude_deg: 25.3176
+    longitude_deg: 82.9739
+    kernel: "de440s.bsp"
+
+  - case_id: gold_a2_ujjain_lunar_eclipse_1580
+    corpus_id: suryasiddhanta_gretil
+    critical_edition: "DE440 Historical Calibration Control (Ujjain, 1580-01-31)"
+    verse_or_folio_ref: "Śaka 1501 Māgha Pūrṇimā"
+    source_text: "candra grahaṇa ujjayinyām sparśa mokṣa"
+    commentator: "Siddhānta Calibration Witness"
+    commentary_title: "1580 Total Lunar Eclipse Control (DE440)"
+    commentary_span: "candra grahaṇa ujjayinyām"
+    title: "Total Lunar Eclipse of 1580-01-31 verified with JPL DE440 at Ujjain"
+    synthesis_statement: "NASA JPL DE440 confirms anti-solar lunar eclipse alignment on 1580-01-31 (Julian) / 1580-02-10 (proleptic Gregorian) visible from Ujjain."
+    kind: LUNAR_TOTAL
+    utc_iso: "1580-02-10T22:00:00Z"
+    era: SAKA
+    year: 1501
+    month_name: "māgha"
+    observer_name: "Ujjain, India"
+    latitude_deg: 23.1765
+    longitude_deg: 75.7885
+    kernel: "de440.bsp"

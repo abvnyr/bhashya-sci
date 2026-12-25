@@ -1,0 +1,142 @@
+# Engine B Gold Evaluation Cases (Protocol-First Ethnopharmacology & Alkaloid Śodhana)
+
+suite_version: "1.0.0"
+
+pharma_cases:
+  - case_id: gold_b1_haridra_trikatu_ghrta_synergy
+    engine: B1
+    corpus_id: caraka_samhita
+    critical_edition: "DCS Critical Edition (CC-BY-4.0)"
+    verse_or_folio_ref: "CS Ci 16 / Śārṅgadhara Madhyama 6"
+    source_text: "haridrā pippalī marica śuṇṭhī cūrṇaṃ mṛt pātre ghṛta anupānena"
+    commentator: "Cakrapāṇidatta"
+    commentary_title: "Āyurvedadīpikā"
+    commentary_century_ce: 1060
+    commentary_span: "haridrā pippalī marica ghṛta anupānena agnidīpanam"
+    title: "Haridrā + Trikaṭu with Ghṛta Anupāna bioavailability synergy"
+    synthesis_statement: "Piperine from Piper longum/Piper nigrum inhibits CYP3A4/UGT1A1/ABCB1 while lipid ghṛta carrier enhances lipophilic curcuminoid solubility, converging on NFKB1/PTGS2/TNF inflammatory PPI modules."
+    formulation_name_iast: "haridrā-trikaṭu-ghṛta"
+    formulation_class: "Cūrṇa + Ghṛta Anupāna"
+    botanical_terms: ["haridrā", "pippalī", "marica", "śuṇṭhī"]
+    requires_shodhana: false
+    dosage_and_condition: "1 karṣa with warm ghṛta lipid carrier post-meal"
+    nodes:
+      - node_id: step_powder
+        operation: POWDERING_CURNA
+        description: "Pulverize dried Curcuma longa rhizome and Trikaṭu spices in stone khalva."
+        input_materials: ["haridrā", "pippalī", "marica", "śuṇṭhī"]
+        vessel: STONE_KHALVA
+        thermal:
+          intensity: ambient
+        output_state_label: "fine_polyherbal_curna"
+      - node_id: step_anupana
+        operation: CARRIER_MIX_ANUPANA
+        description: "Suspend lipophilic curcuminoid-piperine powder in clarified butter (ghṛta) in clay vessel."
+        input_materials: ["fine_polyherbal_curna"]
+        solvent_or_medium: "ghṛta (clarified butter lipid matrix)"
+        vessel: CLAY_EARTHEN
+        thermal:
+          intensity: mild_mridu
+          estimated_temp_c_range: [40.0, 50.0]
+        carrier_anupana: "ghṛta"
+        output_state_label: "lipid_suspended_bioenhanced_dose"
+    edges:
+      - source_node_id: step_powder
+        target_node_id: step_anupana
+        material_transferred: "fine_polyherbal_curna"
+
+  - case_id: gold_b1_brahmi_ghrta_uncertainty_preserved
+    engine: B1
+    corpus_id: astangahrdaya
+    critical_edition: "DCS Critical Edition (CC-BY-4.0)"
+    verse_or_folio_ref: "AH Uttarasthāna 6.23"
+    source_text: "brāhmī svarasaṃ haridrā pippalī ghṛta pākaḥ mṛdu agninā loha pātre"
+    commentator: "Aruṇadatta"
+    commentary_title: "Sarvāṅgasundarā"
+    commentary_century_ce: 1220
+    commentary_span: "brāhmī svarasaṃ ghṛta pākaḥ mṛdu agninā"
+    title: "Brāhmī Ghṛta Snehapāka with preserved Bacopa/Centella botanical uncertainty"
+    synthesis_statement: "Lipid-phase Snehapāka extracts triterpenoid/saponin actives from Brāhmī (retaining 0.60 Bacopa monnieri / 0.40 Centella asiatica Nighaṇṭu distribution) targeting BDNF/ACHE neuroprotective PPI modules."
+    formulation_name_iast: "brāhmī-ghṛta"
+    formulation_class: "Ghṛta (Snehapāka)"
+    botanical_terms: ["brāhmī", "pippalī"]
+    requires_shodhana: false
+    dosage_and_condition: "10 g lipid extract twice daily"
+    nodes:
+      - node_id: step_juice
+        operation: CLEAN_SORT
+        description: "Express fresh juice (svarasa) of Brāhmī whole herb."
+        input_materials: ["brāhmī"]
+        solvent_or_medium: "aqueous_plant_svarasa"
+        vessel: STONE_KHALVA
+        thermal:
+          intensity: ambient
+        output_state_label: "brahmi_svarasa"
+      - node_id: step_snehapaka
+        operation: LIPID_INFUSION_SNEHAPAKA
+        description: "Simmer Brāhmī svarasa and Pippalī kalka in ghṛta over mild fire in iron vessel until aqueous evaporation."
+        input_materials: ["brahmi_svarasa", "pippalī"]
+        solvent_or_medium: "ghṛta"
+        vessel: IRON_LOHA
+        thermal:
+          intensity: mild_mridu
+          estimated_temp_c_range: [95.0, 105.0]
+          duration_text: "until khara/madhyama sneha siddhi"
+          duration_hours: 4.0
+        carrier_anupana: "ghṛta"
+        output_state_label: "brahmi_ghrta_lipid_extract"
+    edges:
+      - source_node_id: step_juice
+        target_node_id: step_snehapaka
+        material_transferred: "brahmi_svarasa"
+
+  - case_id: gold_b2_vatsanabha_shodhana_hydrolysis
+    engine: B2
+    corpus_id: rasaratnasamuccaya
+    critical_edition: "DCS Critical Edition (CC-BY-4.0)"
+    verse_or_folio_ref: "RRS 28.20-23"
+    source_text: "vatsanābhaṃ gomūtre kṣiptvā godugdha dolāyantre mṛt pātre pākaḥ śodhanaṃ"
+    commentator: "Rasaśāstra Traditional Commentary"
+    commentary_title: "Rasaratnasamuccaya Ṭīkā"
+    commentary_century_ce: 1500
+    commentary_span: "vatsanābhaṃ gomūtre godugdha pākaḥ viṣa śodhanaṃ"
+    title: "Vatsanābha Śodhana ester hydrolysis detoxification (aconitine -> benzoylaconine)"
+    synthesis_statement: "Multi-stage Vatsanābha Śodhana (cow urine soaking followed by aqueous milk boiling in clay vessel) hydrolyzes toxic diester diterpenoid alkaloid aconitine into lower-toxicity monoester benzoylaconine, verified by RDKit."
+    formulation_name_iast: "śuddha-vatsanābha"
+    formulation_class: "Viṣa Śodhana"
+    botanical_terms: ["vatsanābha"]
+    requires_shodhana: true
+    dosage_and_condition: "Purified intermediate for micro-dosed formulations only"
+    shodhana_hydrolysis:
+      parent_name: "aconitine"
+      parent_smiles: "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)OC(=O)C)OC)O)OC)OC)COC"
+      product_name: "benzoylaconine"
+      product_smiles: "CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6CC4C5(C6OC(=O)C7=CC=CC=C7)O)OC)O)OC)OC)COC"
+    nodes:
+      - node_id: step_soak_gomutra
+        operation: SHODHANA_SOAK
+        description: "Soak sliced Vatsanābha tubers in alkaline cow urine (gomūtra) under solar heat for 3 days in earthen vessel."
+        input_materials: ["vatsanābha"]
+        solvent_or_medium: "gomūtra (alkaline aqueous medium)"
+        vessel: CLAY_EARTHEN
+        thermal:
+          intensity: solar_drying
+          duration_text: "3 days"
+          duration_hours: 72.0
+        output_state_label: "alkaline_soaked_vatsanabha"
+      - node_id: step_boil_godugdha
+        operation: SHODHANA_BOIL
+        description: "Boil soaked tubers in cow milk (godugdha) via dolāyantra for 1–2 yāma (3–6 h) driving ester hydrolysis."
+        input_materials: ["alkaline_soaked_vatsanabha"]
+        solvent_or_medium: "godugdha (cow milk)"
+        vessel: CLAY_EARTHEN
+        thermal:
+          intensity: moderate_madhyama
+          estimated_temp_c_range: [95.0, 100.0]
+          duration_text: "2 yāma"
+          duration_hours: 6.0
+        output_state_label: "suddha_vatsanabha_detoxified"
+    edges:
+      - source_node_id: step_soak_gomutra
+        target_node_id: step_boil_godugdha
+        material_transferred: "alkaline_soaked_vatsanabha"

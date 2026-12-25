@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bhashya-sci"
+version = "0.1.0"
+description = "Living Bhāṣya Engine: Dual-engine autonomous agent system for scientific knowledge excavation from ancient Indian mathematical, astronomical, and ethnopharmacological corpora."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Living Bhāṣya Engine Team" },
+]
+dependencies = [
+  "pydantic>=2.9.0",
+  "pyyaml>=6.0.2",
+  "sympy>=1.13.0",
+  "skyfield>=1.49",
+  "astropy>=6.1.0",
+  "networkx>=3.3",
+  "duckdb>=1.1.0",
+  "httpx>=0.27.2",
+  "rdkit>=2024.3.5",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.24.0",
+  "ruff>=0.6.0",
+  "mypy>=1.11.0",
+  "types-PyYAML>=6.0.12",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["schemas", "corpora", "agents", "verifiers", "graph", "evals", "pipelines", "ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra -q"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+  "slow: marks tests that download external kernels or invoke Docker/Lean builds",
+  "network: marks tests that query live external scientific APIs (PubChem, ChEMBL, STRING, JPL)",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+warn_unused_ignores = true
+ignore_missing_imports = true

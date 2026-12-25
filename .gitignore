@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Lean 4 build artifacts
+verifiers/lean4/project/.lake/
+verifiers/lean4/project/lake-packages/
+
+# Ephemeris binary kernels (downloaded on demand, large)
+verifiers/ephemeris/kernels/*.bsp
+verifiers/ephemeris/kernels/*.tls
+!verifiers/ephemeris/kernels/.gitkeep
+
+# Local databases and runtime artifacts
+*.db
+*.db-journal
+*.db-wal
+*.duckdb
+*.duckdb.wal
+.env
+.env.*
+
+# Downloaded third-party corpus caches (kept outside git for licensing hygiene)
+corpora/bundles/raw/
+corpora/bundles/cache/

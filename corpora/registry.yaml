@@ -1,0 +1,279 @@
+# Living Bhāṣya Engine (`bhashya-sci`) Corpus & Grounding Registry
+# Metadata-only license notes recorded for Project Owner reference; functional execution enabled.
+
+registry_version: "1.1.0"
+last_updated: "2026-12-25"
+
+corpora:
+  # ==========================================================================
+  # PHASE 1 — ENGINE A1: KERALA SCHOOL & GAṆITA FORMALIZATION
+  # ==========================================================================
+  - corpus_id: aryabhatiya_gretil
+    track: A1
+    role: spine
+    title: "Āryabhaṭīya"
+    author: "Āryabhaṭa I (c. 499 CE)"
+    language: sa
+    encoding: IAST_TEI_XML
+    source_url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+    archive_url: "https://zenodo.org/records/6466333"
+    edition_basis: "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI release"
+    license_note: "CC-BY-NC-SA-4.0 (GRETIL TEI)"
+    enabled: true
+
+  - corpus_id: aryabhatiya_bhaskara1_gretil
+    track: A1
+    role: commentarial_halo
+    title: "Āryabhaṭīya with Commentaries of Bhāskara I and Someśvara"
+    author: "Bhāskara I (c. 629 CE) & Someśvara"
+    language: sa
+    encoding: IAST_TEI_XML
+    source_url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya-comm.htm"
+    archive_url: "https://zenodo.org/records/6466333"
+    edition_basis: "GRETIL TEI input by Danielle Feller"
+    license_note: "CC-BY-NC-SA-4.0 (GRETIL TEI)"
+    enabled: true
+
+  - corpus_id: dcs_sanskrit_corpus
+    track: A1
+    role: lexical_bridge
+    title: "Digital Corpus of Sanskrit (DCS) — Sanitized Lemmatized & Sandhi-Split Corpus"
+    author: "Oliver Hellwig / Ambuda sanitized release"
+    language: sa
+    encoding: SLP1_IAST_CONLLU
+    source_url: "https://github.com/ambuda-org/dcs"
+    upstream_url: "https://github.com/OliverHellwig/sanskrit"
+    edition_basis: "DCS morphological & sandhi-split dataset"
+    license_note: "CC-BY-4.0"
+    enabled: true
+
+  - corpus_id: brahmasphutasiddhanta_dli_1902
+    track: A1
+    role: spine
+    title: "Brāhmasphuṭasiddhānta (with Sudhākara Dvivedī notes)"
+    author: "Brahmagupta (628 CE)"
+    language: sa
+    encoding: IAST_DIGITAL
+    source_url: "https://archive.org/details/in.ernet.dli.2015.312393"
+    edition_basis: "Sudhākara Dvivedī edition (1902)"
+    license_note: "Public Domain (1902 edition)"
+    enabled: true
+
+  - corpus_id: tantrasangraha_kerala_pilot
+    track: A1
+    role: spine
+    title: "Tantrasaṅgraha (with Yuktidīpikā / Laghuvivṛti commentaries)"
+    author: "Nīlakaṇṭha Somayājī (1500 CE) / Śaṅkara Vāriyar (c. 1530 CE)"
+    language: sa
+    encoding: IAST
+    source_url: "https://archive.org/details/raswhishNA-166"
+    edition_basis: "Trivandrum Sanskrit Series 188 / Kerala School critical tradition"
+    license_note: "See docs/corpus_licenses.md for edition-level notes"
+    enabled: true
+
+  - corpus_id: yuktibhasa_kerala_pilot
+    track: A1
+    role: commentarial_halo
+    title: "Gaṇita-Yukti-Bhāṣā (Malayalam & Sanskrit recensions)"
+    author: "Jyeṣṭhadeva (c. 1530 CE)"
+    language: ml
+    encoding: MALAYALAM_IAST
+    source_url: "https://archive.org/details/raswhishNA-124"
+    edition_basis: "Jyeṣṭhadeva Gaṇita-Yukti-Bhāṣā Part I (Gaṇita)"
+    license_note: "See docs/corpus_licenses.md for edition-level notes"
+    enabled: true
+
+  - corpus_id: katapayadi_reference_controls
+    track: A1
+    role: lexical_bridge
+    title: "Kaṭapayādi & Bhūtasaṅkhyā Mathematical Control Verses"
+    author: "Mādhava, Nīlakaṇṭha, Śaṅkaravarman"
+    language: sa
+    encoding: IAST_YAML
+    source_url: "https://sankara.net/katapayadi/works/index.html"
+    edition_basis: "Classical Kerala School chronograms & sine-table verses"
+    license_note: "CC-BY-4.0 / Public Domain classical verses"
+    enabled: true
+
+  # ==========================================================================
+  # PHASE 1 — ENGINE A2: HISTORICAL EPHEMERIDES & ECLIPSES
+  # ==========================================================================
+  - corpus_id: suryasiddhanta_gretil
+    track: A2
+    role: spine
+    title: "Sūryasiddhānta"
+    author: "Classical Siddhānta tradition (input by Michio Yano)"
+    language: sa
+    encoding: IAST_TEI_XML
+    source_url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    edition_basis: "GRETIL TEI transformation (Michio Yano v1.00)"
+    license_note: "CC-BY-NC-SA-4.0 (GRETIL TEI)"
+    enabled: true
+
+  - corpus_id: jpl_de440_de441_ephemeris
+    track: A2
+    role: modern_grounding
+    title: "NASA JPL Planetary & Lunar Ephemerides DE440 / DE441"
+    author: "NASA Jet Propulsion Laboratory (NAIF)"
+    language: en
+    encoding: SPK_BSP_BINARY
+    source_url: "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/"
+    edition_basis: "DE440 (1550–2650 CE) and DE441 (-13200 to +17191 CE) SPK kernels"
+    license_note: "Public Domain (NASA JPL)"
+    enabled: true
+
+  - corpus_id: epigraphia_indica_eclipses
+    track: A2
+    role: spine
+    title: "Epigraphia Indica & South Indian Inscriptions — Historical Eclipse Records"
+    author: "Archaeological Survey of India"
+    language: sa
+    encoding: STRUCTURED_METADATA
+    source_url: "https://archive.org/search?query=Epigraphia+Indica"
+    edition_basis: "Epigraphia Indica / South Indian Inscriptions historical eclipse catalog"
+    license_note: "Pre-1950 ASI volumes Public Domain; see docs/corpus_licenses.md"
+    enabled: true
+
+  # ==========================================================================
+  # PHASE 2 — ENGINE B1 & B2: ETHNOPHARMACOLOGY, PHARMACEUTICS & TOXICOLOGY
+  # ==========================================================================
+  - corpus_id: sarngadhara_samhita
+    track: B1
+    role: spine
+    title: "Śārṅgadhara Saṃhitā"
+    author: "Śārṅgadhara (c. 13th–14th century CE)"
+    language: sa
+    encoding: DEVANAGARI_IAST
+    source_url: "http://ccras.res.in/ccras_ebooks/"
+    edition_basis: "CCRAS Ayurvedagranthasamuccaya / Madhyama Khaṇḍa pharmaceutics"
+    license_note: "CCRAS portal; see docs/corpus_licenses.md"
+    enabled: true
+
+  - corpus_id: caraka_samhita
+    track: B1
+    role: spine
+    title: "Caraka Saṃhitā (Cikitsā & Kalpa Sthānas)"
+    author: "Agniveśa / Caraka / Dṛḍhabala"
+    language: sa
+    encoding: SLP1_IAST
+    source_url: "https://github.com/ambuda-org/dcs"
+    secondary_url: "https://www.carakasamhitaonline.com/"
+    gretil_url: "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/7_ayur/caraka_u.htm"
+    edition_basis: "DCS sanitized text / CSNE / GRETIL"
+    license_note: "CC-BY-4.0 (DCS)"
+    enabled: true
+
+  - corpus_id: susruta_samhita
+    track: B2
+    role: spine
+    title: "Suśruta Saṃhitā (Kalpasthāna & Cikitsāsthāna)"
+    author: "Suśruta"
+    language: sa
+    encoding: SLP1_IAST
+    source_url: "https://github.com/ambuda-org/dcs"
+    secondary_url: "https://niimh.nic.in/ebooks/esushruta/"
+    edition_basis: "DCS lemmatized corpus + Dalhaṇa Nibandhasaṅgraha reference"
+    license_note: "CC-BY-4.0 (DCS root text)"
+    enabled: true
+
+  - corpus_id: astangahrdaya
+    track: B1
+    role: spine
+    title: "Aṣṭāṅgahṛdaya (with Aruṇadatta Sarvāṅgasundarā)"
+    author: "Vāgbhaṭa"
+    language: sa
+    encoding: SLP1_IAST
+    source_url: "https://github.com/ambuda-org/dcs"
+    secondary_url: "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/7_ayur/vagaah_u.htm"
+    edition_basis: "DCS CC-BY-4.0 root text"
+    license_note: "CC-BY-4.0 (DCS); see docs/corpus_licenses.md for GRETIL file note"
+    enabled: true
+
+  - corpus_id: bhavaprakasa_nighantu
+    track: B1
+    role: lexical_bridge
+    title: "Bhāvaprakāśa Nighaṇṭu & Rāja Nighaṇṭu (Botanical Synonym Bridge)"
+    author: "Bhāvamiśra (16th c. CE) / Narahari Paṇḍita"
+    language: sa
+    encoding: SLP1_IAST
+    source_url: "https://github.com/ambuda-org/dcs"
+    secondary_url: "http://ccras.res.in/ccras_ebooks/"
+    edition_basis: "DCS text + Nighaṇṭu synonym disambiguation tables"
+    license_note: "CC-BY-4.0 (DCS subset); see docs/corpus_licenses.md"
+    enabled: true
+
+  - corpus_id: rasaratnasamuccaya
+    track: B2
+    role: spine
+    title: "Rasaratnasamuccaya (Śodhana & Rasaśāstra Purification Chapters)"
+    author: "Vāgbhaṭa (Rasaśāstra tradition, c. 13th–14th c. CE)"
+    language: sa
+    encoding: SLP1_IAST
+    source_url: "https://github.com/ambuda-org/dcs"
+    edition_basis: "DCS sanitized Sanskrit text"
+    license_note: "CC-BY-4.0 (DCS)"
+    enabled: true
+
+  # ==========================================================================
+  # ENGINE B — MODERN CHEMOINFORMATICS & PPI GROUNDING ANCHORS
+  # ==========================================================================
+  - corpus_id: imppat_database
+    track: B1
+    role: modern_grounding
+    title: "IMPPAT 2.0 / 3.0 — Indian Medicinal Plants, Phytochemistry And Therapeutics"
+    author: "Institute of Mathematical Sciences (IMSc), Chennai"
+    language: en
+    encoding: TSV_JSON_WEB
+    source_url: "https://cb.imsc.res.in/imppat/"
+    download_url: "https://cb.imsc.res.in/imppat/download"
+    edition_basis: "IMPPAT 2.0 (2023) & IMPPAT 3.0 (Sep 2026)"
+    license_note: "CC-BY-NC-ND / Academic use (see docs/corpus_licenses.md)"
+    enabled: true
+
+  - corpus_id: pubchem_nih
+    track: B1
+    role: modern_grounding
+    title: "PubChem PUG-REST Chemical & BioAssay Database"
+    author: "NIH / NCBI"
+    language: en
+    encoding: JSON_REST_API
+    source_url: "https://pubchem.ncbi.nlm.nih.gov/rest/pug/"
+    edition_basis: "Live PUG-REST API"
+    license_note: "Public Domain (NIH/NCBI)"
+    enabled: true
+
+  - corpus_id: coconut_natural_products
+    track: B1
+    role: modern_grounding
+    title: "COCONUT 2.0 — COlleCtion of Open Natural prodUcTs"
+    author: "Friedrich Schiller University Jena"
+    language: en
+    encoding: CSV_SDF_PARQUET
+    source_url: "https://coconut.naturalproducts.net/"
+    edition_basis: "COCONUT 2.0 natural product organism-compound atlas"
+    license_note: "CC0-1.0"
+    enabled: true
+
+  - corpus_id: chembl_ebi
+    track: B1
+    role: modern_grounding
+    title: "ChEMBL Bioactivity & Target Database"
+    author: "EMBL-EBI"
+    language: en
+    encoding: JSON_REST_API
+    source_url: "https://www.ebi.ac.uk/chembl/api/data/"
+    edition_basis: "ChEMBL REST API"
+    license_note: "CC-BY-SA-3.0"
+    enabled: true
+
+  - corpus_id: string_ppi
+    track: B1
+    role: modern_grounding
+    title: "STRING Protein-Protein Interaction Network"
+    author: "STRING Consortium (SIB / CPR / EMBL)"
+    language: en
+    encoding: JSON_REST_API
+    source_url: "https://string-db.org/api/"
+    edition_basis: "STRING v12 REST API (Homo sapiens taxon 9606)"
+    license_note: "CC-BY-4.0"
+    enabled: true

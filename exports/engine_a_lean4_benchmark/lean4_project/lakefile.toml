@@ -1,0 +1,6 @@
+name = "BhashyaSci"
+version = "0.1.0"
+defaultTargets = ["BhashyaSci"]
+
+[[lean_lib]]
+name = "BhashyaSci"

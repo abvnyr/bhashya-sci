@@ -1,0 +1,49 @@
+name: Living Bhāṣya Engine CI (Phases 0–3 Exit Gates)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-all-phases:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install Python dependencies
+        run: uv sync --extra dev
+
+      - name: Install Lean 4 (elan)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.14.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Download NASA JPL DE440 / DE441 kernels
+        run: |
+          mkdir -p verifiers/ephemeris/kernels
+          curl -fSL -o verifiers/ephemeris/kernels/de440s.bsp \
+            https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp
+          curl -fSL -o verifiers/ephemeris/kernels/de440.bsp \
+            https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440.bsp
+          curl -fSL -o verifiers/ephemeris/kernels/de441_part-1.bsp \
+            https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de441_part-1.bsp
+
+      - name: Lint (ruff) & Typecheck (mypy)
+        run: |
+          uv run ruff check schemas corpora agents verifiers graph evals pipelines ui tests
+          uv run mypy schemas corpora agents verifiers graph evals pipelines ui
+
+      - name: Compile Lean 4 Benchmark Library (10 Classical Theorems)
+        working-directory: verifiers/lean4/project
+        run: lake build
+
+      - name: Run Full Phase 0–3 Regression & Exit Gate Suite
+        run: uv run pytest -v

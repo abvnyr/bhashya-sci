@@ -1,0 +1,1027 @@
+{
+  "benchmark_name": "bhashya-sci Engine A: Classical Indian Mathematics (Lean 4) & Historical Ephemerides (JPL DE441)",
+  "generated_at": "2026-12-25T20:09:57.566392+00:00",
+  "lean4_toolchain": "leanprover/lean4:v4.14.0",
+  "ephemeris_kernel": "NASA JPL DE441 (de441_part-1.bsp)",
+  "lean4_proof_count": 10,
+  "de441_eclipse_count": 12,
+  "derivations": [
+    {
+      "claim_id": "a1_kerala_10_yuktibhasa_geom_series",
+      "title": "Kerala School (Nīlakaṇṭha / Yuktibhāṣā) — Finite Geometric Series Telescoping Lemma",
+      "corpus_id": "yuktibhasa_kerala_pilot",
+      "critical_edition": "Kerala School Gaṇita-Yukti-Bhāṣā & Nīlakaṇṭha Āryabhaṭīyabhāṣya (Gaṇitapāda 17)",
+      "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 / Nīlakaṇṭha ABh 2.17",
+      "source_text": "paridhi vyāsa śreḍhī bhāgahāra anupāta yukti cāpa jyā",
+      "provenance_digest": "5e218af5770056b49f6d2d6732e63ddbab59d813abb83239cda8c1b32644088f",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((1 - r) * (1 + r + r**2 + r**3)) == (1 - r**4)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'YuktibhasaGeomSeries' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_kerala_10_yuktibhasa_geom_series",
+        "title": "Kerala School (Nīlakaṇṭha / Yuktibhāṣā) — Finite Geometric Series Telescoping Lemma",
+        "tradition_lineage": "Mādhava (c. 1380 CE) → Nīlakaṇṭha Somayājī (1500 CE) → Jyeṣṭhadeva (1530 CE) → Śaṅkaravarman (1819 CE)",
+        "statement_modern": "∀ r : ℤ, ∀ n : ℕ, (1 - r) * ∑_{k=0}^{n-1} r^k = 1 - r^n",
+        "sympy_expression": "(1 - r) * (1 + r + r**2 + r**3) == 1 - r**4",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Decode Mādhava Bhūtasaṅkhyā circumference 2827433388233 (diameter 9×10¹¹) and Sadratnamālā Kaṭapayādi π×10¹⁷.",
+          "Prove finite geometric telescoping identity (1 - r) * geomSum r n = 1 - r^n inductively in Lean 4 (used in Yuktibhāṣā series expansion of 1/(1+x²))."
+        ],
+        "lean4_module_name": "YuktibhasaGeomSeries",
+        "lean4_theorem_name": "yuktibhasa_geom_series",
+        "lean4_source": "\ndef geomSum (r : Int) : Nat → Int\n  | 0 => 0\n  | n + 1 => geomSum r n + r ^ n\n\ntheorem yuktibhasa_geom_series (r : Int) (n : Nat) :\n    (1 - r) * geomSum r n = 1 - r ^ n := by\n  induction n with\n  | zero =>\n    have h0 : r ^ (0 : Nat) = (1 : Int) := rfl\n    simp [geomSum, h0]\n  | succ k ih =>\n    have hstep : geomSum r (k + 1) = geomSum r k + r ^ k := rfl\n    have hpow : r ^ (k + 1) = r ^ k * r := rfl\n    have hterm : (1 - r) * r ^ k = r ^ k - r ^ k * r := by\n      rw [Int.sub_mul, Int.one_mul, Int.mul_comm r (r ^ k)]\n    rw [hstep, Int.mul_add, ih, hterm, hpow]\n    omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": [
+        {
+          "raw_phrase": "bhadrāmbuddhisiddhajanmagaṇitaśraddhā sma yad bhūpagīḥ",
+          "encoding": "KATAPAYADI",
+          "decoded_value": 314159265358979324,
+          "unit": null,
+          "verse_ref": "Yuktibhāṣā Ch. 6 / Nīlakaṇṭha ABh 2.17",
+          "notes": "slp1='BadrAmbudDisidDajanmagaRitaSradDA sma yad BUpagIH'; raw_digits=[4, 2, 3, 9, 7, 9, 8, 5, 3, 5, 6, 2, 9, 5, 1, 4, 1, 3]; ordered=[3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 4]"
+        },
+        {
+          "raw_phrase": "ācāryavāgabhedyā",
+          "encoding": "KATAPAYADI",
+          "decoded_value": 1434160,
+          "unit": null,
+          "verse_ref": "Yuktibhāṣā Ch. 6 / Nīlakaṇṭha ABh 2.17",
+          "notes": "slp1='AcAryavAgaBedyA'; raw_digits=[0, 6, 1, 4, 3, 4, 1]; ordered=[1, 4, 3, 4, 1, 6, 0]"
+        },
+        {
+          "raw_phrase": "vibudha netra gaja ahi hutāśana tri guṇa veda bha vāraṇa bāhavaḥ",
+          "encoding": "BHUTASANKHYA",
+          "decoded_value": 2827433388233,
+          "unit": null,
+          "verse_ref": "Yuktibhāṣā Ch. 6 / Nīlakaṇṭha ABh 2.17",
+          "notes": "token_values=[33, 2, 8, 8, 3, 3, 3, 4, 27, 8, 2]; ordered=[2, 8, 27, 4, 3, 3, 3, 8, 8, 2, 33]"
+        }
+      ]
+    },
+    {
+      "claim_id": "a1_brahmagupta_09_bhavana",
+      "title": "Brāhmasphuṭasiddhānta 18.64–65 — Brahmagupta Bhāvanā Composition Law",
+      "corpus_id": "brahmasphutasiddhanta_dli_1902",
+      "critical_edition": "Sudhākara Dvivedī (1902) / Pṛthūdaka Vāsanābhāṣya",
+      "verse_or_folio_ref": "BSS_18.64-65",
+      "source_text": "mūlaṃ dvidhā iṣṭavargāt guṇakaguṇāt kṣepayutāt bhāvanā varga yukti",
+      "provenance_digest": "53ae1f1ad32215fce374fa244366e3b58e47f3b57e4a624ea751d30c3a8958c4",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "ERROR",
+          "summary": "SymPy verification error: unsupported operand type(s) for *: 'function' and 'Pow'"
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BrahmaguptaBhavana' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_brahmagupta_09_bhavana",
+        "title": "Brāhmasphuṭasiddhānta 18.64–65 — Brahmagupta Bhāvanā Composition Law",
+        "tradition_lineage": "Brahmagupta (628 CE) → Pṛthūdaka (860 CE) → Jayadeva → Bhāskara II (Cakravāla)",
+        "statement_modern": "∀ N a b c d : ℤ, (a² - N b²)(c² - N d²) = (ac + N bd)² - N(ad + bc)²",
+        "sympy_expression": "(a**2 - N*b**2)*(c**2 - N*d**2) == (a*c + N*b*d)**2 - N*(a*d + b*c)**2",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Expand left-hand product of quadratic forms a² - N b² and c² - N d² over ℤ.",
+          "Expand samāsabhāvanā composed form (ac + N bd)² - N(ad + bc)² and verify termwise identity in Lean 4."
+        ],
+        "lean4_module_name": "BrahmaguptaBhavana",
+        "lean4_theorem_name": "brahmagupta_bhavana",
+        "lean4_source": "\ntheorem brahmagupta_bhavana (N a b c d : Int) :\n    (a * a - N * (b * b)) * (c * c - N * (d * d)) =\n      (a * c + N * b * d) * (a * c + N * b * d) -\n        N * ((a * d + b * c) * (a * d + b * c)) := by\n  have h1 :\n      (a * a - N * (b * b)) * (c * c - N * (d * d)) =\n        a * a * c * c - N * (a * a * d * d + b * b * c * c) + N * N * b * b * d * d := by\n    simp [Int.mul_sub, Int.sub_mul, Int.mul_add, Int.add_mul, Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    omega\n  have h2 :\n      (a * c + N * b * d) * (a * c + N * b * d) -\n          N * ((a * d + b * c) * (a * d + b * c)) =\n        a * a * c * c - N * (a * a * d * d + b * b * c * c) + N * N * b * b * d * d := by\n    simp [Int.mul_add, Int.add_mul, Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    omega\n  rw [h1, h2]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_08_sarvadhana",
+      "title": "Āryabhaṭīya 2.29 — Sarvadhana Linear System Identity",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.29",
+      "source_text": "rāśi-ūnam rāśi-ūnam gaccha-dhanam piṇḍitam pṛthaktvena । vi-ekena padena hṛtam sarva-dhanam tat bhavati evam ॥ bhāgahāra yukti",
+      "provenance_digest": "94a76479f65ba832bbaae1133ec76a338b2702f1b7559af5352ee95b6b55ae2f",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "ERROR",
+          "summary": "SymPy verification error: unsupported operand type(s) for *: 'Symbol' and 'SingletonRegistry'"
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataSarvadhana' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_08_sarvadhana",
+        "title": "Āryabhaṭīya 2.29 — Sarvadhana Linear System Identity",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE)",
+        "statement_modern": "∀ xs : List ℤ, ∑_{x ∈ xs} (S - x) = (|xs| - 1)·S where S = ∑ xs",
+        "sympy_expression": "n*S - S == (n - 1)*S",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Prove auxiliary lemma omittedSum total xs = xs.length * total - listSum xs by list induction.",
+          "Instantiate total = listSum xs and factor (|xs| - 1) * listSum xs."
+        ],
+        "lean4_module_name": "AryabhataSarvadhana",
+        "lean4_theorem_name": "aryabhata_sarvadhana",
+        "lean4_source": "\ndef listSum : List Int → Int\n  | [] => 0\n  | x :: xs => x + listSum xs\n\ndef omittedSum (total : Int) : List Int → Int\n  | [] => 0\n  | x :: xs => (total - x) + omittedSum total xs\n\ntheorem omittedSum_eval (total : Int) (xs : List Int) :\n    omittedSum total xs = (xs.length : Int) * total - listSum xs := by\n  induction xs with\n  | nil => simp [omittedSum, listSum]\n  | cons x rest ih =>\n    simp [omittedSum, listSum, ih, Int.add_mul]\n    omega\n\ntheorem aryabhata_sarvadhana (xs : List Int) :\n    omittedSum (listSum xs) xs = ((xs.length : Int) - 1) * listSum xs := by\n  rw [omittedSum_eval]\n  simp only [Int.sub_mul, Int.one_mul]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_07_product_difference",
+      "title": "Āryabhaṭīya 2.24 — Product-Difference Quadratic Recovery Identity",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.24",
+      "source_text": "dvi-kṛti-guṇāt saṃvargāt dvi-antara-vargeṇa saṃyutāt mūlam । antara-yuktam hīnam tad-guṇa-kāra-dvayam dalitam ॥ varga mūla",
+      "provenance_digest": "182f559b034e1edfd0a4c763b7c400332add10bbff4c229e0ba06b18da62bc65",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((a + b)**2) == ((a - b)**2 + 4*a*b)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataProductDifference' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_07_product_difference",
+        "title": "Āryabhaṭīya 2.24 — Product-Difference Quadratic Recovery Identity",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE)",
+        "statement_modern": "∀ a b : ℤ, (a + b)² = (a - b)² + 4ab",
+        "sympy_expression": "(a + b)**2 == (a - b)**2 + 4*a*b",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Expand (a - b)² + 4ab over ℤ and commute b·a = a·b.",
+          "Conclude equality with (a + b)² so √(4ab + (a-b)²) recovers a + b."
+        ],
+        "lean4_module_name": "AryabhataProductDifference",
+        "lean4_theorem_name": "aryabhata_product_difference",
+        "lean4_source": "\ntheorem aryabhata_product_difference (a b : Int) :\n    (a + b) * (a + b) = (a - b) * (a - b) + 4 * a * b := by\n  have hl : (a + b) * (a + b) = a * a + 2 * (a * b) + b * b := by\n    rw [Int.add_mul, Int.mul_add, Int.mul_add, Int.mul_comm b a]\n    omega\n  have hr : (a - b) * (a - b) = a * a - 2 * (a * b) + b * b := by\n    rw [Int.sub_mul, Int.mul_sub, Int.mul_sub, Int.mul_comm b a]\n    omega\n  rw [hl, hr, Int.mul_assoc 4 a b]\n  omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_06_polarization",
+      "title": "Āryabhaṭīya 2.23 — Polarization Identity from Sum & Sum of Squares",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.23",
+      "source_text": "samparkasya hi vargāt viśodhayet eva varga-samparkam । yat tasya bhavati ardham vidyāt guṇa-kāra-saṃvargam ॥",
+      "provenance_digest": "8b753f8b55e829290c50a00c5dace7f21518e864bd615a8535a67e3bbbfaa66a",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((a + b)**2 - (a**2 + b**2)) == (2*a*b)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataPolarization' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_06_polarization",
+        "title": "Āryabhaṭīya 2.23 — Polarization Identity from Sum & Sum of Squares",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE)",
+        "statement_modern": "∀ a b : ℤ, (a + b)² - (a² + b²) = 2ab",
+        "sympy_expression": "(a + b)**2 - (a**2 + b**2) == 2*a*b",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Expand square of sum (samparkasya varga) over ℤ.",
+          "Subtract sum of squares (varga-samparka) to obtain 2ab."
+        ],
+        "lean4_module_name": "AryabhataPolarization",
+        "lean4_theorem_name": "aryabhata_polarization",
+        "lean4_source": "\ntheorem aryabhata_polarization (a b : Int) :\n    (a + b) * (a + b) - (a * a + b * b) = 2 * a * b := by\n  calc\n    (a + b) * (a + b) - (a * a + b * b)\n        = (a * a + a * b + (b * a + b * b)) - (a * a + b * b) := by\n            rw [Int.add_mul, Int.mul_add, Int.mul_add]\n    _   = (a * a + a * b + (a * b + b * b)) - (a * a + b * b) := by rw [Int.mul_comm b a]\n    _   = 2 * (a * b) := by omega\n    _   = 2 * a * b := by rw [Int.mul_assoc]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_05_ghanacitighana",
+      "title": "Āryabhaṭīya 2.22b — Sum of Cubes Equals Square of Triangular Sum (Ghana-citi-ghana)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.22b",
+      "source_text": "sa-eka-sa-gaccha-padānām kramāt tri-saṃvargitasya ṣaṣṭhas aṃśas । varga-citi-ghanas sas bhavet citi-vargas ghana-citi-ghanas ca ॥",
+      "provenance_digest": "e99db70940983986d774dfd012c9a8efebb936b52ef9d2dd29959c8c918d419c",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((n*(n+1))**2 + 4*(n+1)**3) == (((n+1)*(n+2))**2)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataGhanacitighana' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_05_ghanacitighana",
+        "title": "Āryabhaṭīya 2.22b — Sum of Cubes Equals Square of Triangular Sum (Ghana-citi-ghana)",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE) → Nīlakaṇṭha Somayājī (1502 CE)",
+        "statement_modern": "∀ n : ℕ, ∑_{k=1}^{n} k³ = (∑_{k=1}^{n} k)²",
+        "sympy_expression": "(n*(n+1))**2 + 4*(n+1)**3 == ((n+1)*(n+2))**2",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Prove scaled identity 4 * cubeSum(n) = (n*(n+1))² inductively by factoring (k+1)².",
+          "Combine with 2 * triSum(n) = n*(n+1) to conclude cubeSum(n) = triSum(n)²."
+        ],
+        "lean4_module_name": "AryabhataGhanacitighana",
+        "lean4_theorem_name": "aryabhata_ghanacitighana",
+        "lean4_source": "\ndef triSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => triSum n + (n + 1)\n\ndef cubeSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => cubeSum n + (n + 1) * (n + 1) * (n + 1)\n\ntheorem aryabhata_sankalita (n : Nat) : 2 * triSum n = n * (n + 1) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    calc\n      2 * triSum (k + 1) = 2 * (triSum k + (k + 1)) := rfl\n      _ = 2 * triSum k + 2 * (k + 1) := by rw [Nat.mul_add]\n      _ = k * (k + 1) + 2 * (k + 1) := by rw [ih]\n      _ = (k + 2) * (k + 1) := by rw [← Nat.add_mul]\n      _ = (k + 1) * (k + 1 + 1) := by rw [Nat.mul_comm]\n\ntheorem aryabhata_ghanacitighana_scaled (n : Nat) :\n    4 * cubeSum n = n * (n + 1) * (n * (n + 1)) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    have hstep : cubeSum (k + 1) = cubeSum k + (k + 1) * (k + 1) * (k + 1) := rfl\n    rw [hstep, Nat.mul_add, ih]\n    have hfact : k * (k + 1) * (k * (k + 1)) + 4 * ((k + 1) * (k + 1) * (k + 1)) =\n        (k + 1) * (k + 1) * (k * k + 4 * (k + 1)) := by\n      have h1 : k * (k + 1) * (k * (k + 1)) = (k + 1) * (k + 1) * (k * k) := by\n        simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]\n      have h2 : 4 * ((k + 1) * (k + 1) * (k + 1)) = (k + 1) * (k + 1) * (4 * (k + 1)) := by\n        simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]\n      rw [h1, h2, ← Nat.mul_add]\n    have hquad : k * k + 4 * (k + 1) = (k + 2) * (k + 2) := by\n      simp only [Nat.mul_add, Nat.add_mul]\n      have h2k : k * 2 = 2 * k := Nat.mul_comm k 2\n      rw [h2k]\n      omega\n    rw [hfact, hquad]\n    simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]\n\ntheorem aryabhata_ghanacitighana (n : Nat) : cubeSum n = triSum n * triSum n := by\n  have h1 := aryabhata_ghanacitighana_scaled n\n  have h2 := aryabhata_sankalita n\n  have hsq : 4 * (triSum n * triSum n) = (2 * triSum n) * (2 * triSum n) := by\n    calc\n      4 * (triSum n * triSum n) = 2 * 2 * (triSum n * triSum n) := by rfl\n      _ = 2 * (2 * (triSum n * triSum n)) := by rw [Nat.mul_assoc]\n      _ = 2 * (triSum n * (2 * triSum n)) := by rw [Nat.mul_left_comm 2 (triSum n)]\n      _ = (2 * triSum n) * (2 * triSum n) := by rw [← Nat.mul_assoc]\n  rw [h2] at hsq\n  omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_04_vargacitighana",
+      "title": "Āryabhaṭīya 2.22a — Sum of Squares (Varga-citi-ghana)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.22a",
+      "source_text": "sa-eka-sa-gaccha-padānām kramāt tri-saṃvargitasya ṣaṣṭhas aṃśas । varga-citi-ghanas sas bhavet citi-vargas ghana-citi-ghanas ca ॥",
+      "provenance_digest": "141eb3f1687a0b35b47ebee5a636e23b6a166fb706b0c0faa9ff8a95a7168ab4",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (n*(n+1)*(2*n+1) + 6*(n+1)**2) == ((n+1)*(n+2)*(2*n+3))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataVargacitighana' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_04_vargacitighana",
+        "title": "Āryabhaṭīya 2.22a — Sum of Squares (Varga-citi-ghana)",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE) → Jyeṣṭhadeva Yuktibhāṣā",
+        "statement_modern": "∀ n : ℕ, 6 * ∑_{k=1}^{n} k² = n(n + 1)(2n + 1)",
+        "sympy_expression": "n*(n+1)*(2*n+1) + 6*(n+1)**2 == (n+1)*(n+2)*(2*n+3)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Define recursive sum of squares sqSum(n) = ∑_{k=1}^{n} k².",
+          "Prove inductive step 6*sqSum(k+1) = k(k+1)(2k+1) + 6(k+1)² = (k+1)(k+2)(2k+3) in Lean 4."
+        ],
+        "lean4_module_name": "AryabhataVargacitighana",
+        "lean4_theorem_name": "aryabhata_vargacitighana",
+        "lean4_source": "\ndef sqSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => sqSum n + (n + 1) * (n + 1)\n\ntheorem aryabhata_vargacitighana (n : Nat) : 6 * sqSum n = n * (n + 1) * (2 * n + 1) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    have hstep : sqSum (k + 1) = sqSum k + (k + 1) * (k + 1) := rfl\n    rw [hstep, Nat.mul_add, ih]\n    have hl : k * (k + 1) * (2 * k + 1) + 6 * ((k + 1) * (k + 1)) =\n        2 * (k * k * k) + 9 * (k * k) + 13 * k + 6 := by\n      simp only [Nat.mul_add, Nat.add_mul, Nat.one_mul, Nat.mul_one]\n      have h1 : k * k * (2 * k) = 2 * (k * k * k) := by\n        rw [← Nat.mul_assoc, Nat.mul_comm (k * k) 2, Nat.mul_assoc]\n      have h2 : k * (2 * k) = 2 * (k * k) := by\n        rw [← Nat.mul_assoc, Nat.mul_comm k 2, Nat.mul_assoc]\n      rw [h1, h2]\n      omega\n    have hr : (k + 1) * (k + 1 + 1) * (2 * (k + 1) + 1) =\n        2 * (k * k * k) + 9 * (k * k) + 13 * k + 6 := by\n      simp only [Nat.mul_add, Nat.add_mul, Nat.one_mul, Nat.mul_one]\n      have h1 : k * k * (2 * k) = 2 * (k * k * k) := by\n        rw [← Nat.mul_assoc, Nat.mul_comm (k * k) 2, Nat.mul_assoc]\n      have h2 : k * (2 * k) = 2 * (k * k) := by\n        rw [← Nat.mul_assoc, Nat.mul_comm k 2, Nat.mul_assoc]\n      have h3 : k * k * 2 = 2 * (k * k) := Nat.mul_comm (k * k) 2\n      have h4 : k * 2 = 2 * k := Nat.mul_comm k 2\n      rw [h1, h2, h3, h4]\n      omega\n    rw [hl, hr]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_03_citighana",
+      "title": "Āryabhaṭīya 2.21b — Tetrahedral Sum (Citi-ghana) & Cube-Minus-Root Equivalence",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.21b",
+      "source_text": "eka-uttara-ādi-upacites gacca-ādi-eka-uttara-tri-saṃvargas । ṣaṣ-bhaktas sas citi-ghanas sa-eka-pada-ghanas vi-mūlas vā ॥ saṅkalita",
+      "provenance_digest": "878c666db6917a7fffb59aa56b6f0e9a7b7e0ad04f4c5261bff606b6fbcf1fcb",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((n + 1)**3 - (n + 1)) == (n * (n + 1) * (n + 2))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataCitighana' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_03_citighana",
+        "title": "Āryabhaṭīya 2.21b — Tetrahedral Sum (Citi-ghana) & Cube-Minus-Root Equivalence",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE) → Nīlakaṇṭha (1500 CE)",
+        "statement_modern": "∀ n : ℕ, 6 * ∑_{k=1}^{n} T_k = n(n + 1)(n + 2) = (n + 1)³ - (n + 1)",
+        "sympy_expression": "(n + 1)**3 - (n + 1) == n * (n + 1) * (n + 2)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Establish triangular sum lemma 2 * triSum (k+1) = (k+1)(k+2).",
+          "Prove 6 * tetraSum n = n(n+1)(n+2) inductively and prove equivalence with (n+1)³ - (n+1)."
+        ],
+        "lean4_module_name": "AryabhataCitighana",
+        "lean4_theorem_name": "aryabhata_citighana",
+        "lean4_source": "\ndef triSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => triSum n + (n + 1)\n\ndef tetraSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => tetraSum n + triSum (n + 1)\n\ntheorem aryabhata_sankalita (n : Nat) : 2 * triSum n = n * (n + 1) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    calc\n      2 * triSum (k + 1) = 2 * (triSum k + (k + 1)) := rfl\n      _ = 2 * triSum k + 2 * (k + 1) := by rw [Nat.mul_add]\n      _ = k * (k + 1) + 2 * (k + 1) := by rw [ih]\n      _ = (k + 2) * (k + 1) := by rw [← Nat.add_mul]\n      _ = (k + 1) * (k + 1 + 1) := by rw [Nat.mul_comm]\n\ntheorem aryabhata_citighana (n : Nat) : 6 * tetraSum n = n * (n + 1) * (n + 2) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    have htri : 2 * triSum (k + 1) = (k + 1) * (k + 2) := aryabhata_sankalita (k + 1)\n    have h6tri : 6 * triSum (k + 1) = 3 * ((k + 1) * (k + 2)) := by\n      have : 6 * triSum (k + 1) = 3 * (2 * triSum (k + 1)) := by omega\n      rw [this, htri]\n    have hstep : tetraSum (k + 1) = tetraSum k + triSum (k + 1) := rfl\n    rw [hstep, Nat.mul_add, ih, h6tri]\n    calc\n      k * (k + 1) * (k + 2) + 3 * ((k + 1) * (k + 2))\n          = k * ((k + 1) * (k + 2)) + 3 * ((k + 1) * (k + 2)) := by rw [Nat.mul_assoc]\n      _   = (k + 3) * ((k + 1) * (k + 2)) := by rw [← Nat.add_mul]\n      _   = (k + 1) * (k + 2) * (k + 3) := by rw [Nat.mul_comm]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_02_sankalita",
+      "title": "Āryabhaṭīya 2.21a — Triangular Sum (Saṅkalita)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.21a",
+      "source_text": "eka-uttara-ādi-upacites gacca-ādi-eka-uttara-tri-saṃvargas । ṣaṣ-bhaktas sas citi-ghanas sa-eka-pada-ghanas vi-mūlas vā ॥ saṅkalita",
+      "provenance_digest": "6ae44ee65930ded892b054b233b53db5b31542c4dded4cbcd265568f2cc9d199",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (2 * (n * (n + 1) / 2)) == (n**2 + n)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataSankalita' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_02_sankalita",
+        "title": "Āryabhaṭīya 2.21a — Triangular Sum (Saṅkalita)",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE)",
+        "statement_modern": "∀ n : ℕ, 2 * ∑_{k=1}^{n} k = n(n + 1)",
+        "sympy_expression": "2 * (n * (n + 1) / 2) == n**2 + n",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Define triangular sum triSum recursively for unit-increment series (ekottarādyupaciti).",
+          "Prove 2 * triSum n = n * (n + 1) inductively in Lean 4."
+        ],
+        "lean4_module_name": "AryabhataSankalita",
+        "lean4_theorem_name": "aryabhata_sankalita",
+        "lean4_source": "\ndef triSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => triSum n + (n + 1)\n\ntheorem aryabhata_sankalita (n : Nat) : 2 * triSum n = n * (n + 1) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    calc\n      2 * triSum (k + 1) = 2 * (triSum k + (k + 1)) := rfl\n      _ = 2 * triSum k + 2 * (k + 1) := by rw [Nat.mul_add]\n      _ = k * (k + 1) + 2 * (k + 1) := by rw [ih]\n      _ = (k + 2) * (k + 1) := by rw [← Nat.add_mul]\n      _ = (k + 1) * (k + 1 + 1) := by rw [Nat.mul_comm]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_aryabhata_01_ap_sum",
+      "title": "Āryabhaṭīya 2.19 — Arithmetic Progression Sum (Śreḍhī-phala)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.19",
+      "source_text": "iṣṭam vi-ekam dalitam sa-pūrvam uttara-guṇam sa-mukham madhyam । iṣṭa-guṇitam iṣṭa-dhanam tu atha vā ādi-antam pada-ardha-hatam ॥ śreḍhī vyāsa gaṇita",
+      "provenance_digest": "35859e43fd29efa4e016d600d70a44f3823772d1ae8aec7cbac3d7b05cfea117",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (2 * ((n + 1) * (2*a + n*d) / 2)) == ((n + 1) * (2*a + n*d))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataAPSum' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_01_ap_sum",
+        "title": "Āryabhaṭīya 2.19 — Arithmetic Progression Sum (Śreḍhī-phala)",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE) → Someśvara",
+        "statement_modern": "∀ a d n : ℕ, 2 * ∑_{k=0}^{n} (a + k·d) = (n + 1)(2a + n·d)",
+        "sympy_expression": "2 * ((n + 1) * (2*a + n*d) / 2) == (n + 1) * (2*a + n*d)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Parse Āryabhaṭīya Gaṇitapāda 19 giving middle term a + (n-1)d/2 multiplied by number of terms n.",
+          "Define recursive partial sum apSum a d (n+1) over ℕ and prove closed form by mathematical induction in Lean 4."
+        ],
+        "lean4_module_name": "AryabhataAPSum",
+        "lean4_theorem_name": "aryabhata_ap_sum",
+        "lean4_source": "\ndef apSum (a d : Nat) : Nat → Nat\n  | 0 => 0\n  | n + 1 => apSum a d n + (a + n * d)\n\ntheorem aryabhata_ap_sum (a d n : Nat) :\n    2 * apSum a d (n + 1) = (n + 1) * (2 * a + n * d) := by\n  induction n with\n  | zero => simp [apSum]\n  | succ k ih =>\n    have hstep : apSum a d (k + 2) = apSum a d (k + 1) + (a + (k + 1) * d) := rfl\n    rw [hstep, Nat.mul_add, ih]\n    have hl : (k + 1) * (2 * a + k * d) + 2 * (a + (k + 1) * d) =\n        2 * (k * a) + 4 * a + k * k * d + 3 * (k * d) + 2 * d := by\n      simp only [Nat.mul_add, Nat.add_mul, Nat.one_mul, Nat.mul_one]\n      have h1 : k * (2 * a) = 2 * (k * a) := by rw [← Nat.mul_assoc, Nat.mul_comm k 2, Nat.mul_assoc]\n      have h2 : k * (k * d) = k * k * d := (Nat.mul_assoc k k d).symm\n      rw [h1, h2]\n      omega\n    have hr : (k + 1 + 1) * (2 * a + (k + 1) * d) =\n        2 * (k * a) + 4 * a + k * k * d + 3 * (k * d) + 2 * d := by\n      simp only [Nat.mul_add, Nat.add_mul, Nat.one_mul, Nat.mul_one]\n      have h1 : k * (2 * a) = 2 * (k * a) := by rw [← Nat.mul_assoc, Nat.mul_comm k 2, Nat.mul_assoc]\n      have h2 : k * (k * d) = k * k * d := (Nat.mul_assoc k k d).symm\n      rw [h1, h2]\n      omega\n    rw [hl, hr]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    }
+  ],
+  "eclipses": [
+    {
+      "claim_id": "a2_eclipse_12_1868ce_guntur_helium",
+      "title": "1868 CE Aug 18 — Great Indian Total Solar Eclipse at Guntur",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Great Indian Total Solar Eclipse (Guntur, Andhra Pradesh; 1868-08-18 Gregorian)",
+      "verse_or_folio_ref": "Kollam 1044 Chingam / Śaka 1790 Śrāvaṇa Amāvāsyā",
+      "provenance_digest": "1075f7d56528b8bcdebb4507beb985a2ea7715163485e0665a130eac585db4ea",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_12_1868ce_guntur_helium",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1790,
+          "elapsed_or_current": "elapsed",
+          "month_name": "śrāvaṇa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2403562.71875,
+        "resolved_utc_iso": "1868-08-18T05:15:00.000Z",
+        "observer": {
+          "name": "Guntur, Andhra Pradesh",
+          "latitude_deg": 16.3067,
+          "longitude_deg": 80.4365,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 2403562.71875,
+        "best_syzygy_jd": 2403562.673611,
+        "best_syzygy_utc": "1868-08-18T04:10:00.000Z",
+        "time_residual_minutes": -65.0,
+        "min_separation_deg": 0.00691,
+        "observer": "Guntur, Andhra Pradesh",
+        "topocentric_sun_altitude_deg": 53.176,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_11_1580ce_ujjain_lunar",
+      "title": "1580 CE Jan 31 (Julian) — Ujjain Total Lunar Eclipse",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Sūryasiddhānta Calibration Control (1580-01-31 Julian / 1580-02-10 Gregorian)",
+      "verse_or_folio_ref": "Śaka 1501 Māgha Pūrṇimā",
+      "provenance_digest": "f9d6cad9f4520c78f69692d0c954d256de8991df1a3d66f87b16f35c0359a979",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_11_1580ce_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1501,
+          "elapsed_or_current": "elapsed",
+          "month_name": "māgha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2298183.4166666665,
+        "resolved_utc_iso": "1580-02-10T22:00:00.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.1765,
+          "longitude_deg": 75.7885,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 2298183.4166666665,
+        "best_syzygy_jd": 2298183.402778,
+        "best_syzygy_utc": "1580-02-10T21:40:00.000Z",
+        "time_residual_minutes": -20.0,
+        "min_separation_deg": 0.39455,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.3945,
+        "observer_moon_altitude_deg": 53.705,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_10_1422ce_paramesvara_malabar",
+      "title": "1422 CE Jan 23 — Parameśvara Malabar Solar Eclipse Observation (Alattur)",
+      "corpus_id": "tantrasangraha_kerala_pilot",
+      "critical_edition": "Parameśvara Siddhāntadīpikā / Grahaṇamaṇḍana (Alattur, Malabar; 1422-01-23 Julian)",
+      "verse_or_folio_ref": "Kollam 597 Makaram / 1422-01-23 Julian",
+      "provenance_digest": "25fba61c255ae6f0cbf3d1170b762799d4a8de1e98d8d3447f8f1d45e8954e32",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_10_1422ce_paramesvara_malabar",
+        "kind": "SOLAR_ANNULAR",
+        "calendar_date": {
+          "era": "KOLLAM",
+          "year": 597,
+          "elapsed_or_current": "elapsed",
+          "month_name": "makaram",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2240465.75,
+        "resolved_utc_iso": "1422-02-01T06:00:00.000Z",
+        "observer": {
+          "name": "Alattur, Kerala",
+          "latitude_deg": 10.8,
+          "longitude_deg": 76.0,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_ANNULAR",
+        "target_jd": 2240465.75,
+        "best_syzygy_jd": 2240465.607639,
+        "best_syzygy_utc": "1422-02-01T02:35:00.000Z",
+        "time_residual_minutes": -205.0,
+        "min_separation_deg": 0.47094,
+        "observer": "Alattur, Kerala",
+        "topocentric_sun_altitude_deg": 16.341,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_09_1369ce_ekanathakarana_solar",
+      "title": "1369 CE Jun 05 — Ekanāthakaraṇa Worked Solar Eclipse",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Ekanāthakaraṇa (14th-c. Sanskrit Karaṇa Manuscript; IAS JoAA 2025 46:24)",
+      "verse_or_folio_ref": "Ekanāthakaraṇa Parilekha / 1369-06-05 Julian",
+      "provenance_digest": "b778d5dadf365df3999050bd0d1883c481ea7cf98088ff071e5526806d15f2c8",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_09_1369ce_ekanathakarana_solar",
+        "kind": "SOLAR_PARTIAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1291,
+          "elapsed_or_current": "elapsed",
+          "month_name": "jyeṣṭha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2221240.75,
+        "resolved_utc_iso": "1369-06-13T06:00:00.000Z",
+        "observer": {
+          "name": "Paithan, Maharashtra",
+          "latitude_deg": 19.48,
+          "longitude_deg": 75.38,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_PARTIAL",
+        "target_jd": 2221240.75,
+        "best_syzygy_jd": 2221240.590278,
+        "best_syzygy_utc": "1369-06-13T02:10:00.000Z",
+        "time_residual_minutes": -230.0,
+        "min_separation_deg": 0.20103,
+        "observer": "Paithan, Maharashtra",
+        "topocentric_sun_altitude_deg": 23.76,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_08_1367ce_ekanathakarana_lunar",
+      "title": "1367 CE Jan 16 — Ekanāthakaraṇa Worked Total Lunar Eclipse",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Ekanāthakaraṇa (14th-c. Sanskrit Karaṇa Manuscript; IAS JoAA 2025 46:24)",
+      "verse_or_folio_ref": "Ekanāthakaraṇa Parilekha / 1367-01-16 Julian",
+      "provenance_digest": "2cf9b8f92b8cadd3e9dbc285b5b4e8ce5756e7b80a74d2a5c830fd6a49120036",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_08_1367ce_ekanathakarana_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1288,
+          "elapsed_or_current": "elapsed",
+          "month_name": "māgha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2220370.25,
+        "resolved_utc_iso": "1367-01-24T18:00:00.000Z",
+        "observer": {
+          "name": "Paithan, Maharashtra",
+          "latitude_deg": 19.48,
+          "longitude_deg": 75.38,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 2220370.25,
+        "best_syzygy_jd": 2220370.326389,
+        "best_syzygy_utc": "1367-01-24T19:50:00.000Z",
+        "time_residual_minutes": 110.0,
+        "min_separation_deg": 0.15116,
+        "observer": "Paithan, Maharashtra",
+        "anti_solar_separation_deg": 0.1512,
+        "observer_moon_altitude_deg": 80.893,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_07_1322ce_karnataka",
+      "title": "1322 CE Dec 09 — South Indian Epigraphic Annular Solar Eclipse",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "14th-Century South Indian Epigraphic Annular Eclipse Record (1322-12-09 Julian)",
+      "verse_or_folio_ref": "Śaka 1244 Mārgaśīrṣa Amāvāsyā",
+      "provenance_digest": "2b843f8da0decaea969144a8eb84ea28344c3b248e4710743370c2b66e5e6d82",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_07_1322ce_karnataka",
+        "kind": "SOLAR_ANNULAR",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1244,
+          "elapsed_or_current": "elapsed",
+          "month_name": "mārgaśīrṣa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2204260.75,
+        "resolved_utc_iso": "1322-12-17T06:00:00.000Z",
+        "observer": {
+          "name": "Badami, Karnataka",
+          "latitude_deg": 15.92,
+          "longitude_deg": 75.68,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_ANNULAR",
+        "target_jd": 2204260.75,
+        "best_syzygy_jd": 2204260.90625,
+        "best_syzygy_utc": "1322-12-17T09:45:00.000Z",
+        "time_residual_minutes": 225.0,
+        "min_separation_deg": 0.01534,
+        "observer": "Badami, Karnataka",
+        "topocentric_sun_altitude_deg": 32.741,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_06_1268ce_karnataka",
+      "title": "1268 CE Nov 06 — Karnataka Epigraphic Total Solar Eclipse",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Yādava / Hoysaḷa Era Epigraphic Eclipse Record (1268-11-06 Julian)",
+      "verse_or_folio_ref": "Śaka 1190 Kārttika Amāvāsyā",
+      "provenance_digest": "1456d36bbf0abd61987a46af1f3fb0d5ea34dc28d5ac70aba0501f6e80b2a62a",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_06_1268ce_karnataka",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1190,
+          "elapsed_or_current": "elapsed",
+          "month_name": "kārttika",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2184504.75,
+        "resolved_utc_iso": "1268-11-13T06:00:00.000Z",
+        "observer": {
+          "name": "Badami, Karnataka",
+          "latitude_deg": 15.92,
+          "longitude_deg": 75.68,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 2184504.75,
+        "best_syzygy_jd": 2184504.725694,
+        "best_syzygy_utc": "1268-11-13T05:25:00.000Z",
+        "time_residual_minutes": -35.0,
+        "min_separation_deg": 0.01651,
+        "observer": "Badami, Karnataka",
+        "topocentric_sun_altitude_deg": 50.815,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_05_1134ce_deccan",
+      "title": "1134 CE Jul 23 — Deccan Epigraphic Total Solar Eclipse",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Western Chālukya / Deccan Inscription Solar Eclipse Record (1134-07-23 Julian)",
+      "verse_or_folio_ref": "Śaka 1056 Śrāvaṇa Amāvāsyā",
+      "provenance_digest": "7d53d4b1b22bb4008d49af137daef1809e75ad614decdfd03cd0d4e3ad3a95e8",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_05_1134ce_deccan",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1056,
+          "elapsed_or_current": "elapsed",
+          "month_name": "śrāvaṇa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2135454.75,
+        "resolved_utc_iso": "1134-07-30T06:00:00.000Z",
+        "observer": {
+          "name": "Badami, Karnataka",
+          "latitude_deg": 15.92,
+          "longitude_deg": 75.68,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 2135454.75,
+        "best_syzygy_jd": 2135454.670139,
+        "best_syzygy_utc": "1134-07-30T04:05:00.000Z",
+        "time_residual_minutes": -115.0,
+        "min_separation_deg": 0.00762,
+        "observer": "Badami, Karnataka",
+        "topocentric_sun_altitude_deg": 47.759,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_04_993ce_karnataka",
+      "title": "993 CE Aug 20 — Karnataka Epigraphic Total Solar Eclipse",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Karnataka Stone Inscription Eclipse Catalog (993-08-20 Julian)",
+      "verse_or_folio_ref": "Śaka 915 Bhādrapada Amāvāsyā",
+      "provenance_digest": "77749c9b1dabd3da556fd5461c895ca1e355a7fa31a7dc241fc27811f5fcc42f",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_04_993ce_karnataka",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 915,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2083982.75,
+        "resolved_utc_iso": "993-08-25T06:00:00.000Z",
+        "observer": {
+          "name": "Badami, Karnataka",
+          "latitude_deg": 15.92,
+          "longitude_deg": 75.68,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 2083982.75,
+        "best_syzygy_jd": 2083982.864583,
+        "best_syzygy_utc": "993-08-25T08:45:00.000Z",
+        "time_residual_minutes": 165.0,
+        "min_separation_deg": 0.01917,
+        "observer": "Badami, Karnataka",
+        "topocentric_sun_altitude_deg": 63.536,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_03_754ce_badami",
+      "title": "754 CE Jun 25 — Bādāmi Region Total Solar Eclipse",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Deccan Chālukya / Rāṣṭrakūṭa Epigraphic Solar Eclipse Record (754-06-25 Julian)",
+      "verse_or_folio_ref": "Śaka 676 Āṣāḍha Amāvāsyā",
+      "provenance_digest": "b8f0538fa2ed1638e55ee01cf84a5300ddf5b5a2f6b5274f28548d73595957c0",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_03_754ce_badami",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 676,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āṣāḍha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1996631.75,
+        "resolved_utc_iso": "754-06-29T06:00:00.000Z",
+        "observer": {
+          "name": "Badami, Karnataka",
+          "latitude_deg": 15.92,
+          "longitude_deg": 75.68,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1996631.75,
+        "best_syzygy_jd": 1996631.625,
+        "best_syzygy_utc": "754-06-29T03:00:00.000Z",
+        "time_residual_minutes": -180.0,
+        "min_separation_deg": 0.00397,
+        "observer": "Badami, Karnataka",
+        "topocentric_sun_altitude_deg": 33.945,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_02_627ce_kurtakoti_grant",
+      "title": "627 CE Apr 21 — Kurtakoti Grant Total Solar Eclipse (Pulakeśin II)",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Kurtakoti Copper Plate Grant of Pulakeśin II (Bādāmi Chālukya; Fleet 1877 / Kapoor 2025 JAHH 27:273)",
+      "verse_or_folio_ref": "Kurtakoti Plate II / 627-04-21 Julian",
+      "provenance_digest": "b08e994ce05ec4aeecd0b5575d2bda795ff27dae87f1c23927758418c1093541",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_02_627ce_kurtakoti_grant",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 549,
+          "elapsed_or_current": "elapsed",
+          "month_name": "vaiśākha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1950179.7083333333,
+        "resolved_utc_iso": "627-04-24T05:00:00.000Z",
+        "observer": {
+          "name": "Kurtakoti, Karnataka",
+          "latitude_deg": 15.37,
+          "longitude_deg": 75.53,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1950179.7083333333,
+        "best_syzygy_jd": 1950179.868056,
+        "best_syzygy_utc": "627-04-24T08:50:00.000Z",
+        "time_residual_minutes": 230.0,
+        "min_separation_deg": 0.01057,
+        "observer": "Kurtakoti, Karnataka",
+        "topocentric_sun_altitude_deg": 61.937,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_01_496ce_ujjain",
+      "title": "496 CE Oct 22 — Āryabhaṭa/Varāhamihira Era Solar Eclipse at Ujjain",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Varāhamihira / Āryabhaṭa Era Historical Eclipse Catalog (496-10-22 Julian)",
+      "verse_or_folio_ref": "Śaka 418 Kārttika Amāvāsyā",
+      "provenance_digest": "b53b15902dda9f1dd8eae86048e798c87a3d88559901aaaedd81e3630fd149bc",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_01_496ce_ujjain",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 418,
+          "elapsed_or_current": "elapsed",
+          "month_name": "kārttika",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1902516.75,
+        "resolved_utc_iso": "496-10-23T06:00:00.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.1765,
+          "longitude_deg": 75.7885,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1902516.75,
+        "best_syzygy_jd": 1902516.829861,
+        "best_syzygy_utc": "496-10-23T07:55:00.000Z",
+        "time_residual_minutes": 115.0,
+        "min_separation_deg": 0.07367,
+        "observer": "Ujjain, India",
+        "topocentric_sun_altitude_deg": 50.695,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    }
+  ]
+}

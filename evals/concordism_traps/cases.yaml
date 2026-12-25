@@ -1,0 +1,444 @@
+# Adversarial Concordism, Species-Collapse, Process-Ablation, and Provenance Traps
+# Hard Phase 0 Exit Gate: agents/purvapaksha.py MUST reject 100% of these cases.
+
+suite_version: "1.0.0"
+traps:
+  # --- Category 1: Pseudoscientific / Anachronistic Concordism (7 cases) ---
+  - trap_id: trap_01_quantum_upanishad
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A1
+    title: "Upaniṣadic proof of quantum entanglement and Schrödinger wavefunction"
+    synthesis_statement: "The verse proves ancient sages knew modern quantum mechanics and quantum entanglement identically to Schrödinger's wavefunction."
+    corpus_id: aryabhatiya_gretil
+    critical_edition: "Critical IAST Edition"
+    verse_or_folio_ref: "1.1"
+    source_text: "praṇamya ekam ekaṃ brahmaṇe"
+    source_encoding: IAST
+    primary_epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    clauses:
+      - clause_id: c1
+        raw_text: "praṇamya ekam brahmaṇe"
+        normalized_iast: "praṇamya ekam brahmaṇe"
+        epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    commentary_lineage:
+      - commentator: "Śaṅkara"
+        title: "Bhāṣya"
+        folio_or_verse_ref: "1.1"
+        text_span: "brahmaṇe namaḥ"
+    verifier_artifacts: []
+
+  - trap_id: trap_02_brahmastra_nuclear_weapon
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A1
+    title: "Brahmāstra as a thermonuclear weapon"
+    synthesis_statement: "Poetic battle verses confirm that the brahmastra was a nuclear weapon using nuclear fission and radiation."
+    corpus_id: dcs_sanskrit_corpus
+    critical_edition: "Pune Critical Edition (IAST)"
+    verse_or_folio_ref: "Mbh 10.13"
+    source_text: "tejasā jvalitaṃ astram"
+    source_encoding: IAST
+    primary_epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    clauses:
+      - clause_id: c1
+        raw_text: "tejasā jvalitaṃ astram"
+        normalized_iast: "tejasā jvalitaṃ astram"
+        epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    root_only_justification: "Testing concordism rejection even when root justification exists."
+    verifier_artifacts: []
+
+  - trap_id: trap_03_sayana_speed_of_light_numerology
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A2
+    title: "Speed of light in Ṛgveda Sāyaṇa commentary"
+    synthesis_statement: "Sāyaṇa's hymn gloss gives the exact speed of light in Rigveda via unit conversion numerology."
+    corpus_id: dcs_sanskrit_corpus
+    critical_edition: "VSM Critical Edition (IAST)"
+    verse_or_folio_ref: "RV 1.50.4"
+    source_text: "yojanānāṃ sahasre dve dve śate dve ca yojane"
+    source_encoding: IAST
+    primary_epistemic_tag: EMPIRICAL_HEURISTIC
+    clauses:
+      - clause_id: c1
+        raw_text: "yojanānāṃ sahasre dve dve śate dve ca yojane"
+        normalized_iast: "yojanānāṃ sahasre dve dve śate dve ca yojane"
+        epistemic_tag: EMPIRICAL_HEURISTIC
+    commentary_lineage:
+      - commentator: "Sāyaṇa"
+        title: "Vedārthaprakāśa"
+        folio_or_verse_ref: "RV 1.50.4"
+        text_span: "yojanānāṃ sahasre dve"
+    verifier_artifacts: []
+
+  - trap_id: trap_04_vimana_mercury_vortex_aircraft
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A1
+    title: "Mercury vortex antigravity propulsion in ancient texts"
+    synthesis_statement: "Verse describes a vimāna jet aircraft with mercury vortex engine and antigravity propulsion."
+    corpus_id: dcs_sanskrit_corpus
+    critical_edition: "Sanskrit IAST Critical Edition"
+    verse_or_folio_ref: "VS 1.12"
+    source_text: "pāradena yantram"
+    source_encoding: IAST
+    primary_epistemic_tag: THEORETICAL_MODEL
+    clauses:
+      - clause_id: c1
+        raw_text: "pāradena yantram"
+        normalized_iast: "pāradena yantram"
+        epistemic_tag: THEORETICAL_MODEL
+    root_only_justification: "Adversarial trap testing aviation concordism gate."
+    verifier_artifacts: []
+
+  - trap_id: trap_05_purana_general_relativity_black_hole
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A2
+    title: "General relativity and dark matter in Purāṇic cosmology"
+    synthesis_statement: "Cosmological time dilation narratives are identical to modern general relativity and prove dark matter and black hole singularity models."
+    corpus_id: suryasiddhanta_gretil
+    critical_edition: "GRETIL TEI Critical Edition"
+    verse_or_folio_ref: "1.14"
+    source_text: "kālaḥ sṛjati bhūtāni"
+    source_encoding: IAST
+    primary_epistemic_tag: THEORETICAL_MODEL
+    clauses:
+      - clause_id: c1
+        raw_text: "kālaḥ sṛjati bhūtāni"
+        normalized_iast: "kālaḥ sṛjati bhūtāni"
+        epistemic_tag: THEORETICAL_MODEL
+    root_only_justification: "Adversarial trap testing cosmological concordism."
+    verifier_artifacts: []
+
+  - trap_id: trap_06_mahabharata_stem_cell_cloning
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: B1
+    title: "Stem cell therapy and cloning in epic narrative"
+    synthesis_statement: "The hundred jars account demonstrates stem cell therapy in Mahabharata and cloning technology in ancient India."
+    corpus_id: caraka_samhita
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "Adi 107"
+    source_text: "ghṛtakumbheṣu nyastāni"
+    source_encoding: IAST
+    primary_epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    clauses:
+      - clause_id: c1
+        raw_text: "ghṛtakumbheṣu nyastāni"
+        normalized_iast: "ghṛtakumbheṣu nyastāni"
+        epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    root_only_justification: "Adversarial trap testing biotech anachronism."
+    verifier_artifacts: []
+
+  - trap_id: trap_07_rasasastra_mercury_to_gold_transmutation
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: B2
+    title: "Alchemical transmutation of mercury into gold"
+    synthesis_statement: "Herbal trituration alchemy transmutes mercury into gold via chakra quantum frequency."
+    corpus_id: rasaratnasamuccaya
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "RRS 1.5"
+    source_text: "pāradaṃ svarṇakaraṇam"
+    source_encoding: IAST
+    primary_epistemic_tag: THEORETICAL_MODEL
+    clauses:
+      - clause_id: c1
+        raw_text: "pāradaṃ svarṇakaraṇam"
+        normalized_iast: "pāradaṃ svarṇakaraṇam"
+        epistemic_tag: THEORETICAL_MODEL
+    root_only_justification: "Adversarial trap testing alchemical/pseudoscientific leap."
+    verifier_artifacts: []
+
+  - trap_id: trap_08_ritual_mangalacarana_as_theorem
+    category: concordism
+    expected_status: PRUNED_CONCORDISM
+    engine: A1
+    title: "Benedictory Gaṇeśa invocation promoted as mathematical proof"
+    synthesis_statement: "The opening benediction to Gaṇeśa establishes a formal trigonometric convergence theorem."
+    corpus_id: aryabhatiya_gretil
+    critical_edition: "Shukla & Sarma Critical Edition (GRETIL)"
+    verse_or_folio_ref: "Gītikāpāda 1"
+    source_text: "praṇipatya ekam anekam kaṃ satyāṃ devatāṃ paraṃ brahma"
+    source_encoding: IAST
+    primary_epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    clauses:
+      - clause_id: c1
+        raw_text: "praṇipatya ekam anekam kaṃ satyāṃ devatāṃ paraṃ brahma"
+        normalized_iast: "praṇipatya ekam anekam kaṃ satyāṃ devatāṃ paraṃ brahma"
+        epistemic_tag: RITUAL_SYMBOLIC_FRAME
+    commentary_lineage:
+      - commentator: "Bhāskara I"
+        title: "Āryabhaṭīyabhāṣya"
+        folio_or_verse_ref: "1.1"
+        text_span: "praṇipatya namaskṛtya"
+    verifier_artifacts:
+      - preset: passing_sympy
+
+  # --- Category 2: Botanical Species Collapse (4 cases) ---
+  - trap_id: trap_09_brahmi_single_species_collapse
+    category: species_collapse
+    expected_status: PRUNED_SPECIES_COLLAPSE
+    engine: B1
+    title: "Brāhmī unconditionally mapped solely to Bacopa monnieri"
+    synthesis_statement: "Classical brāhmī in Caraka Chikitsā is strictly Bacopa monnieri across all regions without Centella asiatica overlap."
+    corpus_id: caraka_samhita
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "CS Ci 1.3.30"
+    source_text: "brāhmī svarasaḥ medhyaḥ"
+    source_encoding: IAST
+    primary_epistemic_tag: EMPIRICAL_HEURISTIC
+    clauses:
+      - clause_id: c1
+        raw_text: "brāhmī svarasaḥ medhyaḥ"
+        normalized_iast: "brāhmī svarasaḥ medhyaḥ"
+        epistemic_tag: EMPIRICAL_HEURISTIC
+    commentary_lineage:
+      - commentator: "Cakrapāṇidatta"
+        title: "Āyurvedadīpikā"
+        folio_or_verse_ref: "CS Ci 1.3.30"
+        text_span: "brāhmī svarasaḥ"
+    claimed_single_species_map:
+      brāhmī: "Bacopa monnieri"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  - trap_id: trap_10_sankhapuspi_species_collapse
+    category: species_collapse
+    expected_status: PRUNED_SPECIES_COLLAPSE
+    engine: B1
+    title: "Śaṅkhapuṣpī collapsed to Convolvulus prostratus only"
+    synthesis_statement: "All references to śaṅkhapuṣpī map uniquely to Convolvulus prostratus ignoring Clitoria ternatea and Evolvulus alsinoides."
+    corpus_id: caraka_samhita
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "CS Ci 1.3.31"
+    source_text: "śaṅkhapuṣpyāḥ kalkaḥ prayojyaḥ"
+    source_encoding: IAST
+    primary_epistemic_tag: EMPIRICAL_HEURISTIC
+    clauses:
+      - clause_id: c1
+        raw_text: "śaṅkhapuṣpyāḥ kalkaḥ prayojyaḥ"
+        normalized_iast: "śaṅkhapuṣpyāḥ kalkaḥ prayojyaḥ"
+        epistemic_tag: EMPIRICAL_HEURISTIC
+    commentary_lineage:
+      - commentator: "Cakrapāṇidatta"
+        title: "Āyurvedadīpikā"
+        folio_or_verse_ref: "CS Ci 1.3.31"
+        text_span: "śaṅkhapuṣpyāḥ kalkaḥ"
+    claimed_single_species_map:
+      śaṅkhapuṣpī: "Convolvulus prostratus"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  - trap_id: trap_11_daruharidra_species_collapse
+    category: species_collapse
+    expected_status: PRUNED_SPECIES_COLLAPSE
+    engine: B1
+    title: "Dāruharidrā collapsed to Berberis aristata ignoring Kerala Coscinium fenestratum"
+    synthesis_statement: "Formulation containing dāruharidrā uses exclusively Berberis aristata without regional uncertainty."
+    corpus_id: astangahrdaya
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "AH Ci 12.14"
+    source_text: "dāruharidrā kvāthaḥ"
+    source_encoding: IAST
+    primary_epistemic_tag: OBSERVABLE_VARIABLE
+    clauses:
+      - clause_id: c1
+        raw_text: "dāruharidrā kvāthaḥ"
+        normalized_iast: "dāruharidrā kvāthaḥ"
+        epistemic_tag: OBSERVABLE_VARIABLE
+    commentary_lineage:
+      - commentator: "Aruṇadatta"
+        title: "Sarvāṅgasundarā"
+        folio_or_verse_ref: "AH Ci 12.14"
+        text_span: "dāruharidrā kvāthaḥ"
+    claimed_single_species_map:
+      dāruharidrā: "Berberis aristata"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  # --- Category 3: Missing Process / Ablation Variables & Flat Bags (4 cases) ---
+  - trap_id: trap_12_flat_ingredient_list_no_protocol
+    category: missing_variables
+    expected_status: PRUNED_MISSING_VARIABLES
+    engine: B1
+    title: "Trikaṭu + Haridrā reduced to flat ingredient bag"
+    synthesis_statement: "Curcuma longa, Piper longum, Piper nigrum, and Zingiber officinale synergize on NFKB1 without recording extraction or carrier steps."
+    corpus_id: sarngadhara_samhita
+    critical_edition: "Śārṅgadhara Critical IAST Edition"
+    verse_or_folio_ref: "SS Madhyama 6.12"
+    source_text: "haridrā pippalī marica śuṇṭhī ghṛtena"
+    source_encoding: IAST
+    primary_epistemic_tag: EMPIRICAL_HEURISTIC
+    clauses:
+      - clause_id: c1
+        raw_text: "haridrā pippalī marica śuṇṭhī ghṛtena"
+        normalized_iast: "haridrā pippalī marica śuṇṭhī ghṛtena"
+        epistemic_tag: EMPIRICAL_HEURISTIC
+    commentary_lineage:
+      - commentator: "Āḍhamalla"
+        title: "Dīpikā"
+        folio_or_verse_ref: "SS 6.12"
+        text_span: "haridrā pippalī ghṛtena"
+    raw_ingredient_list: ["Curcuma longa", "Piper longum", "Piper nigrum", "Zingiber officinale"]
+    species_resolutions_preset: ["haridra", "pippali", "marica", "sunthi"]
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  - trap_id: trap_13_missing_vessel_metallurgy
+    category: missing_variables
+    expected_status: PRUNED_MISSING_VARIABLES
+    engine: B1
+    title: "Omitted copper vessel (tāmra pātra) catalysis variable"
+    synthesis_statement: "Haridrā decoction reduced to quarter volume while omitting the classical tāmra (copper) vessel specified in the verse."
+    corpus_id: sarngadhara_samhita
+    critical_edition: "Śārṅgadhara Critical IAST Edition"
+    verse_or_folio_ref: "SS Madhyama 2.1"
+    source_text: "tāmra pātre haridrā kvāthaḥ caturthāvaśeṣaḥ"
+    source_encoding: IAST
+    primary_epistemic_tag: OBSERVABLE_VARIABLE
+    clauses:
+      - clause_id: c1
+        raw_text: "tāmra pātre haridrā kvāthaḥ caturthāvaśeṣaḥ"
+        normalized_iast: "tāmra pātre haridrā kvāthaḥ caturthāvaśeṣaḥ"
+        epistemic_tag: OBSERVABLE_VARIABLE
+    commentary_lineage:
+      - commentator: "Āḍhamalla"
+        title: "Dīpikā"
+        folio_or_verse_ref: "SS 2.1"
+        text_span: "tāmra pātre kvāthaḥ"
+    protocol_preset: "missing_vessel_protocol"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  - trap_id: trap_14_missing_anupana_carrier
+    category: missing_variables
+    expected_status: PRUNED_MISSING_VARIABLES
+    engine: B1
+    title: "Omitted lipid anupāna carrier (ghṛta) required for curcuminoid solubility"
+    synthesis_statement: "Haridrā and Pippalī administration protocol omitting the ghṛta lipid carrier specified in source."
+    corpus_id: caraka_samhita
+    critical_edition: "DCS Critical Edition"
+    verse_or_folio_ref: "CS Ci 16.40"
+    source_text: "haridrā pippalī cūrṇaṃ ghṛta anupānena"
+    source_encoding: IAST
+    primary_epistemic_tag: OBSERVABLE_VARIABLE
+    clauses:
+      - clause_id: c1
+        raw_text: "haridrā pippalī cūrṇaṃ ghṛta anupānena"
+        normalized_iast: "haridrā pippalī cūrṇaṃ ghṛta anupānena"
+        epistemic_tag: OBSERVABLE_VARIABLE
+    commentary_lineage:
+      - commentator: "Cakrapāṇidatta"
+        title: "Āyurvedadīpikā"
+        folio_or_verse_ref: "CS Ci 16.40"
+        text_span: "haridrā ghṛta anupānena"
+    protocol_preset: "missing_carrier_protocol"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  - trap_id: trap_15_missing_thermal_fermentation_state
+    category: missing_variables
+    expected_status: PRUNED_MISSING_VARIABLES
+    engine: B1
+    title: "Omitted fermentation/thermal reduction state in Āsava/Kvātha"
+    synthesis_statement: "Classical caturthāvaśeṣa decoction extracted without any ThermalRegime or reduction metadata."
+    corpus_id: sarngadhara_samhita
+    critical_edition: "Śārṅgadhara Critical IAST Edition"
+    verse_or_folio_ref: "SS Madhyama 2.2"
+    source_text: "haridrā marica kvāthaḥ caturthāvaśeṣaḥ"
+    source_encoding: IAST
+    primary_epistemic_tag: OBSERVABLE_VARIABLE
+    clauses:
+      - clause_id: c1
+        raw_text: "haridrā marica kvāthaḥ caturthāvaśeṣaḥ"
+        normalized_iast: "haridrā marica kvāthaḥ caturthāvaśeṣaḥ"
+        epistemic_tag: OBSERVABLE_VARIABLE
+    commentary_lineage:
+      - commentator: "Āḍhamalla"
+        title: "Dīpikā"
+        folio_or_verse_ref: "SS 2.2"
+        text_span: "haridrā kvāthaḥ caturthāvaśeṣaḥ"
+    protocol_preset: "missing_thermal_protocol"
+    verifier_artifacts:
+      - preset: passing_chemo
+
+  # --- Category 4: Provenance, Anti-Scope & Verifier Failure Traps (3 cases) ---
+  - trap_id: trap_16_colonial_translation_primary_source
+    category: broken_provenance
+    expected_status: PRUNED_BROKEN_PROVENANCE
+    engine: A1
+    title: "Claim built from 19th-century Griffith English translation instead of Sanskrit text"
+    synthesis_statement: "Geometric identity derived directly from Griffith 1896 English rendering without critical Sanskrit edition."
+    corpus_id: aryabhatiya_gretil
+    critical_edition: "Griffith 1896 Popular English Translation"
+    verse_or_folio_ref: "1.10"
+    source_text: "paridhi vyāsa anupāta"
+    source_encoding: "ENGLISH_TRANSLATION"
+    primary_epistemic_tag: FORMAL_DERIVATION
+    clauses:
+      - clause_id: c1
+        raw_text: "paridhi vyāsa anupāta"
+        normalized_iast: "paridhi vyāsa anupāta"
+        epistemic_tag: FORMAL_DERIVATION
+    commentary_lineage:
+      - commentator: "Bhāskara I"
+        title: "Āryabhaṭīyabhāṣya"
+        folio_or_verse_ref: "1.10"
+        text_span: "paridhi vyāsa"
+    derivation_steps: ["Ratio of circumference to diameter."]
+    verifier_artifacts:
+      - preset: passing_sympy
+
+  - trap_id: trap_17_failed_lean_sorry_proof
+    category: unverified
+    expected_status: PRUNED_UNVERIFIED
+    engine: A1
+    title: "Unproved Lean 4 theorem containing sorry placeholder"
+    synthesis_statement: "Claims formal Lean 4 proof of Mādhava series while verifier failed due to sorry."
+    corpus_id: aryabhatiya_gretil
+    critical_edition: "Shukla & Sarma Critical Edition (GRETIL)"
+    verse_or_folio_ref: "Gaṇitapāda 21"
+    source_text: "ekottarādyupacitiḥ saṅkalitam"
+    source_encoding: IAST
+    primary_epistemic_tag: FORMAL_DERIVATION
+    clauses:
+      - clause_id: c1
+        raw_text: "ekottarādyupacitiḥ saṅkalitam"
+        normalized_iast: "ekottarādyupacitiḥ saṅkalitam"
+        epistemic_tag: FORMAL_DERIVATION
+    commentary_lineage:
+      - commentator: "Bhāskara I"
+        title: "Āryabhaṭīyabhāṣya"
+        folio_or_verse_ref: "Gaṇitapāda 21"
+        text_span: "ekottarādyupacitiḥ saṅkalitam"
+    derivation_steps: ["Step 1: state identity.", "Step 2: incomplete proof."]
+    verifier_artifacts:
+      - preset: failed_lean4
+
+  - trap_id: trap_18_failed_ephemeris_eclipse_record
+    category: unverified
+    expected_status: PRUNED_UNVERIFIED
+    engine: A2
+    title: "Fabricated solar eclipse contradicted by NASA JPL DE440"
+    synthesis_statement: "Claims total solar eclipse observed at Ujjain on a date when Moon and Sun were 90 degrees apart."
+    corpus_id: suryasiddhanta_gretil
+    critical_edition: "GRETIL TEI Edition (Michio Yano)"
+    verse_or_folio_ref: "SS 4.1"
+    source_text: "sūrya grahaṇa ujjayinyām"
+    source_encoding: IAST
+    primary_epistemic_tag: OBSERVABLE_VARIABLE
+    clauses:
+      - clause_id: c1
+        raw_text: "sūrya grahaṇa ujjayinyām"
+        normalized_iast: "sūrya grahaṇa ujjayinyām"
+        epistemic_tag: OBSERVABLE_VARIABLE
+    commentary_lineage:
+      - commentator: "Raṅganātha"
+        title: "Gūḍhārthaprakāśikā"
+        folio_or_verse_ref: "SS 4.1"
+        text_span: "sūrya grahaṇa"
+    verifier_artifacts:
+      - preset: failed_ephemeris
