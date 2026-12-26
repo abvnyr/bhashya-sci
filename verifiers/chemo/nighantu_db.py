@@ -1812,6 +1812,165 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             },
         ],
     },
+    # Wave 11 dravyas (106–115 — 5-Millennium & 15-Mechanism Edition!)
+    "kapittha": {
+        "classical_term_iast": "kapittha",
+        "classical_term_slp1": "kapitTa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Limonia acidissima",
+                "plant_part": "unripe & ripe fruit pulp (Dadhittha / Kapipriya; classical Atisāra, Grahaṇī, Hikkā & Chardi astringent fruit)",
+                "probability": 1.0,
+                "region": "Pan-Indian dry deciduous plains (Aṣṭāṅgahṛdaya Sū. 6, Ci. 9 Kapitthāṣṭaka & Caraka Sū. 27)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Āmrādiphalavarga 55-58", "Aṣṭāṅgahṛdaya Ci. 9"),
+                "taxon_or_db_id": "IMPPAT:Limonia_acidissima",
+            }
+        ],
+    },
+    "sati": {
+        "classical_term_iast": "śaṭī",
+        "classical_term_slp1": "SawI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Hedychium spicatum",
+                "plant_part": "aromatic rhizome (Karcūra-paired / Gandhapalāśī; Caraka Sū. 4 Śvāsahara & Hikkānigrahaṇa rhizome)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan temperate slopes (Caraka Sū. 4.37 Śvāsahara Daśemāni & Bhāvaprakāśa Karpūrādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 99-100", "Caraka Sū. 4.37"),
+                "taxon_or_db_id": "IMPPAT:Hedychium_spicatum",
+            }
+        ],
+    },
+    "murva": {
+        "classical_term_iast": "mūrvā",
+        "classical_term_slp1": "mUrvA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Marsdenia tenacissima",
+                "plant_part": "fibrous root (Madhurasā / Pīluparṇī; Northern/AFI primary Mūrvā taxon for Jvara, Prameha & Hṛdroga)",
+                "probability": 0.55,
+                "region": "Northern & Central India (Aṣṭāṅgahṛdaya Sū. 15, Ci. 1 & AFI Part I Mūrvā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 244-245", "Aṣṭāṅgahṛdaya Ci. 1"),
+                "taxon_or_db_id": "IMPPAT:Marsdenia_tenacissima",
+            },
+            {
+                "scientific_name": "Chonemorpha fragrans",
+                "plant_part": "woody root bark (Perumkurumba / Southern Kerala Mūrvā taxon in Paṭolādi & Āragvadhādi Gaṇas)",
+                "probability": 0.45,
+                "region": "Kerala & Western Ghats clinical tradition (Aṣṭāṅgahṛdaya Sū. 15 & Southern Nighaṇṭu practice)",
+                "nighantu_citations": ("Aṣṭāṅgahṛdaya Sū. 15", "Rāja Nighaṇṭu Guḍūcyādi"),
+                "taxon_or_db_id": "IMPPAT:Chonemorpha_fragrans",
+            },
+        ],
+    },
+    "asoka": {
+        "classical_term_iast": "aśoka",
+        "classical_term_slp1": "aSoka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Saraca asoca",
+                "plant_part": "stem bark (Vigataśoka / Tāmrapallava / Gataśoka; classical Asṛgdara, Vedanāsthāpana & Rodhrādi Gaṇa uterine astringent)",
+                "probability": 1.0,
+                "region": "Western Ghats, Eastern & Pan-Indian (Aṣṭāṅgahṛdaya Sū. 15 Rodhrādi, Ci. 3 & Aṣṭāṅganighaṇṭu 1)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Puṣpavarga 47-48", "Aṣṭāṅganighaṇṭu 1"),
+                "taxon_or_db_id": "IMPPAT:Saraca_asoca",
+            }
+        ],
+    },
+    "tambula": {
+        "classical_term_iast": "tāmbūla",
+        "classical_term_slp1": "tAmbUla",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Piper betle",
+                "plant_part": "fresh pungent leaf (Nāgavallī / Nāginī; classical Dinacaryā oral-mucosal, Śleṣmaghna & Rasaśāstra Bhāvanā leaf)",
+                "probability": 1.0,
+                "region": "Pan-Indian tropical cultivation (Aṣṭāṅgahṛdaya Sū. 2, Caraka Sū. 5 & Bhāvaprakāśa Guḍūcyādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 12-16", "Aṣṭāṅgahṛdaya Sū. 2"),
+                "taxon_or_db_id": "IMPPAT:Piper_betle",
+            }
+        ],
+    },
+    "katphala": {
+        "classical_term_iast": "kaṭphala",
+        "classical_term_slp1": "kawPala",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Myrica esculenta",
+                "plant_part": "aromatic astringent stem bark (Somavalka / Kaidarya; classical Kāsa, Śvāsa, Pratiśyāya & Jvara Kaṭphalādi Kvātha bark)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan temperate belt (Aṣṭāṅgahṛdaya Sū. 15, Ci. 1 & Ci. 3 Kaṭphalādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 180-182", "Aṣṭāṅgahṛdaya Ci. 1"),
+                "taxon_or_db_id": "IMPPAT:Myrica_esculenta",
+            }
+        ],
+    },
+    "varuna": {
+        "classical_term_iast": "varuṇa",
+        "classical_term_slp1": "varuRa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Crateva nurvala",
+                "plant_part": "stem bark (Tiktasāka / Setu; lead herb of Varuṇādi Gaṇa for Aśmarī urolithiasis, Medoroga & Vidradhi)",
+                "probability": 1.0,
+                "region": "Pan-Indian riverine plains (Aṣṭāṅgahṛdaya Sū. 15 Varuṇādi Gaṇa & Suśruta Ci. 7 Aśmarī)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Vaṭādi Varga 65-67", "Aṣṭāṅgahṛdaya Sū. 15"),
+                "taxon_or_db_id": "IMPPAT:Crateva_nurvala",
+            }
+        ],
+    },
+    "jambu": {
+        "classical_term_iast": "jambū",
+        "classical_term_slp1": "jambU",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Syzygium cumini",
+                "plant_part": "seed kernel, bark & fruit (Mahāskandhā / Phalendrā; classical Prameha, Atisāra & Nyagrodhādi Gaṇa astringent)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Aṣṭāṅgahṛdaya Sū. 15 Nyagrodhādi, Ci. 9 & Caraka Sū. 4 Chardinigrahaṇa)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Āmrādiphalavarga 67-70", "Aṣṭāṅgahṛdaya Sū. 15"),
+                "taxon_or_db_id": "IMPPAT:Syzygium_cumini",
+            }
+        ],
+    },
+    "puga": {
+        "classical_term_iast": "pūga",
+        "classical_term_slp1": "pUga",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Areca catechu",
+                "plant_part": "betel-nut endosperm (Guvāka / Pūgaphala; Dhanvantarinighaṇṭu flags raw seed as saṃmohakṛt; processed with slaked lime Ca(OH)2 Cūrṇa or boiled — carries IARC Group 1 watch!)",
+                "probability": 1.0,
+                "region": "Coastal, Southern & Eastern India (Aṣṭāṅgahṛdaya Utt. 13, Dhanvantarinighaṇṭu Candanādi & Bhāvaprakāśa)",
+                "nighantu_citations": ("Dhanvantarinighaṇṭu Candanādivarga", "Nighaṇṭuśeṣa 1"),
+                "taxon_or_db_id": "IMPPAT:Areca_catechu",
+            }
+        ],
+    },
+    "methika": {
+        "classical_term_iast": "methikā",
+        "classical_term_slp1": "meTikA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Trigonella foenum-graecum",
+                "plant_part": "aromatic seed (Methī / Bahupattrikā; lead seed of Bhāvaprakāśa Caturbīja for Vātaśamana, Dīpana & Prameha)",
+                "probability": 1.0,
+                "region": "Northern, Western & Pan-Indian (Bhāvaprakāśa Harītakyādi Caturbīja & Rasamañjarī 6)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 93-95", "Madanapāla Nighaṇṭu 2"),
+                "taxon_or_db_id": "IMPPAT:Trigonella_foenum-graecum",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -3649,6 +3808,195 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "toxicity_class": "Taxane antimitotic microtubule stabilizer in secondary Tālīsapatra market taxon Taxus wallichiana (live ChEMBL 16 human hits, TUBB3 IC50 7.7 nM, pChEMBL 8.11; critical chemo-taxonomic QC alert vs Abies webbiana!)",
         },
     ],
+    # Wave 11 species phytochemicals (10 new species → 137 total species!)
+    "Limonia acidissima": [
+        {
+            "compound_name": "bergapten",
+            "smiles": "COC1=C2C=CC(=O)OC2=CC3=C1C=CO3",
+            "pubchem_cid": 2355,
+            "chembl_id": "CHEMBL24171",
+            "targets": ("CYP1A1", "CYP3A4", "ESR1", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean furanocoumarin (live ChEMBL CYP1A1 Ki 60.0 nM, pChEMBL 7.22; carries phototoxicity / CYP1A1 MBI watch)",
+        },
+        {
+            "compound_name": "marmesin",
+            "smiles": "CC(C)(C1CC2=C(O1)C=C3C(=C2)C=CC(=O)O3)O",
+            "pubchem_cid": 334704,
+            "chembl_id": "CHEMBL442813",
+            "targets": ("ACHE", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS-clean dihydrofuranocoumarin (QED 0.780; Kapittha fruit pulp)",
+        },
+    ],
+    "Hedychium spicatum": [
+        {
+            "compound_name": "hedychenone",
+            "smiles": "CC1=CC(=O)C2C(CCCC2(C1C=CC3=COC=C3)C)(C)C",
+            "pubchem_cid": 12067184,
+            "chembl_id": "CHEMBL450467",
+            "targets": ("NFKB1", "PTGS2", "TNF", "ALOX5"),
+            "bioavailability_role": "100% PAINS-clean labdane furanoditerpene (QED 0.744; Śaṭī bronchodilator rhizome)",
+        },
+        {
+            "compound_name": "ethyl_4_methoxycinnamate",
+            "smiles": "CCOC(=O)C=CC1=CC=C(C=C1)OC",
+            "pubchem_cid": 5281783,
+            "chembl_id": "CHEMBL95956",
+            "targets": ("PTGS2", "ALOX5", "NFKB1", "IL6"),
+            "bioavailability_role": "100% PAINS-clean phenylpropanoid ester (Śaṭī anti-inflammatory volatile)",
+        },
+    ],
+    "Chonemorpha fragrans": [
+        {
+            "compound_name": "bergenin",
+            "smiles": "COC1=C(O)C=C2C(=O)O[C@H]3[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]3C2=C1O",
+            "pubchem_cid": 66065,
+            "chembl_id": "CHEMBL273019",
+            "targets": ("IL6", "TNF", "NFKB1", "PPARG"),
+            "bioavailability_role": "100% PAINS-clean C-glucosyl isocoumarin (live ChEMBL IL6 pChEMBL 6.68; Southern Kerala Mūrvā taxon)",
+        },
+        {
+            "compound_name": "d_pinitol",
+            "smiles": "COC1C(C(C(C(C1O)O)O)O)O",
+            "pubchem_cid": 164619,
+            "chembl_id": "CHEMBL4303180",
+            "targets": ("INSR", "SLC2A4", "AKT1", "PPARG"),
+            "bioavailability_role": "100% PAINS-clean insulin-sensitizing cyclitol (Mūrvā / Prameha axis)",
+        },
+    ],
+    "Saraca asoca": [
+        {
+            "compound_name": "epicatechin",
+            "smiles": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+            "pubchem_cid": 72276,
+            "chembl_id": "CHEMBL583912",
+            "targets": ("SNCA", "CSNK2A1", "PTGS2", "NFKB1"),
+            "bioavailability_role": "Live ChEMBL 7 human hits, SNCA IC50 800 nM (pChEMBL 6.10; Aśoka bark flavan-3-ol; PAINS catechol watch)",
+        },
+        {
+            "compound_name": "procyanidin_b2",
+            "smiles": "C1C(C(OC2=C1C(=CC(=C2C3C(C(OC4=CC(=CC(=C34)O)O)C5=CC(=C(C=C5)O)O)O)O)O)C6=CC(=C(C=C6)O)O)O",
+            "pubchem_cid": 122738,
+            "chembl_id": "CHEMBL38714",
+            "targets": ("SNCA", "NFKB1", "ESR1", "PTGS2"),
+            "bioavailability_role": "Live ChEMBL SNCA IC50 4.3 µM (pChEMBL 5.37; condensed tannin astringent marker; PAINS catechol watch)",
+        },
+    ],
+    "Piper betle": [
+        {
+            "compound_name": "chavibetol",
+            "smiles": "COC1=C(C=C(C=C1)CC=C)O",
+            "pubchem_cid": 596375,
+            "chembl_id": "CHEMBL259093",
+            "targets": ("PTGS2", "NFKB1", "TRPA1", "TNF"),
+            "bioavailability_role": "100% PAINS-clean phenylpropene (QED 0.693; Tāmbūla betel-leaf volatile)",
+        },
+        {
+            "compound_name": "hydroxychavicol",
+            "smiles": "C=CCC1=CC(=C(C=C1)O)O",
+            "pubchem_cid": 70775,
+            "chembl_id": "CHEMBL111134",
+            "targets": ("PTGS2", "NFKB1", "IL6", "TP53"),
+            "bioavailability_role": "Live ChEMBL XDH IC50 16.7 µM (pChEMBL 4.78; Tāmbūla allylpyrocatechol; PAINS catechol watch)",
+        },
+    ],
+    "Myrica esculenta": [
+        {
+            "compound_name": "myricitrin",
+            "smiles": "CC1C(C(C(C(O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)O)C4=CC(=C(C(=C4)O)O)O)O)O)O",
+            "pubchem_cid": 5281673,
+            "chembl_id": "CHEMBL522983",
+            "targets": ("TDP1", "TOP1", "NFKB1", "PTGS2"),
+            "bioavailability_role": "Flavonol rhamnoside prodrug (live ChEMBL 6 hits, TDP1 891.3 nM / pChEMBL 6.05; thermally/fermentatively deglycosylated to myricetin; PAINS pyrogallol watch)",
+        },
+        {
+            "compound_name": "myricetin",
+            "smiles": "O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12",
+            "pubchem_cid": 5281672,
+            "chembl_id": "CHEMBL164",
+            "targets": ("CSNK2A1", "AKT1", "NFKB1", "TP53", "MAPT"),
+            "bioavailability_role": "Post-Saṃskāra deglycosylated bio-active flavonol aglycone (-146.14 Da, -1 rhamnoside acetal; live ChEMBL 79 human hits, pChEMBL 6.05 → 9.60; honest PAINS pyrogallol watch!)",
+        },
+    ],
+    "Crateva nurvala": [
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "UGT1A1", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpene (live ChEMBL CES1 100 nM / pChEMBL 7.00; Varuṇa anti-urolithic marker)",
+        },
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("F2", "LDLR", "NFKB1", "IL6"),
+            "bioavailability_role": "100% PAINS-clean phytosterol (live ChEMBL F2 Ki 267.2 nM, pChEMBL 6.57)",
+        },
+    ],
+    "Syzygium cumini": [
+        {
+            "compound_name": "ellagic_acid",
+            "smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+            "pubchem_cid": 5281855,
+            "chembl_id": "CHEMBL6246",
+            "targets": ("CSNK2A1", "TP53", "AKT1", "NFKB1"),
+            "bioavailability_role": "Live ChEMBL 80 human hits, CSNK2A1 Ki 20.0 nM (pChEMBL 7.70; Jambū seed/bark polyphenol; PAINS catechol watch)",
+        },
+        {
+            "compound_name": "betulinic_acid",
+            "smiles": "CC(=C)[C@@H]1CC[C@]2(CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)[C@@H]12)C(=O)O",
+            "pubchem_cid": 64971,
+            "chembl_id": "CHEMBL1077204",
+            "targets": ("KIF11", "CDK1", "PPARG", "SLC2A4"),
+            "bioavailability_role": "100% PAINS-clean lupane triterpene (live ChEMBL KIF11 8 nM / pChEMBL 8.10; Jambū antidiabetic/antiproliferative triterpene)",
+        },
+    ],
+    "Areca catechu": [
+        {
+            "compound_name": "arecoline",
+            "smiles": "CN1CCC=C(C1)C(=O)OC",
+            "pubchem_cid": 2230,
+            "chembl_id": "CHEMBL7303",
+            "targets": ("CHRM1", "CHRM3", "ACHE"),
+            "toxicity_class": "Raw Pūga muscarinic parasympathomimetic alkaloid (live ChEMBL 32 hits, CHRM1 Ki 14.0 nM / pChEMBL 7.85; Dhanvantarinighaṇṭu saṃmohakṛt; IARC Group 1 betel-quid carcinogen watch!)",
+        },
+        {
+            "compound_name": "arecaidine",
+            "smiles": "CN1CCC=C(C1)C(=O)O",
+            "pubchem_cid": 10355,
+            "chembl_id": "CHEMBL432561",
+            "targets": ("GABRA1",),
+            "bioavailability_role": "Alkaline slaked-lime Ca(OH)2 ester-hydrolysis metabolite (-14.03 Da, -1 methyl ester, +1 -COOH; CHRM1 pChEMBL 7.85 → 0 active hits; 0 PAINS; chronic oral submucous fibrosis / IARC Group 1 safety warning retained!)",
+        },
+    ],
+    "Trigonella foenum-graecum": [
+        {
+            "compound_name": "trigonelline",
+            "smiles": "C[N+]1=CC=CC(=C1)C(=O)[O-]",
+            "pubchem_cid": 5570,
+            "chembl_id": "CHEMBL350675",
+            "targets": ("INSR", "SLC2A4", "PPARG", "NFE2L2"),
+            "bioavailability_role": "100% PAINS-clean pyridinium betaine alkaloid (Methikā glycemic & Nrf2 modulator)",
+        },
+        {
+            "compound_name": "4_hydroxyisoleucine",
+            "smiles": "CC(C(C)O)C(C(=O)O)N",
+            "pubchem_cid": 2773624,
+            "chembl_id": "CHEMBL4101687",
+            "targets": ("INSR", "SLC2A4", "AKT1"),
+            "bioavailability_role": "100% PAINS-clean insulinotropic branched hydroxy-amino acid (Methikā seed)",
+        },
+        {
+            "compound_name": "diosgenin",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CC=C6C5(CCC(C6)O)C)C)C)OC1",
+            "pubchem_cid": 99474,
+            "chembl_id": "CHEMBL412437",
+            "targets": ("PPARG", "ESR1", "NFKB1", "STAT3"),
+            "bioavailability_role": "100% PAINS-clean steroidal sapogenin (Methikā / Caturbīja lipid & metabolic regulator)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12.5 high-confidence >= 0.700) for deterministic synergy scoring
@@ -3914,6 +4262,35 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("IKBKB", "MAPK14", 0.735),
     ("IKBKB", "IL6", 0.731),
     ("F2", "IL6", 0.712),
+    # Wave 11 live STRING v12.5 PPI edges (255–282 — 282 high-confidence human PPI edges!)
+    ("APP", "SNCA", 0.999),
+    ("CSNK2A1", "TP53", 0.999),
+    ("MAPT", "SNCA", 0.999),
+    ("TDP1", "TOP1", 0.993),
+    ("KIF11", "CDK1", 0.991),
+    ("UGT1A1", "CYP1A1", 0.974),
+    ("AURKA", "KIF11", 0.962),
+    ("CYP1A1", "CYP3A4", 0.960),
+    ("SLC2A4", "AKT1", 0.944),
+    ("PPARG", "SLC2A4", 0.943),
+    ("INSR", "SLC2A4", 0.939),
+    ("CYP1A1", "CYP2D6", 0.937),
+    ("EGFR", "SNCA", 0.932),
+    ("CSNK2A1", "CDK1", 0.929),
+    ("CSNK2A1", "SNCA", 0.923),
+    ("CSNK2A1", "AKT1", 0.835),
+    ("UGT1A1", "CES1", 0.824),
+    ("CSNK2A1", "MAPT", 0.820),
+    ("TP53", "SLC2A4", 0.799),
+    ("AKT1", "SNCA", 0.747),
+    ("EGFR", "INSR", 0.747),
+    ("CYP1A1", "ESR1", 0.734),
+    ("PPARG", "INSR", 0.734),
+    ("SLC2A4", "TNF", 0.724),
+    ("MAOA", "SNCA", 0.722),
+    ("TDP1", "PARP1", 0.715),
+    ("INSR", "AKT1", 0.704),
+    ("CASP3", "SNCA", 0.700),
 )
 
 

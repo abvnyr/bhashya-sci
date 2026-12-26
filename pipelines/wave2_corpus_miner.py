@@ -145,6 +145,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "puskaramula": ("puṣkaramūl", "pauṣkar"),
     "kancanara": ("kāñcanār", "kovidār"),
     "talisapatra": ("tālīsa", "tālīśa"),
+    # Wave 11 dravyas (106–115 — 5-Millennium & 15-Mechanism Edition!) with homonym-safe stems
+    "kapittha": ("kapitth", "dadhitth"),
+    "sati": ("śaṭī", "śaṭi", "karcūr"),
+    "murva": ("mūrvā", "mūrva", "madhurasā"),
+    "asoka": ("aśokabīj", "aśokatvak", "aśokāriṣṭ", "vigataśok", "gataśok", " aśoka", "aśoko "),
+    "tambula": ("tāmbūl", "nāgavall"),
+    "katphala": ("kaṭphal",),
+    "varuna": ("varuṇa", "varuṇādi"),
+    "jambu": ("jambū", "jambv"),
+    "puga": ("pūga", "pūgī", "guvāka"),
+    "methika": ("methik", "methī"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -259,6 +270,8 @@ def _extract_present_keys(
             "rasakarpūra", "rasakarpūr",
             "aṅgabhaṅgā", "kṣatabhaṅgā", "pattrabhaṅgā", "asthibhaṅgā", "pādabhaṅgā", "bāhubhaṅgā", "bhagnabhaṅgā",
             "rudantī", "sīdantī", "vadantī", "khādantī",
+            "kāmaśok", "lobhaśok", "krodhaśok", "bhayaśok", "dhyānaśok", "duḥkhaśok", "aśokarohiṇ",
+            "jambuk", "jambūk", "mitrāvaruṇ", "indravaruṇ", "devavaruṇ", "agnivaruṇ",
         ):
             cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
@@ -447,7 +460,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(105)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(115)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -536,7 +549,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 40-cocktail optimization."""
+    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 44-cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -587,6 +600,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Kāñcanāra Guggulu Endocrine/Lymph Core (Kāñcanāra-Guggulu-Triphalā-Trikaṭu)", ["kancanara", "guggulu", "haritaki", "bibhitaka", "amalaki", "sunthi", "marica", "pippali"]),
         ("Puṣkaramūlādi Śvāsa–Hṛdroga Core (Puṣkaramūla-Śuṇṭhī-Guḍūcī-Kaṇṭakārī-Pippalī)", ["puskaramula", "sunthi", "guduci", "kantakari", "pippali"]),
         ("Bhṛṅgarāja–Kākamācī–Jīvantī Hepatoprotective Rasāyana (Bhṛṅgarāja-Kākamācī-Jīvantī-Āmalakī-Kaṭukī)", ["bhrngaraja", "kakamaci", "jivanti", "amalaki", "katuki"]),
+        # Wave 11 portfolios (41–44 — 5-Millennium & 15-Mechanism Edition!)
+        ("Varuṇādi Gaṇa Anti-Medas & Aśmarī Core (Varuṇa-Śatāvarī-Citraka-Bilva-Mūrvā-Pāṣāṇabheda)", ["varuna", "satavari", "citraka", "bilva", "murva", "pasanabheda"]),
+        ("Śvāsahara Śaṭyādi Decamer Core (Śaṭī-Puṣkaramūla-Elā-Hiṅgu-Tulasī-Jīvantī-Kaṭphala)", ["sati", "puskaramula", "ela", "hingu", "tulasi", "jivanti", "katphala"]),
+        ("Kapittha–Jambū–Bilva Atīsāra Astringent Pentad (Kapittha-Jambū-Bilva-Yavānī-Dāḍima)", ["kapittha", "jambu", "bilva", "yavani", "dadima"]),
+        ("Caturbīja–Aśoka Metabolic & Hemostatic Pentad (Methikā-Kṛṣṇajīraka-Yavānī-Aśoka-Lodhra)", ["methika", "krsnajiraka", "yavani", "asoka", "lodhra"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

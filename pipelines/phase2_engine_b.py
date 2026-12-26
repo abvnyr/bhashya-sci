@@ -23,6 +23,7 @@ from pipelines.wave7_engine_b import build_wave7_formulations
 from pipelines.wave8_engine_b import build_wave8_formulations
 from pipelines.wave9_engine_b import build_wave9_formulations
 from pipelines.wave10_engine_b import build_wave10_formulations
+from pipelines.wave11_engine_b import build_wave11_formulations
 from schemas.pharmacology import (
     ProcessOperation,
     ProtocolEdge,
@@ -545,7 +546,7 @@ def build_phase2_formulations() -> list[dict[str, Any]]:
                 ),
             ),
         },
-    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote) + build_wave7_formulations(_extract_dcs_quote) + build_wave8_formulations(_extract_dcs_quote) + build_wave9_formulations(_extract_dcs_quote) + build_wave10_formulations(_extract_dcs_quote)
+    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote) + build_wave7_formulations(_extract_dcs_quote) + build_wave8_formulations(_extract_dcs_quote) + build_wave9_formulations(_extract_dcs_quote) + build_wave10_formulations(_extract_dcs_quote) + build_wave11_formulations(_extract_dcs_quote)
 
 
 def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, Any]) -> dict[str, Any]:
@@ -761,6 +762,15 @@ def run_phase2_pipeline(
         ("edge_b1_bhrngaraja_patoladi_yakrt", "b1_dossier_78_bhrngaraja_kakamaci_yakrt_ghrta", "b1_dossier_67_patoladi_gana_hepatoprotective_kvatha", "SYNERGIZES_WITH"),
         ("edge_b1_padmaka_kamala_cooling", "b1_dossier_79_padmaka_priyangu_candana_daha_hima", "b1_dossier_68_kamala_lodhra_usira_raktapitta_hima", "SYNERGIZES_WITH"),
         ("edge_b1_satapuspa_vaca_rasna", "b1_dossier_80_satapuspa_vaca_devadaru_vata_taila", "b1_dossier_28_rasna_devadaru_eranda_guggulu", "SYNERGIZES_WITH"),
+        # Wave 11 pharmacology edges (dossiers 81–88; 15-Mechanism Śodhana Atlas + 115-Dravya / 282-PPI Network!)
+        ("edge_b2_puga_parasika_chrm", "b2_dossier_81_puga_tambula_curna_shodhana", "b2_dossier_65_parasikayavani_shodhana", "SHARES_TARGET_PATHWAY"),
+        ("edge_b2_katphala_vijaya_bioact", "b2_dossier_82_katphala_samskara_bioactivation", "b2_dossier_57_vijaya_shodhana", "SHARES_TARGET_PATHWAY"),
+        ("edge_b1_varunadi_pasanabheda_asmari", "b1_dossier_83_varunadi_gana_asmari_medas_kvatha", "b1_dossier_44_pasanabheda_goksura_punarnava_asmari", "SYNERGIZES_WITH"),
+        ("edge_b1_satyadi_puskaramula_svasa", "b1_dossier_84_svasahara_satyadi_puskaramula_kvatha", "b1_dossier_77_puskaramuladi_hrdroga_svasa_kvatha", "SYNERGIZES_WITH"),
+        ("edge_b1_kapittha_dadimastaka_gi", "b1_dossier_85_kapittha_jambu_bilva_atisara_curna", "b1_dossier_55_dadimastaka_gi_mucosal", "SYNERGIZES_WITH"),
+        ("edge_b1_murva_patoladi_jvara", "b1_dossier_86_murva_patola_nimba_jvara_kvatha", "b1_dossier_67_patoladi_gana_hepatoprotective_kvatha", "DISAMBIGUATES"),
+        ("edge_b1_asoka_padmaka_rakta", "b1_dossier_87_asoka_lodhra_padmaka_asrgdara_kvatha", "b1_dossier_79_padmaka_priyangu_candana_daha_hima", "SYNERGIZES_WITH"),
+        ("edge_b1_caturbija_nisamalaki_prameha", "b1_dossier_88_caturbija_methika_prameha_curna", "b1_dossier_02_nisamalaki_daruharidra_berberine", "SHARES_TARGET_PATHWAY"),
     ]
     for eid, src, tgt, rel in pharma_edges:
         if src in admitted and tgt in admitted:
@@ -768,10 +778,10 @@ def run_phase2_pipeline(
 
     ranked = sorted(dossiers, key=lambda d: -d["composite_discovery_score"])
     return {
-        "phase": "Phase 2 + Waves 2–10: Engine B Discovery, 602-File DCS FDR (1,017 Pairs), PAINS/ChEMBL Triage & 13-Mechanism/5-Class Śodhana Atlas",
+        "phase": "Phase 2 + Waves 2–11: Engine B Discovery, 602-File DCS FDR (115 Dravyas), PAINS/ChEMBL Triage & 15-Mechanism/5-Class Śodhana Atlas",
         "formulations_attempted": len(results),
         "formulations_admitted": len(ranked),
-        "exit_gate_passed": len(ranked) >= 78,
+        "exit_gate_passed": len(ranked) >= 86,
         "ranked_dossiers": ranked,
         "results": results,
     }

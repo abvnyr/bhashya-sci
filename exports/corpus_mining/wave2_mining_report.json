@@ -29,11 +29,11 @@
       "Śārṅgadharasaṃhitādīpikā": 31,
       "Carakatattvapradīpikā": 7
     },
-    "tested_herb_pairs_min3": 1094,
-    "fdr_01_significant_pairs": 1017,
-    "tested_herb_indications_min3": 268,
-    "fdr_01_significant_indications": 6,
-    "fdr_05_significant_indications": 14,
+    "tested_herb_pairs_min3": 1190,
+    "fdr_01_significant_pairs": 1109,
+    "tested_herb_indications_min3": 279,
+    "fdr_01_significant_indications": 7,
+    "fdr_05_significant_indications": 20,
     "indication_totals": {
       "grahani_arsas_gi": 1238,
       "svasa_kasa_respiratory": 941,
@@ -195,6 +195,10 @@
         "mentions": 103
       },
       {
+        "dravya": "kapittha",
+        "mentions": 101
+      },
+      {
         "dravya": "gambhari",
         "mentions": 96
       },
@@ -233,6 +237,10 @@
       {
         "dravya": "snuhi",
         "mentions": 87
+      },
+      {
+        "dravya": "murva",
+        "mentions": 85
       },
       {
         "dravya": "bhallataka",
@@ -283,6 +291,10 @@
         "mentions": 68
       },
       {
+        "dravya": "tambula",
+        "mentions": 66
+      },
+      {
         "dravya": "arka",
         "mentions": 65
       },
@@ -299,7 +311,15 @@
         "mentions": 63
       },
       {
+        "dravya": "katphala",
+        "mentions": 62
+      },
+      {
         "dravya": "kunkuma",
+        "mentions": 61
+      },
+      {
+        "dravya": "jambu",
         "mentions": 61
       },
       {
@@ -375,12 +395,20 @@
         "mentions": 39
       },
       {
+        "dravya": "sati",
+        "mentions": 39
+      },
+      {
         "dravya": "jyotismati",
         "mentions": 38
       },
       {
         "dravya": "lavanga",
         "mentions": 38
+      },
+      {
+        "dravya": "varuna",
+        "mentions": 37
       },
       {
         "dravya": "talisapatra",
@@ -435,6 +463,10 @@
         "mentions": 19
       },
       {
+        "dravya": "puga",
+        "mentions": 17
+      },
+      {
         "dravya": "karkatasrngi",
         "mentions": 13
       },
@@ -463,6 +495,14 @@
         "mentions": 8
       },
       {
+        "dravya": "methika",
+        "mentions": 6
+      },
+      {
+        "dravya": "asoka",
+        "mentions": 4
+      },
+      {
         "dravya": "parasikayavani",
         "mentions": 1
       }
@@ -486,7 +526,7 @@
             "text": "paṭolanimbamañjiṣṭhāsurasaiḥ secayet punaḥ"
           }
         ],
-        "fdr_q_value": 2.188853264043286e-77,
+        "fdr_q_value": 2.3809281391330075e-77,
         "statistically_significant_fdr01": true
       },
       {
@@ -507,7 +547,7 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 1.0153010674326288e-67,
+        "fdr_q_value": 1.1043951281945414e-67,
         "statistically_significant_fdr01": true
       },
       {
@@ -528,7 +568,7 @@
             "text": "bhūnimbasairyakapaṭolakarañjayugmasaptacchadāgnisuṣavīphalabāṇaghoṇṭāḥ"
           }
         ],
-        "fdr_q_value": 7.566422895852716e-61,
+        "fdr_q_value": 8.230386879401033e-61,
         "statistically_significant_fdr01": true
       },
       {
@@ -549,7 +589,7 @@
             "text": "śatāhvāśūrpaparṇyelātvakpattraiḥ ślakṣṇakalkitaiḥ"
           }
         ],
-        "fdr_q_value": 1.531669581927801e-52,
+        "fdr_q_value": 1.6660756878373703e-52,
         "statistically_significant_fdr01": true
       },
       {
@@ -570,7 +610,7 @@
             "text": "cavyacitrakasiddhaṃ vā yavakṣāraguḍānvitam"
           }
         ],
-        "fdr_q_value": 1.0985224056063106e-49,
+        "fdr_q_value": 1.1949192528990033e-49,
         "statistically_significant_fdr01": true
       },
       {
@@ -591,7 +631,7 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 3.5049436908427776e-49,
+        "fdr_q_value": 3.812507305395709e-49,
         "statistically_significant_fdr01": true
       },
       {
@@ -612,7 +652,7 @@
             "text": "kṣārarāsnāvacāhiṅgupāṭhāyaṣṭyāhvadhānyakaiḥ"
           }
         ],
-        "fdr_q_value": 3.930925786772242e-45,
+        "fdr_q_value": 4.2758699143134994e-45,
         "statistically_significant_fdr01": true
       },
       {
@@ -633,7 +673,7 @@
             "text": "tālīśapattraṃ maricaṃ nāgaraṃ pippalī śubhā"
           }
         ],
-        "fdr_q_value": 1.6371237690466347e-44,
+        "fdr_q_value": 1.7807836244657178e-44,
         "statistically_significant_fdr01": true
       },
       {
@@ -654,7 +694,7 @@
             "text": "pippalīpippalīmūlapathyājantughnacitrakaiḥ"
           }
         ],
-        "fdr_q_value": 1.1040043137147813e-43,
+        "fdr_q_value": 1.2008822059603196e-43,
         "statistically_significant_fdr01": true
       },
       {
@@ -675,7 +715,7 @@
             "text": "gandharvahastabṛhatīvyāghrīgokṣurakekṣurāt"
           }
         ],
-        "fdr_q_value": 7.142520229126247e-40,
+        "fdr_q_value": 7.76928617244994e-40,
         "statistically_significant_fdr01": true
       },
       {
@@ -696,7 +736,7 @@
             "text": "trikaṭutrivṛtādantīcitrakaiḥ sādhitaṃ payaḥ"
           }
         ],
-        "fdr_q_value": 4.787743942252582e-37,
+        "fdr_q_value": 5.207875037733613e-37,
         "statistically_significant_fdr01": true
       },
       {
@@ -717,7 +757,7 @@
             "text": "tvagelāvyoṣamṛdvīkāpippalīmūlapauṣkaraiḥ"
           }
         ],
-        "fdr_q_value": 7.819292563531105e-35,
+        "fdr_q_value": 8.505446207131641e-35,
         "statistically_significant_fdr01": true
       },
       {
@@ -738,7 +778,7 @@
             "text": "śaśāṅkalekhā saviḍaṅgasārā sapippalīkā sahutāśamūlā"
           }
         ],
-        "fdr_q_value": 3.29332692604225e-32,
+        "fdr_q_value": 3.582320879332978e-32,
         "statistically_significant_fdr01": true
       },
       {
@@ -759,7 +799,7 @@
             "text": "haridrādvayamañjiṣṭhāmiśisaindhavanāgaram"
           }
         ],
-        "fdr_q_value": 9.879209138030493e-32,
+        "fdr_q_value": 1.074612328542622e-31,
         "statistically_significant_fdr01": true
       },
       {
@@ -780,7 +820,7 @@
             "text": "lodhrakaṭvaṅgakuṭajasamaṅgāśālmalītvacam"
           }
         ],
-        "fdr_q_value": 3.3315669806990135e-31,
+        "fdr_q_value": 3.6239165512173913e-31,
         "statistically_significant_fdr01": true
       },
       {
@@ -801,7 +841,7 @@
             "text": "madhukotpalalodhrāmbu samaṅgā bilvacandanam"
           }
         ],
-        "fdr_q_value": 4.813998264157688e-30,
+        "fdr_q_value": 5.236433212383591e-30,
         "statistically_significant_fdr01": true
       },
       {
@@ -822,7 +862,7 @@
             "text": "drākṣāvidārīkāśmaryamāṃsānāṃ vā rasair yutān"
           }
         ],
-        "fdr_q_value": 2.4596962127363944e-29,
+        "fdr_q_value": 2.675537927930813e-29,
         "statistically_significant_fdr01": true
       },
       {
@@ -843,7 +883,7 @@
             "text": "drākṣādhātrīrasaṃ tadvat sadrākṣāṃ vā harītakīm"
           }
         ],
-        "fdr_q_value": 2.5537743982405185e-29,
+        "fdr_q_value": 2.7778716032049515e-29,
         "statistically_significant_fdr01": true
       },
       {
@@ -864,7 +904,7 @@
             "text": "pūto yavānīphalabilvakuṣṭhavacāśatāhvāghanapippalīnām"
           }
         ],
-        "fdr_q_value": 3.7271245327974466e-29,
+        "fdr_q_value": 4.054184820867424e-29,
         "statistically_significant_fdr01": true
       },
       {
@@ -885,7 +925,7 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 2.223257425097804e-27,
+        "fdr_q_value": 2.4183513124921267e-27,
         "statistically_significant_fdr01": true
       },
       {
@@ -906,7 +946,7 @@
             "text": "śatāvarīvidārīkṣubṛhatīśārivāyugaiḥ"
           }
         ],
-        "fdr_q_value": 2.9633871969449952e-27,
+        "fdr_q_value": 3.2234284866220703e-27,
         "statistically_significant_fdr01": true
       },
       {
@@ -927,7 +967,7 @@
             "text": "jīvantīṃ madanaṃ medāṃ pippalīṃ madhukaṃ vacām"
           }
         ],
-        "fdr_q_value": 5.263017785668809e-27,
+        "fdr_q_value": 5.724854812564793e-27,
         "statistically_significant_fdr01": true
       },
       {
@@ -948,7 +988,7 @@
             "text": "priyaṅgulodhratriphalāmākṣikaiḥ pratisārayet"
           }
         ],
-        "fdr_q_value": 1.8287342109121556e-26,
+        "fdr_q_value": 1.989208145324923e-26,
         "statistically_significant_fdr01": true
       },
       {
@@ -969,7 +1009,7 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 3.9924351793192087e-26,
+        "fdr_q_value": 4.342776840392923e-26,
         "statistically_significant_fdr01": true
       },
       {
@@ -990,7 +1030,7 @@
             "text": "śatapuṣpāvacākuṣṭhakaṇāsarṣapakalkitaḥ"
           }
         ],
-        "fdr_q_value": 3.9924351793192087e-26,
+        "fdr_q_value": 4.342776840392923e-26,
         "statistically_significant_fdr01": true
       },
       {
@@ -1011,7 +1051,7 @@
             "text": "citrakatriphalāvyoṣaviḍaṅgaiḥ pālikaiḥ saha"
           }
         ],
-        "fdr_q_value": 3.500738496886322e-24,
+        "fdr_q_value": 3.807933099903769e-24,
         "statistically_significant_fdr01": true
       },
       {
@@ -1032,7 +1072,7 @@
             "text": "mustāvacāgnidviniśādvitiktābhallātapāṭhātriphalāviṣākhyāḥ"
           }
         ],
-        "fdr_q_value": 6.742319919608383e-24,
+        "fdr_q_value": 7.333967737051167e-24,
         "statistically_significant_fdr01": true
       },
       {
@@ -1053,7 +1093,7 @@
             "text": "balā rāsnā ca taccūrṇaṃ samastaṃ samaśarkaram"
           }
         ],
-        "fdr_q_value": 7.47786130955134e-24,
+        "fdr_q_value": 8.134053892473577e-24,
         "statistically_significant_fdr01": true
       },
       {
@@ -1074,7 +1114,7 @@
             "text": "yojayet triphalāṃ pathyāṃ guḍūcīṃ pippalīṃ pṛthak"
           }
         ],
-        "fdr_q_value": 1.9008526960862892e-23,
+        "fdr_q_value": 2.0676551264558357e-23,
         "statistically_significant_fdr01": true
       },
       {
@@ -1095,7 +1135,7 @@
             "text": "mṛdvīkārdhaśataṃ triṃśatpippalīḥ śarkarāpalam"
           }
         ],
-        "fdr_q_value": 1.9008526960862892e-23,
+        "fdr_q_value": 2.0676551264558357e-23,
         "statistically_significant_fdr01": true
       },
       {
@@ -1116,7 +1156,7 @@
             "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ"
           }
         ],
-        "fdr_q_value": 2.0532042483154306e-23,
+        "fdr_q_value": 2.233375736284609e-23,
         "statistically_significant_fdr01": true
       },
       {
@@ -1137,7 +1177,7 @@
             "text": "kirātatiktam amṛtā candanaṃ viśvabheṣajam"
           }
         ],
-        "fdr_q_value": 2.8753967448005447e-23,
+        "fdr_q_value": 3.1277167516568994e-23,
         "statistically_significant_fdr01": true
       },
       {
@@ -1158,7 +1198,7 @@
             "text": "dārvī dāruharidrā ca parjanyā parjanīti ca"
           }
         ],
-        "fdr_q_value": 7.352880816948951e-22,
+        "fdr_q_value": 7.998106190282679e-22,
         "statistically_significant_fdr01": true
       },
       {
@@ -1179,7 +1219,7 @@
             "text": "purapuṣkaramūladhānyacavyaṃ hapuṣām ārdrakam amlavetasaṃ ca"
           }
         ],
-        "fdr_q_value": 7.863365983409133e-22,
+        "fdr_q_value": 8.553387130033701e-22,
         "statistically_significant_fdr01": true
       },
       {
@@ -1200,7 +1240,28 @@
             "text": "salilasya vahe paktvā prasthārdham abhayātvacām"
           }
         ],
-        "fdr_q_value": 1.2374439287486697e-21,
+        "fdr_q_value": 1.3460313301745128e-21,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "bilva",
+        "herb_b": "kapittha",
+        "cooccurrence_count": 16,
+        "pmi_bits": 5.656,
+        "fisher_p_value": 6.419861625778876e-23,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#58",
+            "text": "kapitthabilvabṛhatīpaṭolekṣunidigdhikāt"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#35",
+            "text": "yuktaṃ bilvakapitthābhyāṃ mahauṣadhaviḍena vā"
+          }
+        ],
+        "fdr_q_value": 2.1221209262991283e-21,
         "statistically_significant_fdr01": true
       },
       {
@@ -1221,7 +1282,7 @@
             "text": "tadvad drākṣābalāyaṣṭīśārivākaṇacandanaiḥ"
           }
         ],
-        "fdr_q_value": 4.063106189140802e-21,
+        "fdr_q_value": 4.300199346380552e-21,
         "statistically_significant_fdr01": true
       },
       {
@@ -1242,7 +1303,7 @@
             "text": "sthirābalāgokṣurakamadanośīravālakaiḥ"
           }
         ],
-        "fdr_q_value": 1.2103206892350462e-20,
+        "fdr_q_value": 1.2818825158043656e-20,
         "statistically_significant_fdr01": true
       },
       {
@@ -1263,7 +1324,7 @@
             "text": "gavākṣīṃ śaṅkhinīṃ dantīṃ tilvakasya tvacaṃ vacām"
           }
         ],
-        "fdr_q_value": 1.2227810162069645e-20,
+        "fdr_q_value": 1.2959770672872763e-20,
         "statistically_significant_fdr01": true
       },
       {
@@ -1284,28 +1345,7 @@
             "text": "viḍaṅgaṃ citrakaṃ saktūn saghṛtān saindhavaṃ vacām"
           }
         ],
-        "fdr_q_value": 1.3003561620580784e-20,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "prsniparni",
-        "herb_b": "salaparni",
-        "cooccurrence_count": 9,
-        "pmi_bits": 8.427,
-        "fisher_p_value": 2.021723469891734e-21,
-        "witnesses": [
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0002-BhPr, 6, Guḍūcyādivarga-2039.conllu#47",
-            "text": "śāliparṇī pṛśniparṇī vārttākī kaṇṭakārikā"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#11",
-            "text": "kāśmaryaṃ śālaparṇīṃ ca pṛśniparṇīṃ nidigdhikām"
-          }
-        ],
-        "fdr_q_value": 5.529413690153893e-20,
+        "fdr_q_value": 1.3791025932613212e-20,
         "statistically_significant_fdr01": true
       }
     ],
@@ -1328,7 +1368,7 @@
             "text": "kṛmikuṣṭhapraśamano viśeṣād vraṇaśodhanaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇīkaṭphalaṃ kāsamardaḥ"
           }
         ],
-        "fdr_q_value": 6.965039787014542e-17,
+        "fdr_q_value": 7.250918285735287e-17,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1350,7 +1390,7 @@
             "text": "vāksvarasmṛtimedhākṛddhanyaṃ brāhmīghṛtaṃ smṛtam varāviśālābhadrailādevadārvelavālukaiḥ"
           }
         ],
-        "fdr_q_value": 1.5980410912923306e-05,
+        "fdr_q_value": 1.6636323301140306e-05,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1372,7 +1412,7 @@
             "text": "āḍhyavātaṃ śiraḥśūlaṃ gulmaṃ cāntaḥ savidradhim ūṣakas tutthakaṃ hiṅgu kāsīsadvayasaindhavam"
           }
         ],
-        "fdr_q_value": 0.00014842601764390335,
+        "fdr_q_value": 0.00015451813030839193,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1394,7 +1434,7 @@
             "text": "yavamudgakulatthānnairuṣṇarūkṣaiḥ kaṭūtkaṭaiḥ kāsamardakavārtākavyāghrīkṣārakaṇānvitaiḥ"
           }
         ],
-        "fdr_q_value": 0.00047824309732629714,
+        "fdr_q_value": 0.0004978724781867049,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1416,7 +1456,7 @@
             "text": "darvīm ālimpan hanti līḍho guḍo 'yaṃ gulmaplīhārśaḥkuṣṭhamehāgnisādān toyadroṇe citrakamūlatulārdhaṃ sādhyaṃ yāvat pādadalastham athedam"
           }
         ],
-        "fdr_q_value": 0.001511564051875659,
+        "fdr_q_value": 0.001573605859975033,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1438,8 +1478,52 @@
             "text": "śaṭhītāmalakībhārgīcaṇḍāvālakapauṣkaram śarkarāṣṭaguṇaṃ cūrṇaṃ hidhmāśvāsaharaṃ param"
           }
         ],
-        "fdr_q_value": 0.008614505976399407,
+        "fdr_q_value": 0.00896808644557998,
         "statistically_significant_fdr01": true,
+        "statistically_significant_fdr05": true
+      },
+      {
+        "herb": "sati",
+        "indication": "jvara_fever",
+        "cooccurrence_count": 6,
+        "pmi_bits": 2.758,
+        "fisher_p_value": 0.0002295013789398008,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#15",
+            "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0068-Ca, Cik., 3-5342.conllu#267",
+            "text": "athoṣṇābhiprāyiṇāṃ jvaritānām abhyaṅgādīn upakramān upadekṣyāmaḥ agurukuṣṭhatagarapatranaladaśaileyadhyāmakahareṇukāsthauṇeyaka kṣemakailāvarāṅgadalapuratamālapatrabhūtīkarohiṣasaralaśallakī devadārva"
+          }
+        ],
+        "fdr_q_value": 0.009147269246314918,
+        "statistically_significant_fdr01": true,
+        "statistically_significant_fdr05": true
+      },
+      {
+        "herb": "sati",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 6,
+        "pmi_bits": 2.545,
+        "fisher_p_value": 0.0005032938785976526,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bh"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#15",
+            "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
+          }
+        ],
+        "fdr_q_value": 0.017552374016093133,
+        "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
       {
@@ -1460,7 +1544,7 @@
             "text": "vibandhakāsahṛtpārśvaplīhārśograhaṇīgadān tālīśapattraṃ maricaṃ nāgaraṃ pippalī śubhā"
           }
         ],
-        "fdr_q_value": 0.02298823873331559,
+        "fdr_q_value": 0.019145428676403134,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1482,7 +1566,7 @@
             "text": "uṣṇā kuṣṭhajvaraśvāsaśūlakāsāgnimāndyajit kaṇṭakārī tu duḥsparśā kṣudrā vyāghrī nidigdhikā"
           }
         ],
-        "fdr_q_value": 0.02298823873331559,
+        "fdr_q_value": 0.019145428676403134,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1504,7 +1588,7 @@
             "text": "dhānyatumburuyūṣeṇa kalkastasya viṣāpahaḥ bimbyāḥ punarnavāyā vā kāsamardasya vā rase"
           }
         ],
-        "fdr_q_value": 0.027444659106571418,
+        "fdr_q_value": 0.02380926582939498,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1526,7 +1610,7 @@
             "text": "ata ūrdhvaṃ pravakṣyante kaṣāyā jvaranāśanāḥ pākyaṃ śītakaṣāyaṃ vā mustaparpaṭakaṃ pibet"
           }
         ],
-        "fdr_q_value": 0.027444659106571418,
+        "fdr_q_value": 0.02380926582939498,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1548,7 +1632,29 @@
             "text": "pippalīdviguṇān dadyād guṭikāṃ pāṇḍurogiṇe tāpyaṃ dārvyās tvacaṃ cavyaṃ granthikaṃ devadāru ca"
           }
         ],
-        "fdr_q_value": 0.031558445120739034,
+        "fdr_q_value": 0.02779933067610451,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": true
+      },
+      {
+        "herb": "katphala",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 7,
+        "pmi_bits": 2.023,
+        "fisher_p_value": 0.0016257974993897433,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#29",
+            "text": "kṛmikuṣṭhapraśamano viśeṣād vraṇaśodhanaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇīkaṭphalaṃ kāsamardaḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#162",
+            "text": "kāsamardābhayāmustāpāṭhākaṭphalanāgaraiḥ pippalyā kaṭurohiṇyā kāśmaryā surasena ca"
+          }
+        ],
+        "fdr_q_value": 0.032399821594981316,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1570,7 +1676,7 @@
             "text": "yavamudgakulatthānnairuṣṇarūkṣaiḥ kaṭūtkaṭaiḥ kāsamardakavārtākavyāghrīkṣārakaṇānvitaiḥ"
           }
         ],
-        "fdr_q_value": 0.03943717492458564,
+        "fdr_q_value": 0.0328446919521176,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1592,7 +1698,7 @@
             "text": "saireyaḥ kuṣṭhavātāsrakaphakaṇḍūviṣāpahaḥ tiktoṣṇo madhuraḥ keśyaḥ susnigdhaḥ keśarañjanaḥ"
           }
         ],
-        "fdr_q_value": 0.04976002184565379,
+        "fdr_q_value": 0.04266080889576902,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1614,7 +1720,7 @@
             "text": "amṛtavallīsvarasaṃ kvāthaṃ vā prātaḥ prātarupaseveta tatsiddhaṃ vā sarpiḥ aparāhṇe sasarpiṣkamodanam āmalakayūṣeṇa bhuñjīta evaṃ māsam upayujya sarvakuṣṭhair vimucyata iti kṛṣṇatilabhallātakatailāmala"
           }
         ],
-        "fdr_q_value": 0.04976002184565379,
+        "fdr_q_value": 0.04266080889576902,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": true
       },
@@ -1636,9 +1742,9 @@
             "text": "snehaṃ ghṛtaṃ vā kṛmijitpathyābhallātakaiḥ śṛtam āragvadhasya mūlena śatakṛtvaḥ śṛtaṃ ghṛtam"
           }
         ],
-        "fdr_q_value": 0.05128933743566301,
+        "fdr_q_value": 0.044963786785703,
         "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
+        "statistically_significant_fdr05": true
       },
       {
         "herb": "sankhapuspi",
@@ -1658,9 +1764,9 @@
             "text": "sarpiś catuṣkuvalayaṃ sahiraṇyapattraṃ medhyaṃ gavām api bhavet kimu mānuṣāṇām brāhmīvacāsaindhavaśaṅkhapuṣpīmatsyākṣakabrahmasuvarcalaindryaḥ"
           }
         ],
-        "fdr_q_value": 0.05128933743566301,
+        "fdr_q_value": 0.044963786785703,
         "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
+        "statistically_significant_fdr05": true
       },
       {
         "herb": "kamala",
@@ -1680,9 +1786,9 @@
             "text": "teṣāmimāni pūrvarūpāṇi bhavanti tadyathā asvedanam atisvedanaṃ pāruṣyamatiślakṣṇatā vaivarṇyaṃ kaṇḍūrnistodaḥ suptatā paridāhaḥ pariharṣo lomaharṣaḥ kharatvamūṣmāyaṇaṃ gauravaṃ śvayathur vīsarpāgamana"
           }
         ],
-        "fdr_q_value": 0.05475569559518646,
+        "fdr_q_value": 0.04845266123283011,
         "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
+        "statistically_significant_fdr05": true
       },
       {
         "herb": "patola",
@@ -1702,7 +1808,7 @@
             "text": "viśeṣāddhantyapasmāraṃ kāmalāṃ gudajāni ca kauṭajatriphalānimbapaṭolaghananāgaraiḥ"
           }
         ],
-        "fdr_q_value": 0.06110183305562655,
+        "fdr_q_value": 0.0559765748202143,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1724,7 +1830,7 @@
             "text": "jīmūtakakusumacūrṇaṃ pūrvavadeva kṣīreṇa nirvṛtteṣu kṣīrayavāgūṃ romaśeṣu saṃtānikām aromaśeṣu dadhyuttaraṃ haritapāṇḍuṣu dadhi tatkaṣāyasaṃsṛṣṭāṃ vā surāṃ kaphārocakakāsaśvāsapāṇḍurogayakṣmasu paryāg"
           }
         ],
-        "fdr_q_value": 0.06110183305562655,
+        "fdr_q_value": 0.0559765748202143,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1746,7 +1852,7 @@
             "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
           }
         ],
-        "fdr_q_value": 0.06110183305562655,
+        "fdr_q_value": 0.0559765748202143,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1768,7 +1874,7 @@
             "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
           }
         ],
-        "fdr_q_value": 0.06110183305562655,
+        "fdr_q_value": 0.0559765748202143,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1790,7 +1896,7 @@
             "text": "hanti vātāsravīsarpakāsakuṣṭhamarutkaphān śṛṅgī kulīraśṛṅgī syādvakrā karkaṭaśṛṅgikā"
           }
         ],
-        "fdr_q_value": 0.06110183305562655,
+        "fdr_q_value": 0.0559765748202143,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1812,7 +1918,7 @@
             "text": "harītakīnāṃ kvāthena dadhnā cāmlena saṃyutam udaraṃ garaṃ aṣṭhīlām ānāhaṃ gulmavidradhī"
           }
         ],
-        "fdr_q_value": 0.068124570286745,
+        "fdr_q_value": 0.06304064713101776,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1834,7 +1940,7 @@
             "text": "medhāsmṛtijñānaharāśca rogāḥ śāmyantyanenātibalāśca vātāḥ maṇḍūkaparṇyāḥ svarasaḥ prayojyaḥ kṣīreṇa yaṣṭīmadhukasya cūrṇam"
           }
         ],
-        "fdr_q_value": 0.068124570286745,
+        "fdr_q_value": 0.06304064713101776,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1856,7 +1962,7 @@
             "text": "kuṣṭhī pītvā māsam aruk syād gudakīlī mehī śophī pāṇḍurajīrṇī kṛmimāṃśca lākṣādantīmadhurasavarādvīpipāṭhāviḍaṅgapratyakpuṣpītrikaṭurajanīsaptaparṇāṭarūṣam"
           }
         ],
-        "fdr_q_value": 0.06833116997161719,
+        "fdr_q_value": 0.06425169713749078,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1878,7 +1984,7 @@
             "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
           }
         ],
-        "fdr_q_value": 0.06833116997161719,
+        "fdr_q_value": 0.06425169713749078,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1900,7 +2006,7 @@
             "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirā"
           }
         ],
-        "fdr_q_value": 0.06833116997161719,
+        "fdr_q_value": 0.06425169713749078,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1922,7 +2028,7 @@
             "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
           }
         ],
-        "fdr_q_value": 0.06833116997161719,
+        "fdr_q_value": 0.06425169713749078,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1944,7 +2050,7 @@
             "text": "kāmalājvarapāṇḍutvamehārucyatisārajit nāgarātiviṣāmustāpāṭhābilvaṃ rasāñjanam"
           }
         ],
-        "fdr_q_value": 0.07222506306598996,
+        "fdr_q_value": 0.06814050667757984,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1966,7 +2072,7 @@
             "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirā"
           }
         ],
-        "fdr_q_value": 0.0769251929979648,
+        "fdr_q_value": 0.07280233665682556,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -1988,7 +2094,7 @@
             "text": "paṭolapicumardābhyāṃ guḍūcyā madhukena ca madanaiśca śṛtaḥ sneho jvaraghnamanuvāsanam"
           }
         ],
-        "fdr_q_value": 0.07950862207464324,
+        "fdr_q_value": 0.07546862075544221,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2010,7 +2116,7 @@
             "text": "vṛṣavyāghrīguḍūcīnāṃ pattramūlaphalāṅkurāt rasakalkair ghṛtaṃ pakvaṃ hanti kāsajvarārucīḥ"
           }
         ],
-        "fdr_q_value": 0.08922290216288137,
+        "fdr_q_value": 0.08492346167486194,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2032,7 +2138,7 @@
             "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
           }
         ],
-        "fdr_q_value": 0.09519629430368311,
+        "fdr_q_value": 0.0908449711498767,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2054,7 +2160,7 @@
             "text": "chardiṃ ca pīnasaṃ pittaṃ śvāsaṃ kāsaṃ vyapohati yatpātre na prasarati jale tailabinduḥ pratapte hiṅgurgandhaṃ tyajati ca nijaṃ tiktatāṃ nimbavalkaḥ"
           }
         ],
-        "fdr_q_value": 0.09528159291353734,
+        "fdr_q_value": 0.09114977716597572,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2076,7 +2182,7 @@
             "text": "vibhītakaṃ svādupākaṃ kaṣāyaṃ kaphapittanut uṣṇavīryaṃ himasparśaṃ bhedanaṃ kāsanāśanam"
           }
         ],
-        "fdr_q_value": 0.09773180528537011,
+        "fdr_q_value": 0.09371082861465428,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2098,7 +2204,7 @@
             "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
           }
         ],
-        "fdr_q_value": 0.10315774248100378,
+        "fdr_q_value": 0.09913091900872578,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
@@ -2120,73 +2226,7 @@
             "text": "prasthaḥ siddho ghṛtād vātakāsanud vahnidīpanaḥ kṣārarāsnāvacāhiṅgupāṭhāyaṣṭyāhvadhānyakaiḥ"
           }
         ],
-        "fdr_q_value": 0.10491966851123104,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vidanga",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 12,
-        "pmi_bits": 1.027,
-        "fisher_p_value": 0.015944953505003998,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#29",
-            "text": "kṛmikuṣṭhapraśamano viśeṣād vraṇaśodhanaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇīkaṭphalaṃ kāsamardaḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅganighaṇṭu",
-            "ref": "Aṣṭāṅganighaṇṭu-0000-AṣṭNigh, 1-114.conllu#128",
-            "text": "iṅgudas tiktamañjā ca pīlukas tāpasadrumaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇī kaṭphalaṃ kāsamardaḥ"
-          }
-        ],
-        "fdr_q_value": 0.10957044972669415,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "gambhari",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 7,
-        "pmi_bits": 1.423,
-        "fisher_p_value": 0.01586583828548812,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0113-AHS, Utt., 34-4984.conllu#28",
-            "text": "kāśmaryatriphalādrākṣākāsamardaniśādvayaiḥ guḍūcīsairyakābhīruśukanāsāpunarnavaiḥ"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
-            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bh"
-          }
-        ],
-        "fdr_q_value": 0.10957044972669415,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "amalaki",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 16,
-        "pmi_bits": 0.862,
-        "fisher_p_value": 0.016573373200844194,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#89",
-            "text": "samasūradalaṃ kvāthaḥ saghṛto jvarakāsahā pippalīndrayavadhāvanitiktāśārivāmalakatāmalakībhiḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#62",
-            "text": "śṛṅgītāmalakībhārgīrāsnāgokṣurakaiḥ pacet kalkais tat sarvakāseṣu śvāsahidhmāsu ceṣyate"
-          }
-        ],
-        "fdr_q_value": 0.1110416004456561,
+        "fdr_q_value": 0.10103411735461176,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       }
@@ -3573,6 +3613,101 @@
       "full_ppi_edges": 45,
       "minimal_ppi_edges": 41,
       "cross_herb_synergy_edge_lift": 27
+    },
+    {
+      "formulation": "Varuṇādi Gaṇa Anti-Medas & Aśmarī Core (Varuṇa-Śatāvarī-Citraka-Bilva-Mūrvā-Pāṣāṇabheda)",
+      "full_herbs": [
+        "varuna",
+        "satavari",
+        "citraka",
+        "bilva",
+        "murva",
+        "pasanabheda"
+      ],
+      "minimal_cocktail": [
+        "varuna",
+        "satavari",
+        "citraka",
+        "murva"
+      ],
+      "herb_reduction_pct": 33.3,
+      "target_coverage_ratio": 0.8947,
+      "full_target_count": 19,
+      "minimal_target_count": 17,
+      "full_ppi_edges": 44,
+      "minimal_ppi_edges": 44,
+      "cross_herb_synergy_edge_lift": 17
+    },
+    {
+      "formulation": "Śvāsahara Śaṭyādi Decamer Core (Śaṭī-Puṣkaramūla-Elā-Hiṅgu-Tulasī-Jīvantī-Kaṭphala)",
+      "full_herbs": [
+        "sati",
+        "puskaramula",
+        "ela",
+        "hingu",
+        "tulasi",
+        "jivanti",
+        "katphala"
+      ],
+      "minimal_cocktail": [
+        "puskaramula",
+        "hingu",
+        "tulasi",
+        "jivanti",
+        "katphala"
+      ],
+      "herb_reduction_pct": 28.6,
+      "target_coverage_ratio": 0.9167,
+      "full_target_count": 24,
+      "minimal_target_count": 22,
+      "full_ppi_edges": 64,
+      "minimal_ppi_edges": 55,
+      "cross_herb_synergy_edge_lift": 34
+    },
+    {
+      "formulation": "Kapittha–Jambū–Bilva Atīsāra Astringent Pentad (Kapittha-Jambū-Bilva-Yavānī-Dāḍima)",
+      "full_herbs": [
+        "kapittha",
+        "jambu",
+        "bilva",
+        "yavani",
+        "dadima"
+      ],
+      "minimal_cocktail": [
+        "kapittha",
+        "jambu",
+        "yavani"
+      ],
+      "herb_reduction_pct": 40.0,
+      "target_coverage_ratio": 0.85,
+      "full_target_count": 20,
+      "minimal_target_count": 17,
+      "full_ppi_edges": 45,
+      "minimal_ppi_edges": 30,
+      "cross_herb_synergy_edge_lift": 17
+    },
+    {
+      "formulation": "Caturbīja–Aśoka Metabolic & Hemostatic Pentad (Methikā-Kṛṣṇajīraka-Yavānī-Aśoka-Lodhra)",
+      "full_herbs": [
+        "methika",
+        "krsnajiraka",
+        "yavani",
+        "asoka",
+        "lodhra"
+      ],
+      "minimal_cocktail": [
+        "methika",
+        "krsnajiraka",
+        "asoka",
+        "lodhra"
+      ],
+      "herb_reduction_pct": 20.0,
+      "target_coverage_ratio": 0.9048,
+      "full_target_count": 21,
+      "minimal_target_count": 19,
+      "full_ppi_edges": 56,
+      "minimal_ppi_edges": 55,
+      "cross_herb_synergy_edge_lift": 38
     }
   ],
   "top_mined_synergistic_dyads": [
@@ -3581,7 +3716,7 @@
       "herb_b": "draksa",
       "corpus_cooccurrences": 28,
       "pmi_bits": 4.487,
-      "fdr_q_value": 2.223257425097804e-27,
+      "fdr_q_value": 2.4183513124921267e-27,
       "combined_targets": 12,
       "ppi_edges": 24,
       "synergy_edge_lift": 14,
@@ -3596,7 +3731,7 @@
       "herb_b": "gambhari",
       "corpus_cooccurrences": 21,
       "pmi_bits": 5.849,
-      "fdr_q_value": 2.4596962127363944e-29,
+      "fdr_q_value": 2.675537927930813e-29,
       "combined_targets": 12,
       "ppi_edges": 25,
       "synergy_edge_lift": 13,
@@ -3611,7 +3746,7 @@
       "herb_b": "manjistha",
       "corpus_cooccurrences": 24,
       "pmi_bits": 5.398,
-      "fdr_q_value": 4.813998264157688e-30,
+      "fdr_q_value": 5.236433212383591e-30,
       "combined_targets": 8,
       "ppi_edges": 20,
       "synergy_edge_lift": 10,
@@ -3626,7 +3761,7 @@
       "herb_b": "sunthi",
       "corpus_cooccurrences": 70,
       "pmi_bits": 4.417,
-      "fdr_q_value": 1.0153010674326288e-67,
+      "fdr_q_value": 1.1043951281945414e-67,
       "combined_targets": 10,
       "ppi_edges": 12,
       "synergy_edge_lift": 8,
@@ -3641,7 +3776,7 @@
       "herb_b": "nimba",
       "corpus_cooccurrences": 32,
       "pmi_bits": 7.247,
-      "fdr_q_value": 7.566422895852716e-61,
+      "fdr_q_value": 8.230386879401033e-61,
       "combined_targets": 10,
       "ppi_edges": 29,
       "synergy_edge_lift": 7,
@@ -3656,7 +3791,7 @@
       "herb_b": "trivrt",
       "corpus_cooccurrences": 24,
       "pmi_bits": 6.331,
-      "fdr_q_value": 4.787743942252582e-37,
+      "fdr_q_value": 5.207875037733613e-37,
       "combined_targets": 10,
       "ppi_edges": 16,
       "synergy_edge_lift": 6,
@@ -3671,7 +3806,7 @@
       "herb_b": "citraka",
       "corpus_cooccurrences": 30,
       "pmi_bits": 6.595,
-      "fdr_q_value": 1.0985224056063106e-49,
+      "fdr_q_value": 1.1949192528990033e-49,
       "combined_targets": 12,
       "ppi_edges": 12,
       "synergy_edge_lift": 5,
@@ -3686,7 +3821,7 @@
       "herb_b": "tvak",
       "corpus_cooccurrences": 16,
       "pmi_bits": 8.31,
-      "fdr_q_value": 7.819292563531105e-35,
+      "fdr_q_value": 8.505446207131641e-35,
       "combined_targets": 8,
       "ppi_edges": 14,
       "synergy_edge_lift": 5,
@@ -3701,7 +3836,7 @@
       "herb_b": "manjistha",
       "corpus_cooccurrences": 24,
       "pmi_bits": 5.557,
-      "fdr_q_value": 3.3315669806990135e-31,
+      "fdr_q_value": 3.6239165512173913e-31,
       "combined_targets": 9,
       "ppi_edges": 13,
       "synergy_edge_lift": 4,
@@ -3716,7 +3851,7 @@
       "herb_b": "pippali",
       "corpus_cooccurrences": 45,
       "pmi_bits": 4.441,
-      "fdr_q_value": 1.1040043137147813e-43,
+      "fdr_q_value": 1.2008822059603196e-43,
       "combined_targets": 10,
       "ppi_edges": 10,
       "synergy_edge_lift": 3,
@@ -3731,7 +3866,7 @@
       "herb_b": "vidanga",
       "corpus_cooccurrences": 34,
       "pmi_bits": 4.376,
-      "fdr_q_value": 3.29332692604225e-32,
+      "fdr_q_value": 3.582320879332978e-32,
       "combined_targets": 11,
       "ppi_edges": 8,
       "synergy_edge_lift": 3,
@@ -3746,7 +3881,7 @@
       "herb_b": "patola",
       "corpus_cooccurrences": 48,
       "pmi_bits": 6.461,
-      "fdr_q_value": 2.188853264043286e-77,
+      "fdr_q_value": 2.3809281391330075e-77,
       "combined_targets": 10,
       "ppi_edges": 24,
       "synergy_edge_lift": 2,
@@ -3761,7 +3896,7 @@
       "herb_b": "tvak",
       "corpus_cooccurrences": 19,
       "pmi_bits": 9.728,
-      "fdr_q_value": 1.531669581927801e-52,
+      "fdr_q_value": 1.6660756878373703e-52,
       "combined_targets": 8,
       "ppi_edges": 8,
       "synergy_edge_lift": 2,
@@ -3776,7 +3911,7 @@
       "herb_b": "vaca",
       "corpus_cooccurrences": 41,
       "pmi_bits": 4.872,
-      "fdr_q_value": 3.930925786772242e-45,
+      "fdr_q_value": 4.2758699143134994e-45,
       "combined_targets": 10,
       "ppi_edges": 11,
       "synergy_edge_lift": 1,
@@ -3791,7 +3926,7 @@
       "herb_b": "vaca",
       "corpus_cooccurrences": 17,
       "pmi_bits": 6.554,
-      "fdr_q_value": 3.7271245327974466e-29,
+      "fdr_q_value": 4.054184820867424e-29,
       "combined_targets": 9,
       "ppi_edges": 14,
       "synergy_edge_lift": 1,

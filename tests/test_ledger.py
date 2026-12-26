@@ -239,13 +239,13 @@ def test_rdkit_snuhi_ingenol_hydrolysis_and_shodhana_atlas() -> None:
 
     atlas = build_shodhana_chemistry_atlas()
     assert atlas["all_verified"] is True
-    assert atlas["mechanisms_verified"] == 13
-    assert atlas["mechanisms_total"] == 13
+    assert atlas["mechanisms_verified"] == 15
+    assert atlas["mechanisms_total"] == 15
     assert atlas["reaction_classes_total"] == 5
-    assert atlas["transformation_class_counts"]["ester_hydrolysis"] == 7
+    assert atlas["transformation_class_counts"]["ester_hydrolysis"] == 8
     assert atlas["transformation_class_counts"]["thermal_decarboxylation"] == 2
     assert atlas["transformation_class_counts"]["enol_ether_demethylation"] == 1
-    assert atlas["transformation_class_counts"]["acetal_deglycosylation"] == 2
+    assert atlas["transformation_class_counts"]["acetal_deglycosylation"] == 3
     assert atlas["transformation_class_counts"]["ether_ring_opening_isomerization"] == 1
 
     resveratrol = screen_compound_medchem(
@@ -459,17 +459,80 @@ def test_wave10_danti_kakamaci_shodhana_and_cocktails() -> None:
     assert tali["herb_reduction_pct"] >= 50.0
 
 
+def test_wave11_puga_katphala_shodhana_and_cocktails() -> None:
+    """Verify 14th & 15th RDKit Śodhana transforms (Pūga arecoline ester hydrolysis & Kaṭphala myricitrin→myricetin deglycosylation bioactivation), Wave 11 medchem & 44-cocktail compression."""
+    verifier = ChemoVerifier()
+    puga_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="arecoline",
+        parent_smiles="CN1CCC=C(C1)C(=O)OC",
+        product_name="arecaidine",
+        product_smiles="CN1CCC=C(C1)C(=O)O",
+    )
+    assert puga_art.status.value == "PASSED"
+    assert puga_art.payload["transformation_type"] == "ester_hydrolysis"
+    assert abs(puga_art.payload["molecular_weight_loss_da"] - 14.027) < 0.05
+    assert puga_art.payload["ester_groups_hydrolyzed"] == 1
+
+    katphala_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="myricitrin",
+        parent_smiles="CC1C(C(C(C(O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)O)C4=CC(=C(C(=C4)O)O)O)O)O)O",
+        product_name="myricetin",
+        product_smiles="C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O",
+    )
+    assert katphala_art.status.value == "PASSED"
+    assert katphala_art.payload["transformation_type"] == "acetal_deglycosylation"
+    assert abs(katphala_art.payload["molecular_weight_loss_da"] - 146.142) < 0.1
+    assert katphala_art.payload["acetal_groups_cleaved"] == 1
+
+    bergapten = screen_compound_medchem(
+        "bergapten",
+        "COC1=C2C=COC2=CC3=C1C=CC(=O)O3",
+        chembl_id="CHEMBL24171",
+        allow_network=False,
+    )
+    assert bergapten["medchem_grade"] == "CLEAN_LEAD"
+    assert bergapten["pains_alert_count"] == 0
+    assert bergapten["chembl_bioactivity"] is not None
+    assert bergapten["chembl_bioactivity"]["max_pchembl"] >= 7.2
+
+    ellagic = screen_compound_medchem(
+        "ellagic_acid",
+        "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+        chembl_id="CHEMBL6246",
+        allow_network=False,
+    )
+    assert ellagic["medchem_grade"] == "PAINS_WATCH"
+    assert ellagic["pains_alert_count"] >= 1
+    assert ellagic["chembl_bioactivity"] is not None
+    assert ellagic["chembl_bioactivity"]["max_pchembl"] >= 7.6
+
+    varunadi = optimize_minimal_cocktail(
+        "Varuṇādi Gaṇa",
+        ["varuna", "satavari", "citraka", "bilva", "murva", "pasanabheda"],
+        coverage_threshold=0.85,
+    )
+    assert len(varunadi["minimal_cocktail"]) <= 4
+    assert varunadi["minimal_ppi_edges"] >= 44
+    kapittha = optimize_minimal_cocktail(
+        "Kapittha–Jambū–Bilva Atīsāra",
+        ["kapittha", "jambu", "bilva", "yavani", "dadima"],
+        coverage_threshold=0.85,
+    )
+    assert len(kapittha["minimal_cocktail"]) <= 3
+    assert kapittha["herb_reduction_pct"] >= 40.0
+
+
 def test_lean4_benchmark_audit_harness() -> None:
-    """Verify the 120-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
+    """Verify the 134-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
     from evals import run_lean4_benchmark_audit
 
     audit = run_lean4_benchmark_audit(verify_lake_build=False)
-    assert audit["total_tasks"] == 120
-    assert audit["passed_tasks"] == 120
+    assert audit["total_tasks"] == 134
+    assert audit["passed_tasks"] == 134
     assert audit["failed_tasks"] == 0
     assert audit["pass_rate"] == 1.0
     assert audit["zero_sorry_verified"] is True
-    assert audit["unique_theorems"] == 120
+    assert audit["unique_theorems"] == 134
 
 
 def test_fisher_exact_enrichment_pvalue() -> None:
@@ -492,16 +555,16 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
 
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 40
+    assert len(mining["minimal_synergistic_cocktails"]) >= 44
     assert mining["corpus_mining"]["total_text_units_scanned"] >= 65000
-    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 1000
-    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 5
-    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 12
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 1100
+    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 6
+    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 15
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 80
+        assert p2["formulations_admitted"] == 88
         assert p2["exit_gate_passed"] is True
 
         atlas = build_shodhana_chemistry_atlas()
@@ -512,7 +575,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             shodhana_atlas=atlas,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 83
+        assert ledger_out["total_discoveries"] >= 91
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -522,7 +585,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 50
+        assert len(tier1) >= 55
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
@@ -531,7 +594,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
                 {
                     "discovery_id": "bad_tier_entry",
                     "claim_id": None,
-                    "wave": "Wave 10",
+                    "wave": "Wave 11",
                     "engine": "B1",
                     "title": "Invalid tier test",
                     "value_tier": "INVALID_TIER",

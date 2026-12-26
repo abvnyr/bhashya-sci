@@ -167,6 +167,30 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "pharmacological_direction": "detoxification",
         "detoxification_rationale": "Triple glycosidic cyclic-acetal deglycosylation (-454.43 Da, -3 cyclic acetal centers, -13 HBA, -8 HBD) cleaves the membrane-lytic chacotriose sugar chain from cytotoxic glycoalkaloid solamargine (ChEMBL pChEMBL 5.68, 9 human hits → 0 binding hits; QED jumps 0.161 → 0.531; Lipinski violations 3 → 1; 100% PAINS-clean).",
     },
+    {
+        "mechanism_id": "shodhana_14_puga",
+        "dossier_claim_id": "b2_dossier_81_puga_tambula_curna_shodhana",
+        "dravya_iast": "Pūga",
+        "species": "Areca catechu",
+        "classical_source": "Dhanvantarinighaṇṭu Candanādivarga ('saṃmohakṛt pūgam') / Aṣṭāṅgahṛdaya Sū. 2 (Tāmbūla-Cūrṇa Alkaline Processing)",
+        "medium_and_thermal_protocol": "Aqueous boiling + slaked-lime Ca(OH)2 (Cūrṇa, pH ~11–12) alkaline saponification with Tāmbūla leaf",
+        "parent_compound": "arecoline",
+        "product_compound": "arecaidine",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "Alkaline methyl-ester hydrolysis (-14.03 Da, -1 methyl ester, +1 -COOH) converts potent muscarinic agonist arecoline (ChEMBL CHRM1 Ki 14.0 nM, pChEMBL 7.85, 32 human hits — accounting for classical 'saṃmohakṛt' dizziness) into zwitterionic arecaidine (0 muscarinic ChEMBL hits; 0 PAINS). CRITICAL TOXICOLOGY AUDIT: areca nut + slaked lime carries IARC Group 1 oral submucous fibrosis / carcinogenicity risk; chemistry verification NEVER endorses chronic betel-quid use.",
+    },
+    {
+        "mechanism_id": "shodhana_15_katphala",
+        "dossier_claim_id": "b2_dossier_82_katphala_samskara_bioactivation",
+        "dravya_iast": "Kaṭphala",
+        "species": "Myrica esculenta",
+        "classical_source": "Aṣṭāṅgahṛdayasaṃhitā Ci. 1 & Ci. 3 (Kaṭphalādi Kvātha / Sandhāna thermal & fermentation Saṃskāra)",
+        "medium_and_thermal_protocol": "Acidic decoction (Kvātha, 100°C) or Sandhāna fermentation hydrolytic rhamnoside deglycosylation",
+        "parent_compound": "myricitrin",
+        "product_compound": "myricetin",
+        "pharmacological_direction": "bioactivation",
+        "detoxification_rationale": "2nd verified classical Saṃskāra bio-activation (alongside Vijayā CBDA→CBD): cyclic-acetal rhamnoside deglycosylation (-146.14 Da, -1 cyclic acetal, -4 HBA, -3 HBD) liberates free flavonol aglycone myricetin (ChEMBL 79 human hits, max pChEMBL 9.60 vs parent myricitrin 6 hits / 6.05; Lipinski violations drop 2 → 1; QED rises 0.303 → 0.440; honest PAINS pyrogallol watch retained on both!).",
+    },
 )
 
 
@@ -178,7 +202,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 13 classical Śodhana chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
+    """Verify all 15 classical Śodhana/Saṃskāra chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -253,7 +277,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v3.1",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v3.2",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
         "reaction_classes_total": len(transformation_counts),
