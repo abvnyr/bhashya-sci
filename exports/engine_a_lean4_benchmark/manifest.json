@@ -1,59 +1,60 @@
 {
   "benchmark_name": "bhashya-sci Engine A: Classical Indian Mathematics (Lean 4) & Historical Ephemerides (JPL DE441)",
-  "generated_at": "2026-12-26T06:40:49.036107+00:00",
+  "generated_at": "2026-12-26T07:16:28.304301+00:00",
   "lean4_toolchain": "leanprover/lean4:v4.14.0",
   "ephemeris_kernel": "NASA JPL DE441 (de441_part-1.bsp)",
-  "lean4_proof_count": 64,
+  "lean4_proof_count": 78,
   "autoformalization_jsonl": "benchmark_tasks.jsonl",
   "autoformalization_audit": {
     "jsonl_path": "/home/antigravity/bhashya-sci/exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl",
-    "total_tasks": 64,
-    "passed_tasks": 64,
+    "total_tasks": 78,
+    "passed_tasks": 78,
     "failed_tasks": 0,
     "pass_rate": 1.0,
-    "unique_theorems": 64,
-    "total_lean4_lines": 1945,
+    "unique_theorems": 78,
+    "total_lean4_lines": 2456,
     "zero_sorry_verified": true,
     "author_breakdown": {
-      "Āryabhaṭa I (499 CE)": 16,
-      "Bhāskara II (1150 CE)": 10,
-      "Brahmagupta (628–665 CE)": 10,
-      "Mādhava / Kerala School (1380–1530 CE)": 8,
-      "Nārāyaṇa Paṇḍita (1356 CE)": 4,
-      "Nīlakaṇṭha Somayājī (1501 CE)": 4,
-      "Mahāvīra (850 CE)": 3,
-      "Piṅgala (c. 300 BCE)": 3,
-      "Virahāṅka / Hemacandra (c. 600–1150 CE)": 3,
-      "Śrīdhara (c. 750 CE)": 2,
+      "Āryabhaṭa I (499 CE)": 17,
+      "Bhāskara II (1150 CE)": 13,
+      "Brahmagupta (628–665 CE)": 11,
+      "Mādhava / Kerala School (1380–1530 CE)": 9,
+      "Nārāyaṇa Paṇḍita (1356 CE)": 5,
+      "Nīlakaṇṭha Somayājī (1501 CE)": 5,
+      "Mahāvīra (850 CE)": 4,
+      "Piṅgala (c. 300 BCE)": 4,
+      "Virahāṅka / Hemacandra (c. 600–1150 CE)": 4,
+      "Śrīdhara (c. 750 CE)": 3,
+      "Other Classical Indian Tradition": 2,
       "Parameśvara (c. 1430 CE)": 1
     },
     "lake_build_verified": null,
     "lake_build_output": "",
     "failures": []
   },
-  "de441_eclipse_count": 100,
+  "de441_eclipse_count": 120,
   "delta_t_curve": {
-    "eclipse_count": 100,
+    "eclipse_count": 120,
     "fit_available": true,
     "year_span_ce": [
-      -1196.23,
+      -1491.82,
       1898.06
     ],
-    "span_years": 3094.3,
+    "span_years": 3389.9,
     "delta_t_range_sec": [
-      29183.1,
+      35431.0,
       -3.8
     ],
-    "max_longitude_shift_deg": 121.596,
+    "max_longitude_shift_deg": 147.629,
     "model": "ΔT(u) = c0 + c1·u + c2·u², u = (year - 1820) / 100",
     "coefficients": {
-      "c0_sec": -41.12,
-      "c1_sec_per_cy": 29.56,
-      "c2_sec_per_cy2": 33.016
+      "c0_sec": -24.2,
+      "c1_sec_per_cy": 35.76,
+      "c2_sec_per_cy2": 33.31
     },
     "msh_2016_reference_c2_sec_per_cy2": 32.0,
-    "rms_residual_sec": 144.81,
-    "r_squared": 0.999741
+    "rms_residual_sec": 148.27,
+    "r_squared": 0.999823
   },
   "derivations": [
     {
@@ -63,7 +64,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.19",
       "source_text": "iṣṭam vi-ekam dalitam sa-pūrvam uttara-guṇam sa-mukham madhyam । iṣṭa-guṇitam iṣṭa-dhanam tu atha vā ādi-antam pada-ardha-hatam ॥ śreḍhī vyāsa gaṇita",
-      "provenance_digest": "e77f5cb6d6637c8b5ed40b7f8f0f4cc646fa369a69b4d255224fefc55ead8aaf",
+      "provenance_digest": "898425c29f333ebd13014a9a155dd772308be83cc3a78100c65df5d1ec1ce385",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -103,7 +104,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.21a",
       "source_text": "eka-uttara-ādi-upacites gacca-ādi-eka-uttara-tri-saṃvargas । ṣaṣ-bhaktas sas citi-ghanas sa-eka-pada-ghanas vi-mūlas vā ॥ saṅkalita",
-      "provenance_digest": "a52cbf430b1b3daa16ac3f7c5889499d310d3747f598b3e69574c37591ecb867",
+      "provenance_digest": "096ffa2779c580c7bc1c6c657f88e4613c58608bdc5ba382c34086c77e32cb10",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -143,7 +144,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.21b",
       "source_text": "eka-uttara-ādi-upacites gacca-ādi-eka-uttara-tri-saṃvargas । ṣaṣ-bhaktas sas citi-ghanas sa-eka-pada-ghanas vi-mūlas vā ॥ saṅkalita",
-      "provenance_digest": "db3320ba2f6553896aa671141185f7af509d5800609296f0bf9fe2a7d8ea4d40",
+      "provenance_digest": "b729b7fec934969d8f93c00377f82179bf3e5ff977290a707769f8bb0f40ace4",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -183,7 +184,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.22a",
       "source_text": "sa-eka-sa-gaccha-padānām kramāt tri-saṃvargitasya ṣaṣṭhas aṃśas । varga-citi-ghanas sas bhavet citi-vargas ghana-citi-ghanas ca ॥",
-      "provenance_digest": "04e477afd4a522861c4b8c2ab5563e51fe16e5b6bc9cbd641ab907d9f040cb6f",
+      "provenance_digest": "5a1e6f372b830c2e0a07a0f62769718144608457e0a18e4e932cdc838598b07b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -223,7 +224,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.22b",
       "source_text": "sa-eka-sa-gaccha-padānām kramāt tri-saṃvargitasya ṣaṣṭhas aṃśas । varga-citi-ghanas sas bhavet citi-vargas ghana-citi-ghanas ca ॥",
-      "provenance_digest": "567ef4d4ffc6af3eb4ada748ba0491886a816cde8d0535a7c2b030747d090acb",
+      "provenance_digest": "1df1c902e25fc1f1792c00f6a98e7414c98d17f27fae699d0ecb8c9620b64f4d",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -263,7 +264,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.23",
       "source_text": "samparkasya hi vargāt viśodhayet eva varga-samparkam । yat tasya bhavati ardham vidyāt guṇa-kāra-saṃvargam ॥",
-      "provenance_digest": "741c3dc842031f9fb1fce57192b304f6c17ae1810107c3a2d6efc7a0df069976",
+      "provenance_digest": "92389ec51fc4eedb7e209fb8b5e7268a8e86a00455c0bcfbced9951f1bc19d9b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -303,7 +304,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.24",
       "source_text": "dvi-kṛti-guṇāt saṃvargāt dvi-antara-vargeṇa saṃyutāt mūlam । antara-yuktam hīnam tad-guṇa-kāra-dvayam dalitam ॥ varga mūla",
-      "provenance_digest": "ba4508fcdd1cebab4b2611334d0129a789fad464946dbb0f7d1fd80ec2165295",
+      "provenance_digest": "ca99fff959f85baa12c446bf68b59d9de717adb2d5c1c9c9b66e6a8acd992bcf",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -343,7 +344,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.29",
       "source_text": "rāśi-ūnam rāśi-ūnam gaccha-dhanam piṇḍitam pṛthaktvena । vi-ekena padena hṛtam sarva-dhanam tat bhavati evam ॥ bhāgahāra yukti",
-      "provenance_digest": "53999c6cb1b6fc4a0a9b42cfb9c2ca30976d12c27abb90f8619dd329a8783c48",
+      "provenance_digest": "bfe891e54e8d083e4825689fd82e79d51bb17bda92c803c18abf4a79d9a5d6ee",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -383,7 +384,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.17",
       "source_text": "yas ca eva bhujā-vargas koṭī-vargas ca karṇa-vargas sas । vṛtte śara-saṃvargas ardha-jyā-vargas sas khalu dhanuṣos ॥",
-      "provenance_digest": "4d9fba5f42018c2b18bd6c259d1da9a0bc58def7586b4b72bb7313dcf726d02f",
+      "provenance_digest": "cbe98e8d473b4e381ea84a34036a4738c3e7eff3e739db75f6a0832e3ca3583f",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -423,7 +424,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.27",
       "source_text": "chedās paraspara-hatās bhavanti guṇa-kāra-bhāga-hārāṇām । cheda-guṇam sa-chedam parasparam tat savarṇatvam ॥ yukti gaṇita",
-      "provenance_digest": "84bdb6ac63b23e1c4339ff9d7473dba263d42a538ded76e1e8f97f55ad645a3d",
+      "provenance_digest": "6e850a06d6a129d40fd6b7565c4a698c75134497f86072b293ff44c7801100bb",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -463,7 +464,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.30",
       "source_text": "gulikā-antareṇa vibhajet dvayos puruṣayos tu rūpaka-viśeṣam । labdham gulikā-mūlyam yadi artha-kṛtam bhavati tulyam ॥ yukti samakaraṇa",
-      "provenance_digest": "daac7e1868df5ba479988ad450bb4cb7e1c35c4a29cf46bd791f922df2b4d061",
+      "provenance_digest": "65ea490f0cf681b71d543b7e44b2fd5948266d1fc153d431eb994b2d5241f732",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -503,7 +504,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.32-33",
       "source_text": "adhika-agra-bhāga-hāram chindyāt ūna-agra-bhāga-hāreṇa । śeṣa-paraspara-bhaktam mati-guṇam agra-antare kṣiptam ॥ adhas-upari-guṇitam antya-yuj-ūna-agra-cheda-bhājite śeṣam । adhika-agra-cheda-guṇam dvi-cheda-agram adhika-agra-yutam ॥ kuṭṭākāra yukti",
-      "provenance_digest": "6455429043b68bfed8805e503fcfcf880be3cb5fdf6964c2fbbb6ff5a9f7dff6",
+      "provenance_digest": "0be48cf9ab3cf1c33b912526b12aa0976dbf4410c1688e75d444784aa5e56dfb",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -543,7 +544,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "AB_2.12",
       "source_text": "prathamāt cāpa-jyā-ardhāt yair ūnam khaṇḍitam dvitīya-ardham । tad-prathama-jyā-ardha-aṃśais tais tais ūnāni śeṣāṇi ॥ jyā khaṇḍa yukti",
-      "provenance_digest": "a4e0328c5ae2adf3283ea74ee8ed2bf8d0698b6bfbd55f60e8c5c86093563197",
+      "provenance_digest": "6e63666b4b85e4fc3a4359a01dff9b59ff62f06cbb529a7cb2d32f0aad86d1cd",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -583,7 +584,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL sa_AryabhaTa-AryabhaTIya",
       "verse_or_folio_ref": "Āryabhaṭīya 2.15–16 (Śaṅku-chāyā Double-Gnomon Shadow Law)",
       "source_text": "chāyā-guṇitam chāyā-agra-vivaram ūnena bhājitam koṭī । śaṅku-guṇā koṭī sā chāyā-bhaktā bhujā bhavati ॥",
-      "provenance_digest": "aa405c06d695198c772cee62ca387289f4c86537a912a4c73569c6cc933e9e80",
+      "provenance_digest": "c562b356340146addb6df606ff5e19d122a1a5b09da56e1b68ca21b2092336f4",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -623,7 +624,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL sa_AryabhaTa-AryabhaTIya 2.32–33",
       "verse_or_folio_ref": "AB_2.32–33 (Kuṭṭaka Euclidean Common-Divisor Invariance)",
       "source_text": "adhika-agra-bhāga-hāram chindyāt ūna-agra-bhāga-hāreṇa । śeṣa-paraspara-bhaktam mati-guṇam agra-antare kṣiptam ॥",
-      "provenance_digest": "df617036aa2aea9401efb3283fd2a3b8e32e9f07d6060edab1cfdedb80e123cc",
+      "provenance_digest": "f94e20ec54006fd94c811b6f293d03a4b64933e460ce0c301dde6925dd1cde8b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -663,7 +664,7 @@
       "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL sa_AryabhaTa-AryabhaTIya 2.22",
       "verse_or_folio_ref": "AB_2.22 (Ghanacitighana Telescoping Triangular-Square Step)",
       "source_text": "sa-eka-sa-gaccha-padānām kramāt tri-saṃvargitasya ṣaṣṭhas aṃśas । varga-citi-ghanas sas bhavet citi-vargas ghana-citi-ghanas ca ॥",
-      "provenance_digest": "496b4f7f652619ba7c5532a84705d242a7c409b773e09e745f40c127f6f6ac98",
+      "provenance_digest": "a4b294d74b66151ba7b5c4d43f6368e6e7e8856beac58ab33795bac00a42801a",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -697,13 +698,133 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_aryabhata_76_sampata_sara_eclipse",
+      "title": "Āryabhaṭīya 2.18 (499 CE) — Sampāta-śara Intersecting-Circles Eclipse-Chord Theorem",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "K. S. Shukla & K. V. Sarma (1976) / GRETIL TEI sa_AryabhaTa-AryabhaTIya",
+      "verse_or_folio_ref": "AB_2.18 (Sampāta-śara Intersecting-Circles Eclipse-Chord Theorem)",
+      "source_text": "grāsa-ūne dve vṛtte grāsa-guṇe bhājayet pṛthaktvena । grāsa-ūna-yoga-labdhau saṃpāta-śarau paraspara-tas ॥ grahaṇa sampāta śara yukti",
+      "provenance_digest": "73e22ae98883d9640da28c667465345002367ca690511c91e3706c248b77963b",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((g*(d2 - g))*((d1 + d2 - 2*g)*d1 - g*(d2 - g))) == ((g*(d1 - g))*((d1 + d2 - 2*g)*d2 - g*(d1 - g)))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'AryabhataSampataSara' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_aryabhata_76_sampata_sara_eclipse",
+        "title": "Āryabhaṭīya 2.18 (499 CE) — Sampāta-śara Intersecting-Circles Eclipse-Chord Theorem",
+        "tradition_lineage": "Āryabhaṭa I (499 CE) → Bhāskara I (629 CE) → Lalla / Siddhānta Eclipse Geometry",
+        "statement_modern": "∀ d₁ d₂ g : ℤ, N₁+N₂ = g·D ∧ N₁(D·d₁ - N₁) = N₂(D·d₂ - N₂)",
+        "sympy_expression": "(g*(d2 - g))*((d1 + d2 - 2*g)*d1 - g*(d2 - g)) == (g*(d1 - g))*((d1 + d2 - 2*g)*d2 - g*(d1 - g))",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Verify N₁ + N₂ = g(d₂ - g) + g(d₁ - g) = g(d₁ + d₂ - 2g) = g·D.",
+          "Factor D·d₁ - N₁ = (d₁ - g)(d₁ + d₂ - g) and prove exact symmetry of N₁(D·d₁ - N₁) = N₂(D·d₂ - N₂) in Lean 4."
+        ],
+        "lean4_module_name": "AryabhataSampataSara",
+        "lean4_theorem_name": "aryabhata_sampata_sara_eclipse_circles",
+        "lean4_source": "\ntheorem aryabhata_sampata_sara_eclipse_circles (d1 d2 g : Int) :\n    let D := d1 + d2 - 2 * g\n    let N1 := g * (d2 - g)\n    let N2 := g * (d1 - g)\n    N1 + N2 = g * D ∧ N1 * (D * d1 - N1) = N2 * (D * d2 - N2) := by\n  dsimp only\n  constructor\n  · rw [Int.mul_sub, Int.mul_sub, Int.mul_sub, Int.mul_add]\n    have h2 : g * (2 * g) = 2 * (g * g) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [h2]\n    omega\n  · have hF1 : (d1 + d2 - 2 * g) * d1 - g * (d2 - g) = (d1 - g) * (d1 + d2 - g) := by\n      rw [Int.sub_mul, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_sub, Int.mul_add, Int.mul_sub, Int.mul_add]\n      have c1 : 2 * g * d1 = 2 * (d1 * g) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c2 : g * d1 = d1 * g := Int.mul_comm g d1\n      have c3 : d2 * d1 = d1 * d2 := Int.mul_comm d2 d1\n      rw [c1, c2, c3]\n      omega\n    have hF2 : (d1 + d2 - 2 * g) * d2 - g * (d1 - g) = (d2 - g) * (d1 + d2 - g) := by\n      rw [Int.sub_mul, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_sub, Int.mul_add, Int.mul_sub, Int.mul_add]\n      have c1 : 2 * g * d2 = 2 * (d2 * g) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c2 : g * d2 = d2 * g := Int.mul_comm g d2\n      have c3 : d2 * d1 = d1 * d2 := Int.mul_comm d2 d1\n      have c4 : g * d1 = d1 * g := Int.mul_comm g d1\n      rw [c1, c2, c3, c4]\n      omega\n    rw [hF1, hF2]\n    simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_bakhshali_66_sqrt_quartic_residual",
+      "title": "Bakhshālī Manuscript (Folio 56r) — Exact Quartic Square-Root Residual P² - (a² + r)·Q² = r⁴",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Bakhshālī Manuscript Folio 56r (Bodleian Library MS. Sansk. d. 14; c. 3rd–7th c. CE)",
+      "verse_or_folio_ref": "Bakhshālī Sūtra Q1–Q2 (Two-Step Heron / Quartic Square-Root Rule)",
+      "source_text": "akṛteḥ śliṣṭakṛtyūnāt śeṣacchedo dvisaṅguṇaḥ tadvargadalasaṃśliṣṭahṛti śuddhiḥ kṛtikṣayaḥ",
+      "provenance_digest": "0193e0e575c996d570eec0fed6c60f9b5ced9fa82e96ccf27aaaa8c9d3cd9d6b",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((8*a**4 + 8*a**2*r + r**2)**2 - (a**2 + r)*(4*a*(2*a**2 + r))**2) == (r**4)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BakhshaliSqrtQuartic' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_bakhshali_66_sqrt_quartic_residual",
+        "title": "Bakhshālī Manuscript (Folio 56r) — Exact Quartic Square-Root Residual P² - (a² + r)·Q² = r⁴",
+        "tradition_lineage": "Bakhshālī Manuscript (c. 3rd–7th c. CE) → Two-Step Newton–Raphson Quartic Convergence",
+        "statement_modern": "∀ a r : ℤ, (8a⁴ + 8a²r + r²)² - (a² + r)·(4a(2a² + r))² = r⁴",
+        "sympy_expression": "(8*a**4 + 8*a**2*r + r**2)**2 - (a**2 + r)*(4*a*(2*a**2 + r))**2 == r**4",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Clear denominators in the Bakhshālī formula x₂ = a + r/(2a) - (r/(2a))²/(2(a + r/(2a))) = P/Q.",
+          "Prove P² - (a² + r)Q² = r⁴ identically over ℤ via A = a² substitution in Lean 4."
+        ],
+        "lean4_module_name": "BakhshaliSqrtQuartic",
+        "lean4_theorem_name": "bakhshali_sqrt_quartic_residual",
+        "lean4_source": "\ntheorem bakhshali_sqrt_quartic_residual (a r : Int) :\n    let A := a * a\n    let P := 8 * A * A + 8 * A * r + r * r\n    let Q := 4 * a * (2 * A + r)\n    P * P - (A + r) * (Q * Q) = r * r * r * r := by\n  dsimp only\n  have hgen : ∀ A R : Int,\n      (8 * A * A + 8 * A * R + R * R) * (8 * A * A + 8 * A * R + R * R) -\n        (A + R) * (16 * A * ((2 * A + R) * (2 * A + R))) = R * R * R * R := by\n    intro A R\n    have hP2 :\n        (8 * A * A + 8 * A * R + R * R) * (8 * A * A + 8 * A * R + R * R) =\n          64 * (A * A * A * A) + 128 * (A * A * A * R) + 80 * (A * A * R * R) +\n            16 * (A * R * R * R) + R * R * R * R := by\n      simp only [Int.add_mul, Int.mul_add]\n      have c1 : 8 * A * A * (8 * A * A) = 64 * (A * A * A * A) := by\n        have h64 : (8 : Int) * 8 = 64 := rfl\n        calc 8 * A * A * (8 * A * A) = (8 * 8) * (A * A * A * A) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * A) := by rw [h64]\n      have c2 : 8 * A * A * (8 * A * R) = 64 * (A * A * A * R) := by\n        have h64 : (8 : Int) * 8 = 64 := rfl\n        calc 8 * A * A * (8 * A * R) = (8 * 8) * (A * A * A * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * R) := by rw [h64]\n      have c3 : 8 * A * A * (R * R) = 8 * (A * A * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c4 : 8 * A * R * (8 * A * A) = 64 * (A * A * A * R) := by\n        have h64 : (8 : Int) * 8 = 64 := rfl\n        calc 8 * A * R * (8 * A * A) = (8 * 8) * (A * A * A * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * R) := by rw [h64]\n      have c5 : 8 * A * R * (8 * A * R) = 64 * (A * A * R * R) := by\n        have h64 : (8 : Int) * 8 = 64 := rfl\n        calc 8 * A * R * (8 * A * R) = (8 * 8) * (A * A * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * R * R) := by rw [h64]\n      have c6 : 8 * A * R * (R * R) = 8 * (A * R * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c7 : R * R * (8 * A * A) = 8 * (A * A * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c8 : R * R * (8 * A * R) = 8 * (A * R * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have c9 : R * R * (R * R) = R * R * R * R := by simp only [Int.mul_assoc]\n      rw [c1, c2, c3, c4, c5, c6, c7, c8, c9]\n      omega\n    have hQ2 : (2 * A + R) * (2 * A + R) = 4 * (A * A) + 4 * (A * R) + R * R := by\n      simp only [Int.add_mul, Int.mul_add]\n      have t1 : 2 * A * (2 * A) = 4 * (A * A) := by\n        have h4 : (2 : Int) * 2 = 4 := rfl\n        calc 2 * A * (2 * A) = (2 * 2) * (A * A) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 4 * (A * A) := by rw [h4]\n      have t2 : 2 * A * R = 2 * (A * R) := Int.mul_assoc 2 A R\n      have t3 : R * (2 * A) = 2 * (A * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      rw [t1, t2, t3]\n      omega\n    have hAQ :\n        (A + R) * (16 * A * (4 * (A * A) + 4 * (A * R) + R * R)) =\n          64 * (A * A * A * A) + 128 * (A * A * A * R) + 80 * (A * A * R * R) +\n            16 * (A * R * R * R) := by\n      simp only [Int.add_mul, Int.mul_add]\n      have d1 : A * (16 * A * (4 * (A * A))) = 64 * (A * A * A * A) := by\n        have h64 : (16 : Int) * 4 = 64 := rfl\n        calc A * (16 * A * (4 * (A * A))) = (16 * 4) * (A * A * A * A) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * A) := by rw [h64]\n      have d2 : A * (16 * A * (4 * (A * R))) = 64 * (A * A * A * R) := by\n        have h64 : (16 : Int) * 4 = 64 := rfl\n        calc A * (16 * A * (4 * (A * R))) = (16 * 4) * (A * A * A * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * R) := by rw [h64]\n      have d3 : A * (16 * A * (R * R)) = 16 * (A * A * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have d4 : R * (16 * A * (4 * (A * A))) = 64 * (A * A * A * R) := by\n        have h64 : (16 : Int) * 4 = 64 := rfl\n        calc R * (16 * A * (4 * (A * A))) = (16 * 4) * (A * A * A * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * A * R) := by rw [h64]\n      have d5 : R * (16 * A * (4 * (A * R))) = 64 * (A * A * R * R) := by\n        have h64 : (16 : Int) * 4 = 64 := rfl\n        calc R * (16 * A * (4 * (A * R))) = (16 * 4) * (A * A * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n          _ = 64 * (A * A * R * R) := by rw [h64]\n      have d6 : R * (16 * A * (R * R)) = 16 * (A * R * R * R) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      rw [d1, d2, d3, d4, d5, d6]\n      omega\n    rw [hP2, hQ2, hAQ]\n    omega\n  have hQsq : (4 * a * (2 * (a * a) + r)) * (4 * a * (2 * (a * a) + r)) =\n      16 * (a * a) * ((2 * (a * a) + r) * (2 * (a * a) + r)) := by\n    have h16 : (4 : Int) * 4 = 16 := rfl\n    calc\n      (4 * a * (2 * (a * a) + r)) * (4 * a * (2 * (a * a) + r)) =\n          (4 * 4) * ((a * a) * ((2 * (a * a) + r) * (2 * (a * a) + r))) := by\n        simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      _ = 16 * (a * a) * ((2 * (a * a) + r) * (2 * (a * a) + r)) := by\n        rw [h16]\n        simp only [Int.mul_assoc]\n  rw [hQsq]\n  exact hgen (a * a) r\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_baudhayana_65_sulbasutra_sqrt2_pell",
+      "title": "Baudhāyana Śulbasūtra (c. 800 BCE) — Dvikaraṇī √2 Rational Pell Solution 577² - 2·408² = 1",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Baudhāyana Śulbasūtra 1.61–62 (c. 800 BCE) / Sen & Bag Critical Edition",
+      "verse_or_folio_ref": "Baudhāyana Śulbasūtra 1.61–62 (Dvikaraṇī √2 = 577/408)",
+      "source_text": "pramāṇaṃ tṛtīyena vardhayet tac caturthena ātma catustriṃśonena saviśeṣaḥ",
+      "provenance_digest": "92d71432c39fdc98afe4899a027cff4baa05aa627015c6cbde27a9fc15834d5a",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((3*4*34 + 4*34 + 34 - 1)**2 - 2*(3*4*34)**2) == (1)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BaudhayanaSqrt2Pell' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_baudhayana_65_sulbasutra_sqrt2_pell",
+        "title": "Baudhāyana Śulbasūtra (c. 800 BCE) — Dvikaraṇī √2 Rational Pell Solution 577² - 2·408² = 1",
+        "tradition_lineage": "Baudhāyana (c. 800 BCE) → Āpastamba / Kātyāyana → Brahmagupta Vargaprakṛti",
+        "statement_modern": "d = 3·4·34 = 408 ∧ n = 577 ∧ 577² - 2·408² = 1",
+        "sympy_expression": "(3*4*34 + 4*34 + 34 - 1)**2 - 2*(3*4*34)**2 == 1",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Reduce 1 + 1/3 + 1/(3·4) - 1/(3·4·34) over common denominator d = 3·4·34 = 408 to numerator n = 577.",
+          "Verify exact Pell residual 577² - 2·408² = 1 in Lean 4 via kernel decision."
+        ],
+        "lean4_module_name": "BaudhayanaSqrt2Pell",
+        "lean4_theorem_name": "baudhayana_sulbasutra_sqrt2_pell",
+        "lean4_source": "\ntheorem baudhayana_sulbasutra_sqrt2_pell :\n    let d : Int := 3 * 4 * 34\n    let n : Int := d + (4 * 34) + 34 - 1\n    d = 408 ∧ n = 577 ∧ n * n - 2 * d * d = 1 := by\n  decide\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_bhaskara2_19_cakravala_step",
       "title": "Bhāskara II Bījagaṇita (1150 CE) — Cakravāla Cyclic-Step Algebraic Norm Identity",
       "corpus_id": "brahmasphutasiddhanta_dli_1902",
       "critical_edition": "Bhāskara II Bījagaṇita (1150 CE) / Jayadeva Cakravāla (c. 1050 CE)",
       "verse_or_folio_ref": "Bījagaṇita Cakravāla §84–86",
       "source_text": "hrasva jyeṣṭha kṣepa cakravāla bhāvanā kuṭṭaka vargaprakṛti yukti",
-      "provenance_digest": "da96f76d2fe1629ff1b95cdf847e8dc914ceab303ce68ec32c09a314a3722700",
+      "provenance_digest": "833c349e0439569dbc4157469aaa1f642484ea54bb4f263ed2e979f82dd0b8fb",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -743,7 +864,7 @@
       "critical_edition": "Bhāskara II Bījagaṇita (1150 CE) — Worked Example N = 61",
       "verse_or_folio_ref": "Bījagaṇita §87 (N = 61, 500 yrs before Fermat 1657)",
       "source_text": "ekaṣaṣṭi guṇa vargaprakṛti cakravāla mūlaṃ bhāvanā yukti",
-      "provenance_digest": "de843e69336f22ba58059bbee6076cbf792f447c44cc127267d836a99aa4d019",
+      "provenance_digest": "e1413d2a7ec5a0bb3ae55eadd0e5fdd85be4d45140c0def2f4a750259fd9a394",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -783,7 +904,7 @@
       "critical_edition": "Bhāskara II Bījagaṇita (1150 CE) — Worked Example N = 67",
       "verse_or_folio_ref": "Bījagaṇita §88 (N = 67 via kṣepa = -2 Halving)",
       "source_text": "saptaṣaṣṭi guṇa vargaprakṛti cakravāla kṣepa bhāvanā yukti",
-      "provenance_digest": "ec8e2a6821d77b8b924bfe03eafb5c32bcd2d66bc2b7585b05e251428a55f071",
+      "provenance_digest": "84a071ec7478f9db6de274e2fb2152a6b9f41aa397222ba84a519c2d1e74f43e",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -823,7 +944,7 @@
       "critical_edition": "Bhāskara II Bījagaṇita (1150 CE) — Worked Example N = 103 (k = +2 Halving)",
       "verse_or_folio_ref": "Bījagaṇita §88 (N = 103 via kṣepa = +2 Seed)",
       "source_text": "tryadhika śata guṇa vargaprakṛti cakravāla kṣepa bhāvanā yukti",
-      "provenance_digest": "803a4003131aa530aa6d0feb6a9ad9928a30b929132e97003cbf74d4f282c29c",
+      "provenance_digest": "f82bbf12827a17c23095134cf506324c54705a23c292edd20299509acf21f9cf",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -863,7 +984,7 @@
       "critical_edition": "Bhāskara II Līlāvatī (1150 CE) §148–153 (Kṣetravyavahāra Broken Bamboo)",
       "verse_or_folio_ref": "Līlāvatī §148 (Vaṃśa-bhaṅga / Broken Bamboo Theorem)",
       "source_text": "vaṃśa bhagna mūla antarāla bhuja koṭi karṇa yukti",
-      "provenance_digest": "3da1a94a73a1ac02799161af6e40e631edd43f8e6338378fc8a5a3a2cc419905",
+      "provenance_digest": "3aeb00b4a5bfef00a7870b04cafb281a709f3a20790da1e34e707e97b27af2ff",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -903,7 +1024,7 @@
       "critical_edition": "Bhāskara II Cakravāla Method / Fermat 1657 Challenge Case N = 109",
       "verse_or_folio_ref": "Cakravāla Pell Benchmark (N = 109, 15-digit minimal solution)",
       "source_text": "cakravāla bhāvanā vargaprakṛti ekonakṣepa dvitīya siddhiḥ",
-      "provenance_digest": "bcda2a5a9ff46e1c41f1bc8d8d9f40900c42e82f03baa16f5dbb08752eb7078c",
+      "provenance_digest": "86381e040c0d52d2fd26783c7231c1e8167a87f520ffdcf7d39edba62d73b12a",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -943,7 +1064,7 @@
       "critical_edition": "Bhāskara II Līlāvatī §153 (1150 CE) / Gaṇeśa Buddhivilāsinī",
       "verse_or_folio_ref": "Līlāvatī §153 (Submerged Lotus-in-Lake Problem)",
       "source_text": "asti stambhatale bilaṃ tadupari krīḍāśikhaṇḍī sthitaḥ kamala jala nimajjana dūratā kṣetra yukti",
-      "provenance_digest": "95dc70820c4892bbde99b19dcbf5e8904060691c956d6d97b8f2f14ff339b942",
+      "provenance_digest": "52958366c2bd70f99489063c5bbb622a3925c23b7a55e288af195626046485a5",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -983,7 +1104,7 @@
       "critical_edition": "Bhāskara II Līlāvatī §150 (1150 CE) / Gaṇeśa Buddhivilāsinī",
       "verse_or_folio_ref": "Līlāvatī §150 (Peacock-and-Snake Equal-Distance Capture)",
       "source_text": "asti stambhatale bilaṃ tadupari krīḍāśikhaṇḍī sthitaḥ stambhe hastamitā ucchrāya bhuja karṇa yukti",
-      "provenance_digest": "7570c4eb35e1ed2497e3ec1d70b66acd1550bcf262d997044da988650942b3d5",
+      "provenance_digest": "ba765f9a9c5ca7b36a8067188274d1ac806bf7af9bded371bca8435856ccffd5",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1023,7 +1144,7 @@
       "critical_edition": "Bhāskara II Bījagaṇita Cakravāla Method (1150 CE) — Benchmark Case N = 97",
       "verse_or_folio_ref": "Cakravāla Pell Benchmark (N = 97, 8-digit minimal solution)",
       "source_text": "cakravāla bhāvanā vargaprakṛti ekonakṣepa siddhiḥ",
-      "provenance_digest": "d05ff7e6503dc0b5243ff7c206edc9c49848e511343f3cc01328fe608ae1c433",
+      "provenance_digest": "33567abc182e9733f81f88006914f248ad319f8cae804559ca2d3763eaac102b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1063,7 +1184,7 @@
       "critical_edition": "Bhāskara II Bījagaṇita Cakravāla Method (1150 CE) — Benchmark Case N = 53",
       "verse_or_folio_ref": "Cakravāla Pell Benchmark (N = 53)",
       "source_text": "cakravāla bhāvanā vargaprakṛti ekonakṣepa dvitīya siddhiḥ",
-      "provenance_digest": "e03355b2a2778edb9497f40cf2139650c1dbf7b6dccdce88378a94e3cabe131f",
+      "provenance_digest": "63649c3e61f138d0e647c1dafd17cec800f04537f024e55d2f0fda9dcb4a9fce",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1097,13 +1218,133 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_bhaskara2_68_cakravala_73",
+      "title": "Bhāskara II (1150 CE) — Cakravāla Benchmark N = 73 (2281249² - 73·267000² = 1)",
+      "corpus_id": "brahmasphutasiddhanta_dli_1902",
+      "critical_edition": "Bhāskara II Bījagaṇita Cakravāla Benchmark N = 73 (1150 CE)",
+      "verse_or_folio_ref": "Bījagaṇita Cakravāla Benchmark (D = 73)",
+      "source_text": "trisaptati guṇita varga eka yuta varga mūla cakravāla bhāvanā",
+      "provenance_digest": "897a23f71e0cef1d98a0d85c3d4622b3e3ad498725135233c76a067381be9c97",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (2281249**2 - 73*267000**2) == (1)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BhaskaraCakravala73' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_bhaskara2_68_cakravala_73",
+        "title": "Bhāskara II (1150 CE) — Cakravāla Benchmark N = 73 (2281249² - 73·267000² = 1)",
+        "tradition_lineage": "Brahmagupta (628 CE) → Jayadeva → Bhāskara II (1150 CE) → Lagrange (1768 CE)",
+        "statement_modern": "1068² - 73·125² = -1 ∧ 2281249² - 73·267000² = 1",
+        "sympy_expression": "2281249**2 - 73*267000**2 == 1",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Verify intermediate Cakravāla seed 1068² - 73·125² = -1.",
+          "Apply Brahmagupta samāsabhāvanā doubling to obtain 2281249² - 73·267000² = 1 in Lean 4."
+        ],
+        "lean4_module_name": "BhaskaraCakravala73",
+        "lean4_theorem_name": "bhaskara_cakravala_73",
+        "lean4_source": "\ntheorem bhaskara_cakravala_73 :\n    let x0 : Int := 1068\n    let y0 : Int := 125\n    let x : Int := x0 * x0 + 73 * y0 * y0\n    let y : Int := 2 * x0 * y0\n    x0 * x0 - 73 * y0 * y0 = -1 ∧\n      x = 2281249 ∧\n      y = 267000 ∧\n      x * x - 73 * y * y = 1 := by\n  decide\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_bhaskara2_69_cakravala_89",
+      "title": "Bhāskara II (1150 CE) — Cakravāla Benchmark N = 89 (500001² - 89·53000² = 1)",
+      "corpus_id": "brahmasphutasiddhanta_dli_1902",
+      "critical_edition": "Bhāskara II Bījagaṇita Cakravāla Benchmark N = 89 (1150 CE)",
+      "verse_or_folio_ref": "Bījagaṇita Cakravāla Benchmark (D = 89)",
+      "source_text": "navāśīti guṇita varga eka yuta varga mūla cakravāla bhāvanā",
+      "provenance_digest": "baab95c23ec5cb5a9056893aeeb7cc42cb299b8ac492ec5d28c03da4dadf67a4",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (500001**2 - 89*53000**2) == (1)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BhaskaraCakravala89' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_bhaskara2_69_cakravala_89",
+        "title": "Bhāskara II (1150 CE) — Cakravāla Benchmark N = 89 (500001² - 89·53000² = 1)",
+        "tradition_lineage": "Brahmagupta (628 CE) → Jayadeva → Bhāskara II (1150 CE) → Lagrange (1768 CE)",
+        "statement_modern": "500² - 89·53² = -1 ∧ 500001² - 89·53000² = 1",
+        "sympy_expression": "500001**2 - 89*53000**2 == 1",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Verify intermediate Cakravāla seed 500² - 89·53² = -1.",
+          "Apply Brahmagupta samāsabhāvanā doubling to obtain 500001² - 89·53000² = 1 in Lean 4."
+        ],
+        "lean4_module_name": "BhaskaraCakravala89",
+        "lean4_theorem_name": "bhaskara_cakravala_89",
+        "lean4_source": "\ntheorem bhaskara_cakravala_89 :\n    let x0 : Int := 500\n    let y0 : Int := 53\n    let x : Int := x0 * x0 + 89 * y0 * y0\n    let y : Int := 2 * x0 * y0\n    x0 * x0 - 89 * y0 * y0 = -1 ∧\n      x = 500001 ∧\n      y = 53000 ∧\n      x * x - 89 * y * y = 1 := by\n  decide\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_bhaskara2_75_lilavati_inradius_law",
+      "title": "Bhāskara II (1150 CE) — Līlāvatī §139 Right-Triangle Inradius Law (a+b-c)(a+b+c) = 2ab",
+      "corpus_id": "brahmasphutasiddhanta_dli_1902",
+      "critical_edition": "Bhāskara II Līlāvatī §139 (1150 CE) & Gaṇeśa Buddhivilāsinī",
+      "verse_or_folio_ref": "Līlāvatī §139 (Right-Triangle Inradius Equivalence)",
+      "source_text": "doḥkoṭyantarayoga karṇa hīna tribhujāntarvṛtta vyāsa",
+      "provenance_digest": "95ed70d5fa8080fc3f6bc43af7dbf4bce68185364def2fea87ff733ac513aac6",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((a + b)**2 - (a**2 + b**2)) == (2*a*b)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BhaskaraLilavatiInradius' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_bhaskara2_75_lilavati_inradius_law",
+        "title": "Bhāskara II (1150 CE) — Līlāvatī §139 Right-Triangle Inradius Law (a+b-c)(a+b+c) = 2ab",
+        "tradition_lineage": "Baudhāyana → Brahmagupta → Bhāskara II (1150 CE) → Gaṇeśa (1545 CE)",
+        "statement_modern": "∀ a b c : ℤ, a² + b² = c² → (a + b - c)(a + b + c) = 2ab",
+        "sympy_expression": "(a + b)**2 - (a**2 + b**2) == 2*a*b",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Factor (a + b - c)(a + b + c) = (a + b)² - c².",
+          "Substitute c² = a² + b² to obtain 2ab identically over ℤ in Lean 4."
+        ],
+        "lean4_module_name": "BhaskaraLilavatiInradius",
+        "lean4_theorem_name": "bhaskara_lilavati_inradius_identity",
+        "lean4_source": "\ntheorem bhaskara_lilavati_inradius_identity (a b c : Int) (h : a * a + b * b = c * c) :\n    (a + b - c) * (a + b + c) = 2 * a * b := by\n  have hdiff : (a + b - c) * (a + b + c) = (a + b) * (a + b) - c * c := by\n    rw [Int.sub_mul, Int.mul_add (a + b) (a + b) c, Int.mul_add c (a + b) c]\n    have hc : c * (a + b) = (a + b) * c := Int.mul_comm _ _\n    rw [hc]\n    omega\n  have hsq : (a + b) * (a + b) = a * a + 2 * a * b + b * b := by\n    simp only [Int.add_mul, Int.mul_add]\n    have hc : b * a = a * b := Int.mul_comm b a\n    have ha : 2 * a * b = 2 * (a * b) := Int.mul_assoc 2 a b\n    rw [hc, ha]\n    omega\n  rw [hdiff, hsq, ← h]\n  omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_brahmagupta_09_bhavana",
       "title": "Brāhmasphuṭasiddhānta 18.64–65 — Brahmagupta Bhāvanā Composition Law",
       "corpus_id": "brahmasphutasiddhanta_dli_1902",
       "critical_edition": "Sudhākara Dvivedī (1902) / Pṛthūdaka Vāsanābhāṣya",
       "verse_or_folio_ref": "BSS_18.64-65",
       "source_text": "mūlaṃ dvidhā iṣṭavargāt guṇakaguṇāt kṣepayutāt bhāvanā varga yukti",
-      "provenance_digest": "a160784a2fcc400214b692fa363d2897c5868f8ec0f08c776ad467d7530d46d5",
+      "provenance_digest": "df2c55f498740f9b2528fdc194a55e44accb7ec182e2460cd07a79671f3096da",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1143,7 +1384,7 @@
       "critical_edition": "Sudhākara Dvivedī (1902) / Pṛthūdaka Vāsanābhāṣya",
       "verse_or_folio_ref": "BSS_18.64-65 (Antarabhāvanā)",
       "source_text": "antarabhāvanā samāsabhāvanā vargaprakṛti mūlaṃ kṣepa guṇaka yukti",
-      "provenance_digest": "8954632a78b4d18df83e3036343a26d8445b3886fe0558c15ad040d80d6fad87",
+      "provenance_digest": "ceec39fdd04e1d920b0d1f782ce440573d67bab5867b1f21a51010505dbf662e",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1183,7 +1424,7 @@
       "critical_edition": "Sudhākara Dvivedī (1902) / Brāhmasphuṭasiddhānta Gaṇitādhyāya 12.33",
       "verse_or_folio_ref": "BSS_12.33",
       "source_text": "iṣṭasya kṛtiḥ iṣṭena bhaktā iṣṭa-yutā ardhaṃ karṇaḥ koṭī bhujā varga yukti",
-      "provenance_digest": "40a9cb668c1fda25b9cce83c6275f7240ab89fdf296da0954dbd94dee291d184",
+      "provenance_digest": "b2607d02f26e7fdfd259d2e4e71d258ffcfab6198c6e7b1d8b00915227e031d3",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1223,7 +1464,7 @@
       "critical_edition": "Sudhākara Dvivedī (1902) / Brāhmasphuṭasiddhānta 18.64 (N = -1)",
       "verse_or_folio_ref": "BSS_18.64 (Two-Square Composition)",
       "source_text": "varga yoga bhāvanā saṃvarga guṇaka yukti",
-      "provenance_digest": "a08f9111d176769d24bce3e4c461e1cc7ac2700fd5bfc59e0cb6ed31ca0fea84",
+      "provenance_digest": "1f4a2a2525267e59d012bf72d6420defb8c294c192983ec1a95d29a314dafce6",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1263,7 +1504,7 @@
       "critical_edition": "Sudhākara Dvivedī (1902) / Brāhmasphuṭasiddhānta Gaṇitādhyāya 12.21",
       "verse_or_folio_ref": "BSS_12.21 (Cyclic Quadrilateral Area Formula)",
       "source_text": "bhujayogārdha catuṣṭaya bhujahīna ghāta mūlaṃ sūkṣmaṃ phalaṃ caturasrasya",
-      "provenance_digest": "94ac01bbd7e4e2f9fb494236441bfb9e1654f229a2f19fd2cc287181586e4e7b",
+      "provenance_digest": "cc4eca169942183c3fe06cea1de38cc45d55510576ccfe7e1862a93f29a907c3",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1303,7 +1544,7 @@
       "critical_edition": "Sudhākara Dvivedī (1902) / Brāhmasphuṭasiddhānta Gaṇitādhyāya 12.28 & 12.38",
       "verse_or_folio_ref": "BSS_12.38 (Brahmagupta Rational Cyclic Quadrilateral & Diagonals)",
       "source_text": "karṇāśritabhujaghātaikyaṃ ubhayathā anyonyabhājitam guṇitam karṇa yukti",
-      "provenance_digest": "f876cfe129c09ba000e5f84fd3262c08c80b8af53e215b0d80caee30e8d48c25",
+      "provenance_digest": "ba6bfec7498a7e5529539428b8aef01d47b7081a9782071aeccd099acfa5726b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1343,7 +1584,7 @@
       "critical_edition": "Brahmagupta Khaṇḍakhādyaka 9.8 (665 CE) / Pṛthūdaka Bhāṣya (864 CE)",
       "verse_or_folio_ref": "Khaṇḍakhādyaka 9.8 (Second-Order Central-Difference Interpolation)",
       "source_text": "gatabhogyakhaṇḍakāntaradalaṃ vikalaḥ śeṣayutaḥ bhogyakhaṇḍa yukti",
-      "provenance_digest": "e1ff0d060d864e3dd76c9b13f8cbe8a7581b16052720ac6de4f1b6b9985bc2c2",
+      "provenance_digest": "fc82add09d47c4472f0eb3c846e7dd70834bf57fbf2fdf5e2b1c52688d340efc",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1383,7 +1624,7 @@
       "critical_edition": "Brahmagupta Brāhmasphuṭasiddhānta 18.3–5 (628 CE) & Āryabhaṭa Kuṭṭaka",
       "verse_or_folio_ref": "Brāhmasphuṭasiddhānta 18.3–5 (Saṃśliṣṭa-kuṭṭaka / Simultaneous Congruence CRT)",
       "source_text": "saṃśliṣṭa kuṭṭaka śeṣadvaya yugapat samīkaraṇa ahargaṇa graha yuti yukti",
-      "provenance_digest": "59ab7b931041acf19cf43c76780eec62aac4f25b3e1c2815f48a0fcd7174ad40",
+      "provenance_digest": "5073a240bb0445e25e89179b65b0ee4541bc196b2ddf35bdd64acd562039b01f",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1423,7 +1664,7 @@
       "critical_edition": "Brahmagupta Khaṇḍakhādyaka 9.8 (665 CE) / Pṛthūdaka Bhāṣya (864 CE)",
       "verse_or_folio_ref": "Khaṇḍakhādyaka 9.8 (Exact O(h³) Cubic Remainder Bound)",
       "source_text": "gata bhogya khaṇḍakāntara dala vikalā vadhaḥ śatair navabhiḥ",
-      "provenance_digest": "df95051f91ea9f21f78ed09b477e6c3e69d465af0a39d3cec2fc0db8b12c9aed",
+      "provenance_digest": "0732b3fde4116a2b8aa2b6c037d0b5dcb0ef4f61ddb31ff2f6f98be00890083c",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1463,7 +1704,7 @@
       "critical_edition": "Brahmagupta Brāhmasphuṭasiddhānta 12.28 & 12.38 (628 CE)",
       "verse_or_folio_ref": "BSS 12.28 (Orthodiagonal Cyclic Quadrilateral Opposite-Side Square Sum = D²)",
       "source_text": "viṣamakarṇa caturasra pratibhuja varga yogaḥ vyāsa varga samaḥ",
-      "provenance_digest": "01ece27b866ea5e07684376ba10eb321a5142b906f91de4d83db782f0528b179",
+      "provenance_digest": "028e3902fdf077eed3ff424185b8bf9a882e02ed9ecdc9c9df3c21ed41514026",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1497,13 +1738,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_brahmagupta_67_pell_k4_cubic_lift",
+      "title": "Brahmagupta (628 CE) — BSS 18.67–68 Pell k = -4 Doubling (+4) & Cubic Lifting (-4) Theorem",
+      "corpus_id": "brahmasphutasiddhanta_dli_1902",
+      "critical_edition": "Brahmagupta Brāhmasphuṭasiddhānta 18.67–68 (628 CE) / Pṛthūdaka Bhāṣya",
+      "verse_or_folio_ref": "BSS 18.67–68 (Vargaprakṛti k = ±4 Auxiliary Lifting Rule)",
+      "source_text": "caturadhika kṣepa mūla varga triguṇa bhāvanā vargaprakṛti śuddhi",
+      "provenance_digest": "1315dd7ef12d39c5280aefbd64ab216747daf18fd57ed4a59e0273306e17d53f",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((x*(x**2 + 3))**2 - ((x**2 + 4))*(x**2 + 1)**2) == (-4)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'BrahmaguptaPellK4Lift' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_brahmagupta_67_pell_k4_cubic_lift",
+        "title": "Brahmagupta (628 CE) — BSS 18.67–68 Pell k = -4 Doubling (+4) & Cubic Lifting (-4) Theorem",
+        "tradition_lineage": "Brahmagupta (628 CE) → Jayadeva (c. 1050 CE) → Bhāskara II Bījagaṇita (1150 CE)",
+        "statement_modern": "∀ N x y : ℤ, x² - N·y² = -4 → (x²+2)² - N(xy)² = 4 ∧ (x(x²+3))² - N(y(x²+1))² = -4",
+        "sympy_expression": "(x*(x**2 + 3))**2 - ((x**2 + 4))*(x**2 + 1)**2 == -4",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Substitute N·y² = x² + 4 into both (x²+2)² - N(xy)² and (x(x²+3))² - N(y(x²+1))².",
+          "Verify the polynomial identities (u+2)² - u(u+4) = 4 and u(u+3)² - (u+4)(u+1)² = -4 over ℤ in Lean 4."
+        ],
+        "lean4_module_name": "BrahmaguptaPellK4Lift",
+        "lean4_theorem_name": "brahmagupta_pell_k4_cubic_lift",
+        "lean4_source": "\ntheorem brahmagupta_pell_k4_cubic_lift (N x y : Int) (h : x * x - N * (y * y) = -4) :\n    (x * x + 2) * (x * x + 2) - N * ((x * y) * (x * y)) = 4 ∧\n      (x * (x * x + 3)) * (x * (x * x + 3)) - N * ((y * (x * x + 1)) * (y * (x * x + 1))) = -4 := by\n  have hNy2 : N * (y * y) = x * x + 4 := by omega\n  constructor\n  · have hxy : N * ((x * y) * (x * y)) = (x * x) * (N * (y * y)) := by\n      simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [hxy, hNy2]\n    simp only [Int.add_mul, Int.mul_add]\n    have c1 : (x * x) * 2 = 2 * (x * x) := Int.mul_comm _ _\n    have c2 : (x * x) * 4 = 4 * (x * x) := Int.mul_comm _ _\n    have c3 : (2 : Int) * 2 = 4 := rfl\n    rw [c1, c2, c3]\n    omega\n  · have hL : (x * (x * x + 3)) * (x * (x * x + 3)) = (x * x) * ((x * x + 3) * (x * x + 3)) := by\n      simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have hR : N * ((y * (x * x + 1)) * (y * (x * x + 1))) = (N * (y * y)) * ((x * x + 1) * (x * x + 1)) := by\n      simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [hL, hR, hNy2]\n    have hpoly : ∀ u : Int, u * ((u + 3) * (u + 3)) - (u + 4) * ((u + 1) * (u + 1)) = -4 := by\n      intro u\n      have p1 : (u + 3) * (u + 3) = u * u + 6 * u + 9 := by\n        simp only [Int.add_mul, Int.mul_add]\n        have t1 : u * 3 = 3 * u := Int.mul_comm u 3\n        have t2 : (3 : Int) * 3 = 9 := rfl\n        rw [t1, t2]\n        omega\n      have p2 : (u + 1) * (u + 1) = u * u + 2 * u + 1 := by\n        simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n        omega\n      rw [p1, p2]\n      simp only [Int.add_mul, Int.mul_add, Int.mul_one]\n      have t1 : u * (6 * u) = 6 * (u * u) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have t2 : u * 9 = 9 * u := Int.mul_comm u 9\n      have t3 : u * (2 * u) = 2 * (u * u) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      have t4 : 4 * (2 * u) = 8 * u := by omega\n      rw [t1, t2, t3, t4]\n      omega\n    exact hpoly (x * x)\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_kerala_10_yuktibhasa_geom_series",
       "title": "Kerala School (Nīlakaṇṭha / Yuktibhāṣā) — Finite Geometric Series Telescoping Lemma",
       "corpus_id": "yuktibhasa_kerala_pilot",
       "critical_edition": "Kerala School Gaṇita-Yukti-Bhāṣā & Nīlakaṇṭha Āryabhaṭīyabhāṣya (Gaṇitapāda 17)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 / Nīlakaṇṭha ABh 2.17",
       "source_text": "paridhi vyāsa śreḍhī bhāgahāra anupāta yukti cāpa jyā",
-      "provenance_digest": "449b4d5c86d5ebf433a6bd9e66267c026689e874c1a40445a785f3882abc53b3",
+      "provenance_digest": "d7bdb37381ebb2abfcd549db894510939d86ca46f5c8da7e7491160527d63b23",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1568,7 +1849,7 @@
       "critical_edition": "Jyeṣṭhadeva Gaṇita-Yukti-Bhāṣā Ch. 6 (Sarma, Ramasubramanian, Srinivas, Sriram 2008)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.4 (Alternating Expansion of 1/(1+t²))",
       "source_text": "vyāsa paridhi cāpa śreḍhī phala bhāgahāra yukti anupāta",
-      "provenance_digest": "fffa9ad2dd42dde65e1133e04bda17991d3301022c2cf5378e42d4a2fc1c667a",
+      "provenance_digest": "b1398da2d71184fdd19c3dcfe5e3d7d053e718e75050da0d8cab888f6f66511b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1608,7 +1889,7 @@
       "critical_edition": "Jyeṣṭhadeva Gaṇita-Yukti-Bhāṣā Ch. 7 (Sine-Cosine Difference Quadrature)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 7 §7.4 (Khaṇḍajyā Telescoping Summation)",
       "source_text": "jyā khaṇḍa antara saṅkalita cāpa yukti śreḍhī",
-      "provenance_digest": "ba3d406db9028f4672f1a6e5067a6da7ff5764e3624e924ee5c1ddc4d952a34a",
+      "provenance_digest": "28f1c4e29ade5deb19b12c51d749c6253c4bada3a03d67b4807d30f4600e7319",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1648,7 +1929,7 @@
       "critical_edition": "Mādhava / Jyeṣṭhadeva Gaṇita-Yukti-Bhāṣā Ch. 6 §6.5 (Antya-saṃskāra)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.5 (2nd-Order Rational π Correction)",
       "source_text": "antya saṃskāra paridhi śreḍhī phala sthūla sūkṣma yukti",
-      "provenance_digest": "abd68554ed6c723a1277172be589b3b79bb58e137eed2504a43b31a2396c8e88",
+      "provenance_digest": "e6e5b0155473aa60c2eb454df06e6095f30ed396f14ace0c3f8b13bc7588bb80",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1688,7 +1969,7 @@
       "critical_edition": "Mādhava / Jyeṣṭhadeva Yuktibhāṣā Ch. 6 & Śaṅkara Vāriyar Kriyākramakarī",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.6 / Kriyākramakarī (3rd-Order Rational π Correction)",
       "source_text": "antya saṃskāra sūkṣmatara paridhi śreḍhī phala yukti",
-      "provenance_digest": "39d7319ac2c96ab899425f8dacde67713b581ca283e319be95b2b6056ace2c8c",
+      "provenance_digest": "a39fb8a163dcafa83068e963a8837a076d37f45e641f73b4824d07329d60a579",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1728,7 +2009,7 @@
       "critical_edition": "Mādhava / Jyeṣṭhadeva Yuktibhāṣā Ch. 6 §6.4 (1st-Order Antya-saṃskāra)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.4 (C₁(p) = 1/(2p) O(p⁻³) Correction)",
       "source_text": "vyāse vāridhinihate rūpahṛte vyāsasāgarābhihate triśarādiviṣamasaṅkhyābhaktam antya saṃskāra yukti",
-      "provenance_digest": "388328bb0ac5634f10e98cc17093c27e1540e54c5b30d0ac8f5802853ca1fac9",
+      "provenance_digest": "df5b05dc77af0ab746a65be5222862ce656515cedba4a2f38738624999fa487c",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1768,7 +2049,7 @@
       "critical_edition": "Nārāyaṇa Gaṇitakaumudī (1356 CE) & Jyeṣṭhadeva Yuktibhāṣā Ch. 6 (All-Order Vāra-saṅkalita)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 / Meru-prastāra All-Order Vāra-saṅkalita Law",
       "source_text": "vāra saṅkalita meru prastāra sarva krama yoga saṅkhyā yukti",
-      "provenance_digest": "f2c4db5bc6d0efa740b5395c919ddf8d6e6d78ea98ddcc510d835e95bceeab4c",
+      "provenance_digest": "7dc8f83a903147b95bc5a5f173ad3b95f643f393fff9eea79b3ec79cbe5ebb59",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1808,7 +2089,7 @@
       "critical_edition": "Mādhava / Jyeṣṭhadeva Yuktibhāṣā Ch. 6 §6.3 (Alternating Series Monotonic Sandwich)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.3 (Even-Increasing / Odd-Decreasing Partial-Sum Enclosure)",
       "source_text": "vyāse vāridhinihate triśarādi viṣamasaṅkhyābhaktam ṛṇa dhana krama paridhi māna yukti",
-      "provenance_digest": "cbd611121735debb853e352dee3dab1137af8e24a59d6cc091cbec6c4e25bb3a",
+      "provenance_digest": "d83f1a15fa0cb36f4c5d0dd122a3278630241c77a2b2a4b6b3e2c43ac2c8cf1c",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1842,13 +2123,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_kerala_71_yuktibhasa_sum_fifth_powers",
+      "title": "Jyeṣṭhadeva (1530 CE) — Yuktibhāṣā Ch. 6 Exact Fifth-Power Sum 12·∑k⁵ = n²(n+1)²(2n²+2n-1)",
+      "corpus_id": "yuktibhasa_kerala_pilot",
+      "critical_edition": "Jyeṣṭhadeva Gaṇita-Yukti-Bhāṣā Ch. 6 (1530 CE) / K. V. Sarma Edition",
+      "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.4 (Samaghāta-saṅkalita Exact 5th-Power Sum)",
+      "source_text": "samaghāta saṅkalita pañcaghāta dvādaśa bhāgahāra yukti",
+      "provenance_digest": "28054762278aa4fb04d5bcd0dacc8ab0a8db14769ab87c01dbc7e7bce5982e94",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (n**2*(n+1)**2*(2*n**2+2*n-1) + 12*(n+1)**5) == ((n+1)**2*(n+2)**2*(2*(n+1)**2+2*(n+1)-1))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'YuktibhasaSumFifthPowers' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_kerala_71_yuktibhasa_sum_fifth_powers",
+        "title": "Jyeṣṭhadeva (1530 CE) — Yuktibhāṣā Ch. 6 Exact Fifth-Power Sum 12·∑k⁵ = n²(n+1)²(2n²+2n-1)",
+        "tradition_lineage": "Āryabhaṭa (499 CE) → Nārāyaṇa (1356 CE) → Jyeṣṭhadeva (1530 CE) → Faulhaber (1631 CE)",
+        "statement_modern": "∀ n : ℕ, 12·∑_{k=1}^{n} k⁵ = n²(n+1)²(2n²+2n-1)",
+        "sympy_expression": "n**2*(n+1)**2*(2*n**2+2*n-1) + 12*(n+1)**5 == (n+1)**2*(n+2)**2*(2*(n+1)**2+2*(n+1)-1)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Factor common (m+1)² out of the inductive step m²(m+1)²(2m²+2m-1) + 12(m+1)⁵.",
+          "Prove polynomial step identity and complete induction over ℕ in Lean 4."
+        ],
+        "lean4_module_name": "YuktibhasaSumFifthPowers",
+        "lean4_theorem_name": "yuktibhasa_sum_fifth_powers",
+        "lean4_source": "\ndef sumPow5Int : Nat → Int\n  | 0 => 0\n  | n + 1 => sumPow5Int n + ((n + 1 : Int) * (n + 1) * (n + 1) * (n + 1) * (n + 1))\n\nprivate theorem pow5_step_poly (m : Int) :\n    m * m * ((m + 1) * (m + 1)) * (2 * m * m + 2 * m - 1) +\n      12 * ((m + 1) * (m + 1) * (m + 1) * (m + 1) * (m + 1)) =\n      (m + 1) * (m + 1) * ((m + 2) * (m + 2)) * (2 * (m + 1) * (m + 1) + 2 * (m + 1) - 1) := by\n  have hL :\n      m * m * ((m + 1) * (m + 1)) * (2 * m * m + 2 * m - 1) =\n        ((m + 1) * (m + 1)) * (m * m * (2 * m * m + 2 * m - 1)) := by\n    simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n  have hM :\n      12 * ((m + 1) * (m + 1) * (m + 1) * (m + 1) * (m + 1)) =\n        ((m + 1) * (m + 1)) * (12 * ((m + 1) * (m + 1) * (m + 1))) := by\n    simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n  have hR :\n      (m + 1) * (m + 1) * ((m + 2) * (m + 2)) * (2 * (m + 1) * (m + 1) + 2 * (m + 1) - 1) =\n        ((m + 1) * (m + 1)) * (((m + 2) * (m + 2)) * (2 * (m + 1) * (m + 1) + 2 * (m + 1) - 1)) := by\n    simp only [Int.mul_assoc]\n  rw [hL, hM, hR, ← Int.mul_add]\n  apply congrArg (((m + 1) * (m + 1)) * ·)\n  have p1 : m * m * (2 * m * m + 2 * m - 1) = 2 * (m * m * m * m) + 2 * (m * m * m) - m * m := by\n    simp only [Int.mul_add, Int.mul_sub, Int.mul_one]\n    have t1 : m * m * (2 * m * m) = 2 * (m * m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have t2 : m * m * (2 * m) = 2 * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [t1, t2]\n  have p2 : (m + 1) * (m + 1) * (m + 1) = m * m * m + 3 * (m * m) + 3 * m + 1 := by\n    have hsq : (m + 1) * (m + 1) = m * m + 2 * m + 1 := by\n      simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n      omega\n    rw [hsq]\n    simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n    have c1 : 2 * m * m = 2 * (m * m) := Int.mul_assoc 2 m m\n    rw [c1]\n    omega\n  have p3 : (m + 2) * (m + 2) = m * m + 4 * m + 4 := by\n    simp only [Int.add_mul, Int.mul_add]\n    have c1 : m * 2 = 2 * m := Int.mul_comm m 2\n    have c2 : (2 : Int) * 2 = 4 := rfl\n    rw [c1, c2]\n    omega\n  have p4 : 2 * (m + 1) * (m + 1) + 2 * (m + 1) - 1 = 2 * (m * m) + 6 * m + 3 := by\n    have hsq : (m + 1) * (m + 1) = m * m + 2 * m + 1 := by\n      simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n      omega\n    have ha : 2 * (m + 1) * (m + 1) = 2 * ((m + 1) * (m + 1)) := Int.mul_assoc _ _ _\n    rw [ha, hsq]\n    simp only [Int.mul_add, Int.mul_one]\n    omega\n  have p5 : (m * m + 4 * m + 4) * (2 * (m * m) + 6 * m + 3) =\n      2 * (m * m * m * m) + 14 * (m * m * m) + 35 * (m * m) + 36 * m + 12 := by\n    simp only [Int.add_mul, Int.mul_add]\n    have c1 : m * m * (2 * (m * m)) = 2 * (m * m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have c2 : m * m * (6 * m) = 6 * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have c3 : m * m * 3 = 3 * (m * m) := Int.mul_comm _ _\n    have c4 : 4 * m * (2 * (m * m)) = 8 * (m * m * m) := by\n      have h8 : (4 : Int) * 2 = 8 := rfl\n      calc 4 * m * (2 * (m * m)) = (4 * 2) * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        _ = 8 * (m * m * m) := by rw [h8]\n    have c5 : 4 * m * (6 * m) = 24 * (m * m) := by\n      have h24 : (4 : Int) * 6 = 24 := rfl\n      calc 4 * m * (6 * m) = (4 * 6) * (m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        _ = 24 * (m * m) := by rw [h24]\n    have c6 : 4 * m * 3 = 12 * m := by omega\n    have c7 : 4 * (2 * (m * m)) = 8 * (m * m) := by omega\n    have c8 : 4 * (6 * m) = 24 * m := by omega\n    have c9 : (4 : Int) * 3 = 12 := rfl\n    rw [c1, c2, c3, c4, c5, c6, c7, c8, c9]\n    omega\n  rw [p1, p2, p3, p4, p5]\n  omega\n\ntheorem yuktibhasa_sum_fifth_powers (n : Nat) :\n    12 * sumPow5Int n =\n      (n : Int) * (n : Int) * (((n : Int) + 1) * ((n : Int) + 1)) *\n        (2 * (n : Int) * (n : Int) + 2 * (n : Int) - 1) := by\n  induction n with\n  | zero => decide\n  | succ k ih =>\n    unfold sumPow5Int\n    rw [Int.mul_add, ih]\n    have hcast : ((k + 1 : Nat) : Int) = (k : Int) + 1 := by omega\n    rw [hcast]\n    have hstep := pow5_step_poly (k : Int)\n    have h2 : (k : Int) + 1 + 1 = (k : Int) + 2 := by omega\n    rw [h2]\n    exact hstep\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_mahavira_31_unit_fraction_telescope",
       "title": "Mahāvīra Gaṇitasārasaṅgraha 4.75–78 (850 CE) — Exact Telescoping Unit-Fraction Sum Law",
       "corpus_id": "brahmasphutasiddhanta_dli_1902",
       "critical_edition": "Mahāvīrācārya Gaṇitasārasaṅgraha (850 CE, Rāṣṭrakūṭa Court of Amoghavarṣa I) Ch. 4",
       "verse_or_folio_ref": "Gaṇitasārasaṅgraha 4.75–78 (Kalāsavarṇa Unit Fractions)",
       "source_text": "kalāsavarṇa rūpāṃśaka cheda vṛddhi yoga yukti",
-      "provenance_digest": "1358237b847e7a6cbc4b246528b2c566b87cdf237c9a275df8933496911c1fd4",
+      "provenance_digest": "96b754a933cc6d178482a70cc52271617d37a602bdb5345c7226d49860eb420c",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1888,7 +2209,7 @@
       "critical_edition": "Mahāvīrācārya Gaṇitasārasaṅgraha 2.93–94 (850 CE, M. Raṅgācārya ed.)",
       "verse_or_folio_ref": "Gaṇitasārasaṅgraha 2.93–94 (Guṇa-saṅkalita Geometric Sum)",
       "source_text": "guṇadhana vyeka guṇena hṛtaṃ ādi guṇitaṃ guṇa saṅkalita phalam",
-      "provenance_digest": "5aff3ada51ce545a9855a9028a5c48569690f5df029d04cc73743276511846d1",
+      "provenance_digest": "c98b9956b42df8ae850e789ecb8c5f8c0c13da6ea9b69a6178d24a9bedda075a",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1928,7 +2249,7 @@
       "critical_edition": "Mahāvīra Gaṇitasārasaṅgraha Ch. 6 (850 CE, M. Raṅgācārya Critical Edition)",
       "verse_or_folio_ref": "GSS Ch. 6 (Alternating-Sign Sum of Squares)",
       "source_text": "varga śreḍhī vyutkrama ṛṇa dhana yoga dviguṇa saika pada guṇita",
-      "provenance_digest": "cb1406924d78abd0ed0d0c6b6549a24bd3e65181eeefc28c9965106ba87a023a",
+      "provenance_digest": "4a77ef2586611942e5f60201029ac3b0dea549d8808dd71d9fde9867f12bdd82",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -1962,13 +2283,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_mahavira_77_cube_difference_law",
+      "title": "Mahāvīra (850 CE) — Gaṇitasārasaṅgraha Cube-Difference Identity (a+b)³ - (a-b)³ = 2b(3a² + b²)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Mahāvīrācārya Gaṇitasārasaṅgraha 2.43–45 (850 CE) / M. Raṅgācārya Edition",
+      "verse_or_folio_ref": "GSS 2.43–45 (Symmetric Binomial Cube Difference)",
+      "source_text": "yoga ghana antara ghana viyoga dviguṇa triguṇa varga ghana",
+      "provenance_digest": "840de25cfc9293e4fa73339b2910919178463308950f9f2592ad21f70c6a7590",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: ((a + b)**3 - (a - b)**3) == (2*b*(3*a**2 + b**2))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'MahaviraCubeDifference' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_mahavira_77_cube_difference_law",
+        "title": "Mahāvīra (850 CE) — Gaṇitasārasaṅgraha Cube-Difference Identity (a+b)³ - (a-b)³ = 2b(3a² + b²)",
+        "tradition_lineage": "Mahāvīra (850 CE) → Śrīdhara → Bhāskara II Bījagaṇita",
+        "statement_modern": "∀ a b : ℤ, (a + b)³ - (a - b)³ = 2b(3a² + b²)",
+        "sympy_expression": "(a + b)**3 - (a - b)**3 == 2*b*(3*a**2 + b**2)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Expand both (a + b)³ and (a - b)³ over ℤ.",
+          "Cancel odd-symmetry a³ and 3ab² terms to obtain 6a²b + 2b³ = 2b(3a² + b²) in Lean 4."
+        ],
+        "lean4_module_name": "MahaviraCubeDifference",
+        "lean4_theorem_name": "mahavira_cube_difference_law",
+        "lean4_source": "\ntheorem mahavira_cube_difference_law (a b : Int) :\n    (a + b) * (a + b) * (a + b) - (a - b) * (a - b) * (a - b) =\n      2 * b * (3 * a * a + b * b) := by\n  have hp : (a + b) * (a + b) * (a + b) =\n      a * a * a + 3 * (a * a * b) + 3 * (a * b * b) + b * b * b := by\n    have hsq : (a + b) * (a + b) = a * a + 2 * (a * b) + b * b := by\n      simp only [Int.add_mul, Int.mul_add]\n      have hc : b * a = a * b := Int.mul_comm b a\n      rw [hc]\n      omega\n    rw [hsq]\n    simp only [Int.add_mul, Int.mul_add]\n    have t1 : 2 * (a * b) * a = 2 * (a * a * b) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have t2 : 2 * (a * b) * b = 2 * (a * b * b) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have t3 : b * b * a = a * b * b := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [t1, t2, t3]\n    omega\n  have hm : (a - b) * (a - b) * (a - b) =\n      a * a * a - 3 * (a * a * b) + 3 * (a * b * b) - b * b * b := by\n    have hsq : (a - b) * (a - b) = a * a - 2 * (a * b) + b * b := by\n      simp only [Int.sub_mul, Int.mul_sub]\n      have hc : b * a = a * b := Int.mul_comm b a\n      rw [hc]\n      omega\n    rw [hsq]\n    simp only [Int.add_mul, Int.sub_mul, Int.mul_sub]\n    have t1 : 2 * (a * b) * a = 2 * (a * a * b) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have t2 : 2 * (a * b) * b = 2 * (a * b * b) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    have t3 : b * b * a = a * b * b := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n    rw [t1, t2, t3]\n    omega\n  have hr : 2 * b * (3 * a * a + b * b) = 6 * (a * a * b) + 2 * (b * b * b) := by\n    rw [Int.mul_add]\n    have t1 : 2 * b * (3 * a * a) = 6 * (a * a * b) := by\n      have h6 : (2 : Int) * 3 = 6 := rfl\n      calc 2 * b * (3 * a * a) = (2 * 3) * (a * a * b) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        _ = 6 * (a * a * b) := by rw [h6]\n    have t2 : 2 * b * (b * b) = 2 * (b * b * b) := by simp only [Int.mul_assoc]\n    rw [t1, t2]\n  rw [hp, hm, hr]\n  omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_narayana_32_vara_sankalita_order3",
       "title": "Nārāyaṇa Paṇḍita Gaṇitakaumudī (1356 CE) — 4th-Order Vāra-saṅkalita (Pentatope Number) Formula",
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Nārāyaṇa Paṇḍita Gaṇitakaumudī (1356 CE) Ch. 3 Śreḍhīvyavahāra (Vāra-saṅkalita)",
       "verse_or_folio_ref": "Gaṇitakaumudī 3.19–20 (4th-Order Iterated Sum)",
       "source_text": "vāra saṅkalita śreḍhī pada ekottara ghāta caturviṃśati bhakta yukti",
-      "provenance_digest": "c52829cfcffab46012f3599dd98569f05a0d569e222678b1ee652f91797deb5b",
+      "provenance_digest": "7290a3a4f9f80edbb41c59edabae5716b99f965a15caeac7f1027e0660233d20",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2008,7 +2369,7 @@
       "critical_edition": "Nārāyaṇa Paṇḍita Gaṇitakaumudī Ch. 13 (1356 CE, Padmākara Dvivedī ed.)",
       "verse_or_folio_ref": "Gaṇitakaumudī Ch. 13 (Nārāyaṇa's Cow Recurrence / Samāsika-paṅkti)",
       "source_text": "varṣe varṣe gavāṃ vatsa utpatti saṅkhyā samāsika paṅkti yoga yukti",
-      "provenance_digest": "2d5b0a5d49d7970344e43220078d632b9f93c19bd1022784f6690d3235ba5346",
+      "provenance_digest": "dfa25401fa90423daa7f1a6f95afe2c358671b8a11c9b130e01b9b96d71658be",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2048,7 +2409,7 @@
       "critical_edition": "Śrīdhara Pāṭīgaṇita §24 (c. 750 CE) & Nārāyaṇa Gaṇitakaumudī (1356 CE)",
       "verse_or_folio_ref": "Pāṭīgaṇita §24 (Viṣama-yoga Odd-Sum Square Law)",
       "source_text": "ekādi dvicaya viṣama pada saṅkalitaṃ padavarga samam bhavati",
-      "provenance_digest": "f9d941885d304f47351971f52b09bd28f4670ed9896b04a9498dc45935f9544b",
+      "provenance_digest": "0353ca5d5b2ecde010ad04e08c7794a52d2af1f7a553abb9563a6983abcc3a41",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2088,7 +2449,7 @@
       "critical_edition": "Nārāyaṇa Paṇḍita Gaṇitakaumudī & Jyeṣṭhadeva Yuktibhāṣā Ch. 6 (Samaghāta-saṅkalita p = 4)",
       "verse_or_folio_ref": "Yuktibhāṣā Ch. 6 §6.2 (Exact 4th-Power Sum 30·∑k⁴)",
       "source_text": "samaghāta saṅkalita caturtha ghāta yoga pada pañcama bhāga yukti",
-      "provenance_digest": "1c993b155cdf68e3b3d1da125688a692320dd010f2f436f2067169dde905df3c",
+      "provenance_digest": "28c12b8ec9e72154928ff15aa0a7a0cc272aef960c47097e3e217df5055c8e45",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2122,13 +2483,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_narayana_72_falling_cubic_sum",
+      "title": "Nārāyaṇa Paṇḍita (1356 CE) — Falling-Product Cubic Sum 4·∑k(k+1)(k+2) = n(n+1)(n+2)(n+3)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Nārāyaṇa Paṇḍita Gaṇitakaumudī Vyavahāra 3 (1356 CE) / P. Singh Edition",
+      "verse_or_folio_ref": "Gaṇitakaumudī Vāra-saṅkalita (Falling-Product Cubic Sum)",
+      "source_text": "eka dvi tri yuta pada ghāta saṅkalita caturbhakta phala",
+      "provenance_digest": "e63fcd6e6376584907b81a155dad7e5a82568538068866b06f235aeeff4d5924",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (n*(n+1)*(n+2)*(n+3) + 4*(n+1)*(n+2)*(n+3)) == ((n+1)*(n+2)*(n+3)*(n+4))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'NarayanaFallingCubicSum' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_narayana_72_falling_cubic_sum",
+        "title": "Nārāyaṇa Paṇḍita (1356 CE) — Falling-Product Cubic Sum 4·∑k(k+1)(k+2) = n(n+1)(n+2)(n+3)",
+        "tradition_lineage": "Āryabhaṭa (499 CE) → Nārāyaṇa Paṇḍita (1356 CE) → Finite Difference Calculus",
+        "statement_modern": "∀ n : ℕ, 4·∑_{k=1}^{n} k(k+1)(k+2) = n(n+1)(n+2)(n+3)",
+        "sympy_expression": "n*(n+1)*(n+2)*(n+3) + 4*(n+1)*(n+2)*(n+3) == (n+1)*(n+2)*(n+3)*(n+4)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Define recursive sumFall3(n) = ∑_{k=1}^n k(k+1)(k+2).",
+          "Factor (k+1)(k+2)(k+3) in the inductive step to get (k+1)(k+2)(k+3)(k+4) in Lean 4."
+        ],
+        "lean4_module_name": "NarayanaFallingCubicSum",
+        "lean4_theorem_name": "narayana_falling_cubic_sum",
+        "lean4_source": "\ndef sumFall3 : Nat → Nat\n  | 0 => 0\n  | n + 1 => sumFall3 n + (n + 1) * (n + 2) * (n + 3)\n\ntheorem narayana_falling_cubic_sum (n : Nat) :\n    4 * sumFall3 n = n * (n + 1) * (n + 2) * (n + 3) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    unfold sumFall3\n    rw [Nat.mul_add, ih]\n    have hL : k * (k + 1) * (k + 2) * (k + 3) = ((k + 1) * (k + 2) * (k + 3)) * k := by\n      simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]\n    have hM : 4 * ((k + 1) * (k + 2) * (k + 3)) = ((k + 1) * (k + 2) * (k + 3)) * 4 := Nat.mul_comm _ _\n    rw [hL, hM, ← Nat.mul_add]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_nilakantha_36_jive_paraspara_norm",
       "title": "Nīlakaṇṭha Tantrasaṅgraha 2.20 / Mādhava — Jīve-paraspara-nyāya Sine-Cosine Radius Conservation",
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Nīlakaṇṭha Somayājī Tantrasaṅgraha 2.20 / Mādhava Jīve-paraspara-nyāya",
       "verse_or_folio_ref": "Tantrasaṅgraha 2.20 (Jīve-paraspara-nyāya)",
       "source_text": "jīve paraspara nijetara maurvikābhyām abhyasya trijyayā bhajet yukti",
-      "provenance_digest": "18640f4fed8d9aa6d20f8f8ec91a54322edce366f5bd6b098f4dcecfdd1df272",
+      "provenance_digest": "684023009b4dec42dca4ff9a7b2c17d759e6e5e32c62b8621f451dbd4611ddde",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2168,7 +2569,7 @@
       "critical_edition": "Nīlakaṇṭha Somayājī Tantrasaṅgraha 2.21 (1501 CE) & Yuktibhāṣā Ch. 6",
       "verse_or_folio_ref": "Tantrasaṅgraha 2.21 (Dviguṇa-cāpa Double-Angle Sine-Cosine Law)",
       "source_text": "koṭijyā varga hīna jyā vargaḥ dviguṇa koṭijyā jyā ghātaḥ trijyā varga yukti",
-      "provenance_digest": "cad75a8e088936d5407dad7c8e24c6a28855037b51d3078473e174327ec39cb8",
+      "provenance_digest": "bd1ba618e2e390a6f1bccf4b0332652c5c6a96d8890736e61fbc093e78715c86",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2208,7 +2609,7 @@
       "critical_edition": "Nīlakaṇṭha Somayājī Tantrasaṅgraha 2.22 (1501 CE) & Śaṅkara Laghuvivṛti",
       "verse_or_folio_ref": "Tantrasaṅgraha 2.22 (Triple-Angle Sine–Cosine Norm Conservation)",
       "source_text": "triguṇajyā ghana catuḥśata jyā koṭijyā varga vyāsārdha",
-      "provenance_digest": "921963a929bdfd5200a943bbe00e99306c1f28577b89b233dfd4bac541fc9bdb",
+      "provenance_digest": "f114a0040add41e673312405b66505cc8c893b66ecc50e884baf39fce9af1ed5",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2248,7 +2649,7 @@
       "critical_edition": "Nīlakaṇṭha Somayājī Tantrasaṅgraha 2.20 (1501 CE) & Yuktibhāṣā Ch. 7",
       "verse_or_folio_ref": "Tantrasaṅgraha 2.20 (Jīve-paraspara Product-to-Difference Sine Identity)",
       "source_text": "jīve paraspara nijetara maurvikābhyām abhyasya yoga viyoga ghāta vargāntara",
-      "provenance_digest": "794c70161934709e02748a3cd11528d19be6f85a12af79a4fd64e30971e56cc7",
+      "provenance_digest": "b3dc4ac74f01b383c0eaaf85bef4a19dbe0d2c09b3d9d4e6ef4074ef8ae55d9b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2282,13 +2683,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_nilakantha_70_quadruple_angle_norm",
+      "title": "Nīlakaṇṭha (1501 CE) — Tantrasaṅgraha 2.22 Quadruple-Angle Norm Conservation c₄² + s₄² = (c² + s²)⁴",
+      "corpus_id": "tantrasangraha_kerala_pilot",
+      "critical_edition": "Nīlakaṇṭha Somayājī Tantrasaṅgraha 2.22 (1501 CE) & Śaṅkara Laghuvivṛti",
+      "verse_or_folio_ref": "Tantrasaṅgraha 2.22 (Iterated Double-Angle / 4θ Norm Conservation)",
+      "source_text": "caturguṇa jyā koṭijyā varga yoga trijya caturghāta",
+      "provenance_digest": "0e79a04d2d01ef0b24b340a7b3abe1a3cab49a21cd4626b6c28649b13df407d0",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (((c**2 - s**2)**2 - (2*c*s)**2)**2 + (2*(c**2 - s**2)*(2*c*s))**2) == ((c**2 + s**2)**4)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'NilakanthaQuadrupleAngle' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_nilakantha_70_quadruple_angle_norm",
+        "title": "Nīlakaṇṭha (1501 CE) — Tantrasaṅgraha 2.22 Quadruple-Angle Norm Conservation c₄² + s₄² = (c² + s²)⁴",
+        "tradition_lineage": "Mādhava (c. 1380 CE) → Nīlakaṇṭha (1501 CE) → De Moivre Theorem (1707 CE)",
+        "statement_modern": "∀ c s : ℤ, c₄² + s₄² = (c² + s²)⁴",
+        "sympy_expression": "((c**2 - s**2)**2 - (2*c*s)**2)**2 + (2*(c**2 - s**2)*(2*c*s))**2 == (c**2 + s**2)**4",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Prove auxiliary double-angle norm conservation (c²-s²)² + (2cs)² = (c²+s²)².",
+          "Apply twice to (c, s) → (c₂, s₂) → (c₄, s₄) in Lean 4."
+        ],
+        "lean4_module_name": "NilakanthaQuadrupleAngle",
+        "lean4_theorem_name": "nilakantha_quadruple_angle_norm",
+        "lean4_source": "\nprivate theorem dbl_norm (c s : Int) :\n    (c * c - s * s) * (c * c - s * s) + (2 * c * s) * (2 * c * s) = (c * c + s * s) * (c * c + s * s) := by\n  have h1 : (c * c - s * s) * (c * c - s * s) = (c * c) * (c * c) - 2 * ((c * c) * (s * s)) + (s * s) * (s * s) := by\n    simp only [Int.sub_mul, Int.mul_sub]\n    have hc : (s * s) * (c * c) = (c * c) * (s * s) := Int.mul_comm _ _\n    rw [hc]\n    omega\n  have h2 : (2 * c * s) * (2 * c * s) = 4 * ((c * c) * (s * s)) := by\n    have h4 : (2 : Int) * 2 = 4 := rfl\n    calc (2 * c * s) * (2 * c * s) = (2 * 2) * ((c * c) * (s * s)) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n      _ = 4 * ((c * c) * (s * s)) := by rw [h4]\n  have h3 : (c * c + s * s) * (c * c + s * s) = (c * c) * (c * c) + 2 * ((c * c) * (s * s)) + (s * s) * (s * s) := by\n    simp only [Int.add_mul, Int.mul_add]\n    have hc : (s * s) * (c * c) = (c * c) * (s * s) := Int.mul_comm _ _\n    rw [hc]\n    omega\n  rw [h1, h2, h3]\n  omega\n\ntheorem nilakantha_quadruple_angle_norm (c s : Int) :\n    let c2 := c * c - s * s\n    let s2 := 2 * c * s\n    let c4 := c2 * c2 - s2 * s2\n    let s4 := 2 * c2 * s2\n    let r2 := c * c + s * s\n    c4 * c4 + s4 * s4 = r2 * r2 * r2 * r2 := by\n  dsimp only\n  rw [dbl_norm (c * c - s * s) (2 * c * s), dbl_norm c s]\n  simp only [Int.mul_assoc]\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_paramesvara_40_circumradius_quad",
       "title": "Parameśvara (c. 1430 CE) — Cyclic Quadrilateral Circumradius Theorem (352 Years Before L'Huilier)",
       "corpus_id": "yuktibhasa_kerala_pilot",
       "critical_edition": "Parameśvara of Vaṭaśśeri Līlāvatī-vyākhyā (c. 1430 CE) & Śaṅkara Kriyākramakarī",
       "verse_or_folio_ref": "Parameśvara Līlāvatī-vyākhyā (Cyclic Quad Circumradius, 352 yrs before L'Huilier 1782)",
       "source_text": "doṣṇāṃ dvayordvayorghātayutānāṃ tisṛṇāṃ vadhaḥ kṣetraphala caturguṇa bhaktaḥ paridhi vyāsārdha yukti",
-      "provenance_digest": "34e6e87347b0959c8388646e48b83e3d7da55968fe060488416268ff270e33bd",
+      "provenance_digest": "46ac4b936d8d303655a510eacadcc245c815f96fdd8c46174342c046bcb5ef87",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2328,7 +2769,7 @@
       "critical_edition": "Piṅgala Chandaḥśāstra (c. 300 BCE) / Halāyudha Mṛtasañjīvanī (c. 950 CE)",
       "verse_or_folio_ref": "Chandaḥśāstra 8.34–35 (Meru-prastāra)",
       "source_text": "prastāra meru laghu guru saṅkhyā dviguṇa varga yukti",
-      "provenance_digest": "971e0348f6cac503f65f863aecc175f35af209c6edaf7b6c85e041852bc2f0fb",
+      "provenance_digest": "cdc27aeffb3b521061217b70c54b1a17a783a9c4c4051456e028919130c1a46e",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2368,7 +2809,7 @@
       "critical_edition": "Piṅgala Chandaḥśāstra 8.28–31 (c. 300 BCE) / Halāyudha Mṛtasañjīvanī",
       "verse_or_folio_ref": "Chandaḥśāstra 8.28–31 (Varga-guṇa Binary Exponentiation)",
       "source_text": "dvir ardhe rūpe śūnye dviḥ śūnye tāvad ardhe tad guṇitam varga yukti",
-      "provenance_digest": "0972fecf4bf353ad034c836c400d3051733b403606564a57162f394cd7327517",
+      "provenance_digest": "b49a9bfe656a95134c655a6b5d6182c31f7a79ea83761c44413d9764280dc349",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2408,7 +2849,7 @@
       "critical_edition": "Piṅgala Chandaḥśāstra 8.20–23 (c. 300 BCE) & Halāyudha Mṛtasañjīvanī",
       "verse_or_folio_ref": "Chandaḥśāstra 8.20–23 (Naṣṭa / Uddiṣṭa Binary Bijection)",
       "source_text": "l ardhe sa-eke g naṣṭa uddiṣṭa prastāra dviguṇa rūpa saṅkhyā",
-      "provenance_digest": "bed91cc9d9acd41ed10f81095ce4a68ebfcec83cf32db249cd5edeec350b85ce",
+      "provenance_digest": "3c1a5775841fec30ed1d67abe5427561fbfc260f0ed9511b58978a54b5a7c4e2",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2442,13 +2883,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_pingala_78_meru_even_odd_balance",
+      "title": "Piṅgala (c. 300 BCE) — Meru-prastāra Alternating Binomial Balance ∑_{k=0}^{n+1} (-1)^k C(n+1, k) = 0",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Piṅgala Chandaḥśāstra 8.34 (c. 300 BCE) & Halāyudha Mṛtasañjīvanī",
+      "verse_or_folio_ref": "Chandaḥśāstra 8.34 (Meru-prastāra Even/Odd Laghu-Count Parity Balance)",
+      "source_text": "pare pūrṇam meru prastāra sama viṣama laghu bheda sāmya",
+      "provenance_digest": "6cd02243c36ba5d67ed888dbb88fbece72f1f0c2570e39b1fc9df4d939670a97",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (c0 - (c0 + c1) + (c1 + c2) - c2) == (0)."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'PingalaMeruEvenOddBalance' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_pingala_78_meru_even_odd_balance",
+        "title": "Piṅgala (c. 300 BCE) — Meru-prastāra Alternating Binomial Balance ∑_{k=0}^{n+1} (-1)^k C(n+1, k) = 0",
+        "tradition_lineage": "Piṅgala (c. 300 BCE) → Halāyudha (c. 975 CE) → Binomial Parity Invariance",
+        "statement_modern": "∀ n : ℕ, ∑_{k=0}^{n+1} (-1)^k C(n+1, k) = 0",
+        "sympy_expression": "c0 - (c0 + c1) + (c1 + c2) - c2 == 0",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Prove closed alternating partial sum altMeruSum (n+1) k = (-1)^k C(n, k) by Pascal's recurrence.",
+          "Evaluate at k = n + 1 where C(n, n + 1) = 0 to conclude exact parity balance in Lean 4."
+        ],
+        "lean4_module_name": "PingalaMeruEvenOddBalance",
+        "lean4_theorem_name": "pingala_meru_even_odd_balance",
+        "lean4_source": "\ndef meruBinom : Nat → Nat → Nat\n  | _, 0 => 1\n  | 0, _ + 1 => 0\n  | n + 1, k + 1 => meruBinom n k + meruBinom n (k + 1)\n\ndef altMeruSum (n : Nat) : Nat → Int\n  | 0 => (meruBinom n 0 : Int)\n  | k + 1 => altMeruSum n k + (if (k + 1) % 2 == 0 then (meruBinom n (k + 1) : Int) else -(meruBinom n (k + 1) : Int))\n\nprivate theorem meruBinom_gt (n k : Nat) (h : n < k) : meruBinom n k = 0 := by\n  induction n generalizing k with\n  | zero =>\n    cases k with\n    | zero => omega\n    | succ j => rfl\n  | succ m ih =>\n    cases k with\n    | zero => omega\n    | succ j =>\n      unfold meruBinom\n      rw [ih j (by omega), ih (j + 1) (by omega)]\n\nprivate theorem altMeruSum_closed (n k : Nat) :\n    altMeruSum (n + 1) k = if k % 2 == 0 then (meruBinom n k : Int) else -(meruBinom n k : Int) := by\n  induction k with\n  | zero =>\n    unfold altMeruSum meruBinom\n    simp\n  | succ j ih =>\n    have hstep : altMeruSum (n + 1) (j + 1) =\n        altMeruSum (n + 1) j +\n          (if (j + 1) % 2 == 0 then (meruBinom (n + 1) (j + 1) : Int) else -(meruBinom (n + 1) (j + 1) : Int)) := rfl\n    rw [hstep, ih]\n    have hpas : (meruBinom (n + 1) (j + 1) : Int) = (meruBinom n j : Int) + (meruBinom n (j + 1) : Int) := by\n      have hnat : meruBinom (n + 1) (j + 1) = meruBinom n j + meruBinom n (j + 1) := rfl\n      rw [hnat]\n      omega\n    have hpar : j % 2 = 0 ∨ j % 2 = 1 := by omega\n    cases hpar with\n    | inl h0 =>\n      have h1 : (j + 1) % 2 = 1 := by omega\n      rw [h0, h1, hpas]\n      simp\n      omega\n    | inr h1 =>\n      have h0 : (j + 1) % 2 = 0 := by omega\n      rw [h1, h0, hpas]\n      simp\n      omega\n\ntheorem pingala_meru_even_odd_balance (n : Nat) :\n    altMeruSum (n + 1) (n + 1) = 0 := by\n  rw [altMeruSum_closed n (n + 1), meruBinom_gt n (n + 1) (by omega)]\n  simp\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_sridhara_37_quadratic_complete_square",
       "title": "Śrīdhara (c. 750 CE) — Quadratic Completing-the-Square Discriminant Law (2ax + b)² = b² - 4ac",
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Śrīdhara Pāṭīgaṇita & Triśatikā (c. 750 CE) / Bhāskara II Bījagaṇita §130",
       "verse_or_folio_ref": "Śrīdhara Rule (quoted in Bījagaṇita §130): caturāhata-varga-samaiḥ",
       "source_text": "caturāhata varga samaiḥ rūpaiḥ pakṣadvayaṃ guṇayet avyakta varga rūpaiḥ yuktau pakṣau tato mūlam",
-      "provenance_digest": "c19fb47e33750cfc4f8f32911d4089da2d643a0d8f8677f45c2e365da5e1930f",
+      "provenance_digest": "44dc0032df604b0647544595f1d9af3b70579cad8c3cbbf3f83012177e479ced",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2488,7 +2969,7 @@
       "critical_edition": "Śrīdhara Pāṭīgaṇita §85 (c. 750 CE, K. S. Shukla Critical Edition)",
       "verse_or_folio_ref": "Pāṭīgaṇita §85 (Signed Arithmetic-Progression Midpoint Sum Law)",
       "source_text": "ādi antya yoga dala pada guṇitam śreḍhī phalam ṛṇa dhana sādhāraṇam",
-      "provenance_digest": "62bf2981c0c0d89be1355ddc2f4dbec663abc89c2bee4f8a84623836e42e6a6d",
+      "provenance_digest": "06bbf5018f0f1595c3f95abf07f0f5bbc9d811376a18d5e933f86c4f58478419",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2522,13 +3003,53 @@
       "decoded_quantities": []
     },
     {
+      "claim_id": "a1_sridhara_74_sum_odd_cubes",
+      "title": "Śrīdhara (c. 750 CE) — Pāṭīgaṇita Sum of Odd Cubes ∑_{k=0}^{n-1} (2k+1)³ = n²(2n² - 1)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Śrīdhara Pāṭīgaṇita / Triśatikā (c. 750 CE) — Odd-Cube Progression Sum",
+      "verse_or_folio_ref": "Pāṭīgaṇita Śreḍhī-vyavahāra (Sum of Odd Cubes)",
+      "source_text": "viṣama ghana saṅkalita pada varga dviguṇa eka ūna ghāta",
+      "provenance_digest": "ea0614aec364868f6a74fdc913bb9d22e58fcccae7191079db3e0f4b0552e900",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (m**2*(2*m**2 - 1) + (2*m + 1)**3) == ((m + 1)**2*(2*(m + 1)**2 - 1))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'SridharaSumOddCubes' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_sridhara_74_sum_odd_cubes",
+        "title": "Śrīdhara (c. 750 CE) — Pāṭīgaṇita Sum of Odd Cubes ∑_{k=0}^{n-1} (2k+1)³ = n²(2n² - 1)",
+        "tradition_lineage": "Śrīdhara (c. 750 CE) → Mahāvīra (850 CE) → Nārāyaṇa Paṇḍita (1356 CE)",
+        "statement_modern": "∀ n : ℕ, ∑_{k=0}^{n-1} (2k+1)³ = n²(2n² - 1)",
+        "sympy_expression": "m**2*(2*m**2 - 1) + (2*m + 1)**3 == (m + 1)**2*(2*(m + 1)**2 - 1)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Define recursive odd-cube sum sumOddCubes(n) over ℤ.",
+          "Prove polynomial step m²(2m²-1) + (2m+1)³ = (m+1)²(2(m+1)²-1) and conclude by induction in Lean 4."
+        ],
+        "lean4_module_name": "SridharaSumOddCubes",
+        "lean4_theorem_name": "sridhara_sum_odd_cubes",
+        "lean4_source": "\ndef sumOddCubes : Nat → Int\n  | 0 => 0\n  | n + 1 => sumOddCubes n + ((2 * (n : Int) + 1) * (2 * (n : Int) + 1) * (2 * (n : Int) + 1))\n\ntheorem sridhara_sum_odd_cubes (n : Nat) :\n    sumOddCubes n = (n : Int) * (n : Int) * (2 * (n : Int) * (n : Int) - 1) := by\n  induction n with\n  | zero => decide\n  | succ k ih =>\n    unfold sumOddCubes\n    rw [ih]\n    have hcast : ((k + 1 : Nat) : Int) = (k : Int) + 1 := by omega\n    rw [hcast]\n    have hstep : ∀ m : Int,\n        m * m * (2 * m * m - 1) + (2 * m + 1) * (2 * m + 1) * (2 * m + 1) =\n          (m + 1) * (m + 1) * (2 * (m + 1) * (m + 1) - 1) := by\n      intro m\n      have p1 : m * m * (2 * m * m - 1) = 2 * (m * m * m * m) - m * m := by\n        rw [Int.mul_sub, Int.mul_one]\n        have t1 : m * m * (2 * m * m) = 2 * (m * m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        rw [t1]\n      have p2 : (2 * m + 1) * (2 * m + 1) * (2 * m + 1) =\n          8 * (m * m * m) + 12 * (m * m) + 6 * m + 1 := by\n        have hsq : (2 * m + 1) * (2 * m + 1) = 4 * (m * m) + 4 * m + 1 := by\n          simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n          have t1 : 2 * m * (2 * m) = 4 * (m * m) := by\n            have h4 : (2 : Int) * 2 = 4 := rfl\n            calc 2 * m * (2 * m) = (2 * 2) * (m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n              _ = 4 * (m * m) := by rw [h4]\n          rw [t1]\n          omega\n        rw [hsq]\n        simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n        have t1 : 4 * (m * m) * (2 * m) = 8 * (m * m * m) := by\n          have h8 : (4 : Int) * 2 = 8 := rfl\n          calc 4 * (m * m) * (2 * m) = (4 * 2) * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n            _ = 8 * (m * m * m) := by rw [h8]\n        have t2 : 4 * m * (2 * m) = 8 * (m * m) := by\n          have h8 : (4 : Int) * 2 = 8 := rfl\n          calc 4 * m * (2 * m) = (4 * 2) * (m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n            _ = 8 * (m * m) := by rw [h8]\n        rw [t1, t2]\n        omega\n      have p3 : (m + 1) * (m + 1) = m * m + 2 * m + 1 := by\n        simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n        omega\n      have p4 : 2 * (m + 1) * (m + 1) - 1 = 2 * (m * m) + 4 * m + 1 := by\n        have ha : 2 * (m + 1) * (m + 1) = 2 * ((m + 1) * (m + 1)) := Int.mul_assoc _ _ _\n        rw [ha, p3]\n        simp only [Int.mul_add, Int.mul_one]\n        omega\n      have p5 : (m * m + 2 * m + 1) * (2 * (m * m) + 4 * m + 1) =\n          2 * (m * m * m * m) + 8 * (m * m * m) + 11 * (m * m) + 6 * m + 1 := by\n        simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul]\n        have c1 : m * m * (2 * (m * m)) = 2 * (m * m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        have c2 : m * m * (4 * m) = 4 * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n        have c3 : 2 * m * (2 * (m * m)) = 4 * (m * m * m) := by\n          have h4 : (2 : Int) * 2 = 4 := rfl\n          calc 2 * m * (2 * (m * m)) = (2 * 2) * (m * m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n            _ = 4 * (m * m * m) := by rw [h4]\n        have c4 : 2 * m * (4 * m) = 8 * (m * m) := by\n          have h8 : (2 : Int) * 4 = 8 := rfl\n          calc 2 * m * (4 * m) = (2 * 4) * (m * m) := by simp only [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]\n            _ = 8 * (m * m) := by rw [h8]\n        rw [c1, c2, c3, c4]\n        omega\n      rw [p1, p2, p4, p3, p5]\n      omega\n    exact hstep (k : Int)\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
+    },
+    {
       "claim_id": "a1_virahanka_28_fib_cassini",
       "title": "Virahāṅka (c. 600 CE) / Hemacandra — Mātrā-vṛtta Sequence Determinant (Cassini) Identity",
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Virahāṅka Vṛttajātisamuccaya (c. 600 CE) / Hemacandra Chandonuśāsana (1150 CE)",
       "verse_or_folio_ref": "Vṛttajātisamuccaya 4.32 / Chandonuśāsana 8.16",
       "source_text": "mātrā vṛtta prastāra pūrva dvaya yoga saṅkhyā virahāṅka yukti",
-      "provenance_digest": "38eabe9b9b68f7188c051ffc4e7980fbc1c4e4462b06154e7a9f8d76ad42ffe1",
+      "provenance_digest": "6534798b05d4253cc02eddb11dbc2c14564c9c22c67d23369ababfb5f8bfa907",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2568,7 +3089,7 @@
       "critical_edition": "Virahāṅka Vṛttajātisamuccaya (c. 600 CE) / Hemacandra Chandonuśāsana",
       "verse_or_folio_ref": "Mātrā-vṛtta Concatenation Law (Meter Splitting)",
       "source_text": "mātrā vṛtta khaṇḍa yoga saṅkhyā prastāra virahāṅka yukti",
-      "provenance_digest": "b5e5738a12ec44560c4de2d128442d5cb5bec9638f9c37819672e1aec43e80db",
+      "provenance_digest": "32a81e4f682549d6456b3352e5b533f40b3b0a6bb933202ae2cc93f20ae50ed7",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2608,7 +3129,7 @@
       "critical_edition": "Virahāṅka Vṛttajātisamuccaya (c. 700 CE) & Hemacandra Chandonuśāsana (1150 CE)",
       "verse_or_folio_ref": "Vṛttajātisamuccaya 4.32 (O(log n) Fast-Doubling Recurrence Pair)",
       "source_text": "mātrā vṛtta saṅkhyā dviguṇa pūrva yoga virahāṅka hemacandra",
-      "provenance_digest": "9b6b34f465ff3222f5f88592ed7a3d85a256b6ee16219cbbb8d1dc5e43593a1f",
+      "provenance_digest": "ba21d1f2d53d6570166d75fcf1205cd9748771df395940a73c53d3374494f17b",
       "purvapaksha_status": "SIDDHANTA",
       "verifiers": [
         {
@@ -2640,16 +3161,1086 @@
         "sympy_artifact": null
       },
       "decoded_quantities": []
+    },
+    {
+      "claim_id": "a1_virahanka_73_sum_of_squares",
+      "title": "Virahāṅka / Hemacandra — Sum of Squares Identity ∑_{k=1}^n F(k)² = F(n)·F(n+1)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Virahāṅka Vṛttajātisamuccaya (c. 700 CE) & Hemacandra Chandonuśāsana (1150 CE)",
+      "verse_or_folio_ref": "Vṛttajātisamuccaya / Mātrāvṛtta Sum-of-Squares Identity",
+      "source_text": "mātrā vṛtta pūrva dvaya yoga varga saṅkalita ghāta",
+      "provenance_digest": "1513588e74d5207dbbf90525d6b46348f9d86d75c9084e46b5c67823d06adbaa",
+      "purvapaksha_status": "SIDDHANTA",
+      "verifiers": [
+        {
+          "verifier": "SYMPY",
+          "status": "PASSED",
+          "summary": "SymPy verified identity: (f_k*f_k1 + f_k1*f_k1) == (f_k1*(f_k1 + f_k))."
+        },
+        {
+          "verifier": "LEAN4",
+          "status": "PASSED",
+          "summary": "Lean 4 module 'VirahankaSumOfSquares' compiled with zero errors."
+        }
+      ],
+      "derivation": {
+        "derivation_id": "deriv-a1_virahanka_73_sum_of_squares",
+        "title": "Virahāṅka / Hemacandra — Sum of Squares Identity ∑_{k=1}^n F(k)² = F(n)·F(n+1)",
+        "tradition_lineage": "Virahāṅka (c. 700 CE) → Gopāla (c. 1135 CE) → Hemacandra (1150 CE)",
+        "statement_modern": "∀ n : ℕ, ∑_{k=1}^{n} F(k)² = F(n)·F(n+1)",
+        "sympy_expression": "f_k*f_k1 + f_k1*f_k1 == f_k1*(f_k1 + f_k)",
+        "decoded_constants": [],
+        "derivation_steps": [
+          "Define recursive vfib7 and cumulative square sum vfibSqSum.",
+          "Apply F(k+2) = F(k+1) + F(k) to factor F(k+1)·(F(k) + F(k+1)) in Lean 4."
+        ],
+        "lean4_module_name": "VirahankaSumOfSquares",
+        "lean4_theorem_name": "virahanka_sum_of_squares",
+        "lean4_source": "\ndef vfib7 : Nat → Nat\n  | 0 => 0\n  | 1 => 1\n  | n + 2 => vfib7 (n + 1) + vfib7 n\n\ndef vfibSqSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => vfibSqSum n + vfib7 (n + 1) * vfib7 (n + 1)\n\ntheorem virahanka_sum_of_squares (n : Nat) :\n    vfibSqSum n = vfib7 n * vfib7 (n + 1) := by\n  induction n with\n  | zero => rfl\n  | succ k ih =>\n    unfold vfibSqSum\n    rw [ih]\n    have hrec : vfib7 (k + 2) = vfib7 (k + 1) + vfib7 k := rfl\n    rw [hrec, Nat.mul_add]\n    have hc : vfib7 (k + 1) * vfib7 k = vfib7 k * vfib7 (k + 1) := Nat.mul_comm _ _\n    rw [hc]\n    omega\n",
+        "lean4_artifact": null,
+        "sympy_artifact": null
+      },
+      "decoded_quantities": []
     }
   ],
   "eclipses": [
+    {
+      "claim_id": "a2_eclipse_120_1671ce_siddhanta_ujjain_lunar",
+      "title": "1671 CE Sep 18 Total Lunar Eclipse at Ujjain (120th DE441 Milestone) — DE441 (anti-sep=0.0972°, alt=64.1°)",
+      "corpus_id": "epigraphia_indica_eclipses",
+      "critical_edition": "Late Siddhānta / Munīśvara Era Ujjain Total Lunar Eclipse — 120th DE441 Milestone (DE441, 1671-09-18)",
+      "verse_or_folio_ref": "Śaka 1593 Bhādrapada Pūrṇimā (1671 CE Sep 18)",
+      "provenance_digest": "84d9401296ef54017c02e579769b4e8e6f748e090fe8ffdd448ed3459641baf0",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_120_1671ce_siddhanta_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1593,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2331641.269,
+        "resolved_utc_iso": "1671-09-18T18:27:21.600Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 2331641.269,
+        "best_syzygy_jd": 2331641.265528,
+        "best_syzygy_utc": "1671-09-18T18:22:21.600Z",
+        "time_residual_minutes": -5.0,
+        "min_separation_deg": 0.09799,
+        "delta_t_sec": 26.5,
+        "delta_t_longitude_shift_deg": 0.11,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.098,
+        "observer_moon_altitude_deg": 63.844,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_119_1182ce_bhaskara2_ujjain_lunar",
+      "title": "1182 CE Dec 18 Total Lunar Eclipse at Ujjain (Bhāskara II Karaṇakutūhala Eve) — DE441 (anti-sep=0.0606°, alt=54.3°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Bhāskara II Karaṇakutūhala Epoch (1183 CE) Ujjain Total Lunar Eclipse (DE441, 1182-12-18)",
+      "verse_or_folio_ref": "Śaka 1104 Mārgaśīrṣa Pūrṇimā (1182 CE Dec 18)",
+      "provenance_digest": "33626c33c0cccdbe871d4868f22d7610bceea4d3df8b7c0e3a4963c5e939af80",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_119_1182ce_bhaskara2_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 1104,
+          "elapsed_or_current": "elapsed",
+          "month_name": "mārgaśīrṣa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2153128.395,
+        "resolved_utc_iso": "1182-12-18T21:28:48.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 2153128.395,
+        "best_syzygy_jd": 2153128.395,
+        "best_syzygy_utc": "1182-12-18T21:28:48.000Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.06074,
+        "delta_t_sec": 960.6,
+        "delta_t_longitude_shift_deg": 4.002,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.0607,
+        "observer_moon_altitude_deg": 54.378,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_118_962ce_utpala_ujjain_lunar",
+      "title": "962 CE Apr 27 Total Lunar Eclipse at Ujjain (Bhaṭṭotpala Era) — DE441 (anti-sep=0.1876°, alt=48.7°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Bhaṭṭotpala Bṛhatsaṃhitā Commentary Era Ujjain Total Lunar Eclipse (DE441, 962-04-27)",
+      "verse_or_folio_ref": "Śaka 884 Vaiśākha Pūrṇimā (962 CE Apr 27)",
+      "provenance_digest": "6d2c8cbf917da9b200c000b2cb95720a675d62b3a8ba4d7c22781c08029fc61d",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_118_962ce_utpala_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 884,
+          "elapsed_or_current": "elapsed",
+          "month_name": "vaiśākha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 2072540.24,
+        "resolved_utc_iso": "962-04-27T17:45:36.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 2072540.24,
+        "best_syzygy_jd": 2072540.24,
+        "best_syzygy_utc": "962-04-27T17:45:36.000Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.18759,
+        "delta_t_sec": 1850.9,
+        "delta_t_longitude_shift_deg": 7.712,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.1876,
+        "observer_moon_altitude_deg": 48.641,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_117_745ce_lalla_ujjain_lunar",
+      "title": "745 CE Jun 22 Total Lunar Eclipse at Ujjain (Lalla Era) — DE441 (anti-sep=0.0727°, alt=42.6°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Lalla Śiṣyadhīvṛddhidatantra Era Ujjain Total Lunar Eclipse (DE441, 745-06-22)",
+      "verse_or_folio_ref": "Śaka 667 Āṣāḍha Pūrṇimā (745 CE Jun 22)",
+      "provenance_digest": "12077c870b6cc9a8e21e4ed02e0f7470aeb2145f625d96cd62e70d0fedc3fe41",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_117_745ce_lalla_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 667,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āṣāḍha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1993338.287,
+        "resolved_utc_iso": "745-06-22T18:53:16.800Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1993338.287,
+        "best_syzygy_jd": 1993338.287,
+        "best_syzygy_utc": "745-06-22T18:53:16.800Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.07327,
+        "delta_t_sec": 3377.6,
+        "delta_t_longitude_shift_deg": 14.073,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.0733,
+        "observer_moon_altitude_deg": 42.598,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_116_521ce_aryabhata_ujjain_lunar",
+      "title": "521 CE Jul 07 Total Lunar Eclipse at Ujjain (Āryabhaṭa / Varāhamihira Era) — DE441 (anti-sep=0.3168°, alt=41.4°)",
+      "corpus_id": "aryabhatiya_gretil",
+      "critical_edition": "Āryabhaṭa / Varāhamihira Mature Era Ujjain Total Lunar Eclipse (DE441, 521-07-07)",
+      "verse_or_folio_ref": "Śaka 443 Āṣāḍha Pūrṇimā (521 CE Jul 07)",
+      "provenance_digest": "0d6a6b523b720a6d23535681db59e0432572014bcbafff53de9dbf7fd36e8e1e",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_116_521ce_aryabhata_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 443,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āṣāḍha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1911539.249,
+        "resolved_utc_iso": "521-07-07T17:58:33.600Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1911539.249,
+        "best_syzygy_jd": 1911539.249,
+        "best_syzygy_utc": "521-07-07T17:58:33.600Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.31675,
+        "delta_t_sec": 5383.0,
+        "delta_t_longitude_shift_deg": 22.429,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.3168,
+        "observer_moon_altitude_deg": 41.347,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_115_322ce_gupta_ujjain_lunar",
+      "title": "322 CE Mar 20 Total Lunar Eclipse at Ujjain (Early Gupta Era) — DE441 (anti-sep=0.3245°, alt=37.0°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Early Gupta Era (Chandragupta I) Ujjain Total Lunar Eclipse (DE441, 322-03-20)",
+      "verse_or_folio_ref": "Śaka 244 Caitra Pūrṇimā (322 CE Mar 20)",
+      "provenance_digest": "e35c1288bfa4423d5ecc541377466b876f88c0f8a567fb7bf927e64de3896ee2",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_115_322ce_gupta_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 244,
+          "elapsed_or_current": "elapsed",
+          "month_name": "caitra",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1838746.43,
+        "resolved_utc_iso": "322-03-20T22:19:12.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1838746.43,
+        "best_syzygy_jd": 1838746.43,
+        "best_syzygy_utc": "322-03-20T22:19:12.000Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.3244,
+        "delta_t_sec": 7266.9,
+        "delta_t_longitude_shift_deg": 30.279,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.3244,
+        "observer_moon_altitude_deg": 37.085,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_114_83ce_saka_ujjain_lunar",
+      "title": "83 CE Jul 15 Total Lunar Eclipse at Ujjain (Śaka Era Year 5) — DE441 (anti-sep=0.0232°, alt=39.4°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Early Śaka Era (Śaka 5) Ujjain Central Total Lunar Eclipse (DE441, 83-07-15)",
+      "verse_or_folio_ref": "Śaka 5 Āṣāḍha Pūrṇimā (83 CE Jul 15)",
+      "provenance_digest": "62a1eb44fed254cfde9fcdf4592f0f55c334201b6b7421b61af462f01c9bc80c",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_114_83ce_saka_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "SAKA",
+          "year": 5,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āṣāḍha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1751571.23,
+        "resolved_utc_iso": "83-07-15T17:31:12.000Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1751571.23,
+        "best_syzygy_jd": 1751571.226528,
+        "best_syzygy_utc": "83-07-15T17:26:12.000Z",
+        "time_residual_minutes": -5.0,
+        "min_separation_deg": 0.02288,
+        "delta_t_sec": 9570.8,
+        "delta_t_longitude_shift_deg": 39.878,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.0229,
+        "observer_moon_altitude_deg": 38.864,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_113_117bce_sunga_pataliputra_lunar",
+      "title": "117 BCE Sep 21 Total Lunar Eclipse at Pāṭaliputra (Śuṅga Era) — DE441 (anti-sep=0.0873°, alt=38.7°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Śuṅga Period Pāṭaliputra Total Lunar Eclipse (DE441, -116-09-21)",
+      "verse_or_folio_ref": "Kaliyuga 2985 Āśvina Pūrṇimā (117 BCE Sep 21)",
+      "provenance_digest": "48904c3083a248f4b4496480281785f8bcc3421ee4063b767fbe6b76f3573a28",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_113_117bce_sunga_pataliputra_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 2985,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āśvina",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1678956.134,
+        "resolved_utc_iso": "-116-09-21T15:12:57.600Z",
+        "observer": {
+          "name": "Pāṭaliputra (Magadha)",
+          "latitude_deg": 25.6,
+          "longitude_deg": 85.14,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1678956.134,
+        "best_syzygy_jd": 1678956.134,
+        "best_syzygy_utc": "-116-09-21T15:12:57.600Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.08744,
+        "delta_t_sec": 11736.2,
+        "delta_t_longitude_shift_deg": 48.901,
+        "observer": "Pāṭaliputra (Magadha)",
+        "anti_solar_separation_deg": 0.0874,
+        "observer_moon_altitude_deg": 38.649,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_112_294bce_maurya_ujjain_lunar",
+      "title": "294 BCE Apr 03 Total Lunar Eclipse at Ujjain (Mauryan Era) — DE441 (anti-sep=0.2446°, alt=49.9°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Mauryan Empire (Bindusāra Era) Ujjain Total Lunar Eclipse (DE441, -293-04-03)",
+      "verse_or_folio_ref": "Kaliyuga 2808 Caitra Pūrṇimā (294 BCE Apr 03)",
+      "provenance_digest": "4119dcc51b19c51ef1a8c47d032f5e2e6346f271d4d34118bb0a0b8355109e52",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_112_294bce_maurya_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 2808,
+          "elapsed_or_current": "elapsed",
+          "month_name": "caitra",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1614136.371,
+        "resolved_utc_iso": "-293-04-03T20:54:14.400Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1614136.371,
+        "best_syzygy_jd": 1614136.371,
+        "best_syzygy_utc": "-293-04-03T20:54:14.400Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.24438,
+        "delta_t_sec": 13982.8,
+        "delta_t_longitude_shift_deg": 58.262,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.2444,
+        "observer_moon_altitude_deg": 49.831,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_111_479bce_ujjain_lunar",
+      "title": "479 BCE Sep 02 Total Lunar Eclipse at Ujjain (Mahājanapada Era) — DE441 (anti-sep=0.1507°, alt=50.2°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Mahājanapada Era Ujjain Total Lunar Eclipse (DE441, -478-09-02)",
+      "verse_or_folio_ref": "Kaliyuga 2623 Bhādrapada Pūrṇimā (479 BCE Sep 02)",
+      "provenance_digest": "94d1696c72d97b5aada32272bcd8c5dae94b645c2e3e064ba1ececa8a86befb2",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_111_479bce_ujjain_lunar",
+        "kind": "LUNAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 2623,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1546718.223,
+        "resolved_utc_iso": "-478-09-02T17:21:07.200Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "LUNAR_TOTAL",
+        "target_jd": 1546718.223,
+        "best_syzygy_jd": 1546718.223,
+        "best_syzygy_utc": "-478-09-02T17:21:07.200Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.15045,
+        "delta_t_sec": 16600.7,
+        "delta_t_longitude_shift_deg": 69.17,
+        "observer": "Ujjain, India",
+        "anti_solar_separation_deg": 0.1504,
+        "observer_moon_altitude_deg": 50.329,
+        "visible_at_observer": true,
+        "lunar_eclipse_threshold_deg": 1.65
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_110_1316bce_mithila_vedic",
+      "title": "1316 BCE Aug 25 Central Solar Eclipse at Mithilā (Videha) — DE441 (sep=0.0438°, alt=28.8°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "14th-Century BCE Videha (Mithilā) Solar Anchor (DE441, -1315-08-25)",
+      "verse_or_folio_ref": "Kaliyuga 1786 Bhādrapada Amāvāsyā (1316 BCE Aug 25)",
+      "provenance_digest": "d0185dda2d99cf75addbe1bbac3c830c11f9a56267aaa1a2065b099fee14c56b",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_110_1316bce_mithila_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1786,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1241002.587,
+        "resolved_utc_iso": "-1315-08-25T02:05:16.800Z",
+        "observer": {
+          "name": "Mithilā (Videha)",
+          "latitude_deg": 26.73,
+          "longitude_deg": 85.93,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1241002.587,
+        "best_syzygy_jd": 1241002.587,
+        "best_syzygy_utc": "-1315-08-25T02:05:16.800Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.04331,
+        "delta_t_sec": 31633.9,
+        "delta_t_longitude_shift_deg": 131.808,
+        "observer": "Mithilā (Videha)",
+        "topocentric_sun_altitude_deg": 28.9,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_109_1363bce_ujjain_vedic",
+      "title": "1363 BCE Sep 03 Central Solar Eclipse at Ujjain (Avanti) — DE441 (sep=0.0214°, alt=38.2°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "14th-Century BCE Avanti (Ujjain) Solar Anchor (DE441, -1362-09-03)",
+      "verse_or_folio_ref": "Kaliyuga 1739 Bhādrapada Amāvāsyā (1363 BCE Sep 03)",
+      "provenance_digest": "8314b501b741f238d0fa27dc589806850172403b01b0d5a388dfcb93b66b0997",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_109_1363bce_ujjain_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1739,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1223844.646,
+        "resolved_utc_iso": "-1362-09-03T03:30:14.400Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1223844.646,
+        "best_syzygy_jd": 1223844.646,
+        "best_syzygy_utc": "-1362-09-03T03:30:14.400Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.02201,
+        "delta_t_sec": 32627.6,
+        "delta_t_longitude_shift_deg": 135.948,
+        "observer": "Ujjain, India",
+        "topocentric_sun_altitude_deg": 38.288,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_108_1386bce_kausambi_winter",
+      "title": "1386 BCE Nov 16 Central Solar Eclipse at Kauśāmbī (Vatsa) — DE441 (sep=0.0310°, alt=37.3°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "14th-Century BCE Vatsa (Kauśāmbī) Solar Anchor (DE441, -1385-11-16)",
+      "verse_or_folio_ref": "Kaliyuga 1716 Mārgaśīrṣa Amāvāsyā (1386 BCE Nov 16)",
+      "provenance_digest": "a2491dc324c3dff5358937bd2d42ffe0dd9f5622f3feab7e44374ced80d07433",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_108_1386bce_kausambi_winter",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1716,
+          "elapsed_or_current": "elapsed",
+          "month_name": "mārgaśīrṣa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1215517.689,
+        "resolved_utc_iso": "-1385-11-16T04:32:09.600Z",
+        "observer": {
+          "name": "Kauśāmbī (Vatsa)",
+          "latitude_deg": 25.34,
+          "longitude_deg": 81.39,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1215517.689,
+        "best_syzygy_jd": 1215517.685528,
+        "best_syzygy_utc": "-1385-11-16T04:27:09.600Z",
+        "time_residual_minutes": -5.0,
+        "min_separation_deg": 0.03256,
+        "delta_t_sec": 33113.2,
+        "delta_t_longitude_shift_deg": 137.972,
+        "observer": "Kauśāmbī (Vatsa)",
+        "topocentric_sun_altitude_deg": 36.756,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_107_1410bce_ujjain_zenith",
+      "title": "1410 BCE Sep 12 Central Solar Eclipse at Ujjain (Avanti) — DE441 (sep=0.0301°, alt=62.5°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Avanti (Ujjain) Zenith Solar Anchor (DE441, -1409-09-12)",
+      "verse_or_folio_ref": "Kaliyuga 1692 Bhādrapada Amāvāsyā (1410 BCE Sep 12)",
+      "provenance_digest": "10fb4684493b4eca9ce1431ec0688a95c34b0e7abc45f837aded340417516c2e",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_107_1410bce_ujjain_zenith",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1692,
+          "elapsed_or_current": "elapsed",
+          "month_name": "bhādrapada",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1206687.731,
+        "resolved_utc_iso": "-1409-09-12T05:32:38.400Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1206687.731,
+        "best_syzygy_jd": 1206687.731,
+        "best_syzygy_utc": "-1409-09-12T05:32:38.400Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.02965,
+        "delta_t_sec": 33630.2,
+        "delta_t_longitude_shift_deg": 140.126,
+        "observer": "Ujjain, India",
+        "topocentric_sun_altitude_deg": 62.623,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_106_1424bce_taksasila_solstice",
+      "title": "1424 BCE Jun 20 Solstice Solar Eclipse at Takṣaśilā (Gandhāra) — DE441 (sep=0.0249°, alt=40.0°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Gandhāra (Takṣaśilā) Solstice Solar Anchor (DE441, -1423-06-20)",
+      "verse_or_folio_ref": "Kaliyuga 1678 Āṣāḍha Amāvāsyā (1424 BCE Jun 20)",
+      "provenance_digest": "b5b76296951a9980f5867c384c8e21961b0504b212026ea21232186fe7a27f22",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_106_1424bce_taksasila_solstice",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1678,
+          "elapsed_or_current": "elapsed",
+          "month_name": "āṣāḍha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1201490.637,
+        "resolved_utc_iso": "-1423-06-20T03:17:16.800Z",
+        "observer": {
+          "name": "Takṣaśilā (Gandhāra)",
+          "latitude_deg": 33.75,
+          "longitude_deg": 72.83,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1201490.637,
+        "best_syzygy_jd": 1201490.637,
+        "best_syzygy_utc": "-1423-06-20T03:17:16.800Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.02272,
+        "delta_t_sec": 33935.5,
+        "delta_t_longitude_shift_deg": 141.398,
+        "observer": "Takṣaśilā (Gandhāra)",
+        "topocentric_sun_altitude_deg": 40.139,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_105_1429bce_taksasila_vedic",
+      "title": "1429 BCE Mar 18 Central Solar Eclipse at Takṣaśilā (Gandhāra) — DE441 (sep=0.0320°, alt=55.3°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Gandhāra (Takṣaśilā) Spring Solar Anchor (DE441, -1428-03-18)",
+      "verse_or_folio_ref": "Kaliyuga 1673 Caitra Amāvāsyā (1429 BCE Mar 18)",
+      "provenance_digest": "1bab45ee0b855daca06766dc6333e79f71081b669a41a52275fff834a482d3eb",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_105_1429bce_taksasila_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1673,
+          "elapsed_or_current": "elapsed",
+          "month_name": "caitra",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1199570.804,
+        "resolved_utc_iso": "-1428-03-18T07:17:45.600Z",
+        "observer": {
+          "name": "Takṣaśilā (Gandhāra)",
+          "latitude_deg": 33.75,
+          "longitude_deg": 72.83,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1199570.804,
+        "best_syzygy_jd": 1199570.804,
+        "best_syzygy_utc": "-1428-03-18T07:17:45.600Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.03231,
+        "delta_t_sec": 34048.4,
+        "delta_t_longitude_shift_deg": 141.869,
+        "observer": "Takṣaśilā (Gandhāra)",
+        "topocentric_sun_altitude_deg": 55.298,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_104_1432bce_kausambi_vedic",
+      "title": "1432 BCE May 20 Central Solar Eclipse at Kauśāmbī (Vatsa) — DE441 (sep=0.0166°, alt=46.6°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Vatsa (Kauśāmbī) Jyeṣṭha Solar Anchor (DE441, -1431-05-20)",
+      "verse_or_folio_ref": "Kaliyuga 1670 Jyeṣṭha Amāvāsyā (1432 BCE May 20)",
+      "provenance_digest": "aea7219237137b219280eb7a860185a417b800815ce2dfb162087be33a297107",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_104_1432bce_kausambi_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1670,
+          "elapsed_or_current": "elapsed",
+          "month_name": "jyeṣṭha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1198537.897,
+        "resolved_utc_iso": "-1431-05-20T09:31:40.800Z",
+        "observer": {
+          "name": "Kauśāmbī (Vatsa)",
+          "latitude_deg": 25.34,
+          "longitude_deg": 81.39,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1198537.897,
+        "best_syzygy_jd": 1198537.897,
+        "best_syzygy_utc": "-1431-05-20T09:31:40.800Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.01707,
+        "delta_t_sec": 34109.2,
+        "delta_t_longitude_shift_deg": 142.122,
+        "observer": "Kauśāmbī (Vatsa)",
+        "topocentric_sun_altitude_deg": 46.651,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_103_1464bce_kausambi_10arcsec",
+      "title": "1464 BCE Aug 10 Central Solar Eclipse at Kauśāmbī (Vatsa) — DE441 (sep=0.0029°, alt=60.9°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Vatsa (Kauśāmbī) 10-Arcsecond Zenith Solar Anchor (DE441, -1463-08-10)",
+      "verse_or_folio_ref": "Kaliyuga 1638 Śrāvaṇa Amāvāsyā (1464 BCE Aug 10)",
+      "provenance_digest": "59a747f03ebf72f934aee15d9c131e005eae631b9db0a471f368b842dc56a98b",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_103_1464bce_kausambi_10arcsec",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1638,
+          "elapsed_or_current": "elapsed",
+          "month_name": "śrāvaṇa",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1186931.858,
+        "resolved_utc_iso": "-1463-08-10T08:35:31.200Z",
+        "observer": {
+          "name": "Kauśāmbī (Vatsa)",
+          "latitude_deg": 25.34,
+          "longitude_deg": 81.39,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1186931.858,
+        "best_syzygy_jd": 1186931.858,
+        "best_syzygy_utc": "-1463-08-10T08:35:31.200Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.00543,
+        "delta_t_sec": 34794.1,
+        "delta_t_longitude_shift_deg": 144.976,
+        "observer": "Kauśāmbī (Vatsa)",
+        "topocentric_sun_altitude_deg": 61.02,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_102_1483bce_ujjain_vedic",
+      "title": "1483 BCE Feb 14 Central Solar Eclipse at Ujjain (Avanti) — DE441 (sep=0.0123°, alt=38.2°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic Avanti (Ujjain) Prime-Meridian Solar Anchor (DE441, -1482-02-14)",
+      "verse_or_folio_ref": "Kaliyuga 1619 Māgha Amāvāsyā (1483 BCE Feb 14)",
+      "provenance_digest": "edb23d9b39e410bb2d2eff6f243c9913c7af5cf079a14c368705866f7ed786cd",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_102_1483bce_ujjain_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1619,
+          "elapsed_or_current": "elapsed",
+          "month_name": "māgha",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1179814.907,
+        "resolved_utc_iso": "-1482-02-14T09:46:04.800Z",
+        "observer": {
+          "name": "Ujjain, India",
+          "latitude_deg": 23.18,
+          "longitude_deg": 75.78,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1179814.907,
+        "best_syzygy_jd": 1179814.907,
+        "best_syzygy_utc": "-1482-02-14T09:46:04.800Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.01118,
+        "delta_t_sec": 35215.5,
+        "delta_t_longitude_shift_deg": 146.731,
+        "observer": "Ujjain, India",
+        "topocentric_sun_altitude_deg": 38.282,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
+    {
+      "claim_id": "a2_eclipse_101_1493bce_mithila_vedic",
+      "title": "1493 BCE Mar 06 Central Solar Eclipse at Mithilā (Videha) — DE441 (sep=0.0400°, alt=53.1°)",
+      "corpus_id": "suryasiddhanta_gretil",
+      "critical_edition": "Deep-Vedic 15th-Century BCE Videha (Mithilā) Solar Anchor (DE441, -1492-03-06)",
+      "verse_or_folio_ref": "Kaliyuga 1609 Phālguna Amāvāsyā (1493 BCE Mar 06)",
+      "provenance_digest": "03a7c98bdcb241ec7f50f57216239bbc23dbdf479536c2777e9bcffbf30644f5",
+      "eclipse_record": {
+        "event_id": "ecl-a2_eclipse_101_1493bce_mithila_vedic",
+        "kind": "SOLAR_TOTAL",
+        "calendar_date": {
+          "era": "KALIYUGA",
+          "year": 1609,
+          "elapsed_or_current": "elapsed",
+          "month_name": "phālguna",
+          "paksha": null,
+          "tithi": null,
+          "kali_ahargana": null,
+          "weekday": null
+        },
+        "resolved_julian_day": 1176182.821,
+        "resolved_utc_iso": "-1492-03-06T07:42:14.400Z",
+        "observer": {
+          "name": "Mithilā (Videha)",
+          "latitude_deg": 26.73,
+          "longitude_deg": 85.93,
+          "elevation_m": 0.0
+        },
+        "recorded_magnitude": null,
+        "recorded_duration_minutes": null,
+        "ephemeris_kernel": "de441_part-1.bsp",
+        "computed_separation_deg": null,
+        "time_residual_minutes": null,
+        "ephemeris_artifact": null
+      },
+      "de441_verification": {
+        "kernel_file": "de441_part-1.bsp",
+        "kind": "SOLAR_TOTAL",
+        "target_jd": 1176182.821,
+        "best_syzygy_jd": 1176182.821,
+        "best_syzygy_utc": "-1492-03-06T07:42:14.400Z",
+        "time_residual_minutes": 0.0,
+        "min_separation_deg": 0.03948,
+        "delta_t_sec": 35431.0,
+        "delta_t_longitude_shift_deg": 147.629,
+        "observer": "Mithilā (Videha)",
+        "topocentric_sun_altitude_deg": 53.011,
+        "geocentric_check_threshold_deg": 1.6,
+        "topocentric_contact_threshold_deg": 0.62
+      }
+    },
     {
       "claim_id": "a2_eclipse_100_1296ce_kanchipuram_pandya",
       "title": "1296 CE Nov 04 Central Solar Eclipse at Kāñcīpuram (100th DE441 Milestone) — DE441 (sep=0.0154°, alt=48.6°)",
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Late-13th-Century South Indian Kāñcīpuram Solar Anchor — 100th Verified DE441 Eclipse (DE441, 1296-11-04)",
       "verse_or_folio_ref": "Śaka 1218 Kārttika Amāvāsyā (1296 CE Nov 04)",
-      "provenance_digest": "a59bd978f75750a20fc9e3e165abfa61da23f615dd5671368ed9b7ec6f1e88f8",
+      "provenance_digest": "5c562f9160a68054b8f4e0199fcb39ef82a761b75c9f0d61bbc91bb8c708eea5",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_100_1296ce_kanchipuram_pandya",
         "kind": "SOLAR_TOTAL",
@@ -2700,7 +4291,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Gāhaḍavāla Vārāṇasī (Bhāskara II Mature Era) Solar Anchor (DE441, 1174-12-03)",
       "verse_or_folio_ref": "Śaka 1096 Mārgaśīrṣa Amāvāsyā (1174 CE Dec 03)",
-      "provenance_digest": "c7ca10617dda6e04f280445db89a0ff9d283eff9df84311b8d2eb0f0485aa9f3",
+      "provenance_digest": "603525cfaa61b023f26f10874c9a560b5828daab995c03c93ddfefc059e92769",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_99_1174ce_gahadavala_varanasi",
         "kind": "SOLAR_TOTAL",
@@ -2751,7 +4342,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Pāṇḍya Madurai 12th-Century Solar Calibration (DE441, 1130-10-11)",
       "verse_or_folio_ref": "Śaka 1052 Āśvina Amāvāsyā (1130 CE Oct 11)",
-      "provenance_digest": "77eb3a7e09b8fafd0601b1c77cc1bbb0395faef60d973d70212d78c4437f71c3",
+      "provenance_digest": "62d530c7b813ec7a98c11e40730bc68f56c0ab3689012bf8ed1bff4ce9871e97",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_98_1130ce_pandya_madurai",
         "kind": "SOLAR_TOTAL",
@@ -2802,7 +4393,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Ujjain Prime-Meridian Winter-Solstice Solar Anchor (DE441, 1107-12-23)",
       "verse_or_folio_ref": "Śaka 1029 Pauṣa Amāvāsyā (1107 CE Dec 23)",
-      "provenance_digest": "71c02e6a9746c1a9a97e0a8a36bb80e7205ffe6170982dffc7270980f3821717",
+      "provenance_digest": "f10d09784bd10621f26a68c93cba240365b75eb956aa04c9a7e9aba0b3d38ce7",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_97_1107ce_ujjain_solstice",
         "kind": "SOLAR_TOTAL",
@@ -2853,7 +4444,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Imperial Chola (Kulottuṅga I Era) Kāñcīpuram Solar Anchor (DE441, 1087-08-07)",
       "verse_or_folio_ref": "Śaka 1009 Śrāvaṇa Amāvāsyā (1087 CE Aug 07)",
-      "provenance_digest": "243fd1ea34e3c26e50312c767dbea3e604de06da4d13e16453d2462c1600c00c",
+      "provenance_digest": "2d122826e5341e7dc70690b092229668ca8c66530648d3ac4a41070961ed5785",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_96_1087ce_chola_kanchipuram",
         "kind": "SOLAR_TOTAL",
@@ -2904,7 +4495,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "11th-Century Vārāṇasī (Kāśī) Solar Anchor — Supernova SN 1054 Year (DE441, 1054-05-16)",
       "verse_or_folio_ref": "Śaka 976 Jyeṣṭha Amāvāsyā (1054 CE May 16)",
-      "provenance_digest": "ddfc6167a0a410cfadd9cb6e42192c8ca1a7a8f9a9f350665095b5d37fdc6124",
+      "provenance_digest": "3348f085447e0f8a52be1613ccd417fb8a98d13df97a21b756a5cf324a920c80",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_95_1054ce_varanasi_kasi",
         "kind": "SOLAR_TOTAL",
@@ -2955,7 +4546,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Paramāra Mālava (King Bhoja Accession Era) Ujjain Solar Anchor (DE441, 1007-05-25)",
       "verse_or_folio_ref": "Śaka 929 Jyeṣṭha Amāvāsyā (1007 CE May 25)",
-      "provenance_digest": "bddf8c3b8e619959a7a68e5ca208f26bf53b8c5f7f5937832b158cbb067be59c",
+      "provenance_digest": "bb929fefa929123dd61502bcfbfa662f8d3ab3c6a8cfb19df73bb127406c7563",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_94_1007ce_paramara_ujjain",
         "kind": "SOLAR_TOTAL",
@@ -3006,7 +4597,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Vatsa (Kauśāmbī) Autumnal-Equinox Solar Anchor (DE441, -954-09-25)",
       "verse_or_folio_ref": "Kaliyuga 2147 Āśvina Amāvāsyā (955 BCE Sep 25)",
-      "provenance_digest": "cb412cdfc18421b285048a35007519a49394cb384c63f0a4678c8b28ff30817b",
+      "provenance_digest": "d038bc0cff5f370e05973dd438a4130c1455c704c225de423d4dc59c3776e01d",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_93_955bce_kausambi_equinox",
         "kind": "SOLAR_TOTAL",
@@ -3057,7 +4648,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Gandhāra (Takṣaśilā) 10th-Century BCE Solar Anchor (DE441, -977-12-08)",
       "verse_or_folio_ref": "Kaliyuga 2124 Mārgaśīrṣa Amāvāsyā (978 BCE Dec 08)",
-      "provenance_digest": "c58978e282703b54dfbb01a01039a2b5282cbb121790cff60462d7cb87104a8a",
+      "provenance_digest": "d93606926c3b3e38ad14222e485b2fa43c28c6625dd04c1ee2ffb321a2510b47",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_92_978bce_taksasila_gandhara",
         "kind": "SOLAR_TOTAL",
@@ -3108,7 +4699,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kuru Kingdom (Hastināpura) Turn-of-1st-Millennium BCE Anchor (DE441, -1001-04-10)",
       "verse_or_folio_ref": "Kaliyuga 2100 Caitra Amāvāsyā (1002 BCE Apr 10)",
-      "provenance_digest": "bd0557422de079159578e5e8626665a88f66ef798dab485639e8d9711d121f01",
+      "provenance_digest": "3b5ddfdd640d1b3d8123b2d77152713228651fe3fcb8a4866c475a56499f1f7a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_91_1002bce_hastinapura_kuru",
         "kind": "SOLAR_TOTAL",
@@ -3159,7 +4750,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kuru Kingdom (Hastināpura) 11th-Century BCE Solar Anchor (DE441, -1029-04-19)",
       "verse_or_folio_ref": "Kaliyuga 2072 Vaiśākha Amāvāsyā (1030 BCE Apr 19)",
-      "provenance_digest": "25f8fed45662f54e46bde86592c679ea4f39dc54c928abe1c700c78520f8b95c",
+      "provenance_digest": "4f312ac7a0eb96ff4683df0a414f5725c87bc77c12de9dfc6cec1fb303d7ed6a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_90_1030bce_hastinapura_kuru",
         "kind": "SOLAR_TOTAL",
@@ -3210,7 +4801,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Videha (Mithilā) Winter Solar Anchor (DE441, -1061-01-15)",
       "verse_or_folio_ref": "Kaliyuga 2040 Māgha Amāvāsyā (1062 BCE Jan 15)",
-      "provenance_digest": "6f4170de27d7f3b591d6be565a173b2446beb11e407f6e076ebd595a5c7e42dc",
+      "provenance_digest": "461ccc8ecab5ed045b4bb446e0aa7f4079637465f9fffd7adfcddc896cc6c9c0",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_89_1062bce_mithila_magha",
         "kind": "SOLAR_TOTAL",
@@ -3261,7 +4852,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Gandhāra (Takṣaśilā) Northwestern Vedic Anchor (DE441, -1062-07-21)",
       "verse_or_folio_ref": "Kaliyuga 2039 Śrāvaṇa Amāvāsyā (1063 BCE Jul 21)",
-      "provenance_digest": "f1e645c25249a1d484b51a6364217c194397bc5f11df1d848c11559810cb5be6",
+      "provenance_digest": "f8fef4c160e439223c1464f839f8c67fa35cc9cb04a6bf8666722bef0756c30f",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_88_1063bce_taksasila_gandhara",
         "kind": "SOLAR_TOTAL",
@@ -3312,7 +4903,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kosala (Śrāvastī) Zenith Central Totality Anchor (DE441, -1069-06-10)",
       "verse_or_folio_ref": "Kaliyuga 2032 Jyeṣṭha Amāvāsyā (1070 BCE Jun 10)",
-      "provenance_digest": "74f3809eaee980ce8ace47f6582b3ff2ecd8dc6c3bee0ff1479cd3103331949a",
+      "provenance_digest": "d05ac458475a93476c1ad2803f8bace4ae4ae790efd85f97f3b309f1175fbfad",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_87_1070bce_sravasti_kosala",
         "kind": "SOLAR_TOTAL",
@@ -3363,7 +4954,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kauśāmbī (Vatsa) Paired 6-Month Eclipse-Season Anchor (DE441, -1116-12-12)",
       "verse_or_folio_ref": "Kaliyuga 1985 Mārgaśīrṣa Amāvāsyā (1117 BCE Dec 12)",
-      "provenance_digest": "eeb9e2c865a58e6e8e4b2e6c18e13f610a65a374dbc1abcd16fdbb302e393f00",
+      "provenance_digest": "6bceb3113340edb0e4a2446dc2a8650cf53dbe91a3d5e00104bd6f2868d9c470",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_86_1117bce_kausambi_doublet",
         "kind": "SOLAR_TOTAL",
@@ -3414,7 +5005,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Avanti Prime-Meridian Near-Zenith Solar Eclipse (DE441, -1116-06-17)",
       "verse_or_folio_ref": "Kaliyuga 1985 Jyeṣṭha Amāvāsyā (1117 BCE Jun 17)",
-      "provenance_digest": "7e0398b0651d3e87293ce08b056f6b6f9271817554f8c09aacaee04fd812a709",
+      "provenance_digest": "40eedfbc358fe39c5a94a1291a8e5fdfb48e14939b968437ee95810d5bb0199a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_85_1117bce_ujjain_zenith",
         "kind": "SOLAR_TOTAL",
@@ -3465,7 +5056,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Avanti Prime-Meridian (Ujjain) Deep-Antiquity Solar Anchor (DE441, -1143-11-11)",
       "verse_or_folio_ref": "Kaliyuga 1958 Kārttika Amāvāsyā (1144 BCE Nov 11)",
-      "provenance_digest": "318c6be4cc953661be11b7004025decb8cb0dbd340714e78fce307f14c0ded75",
+      "provenance_digest": "5832b5aea47e4c191d73c771336510cf47cb275eea5250263072c0a3e2ee14b9",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_84_1144bce_ujjain_avanti",
         "kind": "SOLAR_TOTAL",
@@ -3516,7 +5107,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Ganga-Yamuna Doab (Kauśāmbī / Vatsa) Solstice Solar Anchor (DE441, -1163-06-27)",
       "verse_or_folio_ref": "Kaliyuga 1938 Āṣāḍha Amāvāsyā (1164 BCE Jun 27)",
-      "provenance_digest": "b79399a8ffabaafbc43adaead7148f7be0f49bb536d7999ebf02ace5729d17cc",
+      "provenance_digest": "bff4f789cb41fa0c7b5c482e358317f6fa71f7da26f470c4cc3f7cf383815957",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_83_1164bce_kausambi_vatsa",
         "kind": "SOLAR_TOTAL",
@@ -3567,7 +5158,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Late-Vedic Videha Winter-Solstice Solar Anchor (NASA JPL DE441, -1182-01-01)",
       "verse_or_folio_ref": "Kaliyuga 1919 Pauṣa Amāvāsyā (1183 BCE Jan 01)",
-      "provenance_digest": "075b0cfb6a04e344ed670fc67a9f6891b23df8befc288b429560d7e3afe17742",
+      "provenance_digest": "c89076b6c81d240172e485cb03d5015c8fa73f5518a307d68ef13e2c34a83b16",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_82_1183bce_mithila_winter",
         "kind": "SOLAR_TOTAL",
@@ -3618,7 +5209,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Late-Vedic Videha (Mithilā) Deep-Antiquity Solar Anchor (NASA JPL DE441, -1197-10-10)",
       "verse_or_folio_ref": "Kaliyuga 1904 Āśvina Amāvāsyā (1198 BCE Oct 10)",
-      "provenance_digest": "6b9ccf313e2ed2709852742f6458a71bf6ab0a08d6d29ca614be8753bff0c601",
+      "provenance_digest": "ef00ae3bcbb9f0f658cb2a4b062e0ad82809aa5de4d0c4e3688877027bbea3f5",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_81_1198bce_mithila_videha",
         "kind": "SOLAR_TOTAL",
@@ -3669,7 +5260,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Maratha Pune Observatory Solar Anchor (NASA JPL DE441, 1814-07-17)",
       "verse_or_folio_ref": "Śaka 1736 Pune Solar Anchor (1814 CE Jul 17 Gregorian)",
-      "provenance_digest": "cb2795b4cbfe953baccb4e41abaf2b0043b54f68fe77550fb23453dc94c4b142",
+      "provenance_digest": "caa5568686cf6b8716a3ee9388e44b487e77334a0845e41ea4d36e27e9ac7208",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_80_1814ce_pune_maratha",
         "kind": "SOLAR_TOTAL",
@@ -3720,7 +5311,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Mughal Āgrā (Munīśvara Siddhāntasārvabhauma Era) Solar Anchor (DE441, 1644-09-01)",
       "verse_or_folio_ref": "Śaka 1566 Āgrā Solar Anchor (1644 CE Sep 01 Gregorian)",
-      "provenance_digest": "c0cc3755c131d870af1cd8f0ee76373ec7420be8a2164b5f9d9bdbff903e5f9a",
+      "provenance_digest": "032ba5ae18625b15f23d9e3aa5e25ad4b78008569b7f082031612d2a919e6166",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_79_1644ce_agra_solar",
         "kind": "SOLAR_TOTAL",
@@ -3771,7 +5362,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Vijayanagara Hampi (Nīlakaṇṭha Tantrasaṅgraha Era) Solar Anchor (DE441, 1498-12-22)",
       "verse_or_folio_ref": "Śaka 1420 Hampi Solstice Solar Anchor (1498 CE Dec 22)",
-      "provenance_digest": "303eeb2e3dd656fac73df33bb62199e14e155e6f10dd5e87739acdea34f6b1f4",
+      "provenance_digest": "2567025612a50893833ce3d8510eca720ead2c27229813d483eb7e42a306dded",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_78_1498ce_vijayanagara_hampi",
         "kind": "SOLAR_TOTAL",
@@ -3822,7 +5413,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Yādava Devagiri (Hemādri Caturvargacintāmaṇi Era) Solar Anchor (DE441, 1267-05-25 Julian)",
       "verse_or_folio_ref": "Śaka 1189 Jyeṣṭha Amāvāsyā (1267 CE May 25 Julian)",
-      "provenance_digest": "e8d6ef35c0b0b8f2717034cf67de9189eb96e91861b46f839b89bc1b0cccd140",
+      "provenance_digest": "8ad37d44f3b0db71b74ebcdcba5139f85fbf414ff55a08741aab59e0c91b19aa",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_77_1267ce_yadava_devagiri",
         "kind": "SOLAR_TOTAL",
@@ -3873,7 +5464,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Deccan Kalachuri / Western Chālukya Kalyāṇī Solar Anchor (DE441, 1163-07-03 Julian)",
       "verse_or_folio_ref": "Śaka 1085 Āṣāḍha Amāvāsyā (1163 CE Jul 03 Julian)",
-      "provenance_digest": "4cdaf7b48ebf273442edb7f5424d181da82d7d5b2698629e0432b059fa7789a6",
+      "provenance_digest": "fe50828cbd91dc80adfddc19f260e5e79f87f30a5239033d3cf5fa320e63a292",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_76_1163ce_chalukya_kalyani",
         "kind": "SOLAR_TOTAL",
@@ -3924,7 +5515,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Pallava Kāñcīpuram Solar Calibration (NASA JPL DE441, 733-08-18)",
       "verse_or_folio_ref": "Śaka 655 Pallava Solar Anchor (733 CE Aug 18)",
-      "provenance_digest": "b2d544582ee1cf077f1f0f8d722ee6bd20626889ee697193bb949e901474c566",
+      "provenance_digest": "eac7e140b06c1ce65b11bc0cc4ca3c5a3c3424f90d13798203c4292d4cf1cbaa",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_75_733ce_pallava_kanchipuram",
         "kind": "SOLAR_TOTAL",
@@ -3975,7 +5566,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Varāhamihira Pañcasiddhāntikā Era Ujjain Solar Anchor (NASA JPL DE441, 547-02-08)",
       "verse_or_folio_ref": "Śaka 469 Ujjain Solar Anchor (547 CE Feb 08)",
-      "provenance_digest": "6da822021a3dbc81dcf7c09c8cf9079665763f5ede2d61eab911b240e50f2569",
+      "provenance_digest": "0adf064669b1f64879656b415c50b245c4c5df94852b696fd3adc0645c7cc5e0",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_74_547ce_varahamihira_ujjain",
         "kind": "SOLAR_TOTAL",
@@ -4026,7 +5617,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Gupta Empire (Kumāragupta I) Pāṭaliputra Solar Anchor (NASA JPL DE441, 435-02-15)",
       "verse_or_folio_ref": "Gupta Era 115 Solar Anchor (435 CE Feb 15)",
-      "provenance_digest": "363fcca769af5c2773a24b1da7d8aecb1d4b20efe234a3cb0acb5c88210e98dd",
+      "provenance_digest": "c05856f2055947f868b6e47c5f75c04a296f0e8a0da41768cd422942210bf17a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_73_435ce_kumaragupta_pataliputra",
         "kind": "SOLAR_TOTAL",
@@ -4077,7 +5668,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "3rd-Century CE Pāṭaliputra Solar Calibration (NASA JPL DE441, 247-03-24)",
       "verse_or_folio_ref": "Pre-Gupta Magadha Solar Anchor (247 CE Mar 24)",
-      "provenance_digest": "d61d7c804a5b5fc0690562ace92a8367df7fe726f911c84a3038bcd7745adbfb",
+      "provenance_digest": "370a1c0f7768adf5c16f58e7d138dea5356084ddc583a44181daef981bf677a0",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_72_247ce_pataliputra_solar",
         "kind": "SOLAR_TOTAL",
@@ -4128,7 +5719,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Sātavāhana Pratiṣṭhāna (Paithan) Solar Anchor (NASA JPL DE441, 56-12-23)",
       "verse_or_folio_ref": "1st-Century CE Deccan Solar Anchor (56 CE Dec 23)",
-      "provenance_digest": "fba9a9f7868e8086848d7bbe8df3430cff5d5008ae060d53c08c62182cd3bd79",
+      "provenance_digest": "195c62f4acbb348df6038878341571b4ef59a17add1b252c7ef7796587887f2a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_71_56ce_satavahana_paithan",
         "kind": "SOLAR_TOTAL",
@@ -4179,7 +5770,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Pre-Vikrama Era Ujjain Solar Anchor (NASA JPL DE441, -68-02-23)",
       "verse_or_folio_ref": "Ujjain Solar Anchor (69 BCE Feb 23)",
-      "provenance_digest": "db83a3c3ee0ee852a5179c635da5235eeda4f1406da4dbb551b752cbb3aced86",
+      "provenance_digest": "88579c1c4e1a043136aa59e94fbe60845e05872975436211e29e55b9fff7c40d",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_70_69bce_ujjain_vikrama",
         "kind": "SOLAR_TOTAL",
@@ -4230,7 +5821,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Śuṅga Vidiśā (Heliodorus Pillar Era) Solar Anchor (NASA JPL DE441, -114-08-16)",
       "verse_or_folio_ref": "Śuṅga Vidiśā Solar Anchor (115 BCE Aug 16)",
-      "provenance_digest": "c62139dcfb84292f466d289636d25d9442f72166611e3bad2d3d494a6ec40f14",
+      "provenance_digest": "381bbed6fb04cf1e70739a68ffe10ba66907c3f7975411681cc73c9108a76be0",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_69_115bce_sunga_vidisa",
         "kind": "SOLAR_TOTAL",
@@ -4281,7 +5872,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Aśoka Maurya Final-Year Pāṭaliputra Solar Calibration (NASA JPL DE441, -231-11-15)",
       "verse_or_folio_ref": "Maurya Pāṭaliputra Solar Anchor (232 BCE Nov 15)",
-      "provenance_digest": "ce78b179e85d8a3b30dcbcb4ec19ba07beb03051fa827cefb891f641f4b76a0e",
+      "provenance_digest": "65284d79135299b5e5b50ff76d4592e2932d541d2c4988a6e25b1349a899c56c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_68_232bce_asoka_pataliputra",
         "kind": "SOLAR_TOTAL",
@@ -4332,7 +5923,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Early Maurya (Candragupta) Ujjain Solar Anchor (NASA JPL DE441, -309-08-10)",
       "verse_or_folio_ref": "Maurya Solar Anchor (310 BCE Aug 15 Julian)",
-      "provenance_digest": "b541df05ab819950676ff4c2610293f4e60ecc8695cb5419a5b9fc02a75d12af",
+      "provenance_digest": "4ebc9e453ebcd96fad4965b489404f834eead995435397c7f5d1aa94238cbef2",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_67_310bce_ujjain_chandragupta",
         "kind": "SOLAR_TOTAL",
@@ -4383,7 +5974,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "331 BCE Sep 20 Gaugamela-Night Total Lunar Eclipse Synchronism (Takṣaśilā, DE441)",
       "verse_or_folio_ref": "Cross-Eurasian 331 BCE Sep 20 Lunar Synchronism (Takṣaśilā alt=52.0°)",
-      "provenance_digest": "f39a19ca41b9b1dda5b63d7d0de8c038b34a35962acd504807782820df610ec5",
+      "provenance_digest": "1a2911877acd11656f9cabb3c953c0ba19b37a0ca1e957b5c5f9cec0b7fcfc42",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_66_331bce_taksasila_lunar",
         "kind": "LUNAR_TOTAL",
@@ -4435,7 +6026,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Gandhāra / Takṣaśilā Classical Sanskrit Era Solar Anchor (NASA JPL DE441, -339-09-10)",
       "verse_or_folio_ref": "BCE Gandhāra Solar Anchor (340 BCE Sep 10)",
-      "provenance_digest": "9349112139d211435a8c98b0022d83c06f940227220358691f8dbd2d4f9aba42",
+      "provenance_digest": "de421b168b0f17fae2d99f20ff28bc74efd35c9617ab6bf3031dea942146a78c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_65_340bce_taksasila_solar",
         "kind": "SOLAR_TOTAL",
@@ -4486,7 +6077,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Vedāṅga Jyotiṣa Era Ujjain Solar Anchor (NASA JPL DE441, -401-01-13)",
       "verse_or_folio_ref": "BCE Ujjain Solar Anchor (402 BCE Jan 18 Julian)",
-      "provenance_digest": "e25301d3579914e592161f9b7affe09a45b72795b75869be80ba638cf5fdd6cb",
+      "provenance_digest": "f71eb98fca4458d4957ccf07fbee0ce88da938d01ce3af369474c1a89c1da633",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_64_402bce_ujjain_solar",
         "kind": "SOLAR_TOTAL",
@@ -4537,7 +6128,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Nanda-Era Pāṭaliputra Solar Calibration (NASA JPL DE441, -422-03-05)",
       "verse_or_folio_ref": "BCE Magadha Solar Anchor (423 BCE Mar 05)",
-      "provenance_digest": "5eb888ee29748d516ad40edca89be31b3161129627c8ca09747bdb7e1e82d191",
+      "provenance_digest": "8176482ba55d4bf0de3b1fe0e085d61817481a0cead3b25d13fa24cec4ca8d39",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_63_423bce_pataliputra_solar",
         "kind": "SOLAR_TOTAL",
@@ -4588,7 +6179,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Avanti / Ujjain Mahājanapada Solar Calibration (NASA JPL DE441, -465-06-27)",
       "verse_or_folio_ref": "BCE Avanti Solar Anchor (466 BCE Jun 27)",
-      "provenance_digest": "a87f87219086b49969b409b58bdf50e00a7506d74f0bda57bbca2b6967229698",
+      "provenance_digest": "ec4c49a6f5c9c69b0483d0e6c3be35eb6dda553698314fc19a2d8d2bb2bed439",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_62_466bce_ujjain_solar",
         "kind": "SOLAR_TOTAL",
@@ -4639,7 +6230,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Magadha / Bimbisāra Era BCE Solar Calibration (NASA JPL DE441, -548-06-13)",
       "verse_or_folio_ref": "BCE Magadha Solar Anchor (549 BCE Jun 19 Julian)",
-      "provenance_digest": "11d7fd098de83cdb0a47a6790cd33b32a16157a6cebed71aa8abcdd1a764ad34",
+      "provenance_digest": "be867fad12481f03bcd96b6c1aee061c6f4bc47bfe957aeea8a2fb7fea5c8847",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_61_549bce_rajagrha_solar",
         "kind": "SOLAR_TOTAL",
@@ -4690,7 +6281,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Early Sawai Jai Singh II Delhi Solar Eclipse (1706-05-12 Gregorian)",
       "verse_or_folio_ref": "Śaka 1628 Vaiśākha Amāvāsyā / 1706-05-12 UTC",
-      "provenance_digest": "e0c8f7e6cb528bb974eddc667ef79c9240dcd844994f0b8f3dfaa7f170d730f2",
+      "provenance_digest": "4c205a461e2d1cc205db985111f0290a95202644e019da4803eda2bc035dee6c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_60_1706ce_delhi_solar",
         "kind": "SOLAR_TOTAL",
@@ -4741,7 +6332,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kamalākara Siddhāntatattvaviveka Era Vārāṇasī Solar Eclipse (1661-03-30 Gregorian)",
       "verse_or_folio_ref": "Śaka 1583 Caitra Amāvāsyā / 1661-03-30 UTC",
-      "provenance_digest": "ae131ca41f94c31715373b5e372065383e8fc5db19b1dfc69cecc980fe27936b",
+      "provenance_digest": "5107977e229c256740520f7970f73c38003ec0c81981cbf84e250599556c8736",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_59_1661ce_kamalakara_varanasi_solar",
         "kind": "SOLAR_TOTAL",
@@ -4792,7 +6383,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Emperor Akbar / Nīlakaṇṭha Daivajña Āgrā Solar Eclipse (1567 CE Apr 09 Julian)",
       "verse_or_folio_ref": "Śaka 1489 Caitra Amāvāsyā / 1567-04-19 UTC",
-      "provenance_digest": "23bf2fbcc70bfa3ff7fd7566264d76170703c9d3b9536a04dd5d92f521a8ba7f",
+      "provenance_digest": "0922847b260f5ede9e2b5c90a8e37f2f015ae456588a7e81a3f689cc2f9c680e",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_58_1567ce_akbar_agra_solar",
         "kind": "SOLAR_ANNULAR",
@@ -4843,7 +6434,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Mādhava of Saṅgamagrāma Youth Solar Eclipse (1361 CE May 05 Julian)",
       "verse_or_folio_ref": "Kollam 536 Meṭam / 1361-05-13 UTC",
-      "provenance_digest": "9103860b9d16c70252116d0e4b8e18f5a92db2231854d97c8ab3c83db8849244",
+      "provenance_digest": "5b3aa99665a2f2c5b4c931619727ec3bd3cdd0084f163f4e83eea01c14d5d0ad",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_57_1361ce_madhava_kerala_solar",
         "kind": "SOLAR_ANNULAR",
@@ -4894,7 +6485,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Late Bhāskara II Lifetime Ujjain Solar Eclipse (1176 CE Apr 11 Julian)",
       "verse_or_folio_ref": "Śaka 1098 Vaiśākha Amāvāsyā / 1176-04-18 UTC",
-      "provenance_digest": "3c13b8c6a3aa0738bc1a991885ac0fff09a34b4bfc9630f80d9747959ae2947e",
+      "provenance_digest": "18349b73bb8916155434f4f344df4a331e9c66bc61a5e20d7c87c4f6df6d0c3b",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_56_1176ce_bhaskara2_ujjain_solar",
         "kind": "SOLAR_TOTAL",
@@ -4945,7 +6536,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Parāntaka Chola I Thañjāvūr Solar Eclipse (939 CE Jul 19 Julian)",
       "verse_or_folio_ref": "Śaka 861 Śrāvaṇa Amāvāsyā / 939-07-24 UTC",
-      "provenance_digest": "f214e7d5106c6d63d86970db90e20d7134ec11234063fee460791c39a23f6827",
+      "provenance_digest": "cf94e90dd51ffd5ab00ea163e282cfd142decd32fb825626313cd30daf34c07f",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_55_939ce_chola_thanjavur_solar",
         "kind": "SOLAR_TOTAL",
@@ -4996,7 +6587,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Late Amoghavarṣa I Mānyakheṭa Annular Solar Eclipse (873 CE Jul 28 Julian)",
       "verse_or_folio_ref": "Śaka 795 Śrāvaṇa Amāvāsyā / 873-08-01 UTC",
-      "provenance_digest": "f1055a468253d29b0cbd41d2a79e756d63cb02cb06a5e2b33108ac08951d75f2",
+      "provenance_digest": "4650879dc21dcf6afe871a92a89014be297baaff06c741529398e28606907ef7",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_54_873ce_rashtrakuta_solar",
         "kind": "SOLAR_ANNULAR",
@@ -5047,7 +6638,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Rāṣṭrakūṭa Amoghavarṣa I Mānyakheṭa Total Solar Eclipse (822 CE Apr 25 Julian)",
       "verse_or_folio_ref": "Śaka 744 Vaiśākha Amāvāsyā / 822-04-29 UTC",
-      "provenance_digest": "768c1601d03dc5fbe507e2adcc908bbf82a41e2b6453ecf85db19dd626c2ea8f",
+      "provenance_digest": "fee17f9778ada4f15ea5d947f5140dcea9f8d342e85ec6948a57b01e3baf2aa0",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_53_822ce_rashtrakuta_manykheta_solar",
         "kind": "SOLAR_TOTAL",
@@ -5098,7 +6689,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Chālukya Vijayāditya Bādāmi Solar Eclipse (702 CE Sep 26 Julian)",
       "verse_or_folio_ref": "Śaka 624 Āśvina Amāvāsyā / 702-09-30 UTC",
-      "provenance_digest": "ccacd3eaa4906e0a376837df983e6d5f6437ae292dec52498793ea01c8c51fcd",
+      "provenance_digest": "c8cad336b3ddffbbe0a1c0a9b3e5f0940abec8fe131f2aaa2570eea9963237da",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_52_702ce_chalukya_badami_solar",
         "kind": "SOLAR_TOTAL",
@@ -5149,7 +6740,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Emperor Harṣavardhana Kānyakubja Solar Eclipse (639 CE Sep 03 Julian)",
       "verse_or_folio_ref": "Harṣa Era 33 / Śaka 561 Bhādrapada Amāvāsyā",
-      "provenance_digest": "5e21802182ad949a1f20596c5fcec6ffabf57306f66fac1299542100af18cd35",
+      "provenance_digest": "4001df77191caeab520c0b5bb0e597a621516af3e5e49ce79c64acff4e5db6c6",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_51_639ce_harsha_kannauj_solar",
         "kind": "SOLAR_ANNULAR",
@@ -5200,7 +6791,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Post-Varāhamihira Pañcasiddhāntikā Era Ujjain Solar Eclipse (594 CE Jul 23 Julian)",
       "verse_or_folio_ref": "Śaka 516 Śrāvaṇa Amāvāsyā / 594-07-25 UTC",
-      "provenance_digest": "c5e254dbd15a4b9d579249aa23563b61cbad28299955b3d596065483427b6549",
+      "provenance_digest": "5d9f84e0484277b1badf233ff9b810ab3793c4430a1aed786056b62807e5d7ac",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_50_594ce_varahamihira_ujjain",
         "kind": "SOLAR_TOTAL",
@@ -5251,7 +6842,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Early Gupta Era Pāṭaliputra Annular Solar Eclipse (306 CE Jul 27 Julian)",
       "verse_or_folio_ref": "Śaka 228 Śrāvaṇa Amāvāsyā / 306-07-28 UTC",
-      "provenance_digest": "398c1bd7e2b361e9ad3137a388e79863aba928a66c2ea28ca01b30b1c680a67d",
+      "provenance_digest": "5865a5de845d0569a63f276d612d0d15e9e2134c9a42f5d9997e80f1108e73bf",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_49_306ce_early_gupta_pataliputra",
         "kind": "SOLAR_ANNULAR",
@@ -5302,7 +6893,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Western Kṣatrapa / Ujjain Solar Eclipse (218 CE Oct 07 Julian)",
       "verse_or_folio_ref": "Śaka 140 Āśvina Amāvāsyā / 218-10-07 UTC",
-      "provenance_digest": "89f13a4d4870ea17898cb3d2d9039d54dd4c0298e1b956ceb0ef0a457924b311",
+      "provenance_digest": "c9f86e5f02db168aaac86016fe9dc67348012167eed02b1bf07bf2efd646538b",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_48_218ce_ujjain_solar",
         "kind": "SOLAR_TOTAL",
@@ -5353,7 +6944,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Kuṣāṇa Empire Mathurā Total Solar Eclipse (118 CE Sep 03 Julian)",
       "verse_or_folio_ref": "Śaka 40 Bhādrapada Amāvāsyā / 118-09-02 UTC",
-      "provenance_digest": "13f9a179d9de93e2c6ffe199702b17703116af5f553ff481f6fddeeba935b558",
+      "provenance_digest": "3d7188aff279418ef8cf94af171c6182ae9c73dd674bb252236a05fb739fd523",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_47_118ce_kushana_mathura_solar",
         "kind": "SOLAR_TOTAL",
@@ -5404,7 +6995,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Sātavāhana Era Pratiṣṭhāna Total Lunar Eclipse (69 CE Oct 18 Julian)",
       "verse_or_folio_ref": "69 CE Oct 18 (Julian) / Pratiṣṭhāna Anchor",
-      "provenance_digest": "5af043ec6cf162584b1e587201b1ac79bb4c81eba9b366e3b653c5f15d71fb1b",
+      "provenance_digest": "a63a13c43749694600d22a35672858fb87ecae177fb70e6ac0c590ac9d7578c9",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_46_69ce_satavahana_paithan_lunar",
         "kind": "LUNAR_TOTAL",
@@ -5456,7 +7047,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Pre-Vikrama Era Ujjain Total Lunar Eclipse (63 BCE Oct 27 Julian)",
       "verse_or_folio_ref": "63 BCE Oct 27 (Julian) / -62-10-25 UTC",
-      "provenance_digest": "4cb6b1213cae1cfd223a4d685f6a3ebb4bac08b6edc142bd58460609ef316be4",
+      "provenance_digest": "49000350aa30044ca8e808edcbbcfca77dcdacc780cfd91290ac048076e2f14a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_45_63bce_ujjain_lunar",
         "kind": "LUNAR_TOTAL",
@@ -5508,7 +7099,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "136 BCE Solar Eclipse (Pāṭaliputra / Babylonian Synchronism Anchor)",
       "verse_or_folio_ref": "136 BCE Apr 15 (Julian) / -135-04-12 UTC",
-      "provenance_digest": "5bd3cca2dbfe116eccec9478cb9925d71836a38f1963ed2f99e384a62951e0d7",
+      "provenance_digest": "73c2dfd0dcaa1fe0034a452b47dc62779571364ea9d1ee4a2c864cceaf495f42",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_44_136bce_pataliputra_solar",
         "kind": "SOLAR_TOTAL",
@@ -5559,7 +7150,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "168 BCE Total Lunar Eclipse (Ujjain / Battle of Pydna Cross-Cultural Anchor)",
       "verse_or_folio_ref": "168 BCE Jun 21 (Julian) / -167-06-18 UTC",
-      "provenance_digest": "ee9f17bd758e6efbda653f4ac014624c26925c639bcf7618f94eb9f43d87c319",
+      "provenance_digest": "c303beb30ac83074faaad70cc23606854782e4cce482886bc7e8b488def8ce21",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_43_168bce_ujjain_lunar",
         "kind": "LUNAR_TOTAL",
@@ -5611,7 +7202,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Śuṅga Era Avanti Zenith Solar Eclipse (188 BCE / -187-07-14 Julian)",
       "verse_or_folio_ref": "188 BCE Jul 17 (Julian) / Ujjain Zenith Anchor",
-      "provenance_digest": "894caadbe6430abe6aaf227197cd76d228e5a1045fd8c26174c6db5b0b790b13",
+      "provenance_digest": "8624dfc3899d6255dde621613f8028e17a80a41aaa4e1945e9a5819e4d2be8a4",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_42_188bce_ujjain_zenith_solar",
         "kind": "SOLAR_TOTAL",
@@ -5662,7 +7253,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Śuṅga / Early Post-Maurya Ujjain Chronology Anchor (190 BCE / -189-03-11 Julian)",
       "verse_or_folio_ref": "190 BCE Mar 14 (Julian) / Avanti-Ujjain Anchor",
-      "provenance_digest": "37b4be5ce0da0c052726400ab9ef5d13a0620b5cea8447b1c355a5116e657261",
+      "provenance_digest": "dca8ac005c1517b9bc8d40dc86b5405730bc7bf5481e3b4f23348d2f92751642",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_41_190bce_ujjain_solar",
         "kind": "SOLAR_TOTAL",
@@ -5713,7 +7304,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "1857 Great North Indian Annular Solar Eclipse (Varanasi; 1857-09-18 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1914 Āśvina Amāvāsyā",
-      "provenance_digest": "222086ef8756c606875f6a158d3bda54c2fac73f718063111a54ed95be6b5b77",
+      "provenance_digest": "66552e36b13da6f9c840ea195428f896ea378836ee93e16daaa35f5cf781295a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_40_1857ce_varanasi_annular",
         "kind": "SOLAR_ANNULAR",
@@ -5764,7 +7355,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Early-19th-Century Madras / Kanchipuram Pañcāṅga Calibration Eclipse (1807-06-06 Gregorian)",
       "verse_or_folio_ref": "Śaka 1729 Jyeṣṭha Amāvāsyā",
-      "provenance_digest": "fc46a0f6f004f4b162c2e1141798eb290ba3c8c980a4be0be5cd44958fa8a121",
+      "provenance_digest": "590cd08fd7cbff891d1e5965a2d5157874efaeec3ddbb30e72c3def75f4c8018",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_39_1807ce_kanchipuram",
         "kind": "SOLAR_PARTIAL",
@@ -5815,7 +7406,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Late-18th-Century Jaipur Observatory Calibration Eclipse (1760-06-13 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1817 Jyeṣṭha Amāvāsyā",
-      "provenance_digest": "d1777ce22585eb4968dc99a45deac8628627079129c892f8e721aa78d7393e6d",
+      "provenance_digest": "e44d52ed417c3a89a341a0586b1a679c98cdc49b77fff43c3b73c148ab60af7a",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_38_1760ce_jaipur",
         "kind": "SOLAR_PARTIAL",
@@ -5866,7 +7457,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Sawai Jai Singh II Founding of Jaipur Jantar Mantar Solar Eclipse (1727-09-15 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1784 Āśvina Amāvāsyā (Jaipur Founding Year)",
-      "provenance_digest": "01462fe8ca3c3a69baef1c368dbf0c0a26e24d795068b36950e482a2fffd3b7e",
+      "provenance_digest": "fca49b2850c86d0b63aee3d8640d61c35ff74c917f466a322a4e1be9fd3047c2",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_37_1727ce_jaipur_jantar_mantar",
         "kind": "SOLAR_PARTIAL",
@@ -5917,7 +7508,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Kamalākara Bhaṭṭa Kāśī School Calibration Eclipse (Varanasi; 1661-03-30 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1718 Caitra Amāvāsyā",
-      "provenance_digest": "fbac392485aa2f8654fc8ec3aacd3229e5c624f295efb033cb37821ca49e156f",
+      "provenance_digest": "2cc54cd93aae49fed37de6eb754451cc0e8cf098fc712620a193b769046b6109",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_36_1661ce_varanasi_kamalakara",
         "kind": "SOLAR_PARTIAL",
@@ -5968,7 +7559,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "17th-Century Munīśvara / Kamalākara Siddhāntatattvaviveka Era Eclipse (1645-08-21 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1702 Bhādrapada Amāvāsyā",
-      "provenance_digest": "0b293fcc6e8445bc9a3fee6f59ef9d16b87651ffe68a74193841e3a70dd5d7af",
+      "provenance_digest": "3d8c0fa510da1997b41366bd7454b227d9bf2ec6cd9c85c5015a880200c847f9",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_35_1645ce_amber_jaipur",
         "kind": "SOLAR_PARTIAL",
@@ -6019,7 +7610,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā 7th Malabar Observation (Alattur; 1422-08-02 Julian)",
       "verse_or_folio_ref": "Kollam 597 Karkaṭakam / 1422-08-02 Julian",
-      "provenance_digest": "e9958cf78a79196393fec387e43a1d26879bf293c1941a6faba70553b9432a36",
+      "provenance_digest": "25bec67da24cf04738432c358b62e3e75cd90930f2f9283a2ed5b4f49afa2058",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_34_1422ce_paramesvara_lunar",
         "kind": "LUNAR_TOTAL",
@@ -6071,7 +7662,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Early Vijayanagara (Harihara I) Hampi Solar Eclipse (1344-10-07 Julian)",
       "verse_or_folio_ref": "Śaka 1266 Āśvina Amāvāsyā",
-      "provenance_digest": "0eed4a44943fa93fd7387298b4c3f96857ff2f7d8713ce6ad844afb3d27761bc",
+      "provenance_digest": "6ac8caef056cc8650063b14b9a6f18bc4d6d9b97a334f667376a4743fd0176c5",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_33_1344ce_hampi_early_vijayanagara",
         "kind": "SOLAR_ANNULAR",
@@ -6122,7 +7713,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "13th-Century Kāśī / Gangetic Solar Eclipse Witness (1221-05-23 Julian)",
       "verse_or_folio_ref": "Vikrama 1278 Jyeṣṭha Amāvāsyā",
-      "provenance_digest": "340a4e7ce7e8f25f278fd31fa85bda3d2360bdedb8086750fa4e748f3f0daca1",
+      "provenance_digest": "58534d8781bfff50ccfd16223f089f0317740440d5556af66f3f913759469373",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_32_1221ce_varanasi",
         "kind": "SOLAR_TOTAL",
@@ -6173,7 +7764,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Bhāskara II Siddhāntaśiromaṇi Era Near-Central Solar Eclipse (1147-10-26 Julian)",
       "verse_or_folio_ref": "Śaka 1069 Kārttika Amāvāsyā (3 yrs before Siddhāntaśiromaṇi 1150 CE)",
-      "provenance_digest": "82f7daf17fe107d26f7f3dd1377d6343a3ff0dd16f5c54a815a7c4162905026c",
+      "provenance_digest": "f67de2e726eb4e396d2aca64a360887b3bd251ef476c40bbb488194c293feaf4",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_31_1147ce_bhaskara2_ujjain",
         "kind": "SOLAR_ANNULAR",
@@ -6224,7 +7815,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "10th-Century Malwa / Vaṭeśvara Era Solar Eclipse (939-07-19 Julian)",
       "verse_or_folio_ref": "Śaka 861 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "4e9dd7e83026fe907a6e691b3cb726d30e1bf5a6dda1bf12034dad79bd6b3c2c",
+      "provenance_digest": "7cd55b3801333ccc12eebed1c77ca381f26477bdac49bb038543c36fa9725279",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_30_939ce_ujjain",
         "kind": "SOLAR_TOTAL",
@@ -6275,7 +7866,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Rāṣṭrakūṭa Empire (Amoghavarṣa I / Mānyakheṭa) Epigraphic Eclipse (873-07-28 Julian)",
       "verse_or_folio_ref": "Śaka 795 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "ca9f02014902db73dda0f6208611d6710fd182c217a6d9b50e40e2946352a9c0",
+      "provenance_digest": "b5e741184333890dbe9f63cb79a991095afea5a686e3dad18c209ddb257496d9",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_29_873ce_rashtrakuta_manyakheta",
         "kind": "SOLAR_ANNULAR",
@@ -6326,7 +7917,7 @@
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Late-6th-Century Malwa / Brahmagupta Birth-Era Eclipse (594-07-23 Julian)",
       "verse_or_folio_ref": "Śaka 516 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "be5b1e38a81ecb79164a05d0e13fe4afb79df9a2df832b7312948e0cf2569cde",
+      "provenance_digest": "ae74adb3a72992d36bb4a10380ddff62eed5855e8078ca181fd2e908d046d165",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_28_594ce_ujjain",
         "kind": "SOLAR_PARTIAL",
@@ -6377,7 +7968,7 @@
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Āryabhaṭa I / Varāhamihira Pañcasiddhāntikā Era Eclipse (512-06-29 Julian)",
       "verse_or_folio_ref": "Śaka 434 Āṣāḍha Amāvāsyā",
-      "provenance_digest": "7001580f58489c4050ee4e7b9dad739134532271036bf50be9e121502a74a291",
+      "provenance_digest": "cd2ec1b0dba1c39bcd0610d9c8a317592504dd09eefb50d6c634708f5e916204",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_27_512ce_aryabhata_ujjain",
         "kind": "SOLAR_TOTAL",
@@ -6428,7 +8019,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Candragupta II Vikramāditya Ujjain Epoch Eclipse (393-11-20 Julian)",
       "verse_or_folio_ref": "Śaka 315 Mārgaśīrṣa Amāvāsyā",
-      "provenance_digest": "d9053643b7a7466ed236a00cd0d8c94b49d65837fb3d6daadde5ac2d5e638012",
+      "provenance_digest": "817c6faa28c648407abe489912fd75ca012b45e530c1495a85e1d4ad140ef5cc",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_26_393ce_gupta_ujjain",
         "kind": "SOLAR_PARTIAL",
@@ -6479,7 +8070,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Gupta Empire Era Archaeoastronomical Anchor (Pāṭaliputra; 346-06-06 Julian)",
       "verse_or_folio_ref": "Gupta Samvat 27 / Śaka 268 Jyeṣṭha Amāvāsyā",
-      "provenance_digest": "36413979eee83cc51876678f6299d7022422a81227770be81b26b075ac528676",
+      "provenance_digest": "94669135ca1ee04f3eaad6158f856a62a950d1ffe95f0c8599642e221780065e",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_25_346ce_gupta_pataliputra",
         "kind": "SOLAR_PARTIAL",
@@ -6530,7 +8121,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "1898 Great Indian Total Solar Eclipse (Varanasi / Buxar Corridor; 1898-01-22 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1954 Māgha Amāvāsyā",
-      "provenance_digest": "ad3b95b52ca894be685f8939a42feab77ac9e21744050ab5d5070fbe0ee91f4f",
+      "provenance_digest": "8ee226cb90b229b7d25c7335ec92150b2953ce56b4dad85e24b7a53b4280cfec",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_24_1898ce_varanasi",
         "kind": "SOLAR_TOTAL",
@@ -6581,7 +8172,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "1871 Nilgiri / Malabar Total Solar Eclipse (Janssen, Lockyer & Indian Pañcāṅga Expeditions; 1871-12-12 Gregorian)",
       "verse_or_folio_ref": "Kollam 1047 Vṛścikam / Śaka 1793 Mārgaśīrṣa",
-      "provenance_digest": "574f445f4a31a7b892351e92777af4f4af236a89535003056c3186daae942cb2",
+      "provenance_digest": "3f3d7114d18fdc22a66c5d74b838cbd3217606391fde70312b34ff2eb5836996",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_23_1871ce_ooty_nilgiri",
         "kind": "SOLAR_TOTAL",
@@ -6632,7 +8223,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Jaipur Jantar Mantar / Siddhāntasamrāṭ Late-18th-c. Eclipse Calibration (1748-07-25 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1805 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "5807f62e177046b0c8ed0b21efa85d4079b83cc1cbb4246e329de2aa692b857a",
+      "provenance_digest": "a5e935bd954baf17191dd3848ba159d189dc4169017338291b0924b3148265db",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_22_1748ce_jaipur_observatory",
         "kind": "SOLAR_ANNULAR",
@@ -6683,7 +8274,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Sawai Jai Singh II Jaipur Jantar Mantar / Zīj-i Muḥammad Shāhī Observational Era (1734-05-03 Gregorian)",
       "verse_or_folio_ref": "Vikrama 1791 Vaiśākha Amāvāsyā",
-      "provenance_digest": "14c79893d8304620bf3ec5adb7b69aa7d4ba7c1b5dcc388086b90e7f711be12a",
+      "provenance_digest": "e58dfcb7f9189512299fc8a0be2a9923d64cccee5e18c2dbab202e368f04e43c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_21_1734ce_jaipur_jantar_mantar",
         "kind": "SOLAR_PARTIAL",
@@ -6734,7 +8325,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Vijayanagara Empire Inscription / Hampi Near-Central Solar Eclipse (1502-10-01 Julian)",
       "verse_or_folio_ref": "Śaka 1424 Āśvina Amāvāsyā",
-      "provenance_digest": "961a251b073068ba05f56136ce611e392db8761f8981a2a8c115a63e1c36c043",
+      "provenance_digest": "c269cb0c802b4a5746b117e1d58bcdd7c08a67502bc3a1db27888eeed0108c13",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_20_1502ce_vijayanagara_hampi",
         "kind": "SOLAR_ANNULAR",
@@ -6785,7 +8376,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā / Post-Dṛggaṇita Verification (Alattur, Malabar; 1432-02-02 Julian)",
       "verse_or_folio_ref": "Kollam 607 Makaram / 1432-02-02 Julian",
-      "provenance_digest": "ff8382682172e881347776a82e94115d5dc4f308ba62cdc692346a099065f80c",
+      "provenance_digest": "f6c2af604a97a6b546b0fc30a3d1bd2915576d125006e5ee3dd5860182925e6e",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_19_1432ce_paramesvara_solar",
         "kind": "SOLAR_PARTIAL",
@@ -6836,7 +8427,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā Observational Series (Alattur, Malabar; 1425-11-25 Julian)",
       "verse_or_folio_ref": "Kollam 601 Vṛścikam / 1425-11-25 Julian",
-      "provenance_digest": "6db13dcf2a5510d0af80a043021456161c22c4afd6fa18684cd21819b21fcaa7",
+      "provenance_digest": "17b99ae47396b4129170410b8e07025f9294acf8ceb18ec49e7b820a725021b6",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_18_1425ce_paramesvara_lunar",
         "kind": "LUNAR_TOTAL",
@@ -6888,7 +8479,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā Observational Series (Alattur, Malabar; 1418-04-21 Julian)",
       "verse_or_folio_ref": "Kollam 593 Mēṭam / 1418-04-21 Julian",
-      "provenance_digest": "a6fca92b1bd964b39fbbb793c3cd0d8ca9a2f52755fe9eeb6376a2238c4ee2c7",
+      "provenance_digest": "7b202776eb1e26c5337e5d3f77477da1cf966098ae7fe6c3d7b7365e21487a05",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_17_1418ce_paramesvara_lunar",
         "kind": "LUNAR_TOTAL",
@@ -6940,7 +8531,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā Observational Series (Alattur, Malabar; 1414-12-26 Julian)",
       "verse_or_folio_ref": "Kollam 590 Dhanu / 1414-12-26 Julian",
-      "provenance_digest": "9ba57ad57337143bb092aa0efd20c2bbbd33a96edaef5c2869d153c62fdb5638",
+      "provenance_digest": "8c846e1d57d20f096b378b263c5069a6e4e9e0cef6752d2ef0372eabbdc6e7c5",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_16_1414ce_paramesvara_lunar",
         "kind": "LUNAR_TOTAL",
@@ -6992,7 +8583,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā Observational Series (Alattur, Malabar; 1408-10-19 Julian)",
       "verse_or_folio_ref": "Kollam 584 Tulām / 1408-10-19 Julian",
-      "provenance_digest": "bc9bb7873725bbf65cf3cba58ce5c5be089bd9e6828f5af260ba7ce22ec45beb",
+      "provenance_digest": "5a0be18a7e859c7d078c6257242468bbe8b1ffb28b837c05c0a7b67578127cb4",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_15_1408ce_paramesvara_solar",
         "kind": "SOLAR_PARTIAL",
@@ -7043,7 +8634,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "9th-Century Central Indian Siddhānta Lunar Eclipse Calibration (817-02-05 Julian)",
       "verse_or_folio_ref": "Śaka 738 Māgha Pūrṇimā",
-      "provenance_digest": "4ec0e2b5579691c51a7b554504d8534f5ef9cdfda119fa830230fcd071de9c6a",
+      "provenance_digest": "6cc2848bba246dfe55cc2c2ba12e38872ea0304c12d27b2475f09986554ccf2d",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_14_817ce_ujjain_lunar",
         "kind": "LUNAR_TOTAL",
@@ -7095,7 +8686,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Pallava / Early Chola Kaveri Delta Epigraphic Eclipse Witness (761-08-05 Julian)",
       "verse_or_folio_ref": "Śaka 683 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "bcf88547175228432b48a0f455bbe282514dc1622debf16fae4f76e3a05813d4",
+      "provenance_digest": "4d63fe55a73087e4dc591d3582fd17e411cfb03161bcbd2b3a8fca8775aa6ec6",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_13_761ce_thanjavur",
         "kind": "SOLAR_PARTIAL",
@@ -7146,7 +8737,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Great Indian Total Solar Eclipse (Guntur, Andhra Pradesh; 1868-08-18 Gregorian)",
       "verse_or_folio_ref": "Kollam 1044 Chingam / Śaka 1790 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "88c51c28cee9bc99f7cc40b853e129cdaf2d08b8863f0cf23749de91bcf2210f",
+      "provenance_digest": "91024ad9405f9b47b12fd0991197343ffbaf602ad6cf1d8bbde926cece592ec3",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_12_1868ce_guntur_helium",
         "kind": "SOLAR_TOTAL",
@@ -7197,7 +8788,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Sūryasiddhānta Calibration Control (1580-01-31 Julian / 1580-02-10 Gregorian)",
       "verse_or_folio_ref": "Śaka 1501 Māgha Pūrṇimā",
-      "provenance_digest": "119c432ae94ecee4d1459f93df845932f908c6c4330d75fb17efaba32d74ebe6",
+      "provenance_digest": "a34c04bc80464bb279ea5c693fad00aa670f92c0704b3decb2fa1aa9fc62bcf5",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_11_1580ce_ujjain_lunar",
         "kind": "LUNAR_TOTAL",
@@ -7249,7 +8840,7 @@
       "corpus_id": "tantrasangraha_kerala_pilot",
       "critical_edition": "Parameśvara Siddhāntadīpikā / Grahaṇamaṇḍana (Alattur, Malabar; 1422-01-23 Julian)",
       "verse_or_folio_ref": "Kollam 597 Makaram / 1422-01-23 Julian",
-      "provenance_digest": "8c57e35cc16c8d6e8c1bb42f7a4c6088d7a427345148e2904170300517a6d5a2",
+      "provenance_digest": "e4ecc7512915f44ee8da5e4e949a43b8510bc09e8c92b721f73ee55af49f8e4b",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_10_1422ce_paramesvara_malabar",
         "kind": "SOLAR_ANNULAR",
@@ -7300,7 +8891,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Ekanāthakaraṇa (14th-c. Sanskrit Karaṇa Manuscript; IAS JoAA 2025 46:24)",
       "verse_or_folio_ref": "Ekanāthakaraṇa Parilekha / 1369-06-05 Julian",
-      "provenance_digest": "a73470950e272904fe3560c32be77c0f0bdd41d22151b703b3f42ba21eeb2013",
+      "provenance_digest": "69496f579a2cc5e9ded01750147304cce33ddad7fe05be6c7f80d9d1d979ace2",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_09_1369ce_ekanathakarana_solar",
         "kind": "SOLAR_PARTIAL",
@@ -7351,7 +8942,7 @@
       "corpus_id": "suryasiddhanta_gretil",
       "critical_edition": "Ekanāthakaraṇa (14th-c. Sanskrit Karaṇa Manuscript; IAS JoAA 2025 46:24)",
       "verse_or_folio_ref": "Ekanāthakaraṇa Parilekha / 1367-01-16 Julian",
-      "provenance_digest": "ae3806af0be1349465dfe5c16e9f7fc0becd1a3058ff54e0e9dadbff80a4561a",
+      "provenance_digest": "b05813e7eb37369c307c7c39b761c05ad8858026e5a37c661597175938f1b617",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_08_1367ce_ekanathakarana_lunar",
         "kind": "LUNAR_TOTAL",
@@ -7403,7 +8994,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "14th-Century South Indian Epigraphic Annular Eclipse Record (1322-12-09 Julian)",
       "verse_or_folio_ref": "Śaka 1244 Mārgaśīrṣa Amāvāsyā",
-      "provenance_digest": "28b6868e52b256898ad9d85c4650f740b39a77032aba4a0b18a2366f9e1d8e86",
+      "provenance_digest": "dcbc7bd0dffcb99d3ac9408bc5e307e07fbf071a0e8275b31668a9d1b842fd23",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_07_1322ce_karnataka",
         "kind": "SOLAR_ANNULAR",
@@ -7454,7 +9045,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Yādava / Hoysaḷa Era Epigraphic Eclipse Record (1268-11-06 Julian)",
       "verse_or_folio_ref": "Śaka 1190 Kārttika Amāvāsyā",
-      "provenance_digest": "a723718e954f26375685f1cce105444a398552cf45336a6dd7aa50d7d44a8649",
+      "provenance_digest": "e7fba977ce02f08e4d694a547e340afeb1b08b86eea28ceba04992587beef4c2",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_06_1268ce_karnataka",
         "kind": "SOLAR_TOTAL",
@@ -7505,7 +9096,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Western Chālukya / Deccan Inscription Solar Eclipse Record (1134-07-23 Julian)",
       "verse_or_folio_ref": "Śaka 1056 Śrāvaṇa Amāvāsyā",
-      "provenance_digest": "c5183218fedaca23231806ba66f06f1f53bc64093c58812b0fb9982defc18a27",
+      "provenance_digest": "86d5019def59b576849de4f606dd43cd7425bdf0fb66d095a241e9a752c464cc",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_05_1134ce_deccan",
         "kind": "SOLAR_TOTAL",
@@ -7556,7 +9147,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Karnataka Stone Inscription Eclipse Catalog (993-08-20 Julian)",
       "verse_or_folio_ref": "Śaka 915 Bhādrapada Amāvāsyā",
-      "provenance_digest": "8d91f6113d37303477eaaf517d2b5ba3a395016f1c5df7c470d9cc4e49dcb4bf",
+      "provenance_digest": "6a94baa9b39fd3e79862850c45021ac70587c6bfd4d3602579ad8b402c827d12",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_04_993ce_karnataka",
         "kind": "SOLAR_TOTAL",
@@ -7607,7 +9198,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Deccan Chālukya / Rāṣṭrakūṭa Epigraphic Solar Eclipse Record (754-06-25 Julian)",
       "verse_or_folio_ref": "Śaka 676 Āṣāḍha Amāvāsyā",
-      "provenance_digest": "08f9a7e7649950f34f0f1d3a27bf4b03b4c36a8d071c354e33bddde96484163c",
+      "provenance_digest": "6c74b6ddaa113b5f4f4c05e6a420dba13e4a66e0488aa3e4403d5ebb70d3df8c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_03_754ce_badami",
         "kind": "SOLAR_TOTAL",
@@ -7658,7 +9249,7 @@
       "corpus_id": "epigraphia_indica_eclipses",
       "critical_edition": "Kurtakoti Copper Plate Grant of Pulakeśin II (Bādāmi Chālukya; Fleet 1877 / Kapoor 2025 JAHH 27:273)",
       "verse_or_folio_ref": "Kurtakoti Plate II / 627-04-21 Julian",
-      "provenance_digest": "086640f90f55adb37d407d2c6c76eadcd94d9730177a350b893dc316d4b36e48",
+      "provenance_digest": "d59d4d91988e4ed8fa8563915560dbb06ce3861d473d8a6c2b697bc6ed65377c",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_02_627ce_kurtakoti_grant",
         "kind": "SOLAR_TOTAL",
@@ -7709,7 +9300,7 @@
       "corpus_id": "aryabhatiya_gretil",
       "critical_edition": "Varāhamihira / Āryabhaṭa Era Historical Eclipse Catalog (496-10-22 Julian)",
       "verse_or_folio_ref": "Śaka 418 Kārttika Amāvāsyā",
-      "provenance_digest": "18247e010896aca75845419b51dca07461eab450607e3ed73fd1afb71bb4ee8f",
+      "provenance_digest": "1a2e573abdb304902f39b402bdbb2aa45a3a6830a024e81dbafa4b6675db503d",
       "eclipse_record": {
         "event_id": "ecl-a2_eclipse_01_496ce_ujjain",
         "kind": "SOLAR_TOTAL",

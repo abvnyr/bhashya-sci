@@ -133,6 +133,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "ingenol mebutate Euphorbia PRKCD PKC",
+                max_results=2,
+                extra_keywords=["ingenol", "mebutate", "Euphorbia", "PRKCD"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "resveratrol SIRT1 piperine bioavailability",
+                max_results=2,
+                extra_keywords=["resveratrol", "SIRT1", "piperine", "Vitis"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -269,7 +283,7 @@ def export_engine_a_benchmark(
         json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    span_str = "1198 BCE – 1898 CE"
+    span_str = "1493 BCE – 1898 CE"
     fit_line = ""
     if dt_report.get("fit_available"):
         y0, y1 = dt_report["year_span_ce"]
@@ -383,7 +397,7 @@ def export_engine_b_dossiers(
 - **High-Confidence PPI Edges:** {d['ppi_edge_count']}
 - **Mean RDKit QED:** {d['avg_qed']}
 - **RDKit PAINS-Free Ratio:** `{pains_free_pct:.0f}%` (Clean Leads: `{clean_leads}` | PAINS Watch: `{pains_flagged}`)
-- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** {chembl_line}
+- **ChEMBL v37 Human Bioactivity (pChEMBL ≥ 5.0):** {chembl_line}
 - **RDKit Śodhana Chemical Detoxification Verified:** {d['shodhana_hydrolysis_verified']}
 
 ## Recommended Wet-Lab Ablation Controls
@@ -409,6 +423,7 @@ def build_ui_snapshot_data(
     discovery_ledger: dict[str, Any] | None = None,
     mining_report: dict[str, Any] | None = None,
     delta_t_curve: dict[str, Any] | None = None,
+    shodhana_atlas: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Assemble JSON snapshot payload embedded in the interactive Provenance Explorer UI."""
     trap_report = run_concordism_trap_eval()
@@ -464,6 +479,7 @@ def build_ui_snapshot_data(
         "discovery_ledger": discovery_ledger or {"total_discoveries": 0, "discoveries": []},
         "corpus_mining": mining_report or {},
         "delta_t_curve": delta_t_curve or {},
+        "shodhana_atlas": shodhana_atlas or {},
         "concordism_trap_eval": {
             "total_traps": trap_report["total_traps"],
             "rejected_count": trap_report["rejected_count"],

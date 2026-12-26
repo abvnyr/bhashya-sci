@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-karavīra* (Upaviṣa Śodhana (Cardiotoxic Cardenolide C-16 Ester Hydrolysis))
 - **Composite Discovery Score:** `0.9542`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'karavīra': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `f41459730fb28a4f8419299b73be5d25b582ca0463055c8f7f1038638c68fc0a`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c1612ce70ce0812714fa97d86c3952e24eb14f24b77260bc80d77e3cfe33674e`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasataraṅgiṇī (Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52), Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#62) & Rasataraṅgiṇī Ch. 24.487–492 (Karavīra Śodhana) (`RTar 2.52 & 24.487 / AHS Ci 19.62 / Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52`)
@@ -18,7 +18,7 @@
 - **High-Confidence PPI Edges:** 7
 - **Mean RDKit QED:** 0.3727
 - **RDKit PAINS-Free Ratio:** `100%` (Clean Leads: `oleandrin, deacetyloleandrin` | PAINS Watch: `None (100% PAINS-Clean)`)
-- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** oleandrin (`CHEMBL4285883`) — `pChEMBL 7.85` (IC50 ≈ 14.1 nM on Sodium/potassium-transporting ATPase (ATP1A1; potent cardiotoxic glycoside prior to Śodhana))
+- **ChEMBL v37 Human Bioactivity (pChEMBL ≥ 5.0):** oleandrin (`CHEMBL4285883`) — `pChEMBL 7.85` (IC50 ≈ 14.1 nM on Sodium/potassium-transporting ATPase (ATP1A1; potent cardiotoxic glycoside prior to Śodhana))
 - **RDKit Śodhana Chemical Detoxification Verified:** True
 
 ## Recommended Wet-Lab Ablation Controls

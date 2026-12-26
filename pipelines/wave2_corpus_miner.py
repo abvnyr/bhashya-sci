@@ -101,6 +101,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "tvak": ("tvagelā", "tvakpatr", "tvakpattr", "elātvak", "dārusitā", "trijāt", "caturjāt", "tvaksvādvī", "tanutvak"),
     "ela": ("sūkṣmailā", "bṛhadelā", "tvagelā", "elātvak", "elāyugma", "truṭi"),
     "kustha": ("pāribhavya", "kuṣṭhatagara", "tagarakuṣṭha", "kuṣṭhavacā", "vacākuṣṭha", "kuṣṭhaphalinī", "elākuṣṭha", "kuṣṭhaṃ rogāhvaya", "bilvakuṣṭha"),
+    # Wave 7 expanded dravyas (66–75; completes 10/10 Daśamūla + Snuhī + carminatives; avoids hiṅgula/sudhā/sthirā homonyms)
+    "snuhi": ("snuhī", "snukkṣīra", "sehuṇḍa", "vajravṛkṣa"),
+    "gambhari": ("gambhārī", "kāśmarī", "kāśmarya", "śrīparṇī"),
+    "patala": ("pāṭalā", "pāṭalī", "pāṭali"),
+    "salaparni": ("śālaparṇī", "śāliparṇī", "vidārigandhā", "aṃśumatī"),
+    "prsniparni": ("pṛśniparṇī", "pṛśniparṇikā"),
+    "brhati": ("bṛhatī",),
+    "yavani": ("yavānī", "yavānikā", "dīpyaka"),
+    "hingu": ("hiṅgu", "rāmaṭha"),
+    "draksa": ("drākṣā", "mṛdvīkā", "gostanī"),
+    "dadima": ("dāḍima", "dāḍimī"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -211,6 +222,7 @@ def _extract_present_keys(
             "śvāsā", "śvāsa", "nivāsā", "nivāsa", "upavāsā", "upavāsa", "prāvās",
             "abalā", "sabalā", "prabalā", "durbalā", "bālā", "bālak", "śabalā",
             "uvāca", "vācā", "pravāca", "keśarā", "vatsa",
+            "hiṅgula", "hiṅgulaka", "hiṅgulī", "hiṅgul",
         ):
             cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
@@ -399,7 +411,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(65)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(75)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -488,7 +500,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 24-cocktail optimization."""
+    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 28-cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -519,6 +531,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Trijātaka + Trikaṭu Bioenhancer (Tvak-Elā-Pippalī-Marica-Śuṇṭhī)", ["tvak", "ela", "pippali", "marica", "sunthi"]),
         ("Aśmarīhara Renal Stone Core (Pāṣāṇabheda-Gokṣura-Punarnavā-Śuṇṭhī)", ["pasanabheda", "goksura", "punarnava", "sunthi"]),
         ("Sandhivāta Dual-5LOX Core (Śallakī-Guggulu-Rāsnā-Śyonāka)", ["sallaki", "guggulu", "rasna", "syonaka"]),
+        # Wave 7 portfolios (25–28; Complete 10-Root Daśamūla & Laghu Pañcamūla Ablation!)
+        ("Complete 10-Root Daśamūla (Bṛhat + Laghu Pañcamūla)", ["bilva", "syonaka", "gambhari", "patala", "agnimantha", "salaparni", "prsniparni", "brhati", "kantakari", "goksura"]),
+        ("Laghu Pañcamūla (Śālaparṇī-Pṛśniparṇī-Bṛhatī-Kaṇṭakārī-Gokṣura)", ["salaparni", "prsniparni", "brhati", "kantakari", "goksura"]),
+        ("Hiṅgvaṣṭaka Carminative Core (Hiṅgu-Yavānī-Pippalī-Marica-Śuṇṭhī)", ["hingu", "yavani", "pippali", "marica", "sunthi"]),
+        ("Drākṣāriṣṭa / Dāḍimāṣṭaka Polyphenol-Bioenhancer Core (Drākṣā-Dāḍima-Tvak-Elā-Pippalī-Śuṇṭhī)", ["draksa", "dadima", "tvak", "ela", "pippali", "sunthi"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

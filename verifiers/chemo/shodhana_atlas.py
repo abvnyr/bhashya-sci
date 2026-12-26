@@ -1,0 +1,193 @@
+"""Unified 7-Mechanism Classical Śodhana Chemical Detoxification Atlas (Engine B2).
+
+Programmatically verifies every classical Ayurvedic Upaviṣa / Viṣa detoxification
+transformation in `bhashya-sci` via RDKit SMARTS reaction/functional-group auditing
+(`ChemoVerifier.verify_shodhana_hydrolysis`) paired with live ChEMBL v37 `Homo sapiens`
+bioactivity attenuation (`CHEMBL_VERIFIED_BIOACTIVITY_SEED`) and QED / MW / cLogP shifts.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from verifiers.chemo import ChemoVerifier
+from verifiers.chemo.medchem import fetch_chembl_potency_summary, screen_compound_medchem
+from verifiers.chemo.nighantu_db import SPECIES_PHYTOCHEMICALS_SEED
+
+SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
+    {
+        "mechanism_id": "shodhana_01_vatsanabha",
+        "dossier_claim_id": "b2_dossier_07_vatsanabha_shodhana",
+        "dravya_iast": "Vatsanābha",
+        "species": "Aconitum ferox",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.21–26 / Rasaratnasamuccaya",
+        "medium_and_thermal_protocol": "Cow urine (gomūtra) immersion + cow milk (godugdha) boiling (100°C)",
+        "parent_compound": "aconitine",
+        "product_compound": "benzoylaconine",
+        "detoxification_rationale": "C-8 acetyl ester hydrolysis cleaves the ultra-toxic diester diterpene alkaloid (NaV1.x neurotoxin) into markedly less toxic monoester benzoylaconine.",
+    },
+    {
+        "mechanism_id": "shodhana_02_bhallataka",
+        "dossier_claim_id": "b2_dossier_15_bhallataka_shodhana",
+        "dravya_iast": "Bhallātaka",
+        "species": "Semecarpus anacardium",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.479–486 / Caraka Ci. 1.2",
+        "medium_and_thermal_protocol": "Brick-powder (iṣṭikā-cūrṇa) oil adsorption + coconut-water / milk thermal swedana (100°C)",
+        "parent_compound": "anacardic_acid",
+        "product_compound": "cardanol",
+        "detoxification_rationale": "Thermal decarboxylation (-50.06 Da between C15:0 anacardic acid and C15:3 cardanol, -1 -COOH) converts vesicant salicylic-acid alkylphenol anacardic acid (ChEMBL pChEMBL 5.66) into less blistering phenolic lipid cardanol (0 active ChEMBL hits).",
+    },
+    {
+        "mechanism_id": "shodhana_03_dhattura",
+        "dossier_claim_id": "b2_dossier_23_dhattura_shodhana",
+        "dravya_iast": "Dhattūra",
+        "species": "Datura metel",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.349–354",
+        "medium_and_thermal_protocol": "Cow-milk dolāyantra boiling (100°C, 3h) + warm-water rinse",
+        "parent_compound": "atropine",
+        "product_compound": "tropine",
+        "detoxification_rationale": "Tropane ester hydrolysis (-148.16 Da, -1 ester, +1 -OH) cleaves the tropic-acid moiety from sub-nanomolar muscarinic toxin atropine (ChEMBL pChEMBL 9.98, 0.10 nM) to inactive tropine.",
+    },
+    {
+        "mechanism_id": "shodhana_04_langali",
+        "dossier_claim_id": "b2_dossier_31_langali_shodhana",
+        "dravya_iast": "Lāṅgalī",
+        "species": "Gloriosa superba",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.504–510",
+        "medium_and_thermal_protocol": "Cow-urine (gomūtra) maceration 24h + buttermilk/aqueous thermal wash",
+        "parent_compound": "colchicine",
+        "product_compound": "colchiceine",
+        "detoxification_rationale": "Tropolone O-methyl enol-ether demethylation (-14.03 Da, -1 -OCH₃, +1 -OH) attenuates antimitotic tubulin affinity ~30,000× (ChEMBL pChEMBL 10.01 → 5.54; 1,004 → 1 human hit).",
+    },
+    {
+        "mechanism_id": "shodhana_05_jayapala",
+        "dossier_claim_id": "b2_dossier_33_jayapala_shodhana",
+        "dravya_iast": "Jayapāla",
+        "species": "Croton tiglium",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.307–314",
+        "medium_and_thermal_protocol": "Embryo (jihvā) excision + cow-milk dolāyantra boiling (100°C, 3h) + clay-plate oil blotting",
+        "parent_compound": "phorbol_12_myristate_13_acetate",
+        "product_compound": "phorbol",
+        "detoxification_rationale": "Double fatty-acyl ester hydrolysis (-252.40 Da, -2 esters, +2 -OH) destroys the tumor-promoting PKC-activating phorbol diester (ChEMBL pChEMBL 7.57 → 0 active hits; QED rises 0.12 → 0.42).",
+    },
+    {
+        "mechanism_id": "shodhana_06_karavira",
+        "dossier_claim_id": "b2_dossier_41_karavira_shodhana",
+        "dravya_iast": "Karavīra",
+        "species": "Nerium oleander",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.487–492",
+        "medium_and_thermal_protocol": "Cow-milk dolāyantra thermal swedana (100°C, 2h) + aqueous wash",
+        "parent_compound": "oleandrin",
+        "product_compound": "deacetyloleandrin",
+        "detoxification_rationale": "C-16 acetyl ester hydrolysis (-42.04 Da, -1 ester, +1 -OH) attenuates Na⁺/K⁺-ATPase cardiotoxic glycoside oleandrin (ChEMBL pChEMBL 7.85, 14.1 nM → 0 active hits).",
+    },
+    {
+        "mechanism_id": "shodhana_07_snuhi",
+        "dossier_claim_id": "b2_dossier_49_snuhi_shodhana",
+        "dravya_iast": "Snuhī",
+        "species": "Euphorbia neriifolia",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.517–522 / Aṣṭāṅgahṛdayasaṃhitā Ci. 15",
+        "medium_and_thermal_protocol": "Tamarind-leaf (ciñcā-patra) acidic juice maceration & solar/thermal drying (65–80°C) or cow-milk emulsification",
+        "parent_compound": "ingenol_mebutate",
+        "product_compound": "ingenol",
+        "detoxification_rationale": "C-3 angelate ester hydrolysis (-82.10 Da, -1 ester, +1 -OH) cleaves the vesicant PKC-δ agonist moiety (ChEMBL PRKCD pChEMBL 8.39, 4.07 nM → 0 active hits; QED rises 0.3607 → 0.5260).",
+    },
+)
+
+
+def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
+    for comp in SPECIES_PHYTOCHEMICALS_SEED.get(species, []):
+        if comp["compound_name"] == compound_name:
+            return comp
+    raise KeyError(f"Compound '{compound_name}' not found under species '{species}'")
+
+
+def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
+    """Verify all 7 classical Śodhana chemical transformations via RDKit + ChEMBL v37."""
+    verifier = ChemoVerifier()
+    entries: list[dict[str, Any]] = []
+    transformation_counts: dict[str, int] = {}
+
+    for spec in SHODHANA_ATLAS_SPECS:
+        parent = _find_compound(spec["species"], spec["parent_compound"])
+        product = _find_compound(spec["species"], spec["product_compound"])
+        artifact = verifier.verify_shodhana_hydrolysis(
+            parent_name=parent["compound_name"],
+            parent_smiles=parent["smiles"],
+            product_name=product["compound_name"],
+            product_smiles=product["smiles"],
+        )
+        payload = artifact.payload
+        parent_chembl = fetch_chembl_potency_summary(parent.get("chembl_id"))
+        product_chembl = fetch_chembl_potency_summary(product.get("chembl_id"))
+        parent_screen = screen_compound_medchem(
+            parent["compound_name"], parent["smiles"], chembl_id=parent.get("chembl_id")
+        )
+        product_screen = screen_compound_medchem(
+            product["compound_name"], product["smiles"], chembl_id=product.get("chembl_id")
+        )
+        tx_type = str(payload.get("transformation_type", "unknown"))
+        transformation_counts[tx_type] = transformation_counts.get(tx_type, 0) + 1
+
+        p_pchembl = float((parent_chembl or {}).get("max_pchembl", 0.0))
+        d_pchembl = float((product_chembl or {}).get("max_pchembl", 0.0))
+        p_hits = int((parent_chembl or {}).get("human_hits_pchembl_gte5", 0))
+        d_hits = int((product_chembl or {}).get("human_hits_pchembl_gte5", 0))
+
+        entries.append(
+            {
+                **spec,
+                "rdkit_status": artifact.status.value,
+                "transformation_type": tx_type,
+                "hydrolysis_confirmed": bool(payload.get("hydrolysis_confirmed", False)),
+                "parent_smiles": payload["parent"]["canonical_smiles"],
+                "product_smiles": payload["product"]["canonical_smiles"],
+                "parent_formula": payload["parent"]["formula"],
+                "product_formula": payload["product"]["formula"],
+                "parent_mw_da": payload["parent"]["molecular_weight"],
+                "product_mw_da": payload["product"]["molecular_weight"],
+                "molecular_weight_loss_da": payload["molecular_weight_loss_da"],
+                "ester_groups_hydrolyzed": payload["ester_groups_hydrolyzed"],
+                "carboxyl_groups_removed": payload["carboxyl_groups_removed"],
+                "methoxy_groups_hydrolyzed": payload["methoxy_groups_hydrolyzed"],
+                "hydroxyl_groups_gained": payload["hydroxyl_groups_gained"],
+                "parent_clogp": payload["parent"]["clogp"],
+                "product_clogp": payload["product"]["clogp"],
+                "parent_qed": payload["parent"]["qed"],
+                "product_qed": payload["product"]["qed"],
+                "parent_pains_count": parent_screen["pains_alert_count"],
+                "product_pains_count": product_screen["pains_alert_count"],
+                "parent_chembl_id": parent.get("chembl_id"),
+                "product_chembl_id": product.get("chembl_id"),
+                "parent_max_pchembl": p_pchembl,
+                "product_max_pchembl": d_pchembl,
+                "parent_human_hits_gte5": p_hits,
+                "product_human_hits_gte5": d_hits,
+                "pchembl_drop": round(p_pchembl - d_pchembl, 2) if p_pchembl > 0 else 0.0,
+                "parent_top_target": (parent_chembl or {}).get("top_target", "Documented Upaviṣa toxin"),
+                "verifier_output_hash": artifact.output_hash,
+            }
+        )
+
+    all_passed = all(
+        str(e["rdkit_status"]).upper() == "PASSED" and e["hydrolysis_confirmed"]
+        for e in entries
+    )
+    atlas = {
+        "atlas_version": "bhashya-sci-shodhana-atlas-v1.0",
+        "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
+        "mechanisms_total": len(entries),
+        "all_verified": all_passed,
+        "transformation_class_counts": transformation_counts,
+        "mean_mw_loss_da": round(
+            sum(e["molecular_weight_loss_da"] for e in entries) / max(len(entries), 1), 3
+        ),
+        "mechanisms": entries,
+    }
+
+    if output_path is not None:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        output_path.write_text(json.dumps(atlas, indent=2, ensure_ascii=False), encoding="utf-8")
+    return atlas

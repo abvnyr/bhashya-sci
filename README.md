@@ -25,10 +25,11 @@ uv run pytest -v
 
 ## Documentation & Living Outputs
 
-- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 216 scored discoveries across 4 value tiers, mean CVI 79.19/100)
-- [Project Status & Wave 6 Scoreboard](PROJECT_STATUS.md)
-- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (64 zero-axiom Sanskrit-to-Lean4 tasks + automated verifier audit harness [`evals/lean4_benchmark_eval.py`](evals/lean4_benchmark_eval.py))
-- [Interactive Provenance Explorer v0.6](ui/provenance_explorer.html)
+- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 259 scored discoveries across 4 value tiers, mean CVI 79.65/100)
+- [Project Status & Wave 7 Scoreboard](PROJECT_STATUS.md)
+- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (78 zero-axiom Sanskrit-to-Lean4 tasks + automated verifier audit harness [`evals/lean4_benchmark_eval.py`](evals/lean4_benchmark_eval.py))
+- [Unified 7-Mechanism Śodhana Chemistry Atlas](exports/shodhana_chemistry_atlas.json) (RDKit SMARTS + ChEMBL v37 bioactivity attenuation across 7 classical Upaviṣa detoxification protocols)
+- [Interactive Provenance Explorer v0.7](ui/provenance_explorer.html)
 - [Architecture](docs/architecture.md)
 - [Epistemic Standards](docs/epistemic_standards.md)
 - [Corpus Licenses & Audit](docs/corpus_licenses.md)

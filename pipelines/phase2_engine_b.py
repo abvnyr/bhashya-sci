@@ -19,6 +19,7 @@ from pipelines.wave3_engine_b import build_wave3_formulations
 from pipelines.wave4_engine_b import build_wave4_formulations
 from pipelines.wave5_engine_b import build_wave5_formulations
 from pipelines.wave6_engine_b import build_wave6_formulations
+from pipelines.wave7_engine_b import build_wave7_formulations
 from schemas.pharmacology import (
     ProcessOperation,
     ProtocolEdge,
@@ -535,7 +536,7 @@ def build_phase2_formulations() -> list[dict[str, Any]]:
                 ),
             ),
         },
-    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote)
+    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote) + build_wave7_formulations(_extract_dcs_quote)
 
 
 def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, Any]) -> dict[str, Any]:
@@ -715,6 +716,15 @@ def run_phase2_pipeline(
         ("edge_b1_trivrt_triphala", "b1_dossier_46_trivrt_haritaki_amalaki_virecana", "b1_dossier_03_triphala_kvatha_polyphenol", "SYNERGIZES_WITH"),
         ("edge_b1_kustha_tagara_medhya", "b1_dossier_47_kustha_tagara_jatamansi_vaca_sirovirecana", "b1_dossier_34_jyotismati_jatamansi_tagara_brahmi_medhya", "DISAMBIGUATES"),
         ("edge_b1_syonaka_kutaja_grahani", "b1_dossier_48_syonaka_bilva_kutaja_musta_atisara", "b1_dossier_18_kutaja_kalamegha_tikta", "SYNERGIZES_WITH"),
+        # Wave 7 pharmacology edges (dossiers 49–56; Complete 10/10 Daśamūla + 7th RDKit Śodhana)
+        ("edge_b2_snuhi_karavira", "b2_dossier_49_snuhi_shodhana", "b2_dossier_41_karavira_shodhana", "DETOXIFIES"),
+        ("edge_b1_complete_dasamula_brhat", "b1_dossier_50_complete_dasamula_10_roots", "b1_dossier_52_brhat_pancamula_gambhari_patala", "DERIVES_FROM"),
+        ("edge_b1_complete_dasamula_laghu", "b1_dossier_50_complete_dasamula_10_roots", "b1_dossier_51_laghu_pancamula_sotha_kasa", "DERIVES_FROM"),
+        ("edge_b1_complete_dasamula_w6", "b1_dossier_50_complete_dasamula_10_roots", "b1_dossier_42_dasamula_pancamula_syonaka_agnimantha", "DERIVES_FROM"),
+        ("edge_b1_hingvastaka_trikatu", "b1_dossier_53_hingvastaka_yavani_trikatu_carminative", "b1_dossier_01_haridra_trikatu_ghrta", "SYNERGIZES_WITH"),
+        ("edge_b1_draksarista_trijataka", "b1_dossier_54_draksarista_sandhana_resveratrol", "b1_dossier_45_trijataka_trikatu_carminative", "SYNERGIZES_WITH"),
+        ("edge_b1_dadimastaka_draksarista", "b1_dossier_55_dadimastaka_gi_mucosal", "b1_dossier_54_draksarista_sandhana_resveratrol", "SHARES_TARGET_PATHWAY"),
+        ("edge_b1_vidaryadi_satavari", "b1_dossier_56_vidarikanda_salaparni_brhati_rasayana", "b1_dossier_24_satavari_asvagandha_vidari_rasayana", "DISAMBIGUATES"),
     ]
     for eid, src, tgt, rel in pharma_edges:
         if src in admitted and tgt in admitted:
@@ -722,10 +732,10 @@ def run_phase2_pipeline(
 
     ranked = sorted(dossiers, key=lambda d: -d["composite_discovery_score"])
     return {
-        "phase": "Phase 2 + Waves 2–6: Engine B Discovery, 602-File DCS FDR, PAINS/ChEMBL Triage & 6-Mechanism Śodhana Suite",
+        "phase": "Phase 2 + Waves 2–7: Engine B Discovery, 602-File DCS FDR, PAINS/ChEMBL Triage & 7-Mechanism Śodhana Atlas",
         "formulations_attempted": len(results),
         "formulations_admitted": len(ranked),
-        "exit_gate_passed": len(ranked) >= 46,
+        "exit_gate_passed": len(ranked) >= 54,
         "ranked_dossiers": ranked,
         "results": results,
     }

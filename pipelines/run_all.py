@@ -22,6 +22,7 @@ from pipelines.phase3_packaging import (
 )
 from pipelines.wave2_corpus_miner import run_corpus_mining_and_cocktail_optimization
 from ui.build_explorer import build_explorer_html
+from verifiers.chemo.shodhana_atlas import build_shodhana_chemistry_atlas
 
 DEFAULT_DB_PATH = REPO_ROOT / "data" / "bhashya_sci.db"
 LEDGER_DIR = REPO_ROOT / "ledger"
@@ -32,7 +33,7 @@ def run_all_phases(
     db_path: Path = DEFAULT_DB_PATH,
     allow_network: bool = True,
 ) -> dict[str, Any]:
-    """Execute Phases 0–3 + Wave 2 continuously and persist graph, ledger, exports, and UI."""
+    """Execute Phases 0–3 + Waves 2–7 continuously and persist graph, ledger, exports, atlas, and UI."""
     db_path.parent.mkdir(parents=True, exist_ok=True)
     if db_path.exists():
         db_path.unlink()
@@ -48,12 +49,14 @@ def run_all_phases(
         assert phase2["exit_gate_passed"], f"Phase 2 exit gate failed: {phase2}"
 
         mining_report = run_corpus_mining_and_cocktail_optimization(EXPORTS_DIR / "corpus_mining")
+        shodhana_atlas = build_shodhana_chemistry_atlas(EXPORTS_DIR / "shodhana_chemistry_atlas.json")
         delta_t_curve = phase1["delta_t_curve"]
         discovery_ledger = build_and_persist_discovery_ledger(
             store,
             ranked_dossiers=phase2["ranked_dossiers"],
             mining_report=mining_report,
             delta_t_curve=delta_t_curve,
+            shodhana_atlas=shodhana_atlas,
             ledger_dir=LEDGER_DIR,
         )
 
@@ -67,6 +70,7 @@ def run_all_phases(
             discovery_ledger=discovery_ledger,
             mining_report=mining_report,
             delta_t_curve=delta_t_curve,
+            shodhana_atlas=shodhana_atlas,
         )
 
         snapshot_path = EXPORTS_DIR / "ui_snapshot.json"
@@ -86,6 +90,8 @@ def run_all_phases(
             "phase1_delta_t_c2_sec_per_cy2": (delta_t_curve.get("coefficients") or {}).get("c2_sec_per_cy2"),
             "phase2_formulations_admitted": phase2["formulations_admitted"],
             "phase2_top_dossier": phase2["ranked_dossiers"][0]["claim_id"] if phase2["ranked_dossiers"] else None,
+            "shodhana_atlas_verified": shodhana_atlas["mechanisms_verified"],
+            "shodhana_atlas_total": shodhana_atlas["mechanisms_total"],
             "corpus_units_mined": mining_report["corpus_mining"]["total_text_units_scanned"],
             "corpus_fdr_01_significant_pairs": mining_report["corpus_mining"]["fdr_01_significant_pairs"],
             "minimal_cocktails_computed": len(mining_report["minimal_synergistic_cocktails"]),
