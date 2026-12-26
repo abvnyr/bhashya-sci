@@ -22,6 +22,7 @@ from pipelines.wave6_engine_b import build_wave6_formulations
 from pipelines.wave7_engine_b import build_wave7_formulations
 from pipelines.wave8_engine_b import build_wave8_formulations
 from pipelines.wave9_engine_b import build_wave9_formulations
+from pipelines.wave10_engine_b import build_wave10_formulations
 from schemas.pharmacology import (
     ProcessOperation,
     ProtocolEdge,
@@ -544,7 +545,7 @@ def build_phase2_formulations() -> list[dict[str, Any]]:
                 ),
             ),
         },
-    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote) + build_wave7_formulations(_extract_dcs_quote) + build_wave8_formulations(_extract_dcs_quote) + build_wave9_formulations(_extract_dcs_quote)
+    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote) + build_wave4_formulations(_extract_dcs_quote) + build_wave5_formulations(_extract_dcs_quote) + build_wave6_formulations(_extract_dcs_quote) + build_wave7_formulations(_extract_dcs_quote) + build_wave8_formulations(_extract_dcs_quote) + build_wave9_formulations(_extract_dcs_quote) + build_wave10_formulations(_extract_dcs_quote)
 
 
 def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, Any]) -> dict[str, Any]:
@@ -751,6 +752,15 @@ def run_phase2_pipeline(
         ("edge_b1_palasa_vidanga_krmi", "b1_dossier_70_palasa_vidanga_krmighna_kvatha", "b1_dossier_25_vidanga_trikatu_musta", "SYNERGIZES_WITH"),
         ("edge_b1_indravaruni_patoladi", "b1_dossier_71_indravaruni_patha_patola_virecana", "b1_dossier_67_patoladi_gana_hepatoprotective_kvatha", "SHARES_TARGET_PATHWAY"),
         ("edge_b1_dhanyaka_sadanga", "b1_dossier_72_dhanyaka_jiraka_patha_musta_grahani", "b1_dossier_39_sadangapaniya_complete", "SYNERGIZES_WITH"),
+        # Wave 10 pharmacology edges (dossiers 73–80; 13-Mechanism Śodhana Atlas + 105-Dravya Century Milestone!)
+        ("edge_b2_danti_jayapala_phorbol", "b2_dossier_73_danti_shodhana", "b2_dossier_33_jayapala_shodhana", "SHARES_TARGET_PATHWAY"),
+        ("edge_b2_kakamaci_arka_deglyc", "b2_dossier_74_kakamaci_samskara_deglycosylation", "b2_dossier_64_arka_ksira_shodhana_topical", "SHARES_TARGET_PATHWAY"),
+        ("edge_b1_talisadi_karkata_resp", "b1_dossier_75_talisadi_curna_respiratory", "b1_dossier_69_karkatasrngi_vasa_pippali_kasa_leha", "SYNERGIZES_WITH"),
+        ("edge_b1_kancanara_triphala_guggulu", "b1_dossier_76_kancanara_guggulu_thyroid_lymph", "b1_dossier_03_triphala_guggulu_loha", "SYNERGIZES_WITH"),
+        ("edge_b1_puskaramula_vasa_svasa", "b1_dossier_77_puskaramuladi_hrdroga_svasa_kvatha", "b1_dossier_13_vasa_tulasi_pippali_kvatha", "SYNERGIZES_WITH"),
+        ("edge_b1_bhrngaraja_patoladi_yakrt", "b1_dossier_78_bhrngaraja_kakamaci_yakrt_ghrta", "b1_dossier_67_patoladi_gana_hepatoprotective_kvatha", "SYNERGIZES_WITH"),
+        ("edge_b1_padmaka_kamala_cooling", "b1_dossier_79_padmaka_priyangu_candana_daha_hima", "b1_dossier_68_kamala_lodhra_usira_raktapitta_hima", "SYNERGIZES_WITH"),
+        ("edge_b1_satapuspa_vaca_rasna", "b1_dossier_80_satapuspa_vaca_devadaru_vata_taila", "b1_dossier_28_rasna_devadaru_eranda_guggulu", "SYNERGIZES_WITH"),
     ]
     for eid, src, tgt, rel in pharma_edges:
         if src in admitted and tgt in admitted:
@@ -758,10 +768,10 @@ def run_phase2_pipeline(
 
     ranked = sorted(dossiers, key=lambda d: -d["composite_discovery_score"])
     return {
-        "phase": "Phase 2 + Waves 2–9: Engine B Discovery, 602-File DCS FDR, PAINS/ChEMBL Triage & 11-Mechanism/5-Class Śodhana Atlas",
+        "phase": "Phase 2 + Waves 2–10: Engine B Discovery, 602-File DCS FDR (1,017 Pairs), PAINS/ChEMBL Triage & 13-Mechanism/5-Class Śodhana Atlas",
         "formulations_attempted": len(results),
         "formulations_admitted": len(ranked),
-        "exit_gate_passed": len(ranked) >= 70,
+        "exit_gate_passed": len(ranked) >= 78,
         "ranked_dossiers": ranked,
         "results": results,
     }

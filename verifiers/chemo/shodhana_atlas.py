@@ -1,6 +1,6 @@
-"""Unified 7-Mechanism Classical Śodhana Chemical Detoxification Atlas (Engine B2).
+"""Unified 13-Mechanism Classical Śodhana Chemical Detoxification Atlas (Engine B2).
 
-Programmatically verifies every classical Ayurvedic Upaviṣa / Viṣa detoxification
+Programmatically verifies every classical Ayurvedic Upaviṣa / Viṣa / thermal Saṃskāra
 transformation in `bhashya-sci` via RDKit SMARTS reaction/functional-group auditing
 (`ChemoVerifier.verify_shodhana_hydrolysis`) paired with live ChEMBL v37 `Homo sapiens`
 bioactivity attenuation (`CHEMBL_VERIFIED_BIOACTIVITY_SEED`) and QED / MW / cLogP shifts.
@@ -143,6 +143,30 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "pharmacological_direction": "detoxification",
         "detoxification_rationale": "Tropane ester hydrolysis (-148.16 Da, -1 tropate ester, +1 -OH, -2 HBA) cleaves the tropic-acid moiety from sub-nanomolar muscarinic anticholinergic toxin scopolamine (ChEMBL CHRM2 AC50 0.7 nM, pChEMBL 9.15; CHRM1/3 Ki 1.29 nM → 0 active hits; 100% PAINS-clean).",
     },
+    {
+        "mechanism_id": "shodhana_12_danti",
+        "dossier_claim_id": "b2_dossier_73_danti_shodhana",
+        "dravya_iast": "Dantī",
+        "species": "Baliospermum montanum",
+        "classical_source": "Caraka Saṃhitā Kalpasthāna 12.6 / Rasataraṅgiṇī Ch. 24 (Drastic purgative root Śodhana)",
+        "medium_and_thermal_protocol": "Pippalī-madhu coating + Kuśa/clay-bolus Puṭapāka thermal roasting (140–170°C) + solar drying",
+        "parent_compound": "12_deoxyphorbol_13_acetate",
+        "product_compound": "12_deoxyphorbol",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "C-13 acetyl ester hydrolysis (-42.04 Da, -1 ester, +1 -OH) cleaves the irritant PKC-γ-activating ester from 12-deoxyphorbol 13-acetate (ChEMBL PRKCG Ki 21.8 nM, pChEMBL 7.66, 6 human hits → 0 active hits; QED rises 0.488 → 0.529; 100% PAINS-clean).",
+    },
+    {
+        "mechanism_id": "shodhana_13_kakamaci",
+        "dossier_claim_id": "b2_dossier_74_kakamaci_samskara_deglycosylation",
+        "dravya_iast": "Kākamācī",
+        "species": "Solanum nigrum",
+        "classical_source": "Aṣṭāṅgahṛdayasaṃhitā Sū. 6 & Ci. 15 / Bhāvaprakāśa Guḍūcyādi (Thermal Pāka / Saṃskāra)",
+        "medium_and_thermal_protocol": "Acidic aqueous / thermal Pāka cooking & Snehapāka deglycosylation (100–115°C) to detoxify raw glycoalkaloids",
+        "parent_compound": "solamargine",
+        "product_compound": "solasodine",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "Triple glycosidic cyclic-acetal deglycosylation (-454.43 Da, -3 cyclic acetal centers, -13 HBA, -8 HBD) cleaves the membrane-lytic chacotriose sugar chain from cytotoxic glycoalkaloid solamargine (ChEMBL pChEMBL 5.68, 9 human hits → 0 binding hits; QED jumps 0.161 → 0.531; Lipinski violations 3 → 1; 100% PAINS-clean).",
+    },
 )
 
 
@@ -154,7 +178,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 11 classical Śodhana chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
+    """Verify all 13 classical Śodhana chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -229,7 +253,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v3.0",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v3.1",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
         "reaction_classes_total": len(transformation_counts),

@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.9 (Wave 9)</span>
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">100+ Lean 4 Milestone · 100% SIDDHANTA · 18/18 Traps Pruned</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v1.0 (Wave 10 — Century Edition)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">120 Lean 4 Proofs · 105 Dravyas · 1,017 BH-FDR Pairs · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 106 zero-axiom Lean 4 proofs, 4,292-year NASA JPL DE441 ΔT(t) eclipses (160 Mature-Harappan to modern records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (95 dravyas, 36 cocktails), and 72 RDKit PAINS/ChEMBL v37 + 11-mechanism / 5-reaction-class Śodhana Chemistry Atlas dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 120 zero-axiom Lean 4 proofs, 4,671-year NASA JPL DE441 ΔT(t) eclipses (180 Early-Harappan Mehrgarh to modern records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (105 dravyas, 1,017 pairs q&lt;0.01, 40 cocktails), and 80 RDKit PAINS/ChEMBL v37 + 13-mechanism / 5-reaction-class Śodhana Chemistry Atlas dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>

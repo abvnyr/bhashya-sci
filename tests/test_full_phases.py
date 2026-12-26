@@ -1,4 +1,4 @@
-"""Phase 1, Phase 2, Phase 3 & Waves 2–9 hard exit gate regression tests."""
+"""Phase 1, Phase 2, Phase 3 & Waves 2–10 hard exit gate regression tests."""
 
 from __future__ import annotations
 
@@ -20,32 +20,32 @@ from verifiers.chemo.shodhana_atlas import build_shodhana_chemistry_atlas
 
 
 def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
-    """Verify all Wave 9 exit gates: 106 Lean 4 proofs, 160 DE441 eclipses (>4,250 yr ΔT), 72 dossiers, 11/11 Śodhana Atlas (5 classes), 343 ledger entries."""
+    """Verify all Wave 10 exit gates: 120 Lean 4 proofs, 180 DE441 eclipses (>4,650 yr ΔT), 80 dossiers, 13/13 Śodhana Atlas (5 classes), 385 ledger entries."""
     with KnowledgeGraphStore(tmp_path / "test_bhashya.db") as store:
-        # Phase 1 + Waves 2–9 Hard Exit Gate
+        # Phase 1 + Waves 2–10 Hard Exit Gate
         p1 = run_phase1_pipeline(store)
         assert p1["exit_gate_passed"], p1
-        assert p1["lean4_derivations_admitted"] == 106
-        assert p1["de441_eclipses_admitted"] == 160
+        assert p1["lean4_derivations_admitted"] == 120
+        assert p1["de441_eclipses_admitted"] == 180
         dt_curve = p1["delta_t_curve"]
         assert dt_curve["fit_available"] is True
-        assert dt_curve["eclipse_count"] == 160
-        assert dt_curve["span_years"] > 4250.0
+        assert dt_curve["eclipse_count"] == 180
+        assert dt_curve["span_years"] > 4650.0
         assert dt_curve["r_squared"] > 0.999
         assert 28.0 <= dt_curve["coefficients"]["c2_sec_per_cy2"] <= 36.0
 
-        # Phase 2 + Waves 2–9 Hard Exit Gate
+        # Phase 2 + Waves 2–10 Hard Exit Gate
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
         assert p2["exit_gate_passed"], p2
-        assert p2["formulations_admitted"] == 72
-        assert len(p2["ranked_dossiers"]) == 72
+        assert p2["formulations_admitted"] == 80
+        assert len(p2["ranked_dossiers"]) == 80
         # Verify explicit species uncertainty bounds & medchem triage preserved on every dossier
         for d in p2["ranked_dossiers"]:
             low, high = d["species_uncertainty_bounds"]
             assert 0.0 < low <= high <= 1.0
             assert 0.0 <= d["pains_free_ratio"] <= 1.0
             assert d["purvapaksha_status"] == "SIDDHANTA"
-        # Verify all 11 RDKit-proven Śodhana chemical transformations across 5 reaction classes
+        # Verify all 13 RDKit-proven Śodhana chemical transformations across 5 reaction classes
         for shodhana_id in (
             "b2_dossier_07_vatsanabha_shodhana",
             "b2_dossier_08_kupilu_shodhana",
@@ -58,11 +58,13 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
             "b2_dossier_57_vijaya_shodhana",
             "b2_dossier_64_arka_ksira_shodhana_topical",
             "b2_dossier_65_parasikayavani_shodhana",
+            "b2_dossier_73_danti_shodhana",
+            "b2_dossier_74_kakamaci_samskara_deglycosylation",
         ):
             item = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == shodhana_id)
             assert item["shodhana_hydrolysis_verified"] is True, shodhana_id
 
-        # Verify flagship PAINS-clean nanomolar leads across Waves 3–9
+        # Verify flagship PAINS-clean nanomolar leads across Waves 3–10
         kutaja = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == "b1_dossier_18_kutaja_kalamegha_tikta")
         assert kutaja["pains_free_ratio"] == 1.0
         assert kutaja["max_pchembl"] >= 8.0
@@ -99,17 +101,26 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
         parasika = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == "b2_dossier_65_parasikayavani_shodhana")
         assert parasika["pains_free_ratio"] == 1.0
         assert parasika["max_pchembl"] >= 9.0
+        talisadi = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == "b1_dossier_75_talisadi_curna_respiratory")
+        assert talisadi["pains_free_ratio"] == 1.0
+        assert talisadi["max_pchembl"] >= 8.0
+        puskara = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == "b1_dossier_77_puskaramuladi_hrdroga_svasa_kvatha")
+        assert puskara["pains_free_ratio"] == 1.0
+        assert puskara["max_pchembl"] >= 6.3
+        danti = next(d for d in p2["ranked_dossiers"] if d["claim_id"] == "b2_dossier_73_danti_shodhana")
+        assert danti["pains_free_ratio"] == 1.0
+        assert danti["max_pchembl"] >= 7.6
 
-        # Wave 9 Unified 11-Mechanism / 5-Class Śodhana Chemistry Atlas + 605-file DCS BH-FDR & Rogādhikāra Mining + Ledger
+        # Wave 10 Unified 13-Mechanism / 5-Class Śodhana Chemistry Atlas + 605-file DCS BH-FDR (1,000+ Pairs!) & Ledger
         shodhana_atlas = build_shodhana_chemistry_atlas(tmp_path / "shodhana_chemistry_atlas.json")
         assert shodhana_atlas["all_verified"] is True
-        assert shodhana_atlas["mechanisms_verified"] == 11
+        assert shodhana_atlas["mechanisms_verified"] == 13
         assert shodhana_atlas["reaction_classes_total"] == 5
         assert (tmp_path / "shodhana_chemistry_atlas.json").exists()
 
         mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
         assert mining["corpus_mining"]["total_text_units_scanned"] >= 65000
-        assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 840
+        assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 1000
         assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 5
         assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 12
         ledger_out = build_and_persist_discovery_ledger(
@@ -120,7 +131,7 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
             shodhana_atlas=shodhana_atlas,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 343
+        assert ledger_out["total_discoveries"] >= 385
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
 
         # Phase 3 Watcher & Export Packaging (offline deterministic check)
@@ -131,9 +142,9 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
         bench_a = export_engine_a_benchmark(
             store, out_dir=tmp_path / "bench_a", delta_t_curve=dt_curve
         )
-        assert bench_a["lean4_proof_count"] == 106
-        assert bench_a["de441_eclipse_count"] == 160
-        assert bench_a["autoformalization_audit"]["total_tasks"] == 106
+        assert bench_a["lean4_proof_count"] == 120
+        assert bench_a["de441_eclipse_count"] == 180
+        assert bench_a["autoformalization_audit"]["total_tasks"] == 120
         assert bench_a["autoformalization_audit"]["pass_rate"] == 1.0
         assert bench_a["autoformalization_audit"]["zero_sorry_verified"] is True
         assert (tmp_path / "bench_a" / "manifest.json").exists()
@@ -141,7 +152,7 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
         jsonl_path = tmp_path / "bench_a" / "benchmark_tasks.jsonl"
         assert jsonl_path.exists()
         jsonl_rows = [json.loads(line) for line in jsonl_path.read_text(encoding="utf-8").splitlines() if line.strip()]
-        assert len(jsonl_rows) == 106
+        assert len(jsonl_rows) == 120
         assert all(r["zero_axioms_verified"] and r["lean4_source"] and r["provenance_digest"] for r in jsonl_rows)
         assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Phase1Derivations.lean").exists()
         assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Wave2Derivations.lean").exists()
@@ -152,11 +163,12 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
         assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Wave7Derivations.lean").exists()
         assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Wave8Derivations.lean").exists()
         assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Wave9Derivations.lean").exists()
+        assert (tmp_path / "bench_a" / "lean4_project" / "BhashyaSci" / "Wave10Derivations.lean").exists()
 
         dossiers_b = export_engine_b_dossiers(
             store, p2["ranked_dossiers"], out_dir=tmp_path / "dossiers_b"
         )
-        assert dossiers_b["total_dossiers"] == 72
+        assert dossiers_b["total_dossiers"] == 80
         assert (tmp_path / "dossiers_b" / "ranked_dossiers.json").exists()
 
         snap = build_ui_snapshot_data(
@@ -168,8 +180,8 @@ def test_phase1_phase2_phase3_exit_gates(tmp_path: Path) -> None:
             delta_t_curve=dt_curve,
             shodhana_atlas=shodhana_atlas,
         )
-        assert snap["analytics"]["total_canonical_claims"] == 338
+        assert snap["analytics"]["total_canonical_claims"] == 380
         assert snap["analytics"]["total_ledger_discoveries"] == ledger_out["total_discoveries"]
         assert snap["delta_t_curve"]["r_squared"] > 0.999
-        assert snap["shodhana_atlas"]["mechanisms_verified"] == 11
+        assert snap["shodhana_atlas"]["mechanisms_verified"] == 13
         assert snap["concordism_trap_eval"]["rejection_rate"] == 1.0

@@ -1637,6 +1637,181 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 10 dravyas (96–105 — Crossing the 100+ Nighaṇṭu Dravyas Century Milestone!)
+    "danti": {
+        "classical_term_iast": "dantī",
+        "classical_term_slp1": "dantI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Baliospermum montanum",
+                "plant_part": "root (Udumbaraparṇī / Nikumbha; drastic Virecana purgative requiring Pippalī-madhu Puṭapāka Śodhana)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Peninsular India (Caraka Kalpa 12.6, Aṣṭāṅgahṛdaya Kalpa 2 & Rasataraṅgiṇī 24)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 198-200", "Caraka Kalpa 12.6"),
+                "taxon_or_db_id": "IMPPAT:Baliospermum_montanum",
+            }
+        ],
+    },
+    "padmaka": {
+        "classical_term_iast": "padmaka",
+        "classical_term_slp1": "padmaka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Prunus cerasoides",
+                "plant_part": "fragrant heartwood (Padmakāṣṭha / Pītarakta; classical Dāhapraśamana, Visarpa & Kuṣṭha cooling wood)",
+                "probability": 1.0,
+                "region": "Himalayan temperate belt (Aṣṭāṅgahṛdaya Sū. 7 & Sū. 15 Padmakādi Gaṇa)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 27-29", "Caraka Sū. 4"),
+                "taxon_or_db_id": "IMPPAT:Prunus_cerasoides",
+            }
+        ],
+    },
+    "satapuspa": {
+        "classical_term_iast": "śatapuṣpā",
+        "classical_term_slp1": "SatapuzpA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Anethum graveolens",
+                "plant_part": "aromatic mericarp fruit (Śatāhvā / Śatapuṣpā — dill; classical Vātānulomana, Basti & Śūla carminative)",
+                "probability": 0.55,
+                "region": "Pan-Indian & Western/Southern traditions (Aṣṭāṅgahṛdaya Sū. 17 & Kaśyapa Śatapuṣpākalpa)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 89-92", "Kaśyapa Saṃhitā Kalpa"),
+                "taxon_or_db_id": "IMPPAT:Anethum_graveolens",
+            },
+            {
+                "scientific_name": "Foeniculum vulgare",
+                "plant_part": "sweet aromatic fruit (Miśreyā / Madhurikā — fennel; paired Nighaṇṭu regional substitute for Śatapuṣpā)",
+                "probability": 0.45,
+                "region": "Northern & Western India (Bhāvaprakāśa Harītakyādi 90–92 Miśreyā pairing)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 90-92",),
+                "taxon_or_db_id": "IMPPAT:Foeniculum_vulgare",
+            },
+        ],
+    },
+    "kakamaci": {
+        "classical_term_iast": "kākamācī",
+        "classical_term_slp1": "kAkamAcI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Solanum nigrum",
+                "plant_part": "aerial herb & berry (Vāyasī / Rasāyanī; classical Yakṛt, Śotha, Kuṣṭha & Tridoṣaghna cooked herb undergoing thermal glycoalkaloid deglycosylation)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Caraka Sū. 27, Aṣṭāṅgahṛdaya Sū. 6 & Ci. 15)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 244-246", "Caraka Sū. 27"),
+                "taxon_or_db_id": "IMPPAT:Solanum_nigrum",
+            }
+        ],
+    },
+    "priyangu": {
+        "classical_term_iast": "priyaṅgu",
+        "classical_term_slp1": "priyaNgu",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Callicarpa macrophylla",
+                "plant_part": "floral bud & seed (Phalinī / Śyāmā / Kāntā; classical Raktapitta, Dāha, Atisāra & Priyangvādi Gaṇa astringent)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Eastern India (Suśruta Sū. 38 & Aṣṭāṅgahṛdaya Sū. 15 Priyangvādi Gaṇa)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 101-103", "Suśruta Sū. 38"),
+                "taxon_or_db_id": "IMPPAT:Callicarpa_macrophylla",
+            }
+        ],
+    },
+    "jivanti": {
+        "classical_term_iast": "jīvantī",
+        "classical_term_slp1": "jIvantI",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Leptadenia reticulata",
+                "plant_part": "leafy vine & root (Śākaśreṣṭhā / Jīvanīyā; classical Cakṣuṣya, Rasāyana & Jīvanīya Gaṇa tonic)",
+                "probability": 0.65,
+                "region": "Western, Central & Peninsular India (Caraka Sū. 4 Jīvanīya & Aṣṭāṅgahṛdaya Sū. 6)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 50-52", "Caraka Sū. 4"),
+                "taxon_or_db_id": "IMPPAT:Leptadenia_reticulata",
+            },
+            {
+                "scientific_name": "Dendrobium macraei",
+                "plant_part": "pseudobulb orchid (Svarṇajīvantī; Himalayan & Northern Nighaṇṭu regional taxon for Jīvantī)",
+                "probability": 0.35,
+                "region": "Himalayan & Northern India (Dhanvantari & Rāja Nighaṇṭu Svarṇajīvantī)",
+                "nighantu_citations": ("Dhanvantari Nighaṇṭu Guḍūcyādi", "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi 51"),
+                "taxon_or_db_id": "IMPPAT:Dendrobium_macraei",
+            },
+        ],
+    },
+    "bhrngaraja": {
+        "classical_term_iast": "bhṛṅgarāja",
+        "classical_term_slp1": "BfNgarAja",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Eclipta prostrata",
+                "plant_part": "whole aerial herb (Keśarāja / Mārkava / Bhṛṅga; classical Yakṛt, Pāṇḍu, Keśya & Rasāyana hepatoprotective)",
+                "probability": 1.0,
+                "region": "Pan-Indian wetlands (Aṣṭāṅgahṛdaya Utt. 24 & Utt. 39 Rasāyana)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 240-242", "Caraka Ci. 26"),
+                "taxon_or_db_id": "IMPPAT:Eclipta_prostrata",
+            }
+        ],
+    },
+    "puskaramula": {
+        "classical_term_iast": "puṣkaramūla",
+        "classical_term_slp1": "puzkaramUla",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Inula racemosa",
+                "plant_part": "aromatic root (Pauṣkara / Kāśmīra; Caraka Sū. 25 agrya herb for Hikkā, Śvāsa, Kāsa & Pārśvaśūla/Hṛdroga)",
+                "probability": 1.0,
+                "region": "Western Himalayas & Kashmir (Caraka Sū. 25.40 & Aṣṭāṅgahṛdaya Ci. 1 & Ci. 4)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 174-175", "Caraka Sū. 25.40"),
+                "taxon_or_db_id": "IMPPAT:Inula_racemosa",
+            }
+        ],
+    },
+    "kancanara": {
+        "classical_term_iast": "kāñcanāra",
+        "classical_term_slp1": "kAYcanAra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Bauhinia variegata",
+                "plant_part": "stem bark (Gaṇḍāri / Kovidāra-paired; classical Gaṇḍamālā, Apacī, Granthi & Arbuda bark)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Pan-Indian (Śārṅgadhara Madhyama 7 Kāñcanāra Guggulu & Suśruta Ci. 18)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 101-104", "Śārṅgadhara Madhyama 7.95"),
+                "taxon_or_db_id": "IMPPAT:Bauhinia_variegata",
+            }
+        ],
+    },
+    "talisapatra": {
+        "classical_term_iast": "tālīsapatra",
+        "classical_term_slp1": "tAlIsapatra",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Abies webbiana",
+                "plant_part": "conifer needle leaf (Tālīsa / Patrādhyā; primary Himalayan fir taxon in Tālīsādi Cūrṇa for Kāsa, Śvāsa & Aruci)",
+                "probability": 0.55,
+                "region": "Eastern & Central Himalayas (Caraka Ci. 8.145 & Aṣṭāṅgahṛdaya Ci. 5 Tālīsādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 114-116", "Caraka Ci. 8.145"),
+                "taxon_or_db_id": "IMPPAT:Abies_webbiana",
+            },
+            {
+                "scientific_name": "Taxus wallichiana",
+                "plant_part": "Himalayan yew leaf (Sthauneyaka / Tālīsa trade taxon containing paclitaxel — critical chemo-taxonomic bifurcation!)",
+                "probability": 0.45,
+                "region": "Western & Eastern Himalayan market trade (AFI Part I & Himalayan Nighaṇṭu ambiguity)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 114-116", "AFI Part I Tālīsa"),
+                "taxon_or_db_id": "IMPPAT:Taxus_wallichiana",
+            },
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -3266,6 +3441,214 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "toxicity_class": "Post-Śodhana tropate-hydrolyzed epoxy-tropane alcohol (RDKit ester_hydrolysis: ΔMW = -148.16 Da, -1 ester, +1 -OH, 0 ChEMBL binding hits, 0 PAINS)",
         },
     ],
+    # Wave 10 species phytochemicals (13 new species → 127 total; live PubChem → InChIKey → ChEMBL v37 verified)
+    "Baliospermum montanum": [
+        {
+            "compound_name": "12_deoxyphorbol_13_acetate",
+            "smiles": "CC(=O)O[C@@]12C[C@@H](C)[C@@]3(O)[C@@H](C=C(CO)C[C@]4(O)C(=O)C(C)=C[C@@H]34)[C@@H]1C2(C)C",
+            "pubchem_cid": 119064,
+            "chembl_id": "CHEMBL170518",
+            "targets": ("PRKCG", "PRKCA", "MAPK1", "NFKB1"),
+            "toxicity_class": "Irritant drastic-purgative phorbol monoester (live ChEMBL PRKCG Ki 21.8 nM, pChEMBL 7.66, 6 human hits); Puṭapāka thermal Śodhana hydrolyzes C-13 acetyl ester to 12-deoxyphorbol",
+        },
+        {
+            "compound_name": "12_deoxyphorbol",
+            "smiles": "CC1CC2(C(C2(C)C)C3C1(C4C=C(C(=O)C4(CC(=C3)CO)O)C)O)O",
+            "pubchem_cid": 442014,
+            "chembl_id": None,
+            "targets": ("NFKB1",),
+            "toxicity_class": "Post-Śodhana deacetylated diterpene polyol (RDKit ester_hydrolysis: ΔMW = -42.037 Da, -1 ester, +1 -OH, QED 0.488→0.529, 0 ChEMBL PKC binding hits, 0 PAINS)",
+        },
+    ],
+    "Prunus cerasoides": [
+        {
+            "compound_name": "sakuranetin",
+            "smiles": "COc1cc(O)c2c(c1)O[C@H](c1ccc(O)cc1)CC2=O",
+            "pubchem_cid": 73571,
+            "chembl_id": "CHEMBL448297",
+            "targets": ("CYP19A1", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS/Brenk-clean flavanone (QED 0.887; live ChEMBL CYP19A1 Ki 1,200 nM, pChEMBL 5.92)",
+        },
+        {
+            "compound_name": "prunetin",
+            "smiles": "COc1cc(O)c2c(=O)c(-c3ccc(O)cc3)coc2c1",
+            "pubchem_cid": 5281804,
+            "chembl_id": "CHEMBL491174",
+            "targets": ("ALDH2", "ESR2", "NFKB1", "IL6"),
+            "bioavailability_role": "100% PAINS/Brenk-clean O-methyl isoflavone (QED 0.756; live ChEMBL ALDH2 Ki 450 nM, pChEMBL 6.35)",
+        },
+        {
+            "compound_name": "genistein",
+            "smiles": "O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12",
+            "pubchem_cid": 5280961,
+            "chembl_id": "CHEMBL44",
+            "targets": ("ESR2", "ESR1", "EGFR", "MAPK1", "NFKB1"),
+            "bioavailability_role": "100% PAINS/Brenk-clean isoflavone (live ChEMBL 102 human hits, ESR2 IC50 1.3 nM, pChEMBL 8.89)",
+        },
+    ],
+    "Anethum graveolens": [
+        {
+            "compound_name": "carvone",
+            "smiles": "C=C(C)C1CC=C(C)C(=O)C1",
+            "pubchem_cid": 7439,
+            "chembl_id": "CHEMBL15676",
+            "targets": ("TRPA1", "TRPM8", "GABRA1", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean monoterpene ketone carminative (Śatapuṣpā / dill primary volatile)",
+        },
+    ],
+    "Foeniculum vulgare": [
+        {
+            "compound_name": "anethole",
+            "smiles": "C/C=C/c1ccc(OC)cc1",
+            "pubchem_cid": 637563,
+            "chembl_id": "CHEMBL452630",
+            "targets": ("TRPA1", "NFKB1", "TNF", "IL6"),
+            "bioavailability_role": "100% PAINS/Brenk-clean phenylpropene carminative (Miśreyā / fennel paired Śatapuṣpā taxon)",
+        },
+    ],
+    "Solanum nigrum": [
+        {
+            "compound_name": "solamargine",
+            "smiles": "C[C@@H]1CC[C@@]2(NC1)O[C@H]1C[C@H]3[C@@H]4CC=C5C[C@@H](O[C@@H]6O[C@H](CO)[C@@H](O[C@@H]7O[C@@H](C)[C@H](O)[C@@H](O)[C@H]7O)[C@H](O)[C@H]6O[C@@H]6O[C@@H](C)[C@H](O)[C@@H](O)[C@H]6O)CC[C@]5(C)[C@H]4CC[C@]3(C)[C@H]1[C@@H]2C",
+            "pubchem_cid": 73611,
+            "chembl_id": "CHEMBL443114",
+            "targets": ("CASP3", "BCL2", "STAT3", "NFKB1"),
+            "toxicity_class": "Membrane-lytic steroidal triglycoside glycoalkaloid in raw Kākamācī (ChEMBL pChEMBL 5.68, 9 human hits); classical thermal Pāka/Saṃskāra cleaves chacotriose glycosidic acetals to solasodine",
+        },
+        {
+            "compound_name": "solasodine",
+            "smiles": "C[C@@H]1CC[C@@]2(NC1)O[C@H]1C[C@H]3[C@@H]4CC=C5C[C@@H](O)CC[C@]5(C)[C@H]4CC[C@]3(C)[C@H]1[C@@H]2C",
+            "pubchem_cid": 442985,
+            "chembl_id": "CHEMBL518252",
+            "targets": ("NFKB1", "PTGS2", "IL6"),
+            "toxicity_class": "Post-thermal deglycosylated steroidal alkaloid aglycone (RDKit acetal_deglycosylation: ΔMW = -454.425 Da, -3 cyclic acetals, QED 0.161→0.531, 0 ChEMBL binding hits, 0 PAINS)",
+        },
+    ],
+    "Callicarpa macrophylla": [
+        {
+            "compound_name": "calliterpenone",
+            "smiles": "CC1(C)C(=O)CC[C@@]2(C)[C@H]1CC[C@@]13C[C@H](CC[C@@H]12)[C@@](O)(CO)C3",
+            "pubchem_cid": 11969457,
+            "chembl_id": "CHEMBL2374014",
+            "targets": ("NFKB1", "PTGS2", "TNF", "IL6"),
+            "bioavailability_role": "100% PAINS/Brenk-clean phyllocladane diterpenoid marker (QED 0.779; Priyaṅgu anti-inflammatory scaffold)",
+        },
+        {
+            "compound_name": "luteolin",
+            "smiles": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+            "pubchem_cid": 5280445,
+            "chembl_id": "CHEMBL151",
+            "targets": ("CA7", "CYP1B1", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "Live ChEMBL 70 human hits, CA7 Ki 4.7 nM (pChEMBL 8.33; PAINS catechol watch)",
+        },
+    ],
+    "Leptadenia reticulata": [
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("F2", "LDLR", "NFKB1", "IL6"),
+            "bioavailability_role": "100% PAINS-clean phytosterol (live ChEMBL F2 Ki 267.2 nM, pChEMBL 6.57; Jīvantī primary taxon)",
+        },
+        {
+            "compound_name": "stigmasterol",
+            "smiles": "CC[C@H](/C=C/[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+            "pubchem_cid": 5280794,
+            "chembl_id": "CHEMBL400247",
+            "targets": ("NFKB1", "PTGS2", "TNF", "IL6"),
+            "bioavailability_role": "100% PAINS-clean anti-inflammatory sterol (Jīvantī Leptadenia reticulata)",
+        },
+    ],
+    "Dendrobium macraei": [
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("F2", "LDLR", "NFKB1", "IL6"),
+        },
+    ],
+    "Eclipta prostrata": [
+        {
+            "compound_name": "wedelolactone",
+            "smiles": "COc1cc(O)c2c(c1)oc(=O)c1c3cc(O)c(O)cc3oc21",
+            "pubchem_cid": 5281813,
+            "chembl_id": "CHEMBL97453",
+            "targets": ("CBR1", "IKBKB", "NFKB1", "RELA", "CASP1"),
+            "bioavailability_role": "Coumestan IKKβ/NF-κB & CBR1 inhibitor (live ChEMBL 16 human hits, CBR1 Ki 600 nM, pChEMBL 6.22; PAINS catechol watch)",
+        },
+        {
+            "compound_name": "luteolin",
+            "smiles": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+            "pubchem_cid": 5280445,
+            "chembl_id": "CHEMBL151",
+            "targets": ("CA7", "CYP1B1", "NFKB1", "TNF", "IL6"),
+            "bioavailability_role": "Live ChEMBL 70 human hits, CA7 Ki 4.7 nM (pChEMBL 8.33; PAINS catechol watch)",
+        },
+    ],
+    "Inula racemosa": [
+        {
+            "compound_name": "isoalantolactone",
+            "smiles": "C=C1C(=O)O[C@@H]2C[C@@]3(C)CCCC(=C)[C@@H]3C[C@H]12",
+            "pubchem_cid": 73285,
+            "chembl_id": "CHEMBL137803",
+            "targets": ("NLRP3", "CASP1", "NFKB1", "RELA", "STAT3"),
+            "bioavailability_role": "Eudesmanolide sesquiterpene lactone (live ChEMBL NLRP3 IC50 6.58 µM, pChEMBL 5.18; 0 PAINS, Brenk α-methylene-γ-lactone covalent watch)",
+        },
+        {
+            "compound_name": "alantolactone",
+            "smiles": "C=C1C(=O)O[C@@H]2C[C@@]3(C)CCC[C@H](C)C3=C[C@H]12",
+            "pubchem_cid": 72724,
+            "chembl_id": "CHEMBL136356",
+            "targets": ("STAT3", "NFKB1", "NLRP3", "TNF"),
+            "bioavailability_role": "Puṣkaramūla sesquiterpene lactone isomer (0 PAINS; Brenk α-methylene-γ-lactone Michael-acceptor watch)",
+        },
+    ],
+    "Bauhinia variegata": [
+        {
+            "compound_name": "genistein",
+            "smiles": "O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12",
+            "pubchem_cid": 5280961,
+            "chembl_id": "CHEMBL44",
+            "targets": ("ESR2", "ESR1", "EGFR", "MAPK1", "NFKB1"),
+            "bioavailability_role": "100% PAINS/Brenk-clean isoflavone (live ChEMBL 102 human hits, ESR2 IC50 1.3 nM, pChEMBL 8.89)",
+        },
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("CA7", "AHR", "CYP1B1", "NFKB1", "PTGS2"),
+        },
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("F2", "LDLR", "NFKB1", "IL6"),
+        },
+    ],
+    "Abies webbiana": [
+        {
+            "compound_name": "abietic_acid",
+            "smiles": "CC(C)C1=CC2=CC[C@@H]3[C@](C)(CCC[C@@]3(C)C(=O)O)[C@H]2CC1",
+            "pubchem_cid": 10569,
+            "chembl_id": "CHEMBL71893",
+            "targets": ("PPARG", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS/Brenk-clean conifer diterpene resin acid (QED 0.760; Tālīsapatra primary fir taxon)",
+        },
+    ],
+    "Taxus wallichiana": [
+        {
+            "compound_name": "paclitaxel",
+            "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
+            "pubchem_cid": 36314,
+            "chembl_id": "CHEMBL428647",
+            "targets": ("TUBB3", "TUBB", "BCL2", "TP53"),
+            "toxicity_class": "Taxane antimitotic microtubule stabilizer in secondary Tālīsapatra market taxon Taxus wallichiana (live ChEMBL 16 human hits, TUBB3 IC50 7.7 nM, pChEMBL 8.11; critical chemo-taxonomic QC alert vs Abies webbiana!)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12.5 high-confidence >= 0.700) for deterministic synergy scoring
@@ -3503,6 +3886,34 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("ICAM1", "PPARG", 0.718),
     ("BCL2", "HDAC1", 0.707),
     ("BCL2", "NR3C1", 0.701),
+    # Wave 10 live STRING v12.5 PPI edges (228–254 — crossing 250+ high-confidence human PPI edges!)
+    ("AKT1", "IKBKB", 0.999),
+    ("CASP1", "NLRP3", 0.999),
+    ("ESR1", "ESR2", 0.999),
+    ("IKBKB", "NFKB1", 0.999),
+    ("IKBKB", "RELA", 0.999),
+    ("IKBKB", "TNF", 0.999),
+    ("NFKB1", "NLRP3", 0.987),
+    ("IKBKB", "TP53", 0.977),
+    ("AKT1", "ESR2", 0.965),
+    ("ESR2", "MAPK1", 0.961),
+    ("CYP19A1", "ESR1", 0.958),
+    ("NLRP3", "RELA", 0.956),
+    ("CYP19A1", "CYP3A4", 0.950),
+    ("CBR1", "CYP3A4", 0.937),
+    ("ESR2", "MAPK14", 0.924),
+    ("TUBB", "TUBB3", 0.923),
+    ("MAPK1", "PRKCG", 0.921),
+    ("CYP19A1", "ESR2", 0.914),
+    ("NLRP3", "TNF", 0.864),
+    ("IL6", "NLRP3", 0.862),
+    ("IKBKB", "STAT3", 0.805),
+    ("EGFR", "ESR2", 0.800),
+    ("BCL2", "IKBKB", 0.777),
+    ("NLRP3", "PTGS2", 0.741),
+    ("IKBKB", "MAPK14", 0.735),
+    ("IKBKB", "IL6", 0.731),
+    ("F2", "IL6", 0.712),
 )
 
 

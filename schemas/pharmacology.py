@@ -38,6 +38,7 @@ KNOWN_AMBIGUOUS_DRAVYAS: frozenset[str] = frozenset(
         "talisapatra",
         "tagara",
         "sariva",
+        "satapuspa",
     }
 )
 
@@ -57,6 +58,7 @@ TOXIC_DRAVYAS_REQUIRING_SHODHANA: frozenset[str] = frozenset(
         "arka",
         "vijaya",
         "parasikayavani",
+        "danti",
         "parada",
         "haritala",
         "manahsila",
