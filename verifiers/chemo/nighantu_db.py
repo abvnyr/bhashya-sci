@@ -1335,6 +1335,157 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 8 expanded dravyas (76–85: Sarpagandhā, complete Caturjātaka & Pañcakola, Kuṅkuma, Laśuna, Vijayā & Arka Śodhana)
+    "sarpagandha": {
+        "classical_term_iast": "sarpagandhā",
+        "classical_term_slp1": "sarpaganDA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Rauvolfia serpentina",
+                "plant_part": "dried root (Sarpagandhā / Gandhanākulī; classical Unmāda, Nidrānāśa & Raktabhāra root)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Western Ghats (Aṣṭāṅgahṛdaya Utt. 5 & Aṣṭāṅganighaṇṭu)",
+                "nighantu_citations": ("Aṣṭāṅganighaṇṭu 1.114", "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga"),
+                "taxon_or_db_id": "IMPPAT:Rauvolfia_serpentina",
+            }
+        ],
+    },
+    "lavanga": {
+        "classical_term_iast": "lavaṅga",
+        "classical_term_slp1": "lavaNga",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Syzygium aromaticum",
+                "plant_part": "dried flower bud (Devakusuma / Śrīsaṃjña; classical Kāsa, Śvāsa & Dīpana spice)",
+                "probability": 1.0,
+                "region": "Maritime Spice Trade / Peninsular India (Bhāvaprakāśa Karpūrādivarga)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādivarga 58-59",),
+                "taxon_or_db_id": "IMPPAT:Syzygium_aromaticum",
+            }
+        ],
+    },
+    "kunkuma": {
+        "classical_term_iast": "kuṅkuma",
+        "classical_term_slp1": "kuNkuma",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Crocus sativus",
+                "plant_part": "dried stigma (Kāśmīraja / Rudhira / Bāhlīka; classical Varṇya & Kuṅkumādi flagship)",
+                "probability": 1.0,
+                "region": "Kashmir Valley (Aṣṭāṅgahṛdaya Sū. 3 & Bhāvaprakāśa Karpūrādivarga)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādivarga 74-76",),
+                "taxon_or_db_id": "IMPPAT:Crocus_sativus",
+            }
+        ],
+    },
+    "lasuna": {
+        "classical_term_iast": "laśuna",
+        "classical_term_slp1": "laSuna",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Allium sativum",
+                "plant_part": "peeled bulb / clove (Rasona / Ugragandha; classical Vātavyādhi & Rasāyana bulb)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Aṣṭāṅgahṛdaya Sū. 6 & Utt. 39 Rasona Rasāyana)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 217-225",),
+                "taxon_or_db_id": "IMPPAT:Allium_sativum",
+            }
+        ],
+    },
+    "jatiphala": {
+        "classical_term_iast": "jātīphala",
+        "classical_term_slp1": "jAtIPala",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Myristica fragrans",
+                "plant_part": "seed kernel (Jātīphala / Mālatīphala; classical Grahaṇī, Atisāra & Nidrā spice)",
+                "probability": 1.0,
+                "region": "South Indian & Maritime Spice Trade (Aṣṭāṅganighaṇṭu & Bhāvaprakāśa Karpūrādivarga)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādivarga 54-56",),
+                "taxon_or_db_id": "IMPPAT:Myristica_fragrans",
+            }
+        ],
+    },
+    "karpura": {
+        "classical_term_iast": "karpūra",
+        "classical_term_slp1": "karpUra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cinnamomum camphora",
+                "plant_part": "sublimed aromatic crystal (Ghanasāra / Bhīmasenī Karpūra; distinct from mercuric Rasakarpūra)",
+                "probability": 1.0,
+                "region": "Himalayan & Southeast Asian trade (Bhāvaprakāśa Karpūrādivarga 1-4)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādivarga 1-4",),
+                "taxon_or_db_id": "IMPPAT:Cinnamomum_camphora",
+            }
+        ],
+    },
+    "tejapatra": {
+        "classical_term_iast": "tejapatra",
+        "classical_term_slp1": "tejapatra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cinnamomum tamala",
+                "plant_part": "dried aromatic leaf (Tamālapattra / Pattraka; completes Trijātaka & Caturjātaka)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Eastern India (Aṣṭāṅgahṛdaya Sū. 6.168 Caturjātaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādivarga 68-69",),
+                "taxon_or_db_id": "IMPPAT:Cinnamomum_tamala",
+            }
+        ],
+    },
+    "cavya": {
+        "classical_term_iast": "cavya",
+        "classical_term_slp1": "cavya",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Piper retrofractum",
+                "plant_part": "dried stem & root (Cavikā / Cavyaka; completes classical 5-herb Pañcakola)",
+                "probability": 1.0,
+                "region": "Pan-Indian & Tropical Asia (Aṣṭāṅgahṛdaya Sū. 6.166 Pañcakola)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 67-68",),
+                "taxon_or_db_id": "IMPPAT:Piper_retrofractum",
+            }
+        ],
+    },
+    "vijaya": {
+        "classical_term_iast": "vijayā",
+        "classical_term_slp1": "vijayA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cannabis sativa",
+                "plant_part": "resin-bearing leaf & flowering top (Bhaṅgā / Mātulānī; Rasataraṅgiṇī Ch. 24 Upaviṣa requiring mandatory Śodhana)",
+                "probability": 1.0,
+                "region": "Sub-Himalayan & Pan-Indian (Rasataraṅgiṇī Ch. 24.391–404 thermal ghṛta-bharjana Śodhana)",
+                "nighantu_citations": ("Rasataraṅgiṇī Ch. 24.391–404", "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 233"),
+                "taxon_or_db_id": "IMPPAT:Cannabis_sativa",
+            }
+        ],
+    },
+    "arka": {
+        "classical_term_iast": "arka",
+        "classical_term_slp1": "arka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Calotropis procera",
+                "plant_part": "milky latex (Arkakṣīra) & root bark (Rasataraṅgiṇī Ch. 24 Upaviṣa requiring mandatory Śodhana)",
+                "probability": 1.0,
+                "region": "Arid & Pan-Indian plains (Aṣṭāṅgahṛdaya Ci. 8/19 & Rasataraṅgiṇī Ch. 24)",
+                "nighantu_citations": ("Rasataraṅgiṇī Ch. 24.504–516", "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 67-70"),
+                "taxon_or_db_id": "IMPPAT:Calotropis_procera",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -2603,6 +2754,192 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "bioavailability_role": "Polyphenolic dilactone (carries honest RDKit catechol PAINS watch)",
         },
     ],
+    # Wave 8 verified PubChem / ChEMBL v37 species phytochemicals (95–104)
+    "Rauvolfia serpentina": [
+        {
+            "compound_name": "reserpine",
+            "smiles": "COC1C(CC2CN3CCC4=C(C3CC2C1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC",
+            "pubchem_cid": 5770,
+            "chembl_id": "CHEMBL772",
+            "targets": ("SLC18A2", "SLC18A1", "ABCB1", "OPRM1", "ACHE"),
+            "bioavailability_role": "Irreversible VMAT2 (SLC18A2) monoamine depleter (live ChEMBL 16 human hits, Ki 5.26 nM, pChEMBL 8.28; carries RDKit indole PAINS watch)",
+        },
+        {
+            "compound_name": "ajmalicine",
+            "smiles": "CC1C2CN3CCC4=C(C3CC2C(=CO1)C(=O)OC)NC5=CC=CC=C45",
+            "pubchem_cid": 441975,
+            "chembl_id": "CHEMBL1604074",
+            "targets": ("ADRA2A", "HTR1A", "DRD2"),
+            "bioavailability_role": "Yohimbane vasodilator/α-adrenergic antagonist (carries RDKit indole PAINS watch)",
+        },
+    ],
+    "Syzygium aromaticum": [
+        {
+            "compound_name": "beta_caryophyllene",
+            "smiles": "CC1=CCCC(=C)C2CC(C2CC1)(C)C",
+            "pubchem_cid": 5281515,
+            "chembl_id": "CHEMBL445740",
+            "targets": ("CNR2", "PPARG", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean dietary CB2-selective sesquiterpene agonist (live ChEMBL CNR2 Ki 150 nM, pChEMBL 6.82)",
+        },
+        {
+            "compound_name": "eugenol",
+            "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+            "pubchem_cid": 3314,
+            "chembl_id": "CHEMBL42710",
+            "targets": ("PTGS2", "TRPV1", "NFKB1", "TNF"),
+        },
+    ],
+    "Crocus sativus": [
+        {
+            "compound_name": "crocetin",
+            "smiles": "CC(=CC=CC=C(C)C=CC=C(C)C(=O)O)C=CC=C(C)C(=O)O",
+            "pubchem_cid": 5281232,
+            "chembl_id": "CHEMBL464792",
+            "targets": ("NFKB1", "TNF", "IL6", "BDNF", "SOD1"),
+            "bioavailability_role": "100% PAINS-clean apocarotenoid dicarboxylic acid (Kuṅkuma saffron retinal/neuroprotective chromophore)",
+        },
+        {
+            "compound_name": "safranal",
+            "smiles": "CC1=C(C(CC=C1)(C)C)C=O",
+            "pubchem_cid": 61041,
+            "chembl_id": "CHEMBL3183495",
+            "targets": ("GABRA1", "NFKB1", "MAPK14", "SOD1"),
+            "bioavailability_role": "100% PAINS-clean monoterpene aldehyde (volatile saffron aroma; aldehyde Brenk watch flagged honestly)",
+        },
+    ],
+    "Allium sativum": [
+        {
+            "compound_name": "s_allylcysteine",
+            "smiles": "C=CCSCC(C(=O)O)N",
+            "pubchem_cid": 9793905,
+            "chembl_id": "CHEMBL297792",
+            "targets": ("MMP2", "NFE2L2", "NQO1", "NFKB1", "SOD1"),
+            "bioavailability_role": "100% PAINS-clean water-soluble aged organosulfur (live ChEMBL MMP2 IC50 1.7 nM, pChEMBL 8.77; MMP9 9.6 nM)",
+        },
+        {
+            "compound_name": "allicin",
+            "smiles": "C=CCSS(=O)CC=C",
+            "pubchem_cid": 65036,
+            "chembl_id": "CHEMBL359965",
+            "targets": ("SLC25A21", "TP53", "TRPA1", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean diallyl thiosulfinate (live ChEMBL 6 human hits, SLC25A21 & TP53/MDM4 IC50 11.0 nM, pChEMBL 7.96)",
+        },
+    ],
+    "Myristica fragrans": [
+        {
+            "compound_name": "macelignan",
+            "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C(C)CC3=CC(=C(C=C3)O)OC",
+            "pubchem_cid": 10404245,
+            "chembl_id": "CHEMBL254071",
+            "targets": ("MAPT", "PPARG", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS/Brenk-clean neuroprotective lignan (live ChEMBL MAPT tau pChEMBL 6.00)",
+        },
+        {
+            "compound_name": "myristicin",
+            "smiles": "COC1=CC(=CC2=C1OCO2)CC=C",
+            "pubchem_cid": 4276,
+            "chembl_id": "CHEMBL481044",
+            "targets": ("MAOA", "CYP3A4", "NFKB1"),
+            "bioavailability_role": "PAINS-clean phenylpropene (dose-dependent CNS toxicity watch noted honestly)",
+        },
+    ],
+    "Cinnamomum camphora": [
+        {
+            "compound_name": "camphor",
+            "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+            "pubchem_cid": 2537,
+            "chembl_id": "CHEMBL15768",
+            "targets": ("MAPT", "TRPV1", "TRPM8", "TRPA1", "PTGS2"),
+            "bioavailability_role": "100% PAINS/Brenk-clean bicyclic monoterpene ketone (live ChEMBL MAPT pChEMBL 5.40; TRP channel analgesic)",
+        },
+        {
+            "compound_name": "borneol",
+            "smiles": "CC1(C2CCC1(C(C2)O)C)C",
+            "pubchem_cid": 64685,
+            "chembl_id": "CHEMBL1097205",
+            "targets": ("GABRA1", "TRPM8", "NFKB1", "TNF"),
+            "bioavailability_role": "100% PAINS/Brenk-clean BBB-permeant monoterpene alcohol (Bhīmasenī Karpūra isomer)",
+        },
+    ],
+    "Cinnamomum tamala": [
+        {
+            "compound_name": "linalool",
+            "smiles": "CC(=CCCC(C)(C=C)O)C",
+            "pubchem_cid": 6549,
+            "chembl_id": "CHEMBL25306",
+            "targets": ("TRPM8", "GABRA1", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS-clean acyclic monoterpene alcohol (Tejapatra / Caturjātaka volatile core)",
+        },
+        {
+            "compound_name": "eugenol",
+            "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+            "pubchem_cid": 3314,
+            "chembl_id": "CHEMBL42710",
+            "targets": ("PTGS2", "TRPV1", "NFKB1", "TNF"),
+        },
+    ],
+    "Piper retrofractum": [
+        {
+            "compound_name": "piperlongumine",
+            "smiles": "COC1=CC(=CC(=C1OC)OC)C=CC(=O)N2CCC=CC2=O",
+            "pubchem_cid": 637858,
+            "chembl_id": "CHEMBL465843",
+            "targets": ("TXNRD1", "STAT3", "MAPT", "GSTP1", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean alkamide (live ChEMBL TXNRD1 IC50 1,800 nM, pChEMBL 5.75; STAT3 7,000 nM; α,β-unsaturated Michael Brenk watch)",
+        },
+        {
+            "compound_name": "piperine",
+            "smiles": "O=C(N1CCCCC1)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+            "pubchem_cid": 638024,
+            "chembl_id": "CHEMBL43185",
+            "targets": ("CYP3A4", "UGT1A1", "ABCB1", "TRPV1"),
+        },
+    ],
+    "Cannabis sativa": [
+        {
+            "compound_name": "cannabidiolic_acid",
+            "smiles": "CCCCCC1=CC(=C(C(=C1C(=O)O)O)C2C=C(CCC2C(=C)C)C)O",
+            "pubchem_cid": 160570,
+            "chembl_id": "CHEMBL498672",
+            "targets": ("PTGS2", "NFKB1"),
+            "bioavailability_role": "Pre-Śodhana carboxylic cannabinoid acid (0 active ChEMBL binding hits prior to Rasataraṅgiṇī Ch. 24 ghṛta-bharjana decarboxylation)",
+        },
+        {
+            "compound_name": "cannabidiol",
+            "smiles": "CCCCCC1=CC(=C(C(=C1)O)C2C=C(CCC2C(=C)C)C)O",
+            "pubchem_cid": 644019,
+            "chembl_id": "CHEMBL190461",
+            "targets": ("DRD2", "CASP1", "TRPM8", "CNR1", "CNR2", "TRPV1"),
+            "bioavailability_role": "Post-Śodhana thermally decarboxylated phytocannabinoid (RDKit ΔMW = -44.009 Da, -1 -COOH; live ChEMBL 37 human hits, DRD2 Ki 0.066 nM, pChEMBL 10.18, 0 PAINS)",
+        },
+    ],
+    "Calotropis procera": [
+        {
+            "compound_name": "calotropin",
+            "smiles": "CC1CC(C2(C(O1)OC3CC4CCC5C(C4(CC3O2)C=O)CCC6(C5(CCC6C7=CC(=O)OC7)O)C)O)O",
+            "pubchem_cid": 16142,
+            "chembl_id": "CHEMBL495949",
+            "targets": ("NOTCH1", "ATP1A1", "NFKB1", "STAT3"),
+            "toxicity_class": "Potent doubly-linked cardenolide glycoside toxin (live ChEMBL NOTCH1 IC50 800 nM, pChEMBL 6.10; dermal/cardiac Upaviṣa prior to Śodhana)",
+        },
+        {
+            "compound_name": "uscharidin",
+            "smiles": "CC1CC(=O)C2(C(O1)OC3CC4CCC5C(C4(CC3O2)C=O)CCC6(C5(CCC6C7=CC(=O)OC7)O)C)O",
+            "pubchem_cid": 441874,
+            "chembl_id": "CHEMBL449207",
+            "targets": ("NOTCH1", "ATP1A1", "NFKB1"),
+            "toxicity_class": "Cardiotoxic ketosugar cardenolide glycoside (live ChEMBL NOTCH1 IC50 2,400 nM, pChEMBL 5.62; requires mandatory Śodhana)",
+        },
+        {
+            "compound_name": "calotropagenin",
+            "smiles": "CC12CCC3C(C1(CCC2C4=CC(=O)OC4)O)CCC5C3(CC(C(C5)O)O)C=O",
+            "pubchem_cid": 14134976,
+            "chembl_id": "CHEMBL495033",
+            "targets": ("NFKB1",),
+            "toxicity_class": "Post-Śodhana deglycosylated cardenolide aglycone (RDKit ΔMW = -128.127 Da, -2 cyclic acetal linkages, QED 0.2776→0.4786, Lipinski 1→0, 0 ChEMBL binding hits)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12.5 high-confidence >= 0.700) for deterministic synergy scoring
@@ -2758,6 +3095,43 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("MAPK1", "PRKCA", 0.951),
     ("PRKCD", "TP53", 0.948),
     ("MAPK1", "PRKCD", 0.938),
+    # Wave 8 live STRING v12.5 PPI edges (148–182)
+    ("HSP90AA1", "MAPT", 0.999),
+    ("CASP3", "MAPT", 0.995),
+    ("MAPT", "TUBB", 0.989),
+    ("AKT1", "MAPT", 0.988),
+    ("HIF1A", "NOTCH1", 0.987),
+    ("MAPK1", "MAPT", 0.986),
+    ("CNR1", "CNR2", 0.984),
+    ("CNR1", "DRD2", 0.982),
+    ("CYP3A4", "GSTP1", 0.969),
+    ("CYP1B1", "GSTP1", 0.958),
+    ("PPARG", "TP53", 0.943),
+    ("AKT1", "NOTCH1", 0.941),
+    ("CYBB", "MMP2", 0.939),
+    ("NFKB1", "NOTCH1", 0.939),
+    ("MMP2", "STAT3", 0.936),
+    ("NFKB1", "TP53", 0.928),
+    ("SLC18A1", "SLC18A2", 0.906),
+    ("MAPT", "SIRT1", 0.894),
+    ("NFE2L2", "TXNRD1", 0.879),
+    ("COL1A1", "MMP2", 0.877),
+    ("NFE2L2", "NOTCH1", 0.858),
+    ("TNF", "TP53", 0.857),
+    ("ESR1", "TXNRD1", 0.855),
+    ("MMP2", "TP53", 0.854),
+    ("IL6", "MMP2", 0.850),
+    ("NOTCH1", "TP53", 0.849),
+    ("HTR1A", "MAOA", 0.845),
+    ("AKT1", "MMP2", 0.843),
+    ("NFE2L2", "TP53", 0.843),
+    ("HIF1A", "MMP2", 0.833),
+    ("BDNF", "DRD2", 0.805),
+    ("MAOB", "SLC18A2", 0.782),
+    ("MAOA", "SLC18A2", 0.775),
+    ("NQO1", "TXNRD1", 0.774),
+    ("CNR1", "TRPV1", 0.763),
+    ("DRD2", "SLC18A2", 0.715),
 )
 
 

@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.7 (Wave 7)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.8 (Wave 8)</span>
           <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">100% SIDDHANTA · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 78 zero-axiom Lean 4 proofs, 3,390-year NASA JPL DE441 ΔT(t) eclipses (120 solar &amp; lunar records), 605-file DCS BH-FDR &amp; Rogādhikāra mining, 10/10 complete Daśamūla ablation, and 56 RDKit PAINS/ChEMBL v37 + 7-mechanism Śodhana Chemistry Atlas dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 92 zero-axiom Lean 4 proofs, 3,896-year NASA JPL DE441 ΔT(t) eclipses (140 solar &amp; lunar records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (85 dravyas, 32 cocktails), and 64 RDKit PAINS/ChEMBL v37 + 9-mechanism / 4-reaction-class Śodhana Chemistry Atlas dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>
@@ -307,7 +307,30 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <!-- Panel 3: Engine B -->
         <div role="tabpanel" id="panel-engine-b" aria-labelledby="tab-engine-b" hidden="until-found">
           <div class="p-4 sm:p-5 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2">
+            <section class="space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-sm sm:text-base font-semibold" id="shodhana-atlas-heading">Unified Classical Śodhana Chemistry Atlas (RDKit SMARTS + ChEMBL v37)</h2>
+                <span class="text-xs font-mono text-[var(--success)]" id="shodhana-atlas-summary"></span>
+              </div>
+              <div tabindex="0" role="region" aria-labelledby="shodhana-atlas-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
+                <table class="responsive-grid text-xs">
+                  <caption id="shodhana-atlas-caption" class="sr-only">RDKit Verified Classical Śodhana Chemical Transformations</caption>
+                  <thead>
+                    <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                      <th scope="col" class="p-2.5">Dravya (<em>Species</em>)</th>
+                      <th scope="col" class="p-2.5">Parent → Product</th>
+                      <th scope="col" class="p-2.5">Reaction Class</th>
+                      <th scope="col" class="p-2.5">ΔMW (Da)</th>
+                      <th scope="col" class="p-2.5">pChEMBL Shift</th>
+                      <th scope="col" class="p-2.5">QED Shift</th>
+                      <th scope="col" class="p-2.5">Classical Protocol</th>
+                    </tr>
+                  </thead>
+                  <tbody id="shodhana-atlas-tbody" class="divide-y divide-[var(--border)]"></tbody>
+                </table>
+              </div>
+            </section>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
               <h2 class="text-base font-semibold" id="dossiers-heading">Engine B — Ranked Wet-Lab Validation Dossiers (Protocol Graphs + Species Uncertainty + STRING PPI)</h2>
               <span class="text-xs text-[var(--muted-foreground)]">Sorted by Composite Discovery Score</span>
             </div>
@@ -818,8 +841,34 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       `;
     }).join("");
 
-    // Panel 3: Engine B Ranked Dossiers
-    document.getElementById("dossiers-heading").textContent = `Engine B — ${DATA.ranked_dossiers.length} Ranked Wet-Lab Validation Dossiers (Protocol Graphs + PAINS/ChEMBL + STRING PPI)`;
+    // Panel 3: Engine B Unified Śodhana Chemistry Atlas + Ranked Dossiers
+    const shAtlas = DATA.shodhana_atlas || {};
+    const shMechs = shAtlas.mechanisms || [];
+    const shHeading = document.getElementById("shodhana-atlas-heading");
+    const shSummary = document.getElementById("shodhana-atlas-summary");
+    if (shMechs.length) {
+      const clsCount = Object.keys(shAtlas.transformation_class_counts || {}).length;
+      shHeading.textContent = `Unified ${shAtlas.mechanisms_verified}-Mechanism Classical Śodhana Chemistry Atlas (${clsCount} RDKit Reaction Classes + ChEMBL v37)`;
+      shSummary.textContent = `${shAtlas.mechanisms_verified}/${shAtlas.mechanisms_total} PASSED · Mean ΔMW -${shAtlas.mean_mw_loss_da} Da`;
+      document.getElementById("shodhana-atlas-tbody").innerHTML = shMechs.map(m => {
+        const pPc = m.parent_max_pchembl > 0 ? m.parent_max_pchembl.toFixed(2) : "0";
+        const dPc = m.product_max_pchembl > 0 ? m.product_max_pchembl.toFixed(2) : "0";
+        const dirBadge = m.pharmacological_direction === "thermal_bioactivation" ? " (bioactivation)" : "";
+        const pcTxt = (m.parent_max_pchembl > 0 || m.product_max_pchembl > 0) ? `${pPc} → ${dPc}${dirBadge}` : "—";
+        return `
+          <tr>
+            <th scope="row" class="p-2.5 font-medium">${escapeHtml(m.dravya_iast)} <span class="italic text-[var(--muted-foreground)] font-normal">(${escapeHtml(m.species)})</span></th>
+            <td data-label="Parent → Product" class="p-2.5 font-mono">${escapeHtml(m.parent_compound)} → ${escapeHtml(m.product_compound)}</td>
+            <td data-label="Reaction Class" class="p-2.5 font-mono text-[var(--primary)]">${escapeHtml(m.transformation_type)}</td>
+            <td data-label="ΔMW (Da)" class="p-2.5 font-mono tabular-nums">-${Number(m.molecular_weight_loss_da).toFixed(2)}</td>
+            <td data-label="pChEMBL Shift" class="p-2.5 font-mono tabular-nums">${escapeHtml(pcTxt)}</td>
+            <td data-label="QED Shift" class="p-2.5 font-mono tabular-nums">${Number(m.parent_qed).toFixed(2)} → ${Number(m.product_qed).toFixed(2)}</td>
+            <td data-label="Protocol" class="p-2.5 text-[var(--muted-foreground)]">${escapeHtml(m.medium_and_thermal_protocol)}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+    document.getElementById("dossiers-heading").textContent = `Engine B — ${DATA.ranked_dossiers.length} Ranked Wet-Lab Validation Dossiers (Protocol Graphs + PAINS/ChEMBL v37 + STRING PPI)`;
     document.getElementById("dossiers-container").innerHTML = DATA.ranked_dossiers.map((d, idx) => {
       const claim = DATA.claims.find(c => c.claim_id === d.claim_id);
       const pg = claim?.domain_payload?.protocol_graph;
@@ -849,7 +898,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
       const tc = d.top_chembl_evidence;
       const chemblLine = tc
-        ? `<div class="text-xs text-[var(--muted-foreground)] pt-1"><span class="font-semibold text-[var(--foreground)]">Top ChEMBL v35 Lead:</span> <span class="font-mono">${escapeHtml(tc.compound)} (${escapeHtml(tc.chembl_id)})</span> — pChEMBL ${tc.max_pchembl} (${escapeHtml(tc.top_assay_type)} ≈ ${escapeHtml(tc.estimated_nm)} nM on ${escapeHtml(tc.top_target)})</div>`
+        ? `<div class="text-xs text-[var(--muted-foreground)] pt-1"><span class="font-semibold text-[var(--foreground)]">Top ChEMBL v37 Lead:</span> <span class="font-mono">${escapeHtml(tc.compound)} (${escapeHtml(tc.chembl_id)})</span> — pChEMBL ${tc.max_pchembl} (${escapeHtml(tc.top_assay_type)} ≈ ${escapeHtml(tc.estimated_nm)} nM on ${escapeHtml(tc.top_target)})</div>`
         : "";
       const painsWatchLine = (d.pains_flagged_compounds || []).length
         ? `<div class="text-xs text-[var(--muted-foreground)]"><span class="font-semibold text-[var(--warning)]">PAINS Watch (orthogonal assay req.):</span> <span class="font-mono">${escapeHtml(d.pains_flagged_compounds.join(", "))}</span></div>`

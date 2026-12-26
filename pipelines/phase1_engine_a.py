@@ -37,6 +37,10 @@ from pipelines.wave7_engine_a import (
     build_wave7_historical_eclipses,
     build_wave7_math_derivations,
 )
+from pipelines.wave8_engine_a import (
+    build_wave8_historical_eclipses,
+    build_wave8_math_derivations,
+)
 from schemas.math_astro import (
     EclipseKind,
     EclipseRecord,
@@ -575,7 +579,7 @@ theorem yuktibhasa_geom_series (r : Int) (n : Nat) :
     omega
 """,
         },
-    ] + build_wave2_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave3_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave4_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave5_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave6_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave7_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary)
+    ] + build_wave2_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave3_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave4_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave5_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave6_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave7_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary) + build_wave8_math_derivations(_load_aryabhatiya_verse, _load_bhaskara_commentary)
 
 
 def build_phase1_historical_eclipses() -> list[dict[str, Any]]:
@@ -797,11 +801,11 @@ def build_phase1_historical_eclipses() -> list[dict[str, Any]]:
             "jd": gregorian_to_jd(1868, 8, 18, 5.25),
             "observer": ObserverLocation(name="Guntur, Andhra Pradesh", latitude_deg=16.3067, longitude_deg=80.4365),
         },
-    ] + build_wave2_historical_eclipses() + build_wave3_historical_eclipses() + build_wave4_historical_eclipses() + build_wave5_historical_eclipses() + build_wave6_historical_eclipses() + build_wave7_historical_eclipses()
+    ] + build_wave2_historical_eclipses() + build_wave3_historical_eclipses() + build_wave4_historical_eclipses() + build_wave5_historical_eclipses() + build_wave6_historical_eclipses() + build_wave7_historical_eclipses() + build_wave8_historical_eclipses()
 
 
 def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
-    """Run complete Engine A suite (78 Lean 4 proofs + 120 DE441 eclipses + 3,390-yr empirical ΔT fit)."""
+    """Run complete Engine A suite (92 Lean 4 proofs + 140 DE441 eclipses + 3,896-yr empirical ΔT fit)."""
     orchestrator = BranchingOrchestrator(store)
     a1_results: list[OrchestratorRunResult] = []
     a2_results: list[OrchestratorRunResult] = []
@@ -924,6 +928,21 @@ def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
         ("edge_a1_sampata_sara", "a1_aryabhata_76_sampata_sara_eclipse", "a1_aryabhata_11_sarasamvarga", "DERIVES_FROM"),
         ("edge_a1_mahavira_cubediff", "a1_mahavira_77_cube_difference_law", "a1_aryabhata_05_ghanacitighana", "VALIDATES"),
         ("edge_a1_meru_balance", "a1_pingala_78_meru_even_odd_balance", "a1_pingala_26_meru_prastara", "DERIVES_FROM"),
+        # Wave 8 mathematical lineage edges (79–92)
+        ("edge_a1_triples_baudhayana", "a1_baudhayana_79_sulbasutra_triples_catalog", "a1_baudhayana_65_sulbasutra_sqrt2_pell", "VALIDATES"),
+        ("edge_a1_cubic_quartic_bakhshali", "a1_bakhshali_80_cubic_sqrt_residual", "a1_bakhshali_66_sqrt_quartic_residual", "VALIDATES"),
+        ("edge_a1_k2_k4_brahmagupta", "a1_brahmagupta_81_pell_k2_doubling", "a1_brahmagupta_67_pell_k4_cubic_lift", "DERIVES_FROM"),
+        ("edge_a1_cakravala_13_step", "a1_bhaskara2_82_cakravala_13", "a1_bhaskara2_19_cakravala_step", "DERIVES_FROM"),
+        ("edge_a1_cakravala_29_step", "a1_bhaskara2_83_cakravala_29", "a1_bhaskara2_19_cakravala_step", "DERIVES_FROM"),
+        ("edge_a1_cos_sin_proddiff", "a1_nilakantha_84_cosine_product_diff", "a1_nilakantha_63_sine_product_diff", "VALIDATES"),
+        ("edge_a1_geom_tail_series", "a1_kerala_85_yuktibhasa_geom_tail_sum", "a1_kerala_10_yuktibhasa_geom_series", "DERIVES_FROM"),
+        ("edge_a1_fall4_fall3", "a1_narayana_86_falling_quartic_sum", "a1_narayana_72_falling_cubic_sum", "DERIVES_FROM"),
+        ("edge_a1_fib_even_add", "a1_virahanka_87_even_index_sum", "a1_virahanka_29_fib_addition", "DERIVES_FROM"),
+        ("edge_a1_fib_odd_even", "a1_virahanka_88_odd_index_sum", "a1_virahanka_87_even_index_sum", "VALIDATES"),
+        ("edge_a1_quad_diag_pentad", "a1_brahmagupta_89_quad_diagonal_ratio", "a1_brahmagupta_33_rational_cyclic_quad", "DERIVES_FROM"),
+        ("edge_a1_cistern_inradius", "a1_bhaskara2_90_lilavati_cistern_joint_rate", "a1_bhaskara2_75_lilavati_inradius_law", "VALIDATES"),
+        ("edge_a1_evencube_oddcube", "a1_sridhara_91_sum_even_cubes", "a1_sridhara_74_sum_odd_cubes", "VALIDATES"),
+        ("edge_a1_meru_weighted_row", "a1_pingala_92_meru_weighted_row_sum", "a1_pingala_26_meru_prastara", "DERIVES_FROM"),
     ]
     admitted_ids = {r.claim_id for r in a1_results if r.admitted_to_graph and r.claim_id}
     for eid, src, tgt, rel in math_edges:
@@ -1017,6 +1036,16 @@ def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
         ("edge_a2_lunar_745_962ce", "a2_eclipse_117_745ce_lalla_ujjain_lunar", "a2_eclipse_118_962ce_utpala_ujjain_lunar", "VALIDATES"),
         ("edge_a2_lunar_1182_1671ce", "a2_eclipse_119_1182ce_bhaskara2_ujjain_lunar", "a2_eclipse_120_1671ce_siddhanta_ujjain_lunar", "VALIDATES"),
         ("edge_a1_a2_sampata_eclipse", "a1_aryabhata_76_sampata_sara_eclipse", "a2_eclipse_116_521ce_aryabhata_ujjain_lunar", "VALIDATES"),
+        # Wave 8 Early-Vedic / Sarasvatī-Basin (1999–1558 BCE) + Landmark Epoch Lunar Chains (3,896-yr baseline)
+        ("edge_a2_early_vedic_1999_1808", "a2_eclipse_121_1999bce_taksasila_early_vedic", "a2_eclipse_126_1808bce_rakhigarhi_zenith", "VALIDATES"),
+        ("edge_a2_early_vedic_1808_1645", "a2_eclipse_126_1808bce_rakhigarhi_zenith", "a2_eclipse_129_1645bce_ujjain_28arcsec", "VALIDATES"),
+        ("edge_a2_early_to_deep_vedic", "a2_eclipse_130_1558bce_lothal_bridge", "a2_eclipse_101_1493bce_mithila_vedic", "VALIDATES"),
+        ("edge_a2_lunar_978_721bce", "a2_eclipse_131_978bce_kuruksetra_lunar", "a2_eclipse_132_721bce_ujjain_sulbasutra_lunar", "VALIDATES"),
+        ("edge_a2_lunar_629_850ce", "a2_eclipse_134_629ce_brahmagupta_bhinmal_lunar", "a2_eclipse_135_850ce_mahavira_ujjain_lunar", "VALIDATES"),
+        ("edge_a2_lunar_1352_1504_1530ce", "a2_eclipse_138_1504ce_nilakantha_alattur_lunar", "a2_eclipse_139_1530ce_yuktibhasa_alattur_lunar", "VALIDATES"),
+        ("edge_a2_jaipur_lunar_1732_1734", "a2_eclipse_140_1732ce_jaipur_jantar_mantar_lunar", "a2_eclipse_21_1734ce_jaipur_jantar_mantar", "VALIDATES"),
+        ("edge_a1_a2_brahmagupta_bhinmal", "a1_brahmagupta_89_quad_diagonal_ratio", "a2_eclipse_134_629ce_brahmagupta_bhinmal_lunar", "VALIDATES"),
+        ("edge_a1_a2_yuktibhasa_1530", "a1_kerala_85_yuktibhasa_geom_tail_sum", "a2_eclipse_139_1530ce_yuktibhasa_alattur_lunar", "VALIDATES"),
     ]
     for eid, src, tgt, rel in astro_edges:
         if (src in admitted_a2 or src in admitted_ids) and tgt in admitted_a2:
@@ -1026,13 +1055,13 @@ def run_phase1_pipeline(store: KnowledgeGraphStore) -> dict[str, Any]:
     a1_passed = sum(1 for r in a1_results if r.admitted_to_graph)
     a2_passed = sum(1 for r in a2_results if r.admitted_to_graph)
     return {
-        "phase": "Phase 1 + Waves 2–7: Engine A Formal & Ephemeris Suite",
+        "phase": "Phase 1 + Waves 2–8: Engine A Formal & Ephemeris Suite",
         "lean4_derivations_attempted": len(a1_results),
         "lean4_derivations_admitted": a1_passed,
         "de441_eclipses_attempted": len(a2_results),
         "de441_eclipses_admitted": a2_passed,
         "delta_t_curve": delta_t_curve,
-        "exit_gate_passed": (a1_passed >= 78) and (a2_passed >= 118),
+        "exit_gate_passed": (a1_passed >= 92) and (a2_passed >= 138),
         "a1_results": a1_results,
         "a2_results": a2_results,
     }

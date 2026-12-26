@@ -112,6 +112,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "hingu": ("hiṅgu", "rāmaṭha"),
     "draksa": ("drākṣā", "mṛdvīkā", "gostanī"),
     "dadima": ("dāḍima", "dāḍimī"),
+    # Wave 8 expanded dravyas (76–85; strictly unambiguous stems avoiding rasakarpūra, aṅgabhaṅgā, śarkarā & keśara collisions)
+    "sarpagandha": ("sarpagandhā", "gandhanākulī"),
+    "lavanga": ("lavaṅga", "lavaṃga", "devakusuma"),
+    "kunkuma": ("kuṅkuma", "kāśmīraja"),
+    "lasuna": ("laśuna", "rasona", "rasonaka"),
+    "jatiphala": ("jātīphala", "jātiphala", "jātikośa"),
+    "karpura": ("karpūra", "ghanasāra"),
+    "tejapatra": ("tamālapattra", "tejapattra", "tvakpattra", "tvakpatra", "tvakpattrail"),
+    "cavya": ("cavya", "cavikā", "cavyaka"),
+    "vijaya": (" bhaṅgā", "bhaṅgāṃ", "bhaṅgāyā", "bhaṅgācūrṇ", "gañjā", "gāñjā", "mātulānī"),
+    "arka": ("arkakṣīra", "arkapattra", "arkamūla", "arkapuṣpa", "arkataila", "arkadugdha", "arkapayas", "arkaparṇ", "mandāra"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -223,6 +234,8 @@ def _extract_present_keys(
             "abalā", "sabalā", "prabalā", "durbalā", "bālā", "bālak", "śabalā",
             "uvāca", "vācā", "pravāca", "keśarā", "vatsa",
             "hiṅgula", "hiṅgulaka", "hiṅgulī", "hiṅgul",
+            "rasakarpūra", "rasakarpūr",
+            "aṅgabhaṅgā", "kṣatabhaṅgā", "pattrabhaṅgā", "asthibhaṅgā", "pādabhaṅgā", "bāhubhaṅgā", "bhagnabhaṅgā",
         ):
             cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
@@ -411,7 +424,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(75)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(85)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -536,6 +549,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Laghu Pañcamūla (Śālaparṇī-Pṛśniparṇī-Bṛhatī-Kaṇṭakārī-Gokṣura)", ["salaparni", "prsniparni", "brhati", "kantakari", "goksura"]),
         ("Hiṅgvaṣṭaka Carminative Core (Hiṅgu-Yavānī-Pippalī-Marica-Śuṇṭhī)", ["hingu", "yavani", "pippali", "marica", "sunthi"]),
         ("Drākṣāriṣṭa / Dāḍimāṣṭaka Polyphenol-Bioenhancer Core (Drākṣā-Dāḍima-Tvak-Elā-Pippalī-Śuṇṭhī)", ["draksa", "dadima", "tvak", "ela", "pippali", "sunthi"]),
+        # Wave 8 portfolios (29–32; Complete 4/4 Caturjātaka, Complete 5/5 Pañcakola, Sarpagandhā-Medhya & Kuṅkumādi Aromatic Core)
+        ("Complete 4/4 Caturjātaka (Tvak-Elā-Tejapatra-Nāgakeśara)", ["tvak", "ela", "tejapatra", "nagakesara"]),
+        ("Complete 5/5 Pañcakola (Pippalī-Cavya-Citraka-Śuṇṭhī-Marica)", ["pippali", "cavya", "citraka", "sunthi", "marica"]),
+        ("Sarpagandhā–Medhya Calmative Quartet (Sarpagandhā-Jaṭāmāṃsī-Brāhmī-Tagara)", ["sarpagandha", "jatamansi", "brahmi", "tagara"]),
+        ("Kuṅkumādi–Lavaṅgādi Aromatic Core (Kuṅkuma-Candana-Mañjiṣṭhā-Lavaṅga-Jātīphala-Karpūra)", ["kunkuma", "candana", "manjistha", "lavanga", "jatiphala", "karpura"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

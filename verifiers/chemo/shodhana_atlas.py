@@ -92,7 +92,32 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "medium_and_thermal_protocol": "Tamarind-leaf (ciñcā-patra) acidic juice maceration & solar/thermal drying (65–80°C) or cow-milk emulsification",
         "parent_compound": "ingenol_mebutate",
         "product_compound": "ingenol",
+        "pharmacological_direction": "detoxification",
         "detoxification_rationale": "C-3 angelate ester hydrolysis (-82.10 Da, -1 ester, +1 -OH) cleaves the vesicant PKC-δ agonist moiety (ChEMBL PRKCD pChEMBL 8.39, 4.07 nM → 0 active hits; QED rises 0.3607 → 0.5260).",
+    },
+    {
+        "mechanism_id": "shodhana_08_vijaya",
+        "dossier_claim_id": "b2_dossier_57_vijaya_shodhana",
+        "dravya_iast": "Vijayā",
+        "species": "Cannabis sativa",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.391–404",
+        "medium_and_thermal_protocol": "Babbūla-kvātha (Acacia nilotica bark) thermal wash + cow-milk bhāvanā + clarified butter (ghṛta-bharjana) roasting (110–130°C)",
+        "parent_compound": "cannabidiolic_acid",
+        "product_compound": "cannabidiol",
+        "pharmacological_direction": "thermal_bioactivation",
+        "detoxification_rationale": "Thermal decarboxylation (-44.01 Da, -1 -COOH) during ghṛta-bharjana converts acidic phytocannabinoid CBDA (0 active ChEMBL binding hits) into neutral bioactive CBD (37 human ChEMBL hits, DRD2 Ki 0.066 nM / pChEMBL 10.18, CASP1 18.8 nM, CNR1 151 nM; 100% PAINS-clean) — documenting classical Saṃskāra bio-activation alongside resin leaching.",
+    },
+    {
+        "mechanism_id": "shodhana_09_arka",
+        "dossier_claim_id": "b2_dossier_64_arka_ksira_shodhana_topical",
+        "dravya_iast": "Arka (Arkakṣīra)",
+        "species": "Calotropis procera",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.504–516 / Aṣṭāṅgahṛdayasaṃhitā Ci. 8 & Ci. 19",
+        "medium_and_thermal_protocol": "Aqueous/acidic herbal maceration + thermal snehapāka lipid-infusion boiling (Mahāvajraka Taila, 100–110°C)",
+        "parent_compound": "calotropin",
+        "product_compound": "calotropagenin",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "Glycosidic cyclic-acetal deglycosylation (-128.13 Da, -2 cyclic acetal/hemiketal centers, -3 HBA) cleaves the 2-ketosugar ring from cardenolide glycoside calotropin (ChEMBL NOTCH1 IC50 800 nM, pChEMBL 6.10 → 0 active hits; QED rises 0.2776 → 0.4786; Lipinski violations 1 → 0).",
     },
 )
 
@@ -105,7 +130,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 7 classical Śodhana chemical transformations via RDKit + ChEMBL v37."""
+    """Verify all 9 classical Śodhana chemical transformations across 4 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -138,6 +163,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
 
         entries.append(
             {
+                "pharmacological_direction": spec.get("pharmacological_direction", "detoxification"),
                 **spec,
                 "rdkit_status": artifact.status.value,
                 "transformation_type": tx_type,
@@ -153,6 +179,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
                 "carboxyl_groups_removed": payload["carboxyl_groups_removed"],
                 "methoxy_groups_hydrolyzed": payload["methoxy_groups_hydrolyzed"],
                 "hydroxyl_groups_gained": payload["hydroxyl_groups_gained"],
+                "acetal_groups_cleaved": payload.get("acetal_groups_cleaved", 0),
                 "parent_clogp": payload["parent"]["clogp"],
                 "product_clogp": payload["product"]["clogp"],
                 "parent_qed": payload["parent"]["qed"],
@@ -167,6 +194,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
                 "product_human_hits_gte5": d_hits,
                 "pchembl_drop": round(p_pchembl - d_pchembl, 2) if p_pchembl > 0 else 0.0,
                 "parent_top_target": (parent_chembl or {}).get("top_target", "Documented Upaviṣa toxin"),
+                "product_top_target": (product_chembl or {}).get("top_target", "Post-Śodhana product"),
                 "verifier_output_hash": artifact.output_hash,
             }
         )
@@ -176,9 +204,10 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v1.0",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v2.0",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
+        "reaction_classes_total": len(transformation_counts),
         "all_verified": all_passed,
         "transformation_class_counts": transformation_counts,
         "mean_mw_loss_da": round(

@@ -239,9 +239,12 @@ def test_rdkit_snuhi_ingenol_hydrolysis_and_shodhana_atlas() -> None:
 
     atlas = build_shodhana_chemistry_atlas()
     assert atlas["all_verified"] is True
-    assert atlas["mechanisms_verified"] == 7
-    assert atlas["mechanisms_total"] == 7
+    assert atlas["mechanisms_verified"] == 9
+    assert atlas["mechanisms_total"] == 9
+    assert atlas["reaction_classes_total"] == 4
     assert atlas["transformation_class_counts"]["ester_hydrolysis"] == 5
+    assert atlas["transformation_class_counts"]["thermal_decarboxylation"] == 2
+    assert atlas["transformation_class_counts"]["acetal_deglycosylation"] == 1
 
     resveratrol = screen_compound_medchem(
         "resveratrol",
@@ -274,17 +277,70 @@ def test_rdkit_snuhi_ingenol_hydrolysis_and_shodhana_atlas() -> None:
     assert dasamula["cross_herb_synergy_edge_lift"] >= 45
 
 
+def test_wave8_vijaya_arka_shodhana_and_cocktails() -> None:
+    """Verify 8th & 9th RDKit Śodhana transforms (Vijayā decarboxylation & Arka acetal deglycosylation), Wave 8 medchem & ablations."""
+    verifier = ChemoVerifier()
+    vijaya_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="cannabidiolic_acid",
+        parent_smiles="CCCCCC1=CC(=C(C(=C1C(=O)O)O)C2C=C(CCC2C(=C)C)C)O",
+        product_name="cannabidiol",
+        product_smiles="CCCCCC1=CC(=C(C(=C1)O)C2C=C(CCC2C(=C)C)C)O",
+    )
+    assert vijaya_art.status.value == "PASSED"
+    assert vijaya_art.payload["transformation_type"] == "thermal_decarboxylation"
+    assert abs(vijaya_art.payload["molecular_weight_loss_da"] - 44.009) < 0.05
+    assert vijaya_art.payload["carboxyl_groups_removed"] == 1
+
+    arka_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="calotropin",
+        parent_smiles="CC1CC(C2(C(O1)OC3CC4CCC5C(C4(CC3O2)C=O)CCC6(C5(CCC6C7=CC(=O)OC7)O)C)O)O",
+        product_name="calotropagenin",
+        product_smiles="CC12CCC3C(C1(CCC2C4=CC(=O)OC4)O)CCC5C3(CC(C(C5)O)O)C=O",
+    )
+    assert arka_art.status.value == "PASSED"
+    assert arka_art.payload["transformation_type"] == "acetal_deglycosylation"
+    assert abs(arka_art.payload["molecular_weight_loss_da"] - 128.127) < 0.1
+    assert arka_art.payload["acetal_groups_cleaved"] == 2
+
+    cbd = screen_compound_medchem(
+        "cannabidiol",
+        "CCCCCC1=CC(=C(C(=C1)O)C2C=C(CCC2C(=C)C)C)O",
+        chembl_id="CHEMBL190461",
+        allow_network=False,
+    )
+    assert cbd["medchem_grade"] == "CLEAN_LEAD"
+    assert cbd["pains_alert_count"] == 0
+    assert cbd["chembl_bioactivity"] is not None
+    assert cbd["chembl_bioactivity"]["max_pchembl"] >= 10.0
+
+    reserpine = screen_compound_medchem(
+        "reserpine",
+        "COC1C(CC2CN3CCC4=C(C3CC2C1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC",
+        chembl_id="CHEMBL772",
+        allow_network=False,
+    )
+    assert reserpine["medchem_grade"] == "PAINS_WATCH"
+    assert reserpine["chembl_bioactivity"] is not None
+    assert reserpine["chembl_bioactivity"]["max_pchembl"] >= 8.2
+
+    catur = optimize_minimal_cocktail("Complete 4/4 Caturjātaka", ["tvak", "ela", "tejapatra", "nagakesara"], coverage_threshold=0.85)
+    assert len(catur["minimal_cocktail"]) == 4  # structurally irreducible!
+    panca = optimize_minimal_cocktail("Complete 5/5 Pañcakola", ["pippali", "cavya", "citraka", "sunthi", "marica"], coverage_threshold=0.85)
+    assert len(panca["minimal_cocktail"]) <= 3
+    assert panca["target_coverage_ratio"] == 1.0
+
+
 def test_lean4_benchmark_audit_harness() -> None:
-    """Verify the 78-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
+    """Verify the 92-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
     from evals import run_lean4_benchmark_audit
 
     audit = run_lean4_benchmark_audit(verify_lake_build=False)
-    assert audit["total_tasks"] == 78
-    assert audit["passed_tasks"] == 78
+    assert audit["total_tasks"] == 92
+    assert audit["passed_tasks"] == 92
     assert audit["failed_tasks"] == 0
     assert audit["pass_rate"] == 1.0
     assert audit["zero_sorry_verified"] is True
-    assert audit["unique_theorems"] == 78
+    assert audit["unique_theorems"] == 92
 
 
 def test_fisher_exact_enrichment_pvalue() -> None:
@@ -307,16 +363,16 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
 
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 28
+    assert len(mining["minimal_synergistic_cocktails"]) >= 32
     assert mining["corpus_mining"]["total_text_units_scanned"] >= 65000
-    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 700
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 740
     assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 5
-    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 10
+    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 12
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 56
+        assert p2["formulations_admitted"] == 64
         assert p2["exit_gate_passed"] is True
 
         atlas = build_shodhana_chemistry_atlas()
@@ -327,7 +383,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             shodhana_atlas=atlas,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 59
+        assert ledger_out["total_discoveries"] >= 67
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -337,7 +393,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 32
+        assert len(tier1) >= 38
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
