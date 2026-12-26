@@ -1,10 +1,10 @@
-# Lab Validation Dossier #4: Haridrā + Trikaṭu + Ghṛta Anupāna — Dual CYP3A4/UGT1A1 & Lipid Bioavailability System
+# Lab Validation Dossier #5: Haridrā + Trikaṭu + Ghṛta Anupāna — Dual CYP3A4/UGT1A1 & Lipid Bioavailability System
 
 - **Claim ID:** `b1_dossier_01_haridra_trikatu_ghrta` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *haridrā-trikaṭu-ghṛta* (Cūrṇa + Ghṛta Anupāna)
 - **Composite Discovery Score:** `0.8947`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'haridrā': -0.0, 'pippalī': -0.0, 'marica': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `7ffcbb24f8cd5d860adb79e6bdc7b7243f68d42337cf4a5f650ef0953e0ccd46`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `caf2684ed8c1db8b24ecf537d293b088f5c504c04b94afa5837269c05d5eeed6`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34) & Caraka Saṃhitā (`BhPr 6.2 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#34`)

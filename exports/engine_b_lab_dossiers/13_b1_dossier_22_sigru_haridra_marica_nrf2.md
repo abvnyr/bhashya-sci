@@ -1,10 +1,10 @@
-# Lab Validation Dossier #9: Śigru + Haridrā + Marica + Āmalakī (Moringa Nrf2 Axis) — FDR-Mined Isothiocyanate (NFE2L2/NQO1) + Piperine Synergy
+# Lab Validation Dossier #13: Śigru + Haridrā + Marica + Āmalakī (Moringa Nrf2 Axis) — FDR-Mined Isothiocyanate (NFE2L2/NQO1) + Piperine Synergy
 
 - **Claim ID:** `b1_dossier_22_sigru_haridra_marica_nrf2` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *śigru-vyoṣa-haridrā-kvātha* (Hima / Warm Infusion (Preserving Myrosinase Isothiocyanate Activation))
 - **Composite Discovery Score:** `0.8348`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'śigru': -0.0, 'haridrā': -0.0, 'marica': -0.0, 'āmalakī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `d6899d0f0f0079a6573f936168360c475b17e07bbd8e6791606bb69c0043d950`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `9b83b58a438c5e0e3cc3b2686f3753840d444d07ec086a819d87467f338674f7`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0013-AHS, Sū., 14-1234.conllu#25) & Carakasaṃhitā (pippali+sigru FDR q=3.15e-7) (`AHS Sū 14.25 / Aṣṭāṅgahṛdayasaṃhitā-0013-AHS, Sū., 14-1234.conllu#25`)

@@ -1,10 +1,10 @@
-# Lab Validation Dossier #20: Guñjā (Abrus precatorius) Śodhana — Thermal Dolāyantra Denaturation of Lethal Lectin Abrin
+# Lab Validation Dossier #27: Guñjā (Abrus precatorius) Śodhana — Thermal Dolāyantra Denaturation of Lethal Lectin Abrin
 
 - **Claim ID:** `b2_dossier_16_gunja_shodhana` (`B2` / `SHODHANA_DETOXIFICATION`)
 - **Formulation:** *śuddha-guñjā* (Upaviṣa Śodhana (Thermal Protein-Toxin Denaturation))
 - **Composite Discovery Score:** `0.7795`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'guñjā': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c629e70b62c7a4a125131bbf585afc62259776fde0deada0dcf11bb205d3da14`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `53a4fa7fbe74b0ae1de3eaad3fa4ec18879ede1b624dc379b628d684360049c6`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205) & Rasaratnasamuccaya Ch. 28 Upaviṣa Śodhana (`BhPr 6.8.205 / RRS 28 / Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205`)

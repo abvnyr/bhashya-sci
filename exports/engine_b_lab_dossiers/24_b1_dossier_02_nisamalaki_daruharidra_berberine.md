@@ -1,10 +1,10 @@
-# Lab Validation Dossier #18: Niśāmalakī + Dāruharidrā Kvātha — Chemotaxonomic Convergence on Berberine/AMPK (PRKAA1)
+# Lab Validation Dossier #24: Niśāmalakī + Dāruharidrā Kvātha — Chemotaxonomic Convergence on Berberine/AMPK (PRKAA1)
 
 - **Claim ID:** `b1_dossier_02_nisamalaki_daruharidra_berberine` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *niśāmalakī-dāruharidrā-kvātha* (Kvātha (Quarter-Reduced Aqueous Decoction))
 - **Composite Discovery Score:** `0.7901`
 - **Species Uncertainty Bounds:** `[0.35, 0.65]` (Entropies: `{'haridrā': -0.0, 'āmalakī': -0.0, 'dāruharidrā': 0.9341}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `d2d58a97e3420d2059d342750f28e855f6abb69c1603a44e48999b48050bc322`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `15e0b710c8c69a30ca28f2a4500d56102b5c30392ff2c83623ff81aa847c18f6`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26) & Bhāvaprakāśa Nighaṇṭu (`AH Ci 12.5 / Prameha Cikitsā`)

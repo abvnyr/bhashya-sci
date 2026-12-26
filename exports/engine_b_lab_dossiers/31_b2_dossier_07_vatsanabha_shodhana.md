@@ -1,10 +1,10 @@
-# Lab Validation Dossier #23: Vatsanābha Śodhana — Alkaline & Thermal Ester Hydrolysis of Cardiotoxic Aconitine
+# Lab Validation Dossier #31: Vatsanābha Śodhana — Alkaline & Thermal Ester Hydrolysis of Cardiotoxic Aconitine
 
 - **Claim ID:** `b2_dossier_07_vatsanabha_shodhana` (`B2` / `SHODHANA_DETOXIFICATION`)
 - **Formulation:** *śuddha-vatsanābha* (Viṣa Śodhana (Alkaloid Ester Hydrolysis))
 - **Composite Discovery Score:** `0.6735`
 - **Species Uncertainty Bounds:** `[0.15, 0.6]` (Entropies: `{'vatsanābha': 1.3527}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `fb357ce7656f0d56dfe300a238c271bea5f8d5804cf2c2ff2458772f6ac09786`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c14cc08b001197386f6826b6ba83955e0894ab938da85e9e6ae5fe9f5c52bbb9`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasaratnasamuccaya & Carakasaṃhitā (Carakasaṃhitā-0000-Ca, Sū., 1-289.conllu#93) (`RRS Ch. 28 Viṣa-Śodhana`)

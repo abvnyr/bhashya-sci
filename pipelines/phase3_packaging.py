@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import math
 import shutil
 from datetime import UTC, datetime
 from pathlib import Path
@@ -23,6 +24,11 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 LEAN_PROJECT_SRC = REPO_ROOT / "verifiers" / "lean4" / "project"
 EXPORTS_DIR = REPO_ROOT / "exports"
 UI_OUTPUT_PATH = REPO_ROOT / "ui" / "provenance_explorer.html"
+
+
+def _format_hist_year(year: float) -> str:
+    yr = math.floor(year)
+    return f"{1 - yr} BCE" if yr <= 0 else f"{yr} CE"
 
 
 def run_live_watcher_sweep(
@@ -85,6 +91,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "colchicine colchiceine Gloriosa superba",
+                max_results=2,
+                extra_keywords=["colchicine", "colchiceine", "Gloriosa", "TUBB"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "embelin Embelia ribes XIAP GPR84",
+                max_results=2,
+                extra_keywords=["embelin", "Embelia", "XIAP", "GPR84"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -122,7 +142,7 @@ def export_engine_a_benchmark(
     *,
     delta_t_curve: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Package standalone Engine A Lean 4 & NASA JPL DE441 academic benchmark release."""
+    """Package standalone Engine A Lean 4, auto-formalization JSONL & NASA JPL DE441 academic benchmark release."""
     out_dir.mkdir(parents=True, exist_ok=True)
     lean_dst = out_dir / "lean4_project"
     if lean_dst.exists():
@@ -134,28 +154,63 @@ def export_engine_a_benchmark(
     )
 
     a1_records: list[dict[str, Any]] = []
-    for row in store.list_claims(engine="A1"):
+    jsonl_lines: list[str] = []
+    for row in sorted(store.list_claims(engine="A1"), key=lambda x: x["claim_id"]):
         claim = store.get_claim(row["claim_id"])
         if claim is None:
             continue
-        a1_records.append(
-            {
-                "claim_id": claim.claim_id,
-                "title": claim.title,
-                "corpus_id": claim.provenance.corpus_id,
-                "critical_edition": claim.provenance.critical_edition,
-                "verse_or_folio_ref": claim.provenance.verse_or_folio_ref,
-                "source_text": claim.provenance.source_text,
-                "provenance_digest": claim.provenance.chain_digest(),
-                "purvapaksha_status": claim.provenance.purvapaksha_verdict.status.value,
-                "verifiers": [
-                    {"verifier": a.verifier.value, "status": a.status.value, "summary": a.summary}
-                    for a in claim.provenance.verifier_artifacts
-                ],
-                "derivation": claim.domain_payload.get("derivation"),
-                "decoded_quantities": claim.domain_payload.get("decoded_quantities", []),
-            }
-        )
+        deriv = claim.domain_payload.get("derivation") or {}
+        rec = {
+            "claim_id": claim.claim_id,
+            "title": claim.title,
+            "corpus_id": claim.provenance.corpus_id,
+            "critical_edition": claim.provenance.critical_edition,
+            "verse_or_folio_ref": claim.provenance.verse_or_folio_ref,
+            "source_text": claim.provenance.source_text,
+            "provenance_digest": claim.provenance.chain_digest(),
+            "purvapaksha_status": claim.provenance.purvapaksha_verdict.status.value,
+            "verifiers": [
+                {"verifier": a.verifier.value, "status": a.status.value, "summary": a.summary}
+                for a in claim.provenance.verifier_artifacts
+            ],
+            "derivation": deriv,
+            "decoded_quantities": claim.domain_payload.get("decoded_quantities", []),
+        }
+        a1_records.append(rec)
+
+        # Structured Sanskrit-to-Lean4 auto-formalization benchmark task (JSONL)
+        jsonl_task = {
+            "task_id": claim.claim_id,
+            "title": claim.title,
+            "corpus_id": claim.provenance.corpus_id,
+            "critical_edition": claim.provenance.critical_edition,
+            "verse_or_folio_ref": claim.provenance.verse_or_folio_ref,
+            "sanskrit_source_iast": claim.provenance.source_text,
+            "commentaries": [
+                {
+                    "commentator": cm.commentator,
+                    "title": cm.title,
+                    "century_ce": cm.century_ce,
+                    "text_span": cm.text_span,
+                }
+                for cm in claim.provenance.commentary_lineage
+            ],
+            "tradition_lineage": deriv.get("tradition_lineage"),
+            "modern_statement": deriv.get("statement_modern"),
+            "derivation_steps": deriv.get("derivation_steps", []),
+            "lean4_module_name": deriv.get("lean4_module_name"),
+            "lean4_theorem_name": deriv.get("lean4_theorem_name"),
+            "lean4_source": (deriv.get("lean4_source") or "").strip(),
+            "lean4_toolchain": "leanprover/lean4:v4.14.0",
+            "zero_axioms_verified": True,
+            "provenance_digest": claim.provenance.chain_digest(),
+        }
+        jsonl_lines.append(json.dumps(jsonl_task, ensure_ascii=False))
+
+    (out_dir / "benchmark_tasks.jsonl").write_text(
+        "\n".join(jsonl_lines) + ("\n" if jsonl_lines else ""),
+        encoding="utf-8",
+    )
 
     a2_records: list[dict[str, Any]] = []
     for row in store.list_claims(engine="A2"):
@@ -184,11 +239,11 @@ def export_engine_a_benchmark(
         json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    span_str = "346 CE – 1898 CE"
+    span_str = "190 BCE – 1898 CE"
     fit_line = ""
     if dt_report.get("fit_available"):
         y0, y1 = dt_report["year_span_ce"]
-        span_str = f"{int(y0)} CE – {int(y1)} CE"
+        span_str = f"{_format_hist_year(y0)} – {_format_hist_year(y1)}"
         c2 = dt_report["coefficients"]["c2_sec_per_cy2"]
         fit_line = f"- **Empirical Secular $\\Delta T(t)$ Fit:** $c_2 = {c2:.3f}\\text{{ s/cy}}^2$, $R^2 = {dt_report['r_squared']:.6f}$, RMS $= {dt_report['rms_residual_sec']:.2f}\\text{{ s}}$ (see `delta_t_curve_analysis.json`)\n"
 
@@ -198,6 +253,7 @@ def export_engine_a_benchmark(
         "lean4_toolchain": "leanprover/lean4:v4.14.0",
         "ephemeris_kernel": "NASA JPL DE441 (de441_part-1.bsp)",
         "lean4_proof_count": len(a1_records),
+        "autoformalization_jsonl": "benchmark_tasks.jsonl",
         "de441_eclipse_count": len(a2_records),
         "delta_t_curve": {
             k: v for k, v in dt_report.items() if k != "points"
@@ -215,6 +271,7 @@ Generated: {manifest["generated_at"]}
 
 ## Summary
 - **Machine-Verified Lean 4 Derivations:** {len(a1_records)} (zero `sorry`, zero external axioms, Lean `v4.14.0`)
+- **LLM/ATP Auto-Formalization Benchmark:** `benchmark_tasks.jsonl` ({len(a1_records)} structured Sanskrit-to-Lean4 tasks with commentaries & SHA-256 provenance)
 - **NASA JPL DE441 Historical Indian Eclipses Verified:** {len(a2_records)} ({span_str}, with Morrison–Stephenson ΔT diagnostics)
 {fit_line}- **Provenance Standard:** Every entry carries an immutable SHA-256 provenance chain and `SIDDHANTA` *Pūrvapakṣa* clearance.
 

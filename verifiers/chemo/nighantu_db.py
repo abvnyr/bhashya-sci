@@ -662,6 +662,168 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             },
         ],
     },
+    # Wave 4 Nighaṇṭu Expansion (dravyas 36–45)
+    "vidanga": {
+        "classical_term_iast": "viḍaṅga",
+        "classical_term_slp1": "viqaNga",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Embelia ribes",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian (Kṛmighna / Vellaṅga)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 111-113",),
+                "taxon_or_db_id": "IMPPAT:Embelia_ribes",
+            }
+        ],
+    },
+    "musta": {
+        "classical_term_iast": "mustā",
+        "classical_term_slp1": "mustA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cyperus rotundus",
+                "plant_part": "rhizome_tuber",
+                "probability": 1.0,
+                "region": "Pan-Indian (Mustaka / Nāgaramustā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 92-94",),
+                "taxon_or_db_id": "IMPPAT:Cyperus_rotundus",
+            }
+        ],
+    },
+    "parpata": {
+        "classical_term_iast": "parpaṭa",
+        "classical_term_slp1": "parpawa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Fumaria indica",
+                "plant_part": "whole_plant",
+                "probability": 1.0,
+                "region": "North & Central India (Pittapāpaḍā / API Parpaṭa)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 90-92",),
+                "taxon_or_db_id": "IMPPAT:Fumaria_indica",
+            }
+        ],
+    },
+    "nagakesara": {
+        "classical_term_iast": "nāgakeśara",
+        "classical_term_slp1": "nAgakeSara",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Mesua ferrea",
+                "plant_part": "stamen",
+                "probability": 0.65,
+                "region": "Pan-Indian API standard (Nāgapuṣpa / Keśara)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 69-71",),
+                "taxon_or_db_id": "IMPPAT:Mesua_ferrea",
+            },
+            {
+                "scientific_name": "Mammea suriga",
+                "plant_part": "flower_bud",
+                "probability": 0.35,
+                "region": "Western Ghats / Maharashtra & Kerala regional Surapuṇṇāga substitute",
+                "nighantu_citations": ("Rāja Nighaṇṭu Pippalyādi & Regional Pharmacopoeia",),
+                "taxon_or_db_id": "IMPPAT:Mammea_suriga",
+            },
+        ],
+    },
+    "devadaru": {
+        "classical_term_iast": "devadāru",
+        "classical_term_slp1": "devadAru",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cedrus deodara",
+                "plant_part": "heartwood",
+                "probability": 1.0,
+                "region": "Western Himalayas / Pan-Indian (Suradāru / Bhadradāru)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 24-25",),
+                "taxon_or_db_id": "IMPPAT:Cedrus_deodara",
+            }
+        ],
+    },
+    "eranda": {
+        "classical_term_iast": "eraṇḍa",
+        "classical_term_slp1": "eraRqa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Ricinus communis",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Eraṇḍamūla — root used clinically, distinct from ricin-bearing seed)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 60-64",),
+                "taxon_or_db_id": "IMPPAT:Ricinus_communis",
+            }
+        ],
+    },
+    "khadira": {
+        "classical_term_iast": "khadira",
+        "classical_term_slp1": "Kadira",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Senegalia catechu",
+                "plant_part": "heartwood",
+                "probability": 1.0,
+                "region": "Pan-Indian (Gāyatrī / Kuṣṭhaghna Agrya)",
+                "nighantu_citations": ("Caraka Sū 25.40 & Bhāvaprakāśa Vaṭādi Varga 31-33",),
+                "taxon_or_db_id": "IMPPAT:Acacia_catechu",
+            }
+        ],
+    },
+    "manjistha": {
+        "classical_term_iast": "mañjiṣṭhā",
+        "classical_term_slp1": "maYjizWA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Rubia cordifolia",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Samaṅgā / Raktaśodhaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 188-191",),
+                "taxon_or_db_id": "IMPPAT:Rubia_cordifolia",
+            }
+        ],
+    },
+    "langali": {
+        "classical_term_iast": "lāṅgalī",
+        "classical_term_slp1": "lANgalI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Gloriosa superba",
+                "plant_part": "tuber",
+                "probability": 1.0,
+                "region": "Pan-Indian (Kalihārī / Upaviṣa requiring mandatory Śodhana)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 82-84",
+                    "Rasataraṅgiṇī Ch. 24 Lāṅgalī Śodhana",
+                ),
+                "taxon_or_db_id": "IMPPAT:Gloriosa_superba",
+            }
+        ],
+    },
+    "vaca": {
+        "classical_term_iast": "vacā",
+        "classical_term_slp1": "vacA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Acorus calamus",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Pan-Indian (Ugragandhā / Medhya — requires β-asarone chemotype QC)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 102-104",),
+                "taxon_or_db_id": "IMPPAT:Acorus_calamus",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -838,7 +1000,7 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "compound_name": "brucine",
             "smiles": "COC1=C(C=C2C(=C1)C34CCN5C3CC6C7C4N2C(=O)CC7OCC=C6C5)OC",
             "pubchem_cid": 442021,
-            "chembl_id": "CHEMBL263895",
+            "chembl_id": "CHEMBL501756",
             "targets": ("GLRA1", "PTGS2", "TNF"),
         },
     ],
@@ -920,8 +1082,8 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "compound_name": "glabridin",
             "smiles": "CC1(C=CC2=C(O1)C=CC3=C2OCC(C3)C4=C(C=C(C=C4)O)O)C",
             "pubchem_cid": 124052,
-            "chembl_id": "CHEMBL408513",
-            "targets": ("ACHE", "NFKB1", "CYP3A4", "SOD1"),
+            "chembl_id": "CHEMBL480477",
+            "targets": ("ACHE", "NFKB1", "CYP3A4", "SOD1", "TYR"),
         }
     ],
     "Commiphora wightii": [
@@ -1291,6 +1453,140 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "targets": ("ESR1", "PPARG", "NFKB1", "IL6"),
         },
     ],
+    # Wave 4 species phytochemical profiles (live PubChem/ChEMBL verified)
+    "Embelia ribes": [
+        {
+            "compound_name": "embelin",
+            "smiles": "CCCCCCCCCCCC1=C(O)C(=O)C=C(O)C1=O",
+            "pubchem_cid": 3218,
+            "chembl_id": "CHEMBL221137",
+            "targets": ("XIAP", "GPR84", "NFKB1", "ALOX5", "PTGS2", "STAT3"),
+            "bioavailability_role": "Benzoquinone XIAP/GPR84 modulator (live ChEMBL 251 human hits, EC50 23.4 nM; requires quinone PAINS-watch orthogonal verification)",
+        }
+    ],
+    "Cyperus rotundus": [
+        {
+            "compound_name": "nootkatone",
+            "smiles": "C=C(C)[C@@H]1CCC2=CC(=O)C[C@@H](C)[C@]2(C)C1",
+            "pubchem_cid": 1268142,
+            "chembl_id": "CHEMBL446299",
+            "targets": ("CYP2C19", "PRKAA1", "NFKB1", "PTGS2"),
+        },
+        {
+            "compound_name": "alpha_cyperone",
+            "smiles": "C=C(C)[C@@H]1CC[C@@]2(C)CCC(=O)C(C)=C2C1",
+            "pubchem_cid": 6452086,
+            "chembl_id": "CHEMBL1939885",
+            "targets": ("NFKB1", "PTGS2", "IL6", "TNF"),
+        },
+    ],
+    "Fumaria indica": [
+        {
+            "compound_name": "protopine",
+            "smiles": "CN1CCc2cc3c(cc2C(=O)Cc2cc4c(cc2C1)OCO4)OCO3",
+            "pubchem_cid": 4970,
+            "chembl_id": "CHEMBL486179",
+            "targets": ("CYP2D6", "ACHE", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS-clean isoquinoline alkaloid (ChEMBL CYP2D6 Ki = 77.6 nM, pChEMBL 7.11)",
+        }
+    ],
+    "Mesua ferrea": [
+        {
+            "compound_name": "mesuol",
+            "smiles": "CC(C)=CCc1c(O)c(C(=O)C(C)C)c(O)c2c(-c3ccccc3)cc(=O)oc12",
+            "pubchem_cid": 54684824,
+            "chembl_id": "CHEMBL197069",
+            "targets": ("NFKB1", "PTGS2", "TNF", "ALOX5"),
+        }
+    ],
+    "Mammea suriga": [
+        {
+            "compound_name": "mesuol",
+            "smiles": "CC(C)=CCc1c(O)c(C(=O)C(C)C)c(O)c2c(-c3ccccc3)cc(=O)oc12",
+            "pubchem_cid": 54684824,
+            "chembl_id": "CHEMBL197069",
+            "targets": ("NFKB1", "PTGS2", "ALOX5"),
+        },
+        {
+            "compound_name": "catechin",
+            "smiles": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2",
+            "pubchem_cid": 9064,
+            "chembl_id": "CHEMBL206452",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF"),
+        },
+    ],
+    "Cedrus deodara": [
+        {
+            "compound_name": "himachalol",
+            "smiles": "CC1=CC2C(CC1)C(CCCC2(C)C)(C)O",
+            "pubchem_cid": 5271805,
+            "chembl_id": None,
+            "targets": ("PTGS2", "NFKB1", "IL6", "MAPK14"),
+        }
+    ],
+    "Ricinus communis": [
+        {
+            "compound_name": "ricinine",
+            "smiles": "COc1ccn(C)c(=O)c1C#N",
+            "pubchem_cid": 10666,
+            "chembl_id": "CHEMBL1329957",
+            "targets": ("ACHE", "NFKB1", "PTGS2"),
+            "toxicity_class": "Small-molecule pyridone alkaloid marker in Eraṇḍa root (distinct from lethal seed lectin ricin)",
+        }
+    ],
+    "Senegalia catechu": [
+        {
+            "compound_name": "catechin",
+            "smiles": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2",
+            "pubchem_cid": 9064,
+            "chembl_id": "CHEMBL206452",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF", "IL6"),
+        }
+    ],
+    "Rubia cordifolia": [
+        {
+            "compound_name": "purpurin",
+            "smiles": "O=C1c2ccccc2C(=O)c2c(O)c(O)cc(O)c21",
+            "pubchem_cid": 6683,
+            "chembl_id": "CHEMBL294264",
+            "targets": ("ACHE", "NFKB1", "STAT3", "TNF"),
+        },
+        {
+            "compound_name": "alizarin",
+            "smiles": "O=C1c2ccccc2C(=O)c2c1ccc(O)c2O",
+            "pubchem_cid": 6293,
+            "chembl_id": "CHEMBL55814",
+            "targets": ("NFKB1", "PTGS2", "MAPK14", "STAT3"),
+        },
+    ],
+    "Gloriosa superba": [
+        {
+            "compound_name": "colchicine",
+            "smiles": "COc1cc2c(c(OC)c1OC)-c1ccc(OC)c(=O)cc1[C@@H](NC(C)=O)CC2",
+            "pubchem_cid": 6167,
+            "chembl_id": "CHEMBL107",
+            "targets": ("TUBB", "NFKB1", "IL6", "TNF"),
+            "toxicity_class": "Lethal antimitotic tropolone alkaloid (ChEMBL pChEMBL 10.01); buttermilk/cow-urine Śodhana leaches & hydrolyzes methyl enol ether to colchiceine",
+        },
+        {
+            "compound_name": "colchiceine",
+            "smiles": "COc1cc2c(c(OC)c1OC)-c1ccc(=O)c(O)cc1[C@@H](NC(C)=O)CC2",
+            "pubchem_cid": 22325,
+            "chembl_id": "CHEMBL142588",
+            "targets": ("TUBB", "NFKB1"),
+            "toxicity_class": "O-demethylated enol-ether hydrolysis product post-Śodhana (ΔMW = -14.027 Da, ChEMBL pChEMBL 5.54, ~30,000x attenuated tubulin cytotoxicity)",
+        },
+    ],
+    "Acorus calamus": [
+        {
+            "compound_name": "beta_asarone",
+            "smiles": "C/C=C/c1cc(OC)c(OC)cc1OC",
+            "pubchem_cid": 5281758,
+            "chembl_id": "CHEMBL333306",
+            "targets": ("HMGCR", "ACHE", "BDNF", "NFKB1"),
+            "toxicity_class": "Phenylpropanoid CNS marker (ChEMBL HMGCR pChEMBL 7.44); carries genotoxicity/carcinogenicity watch requiring low-β-asarone chemotype & Śodhana QC",
+        }
+    ],
 }
 
 # Curated human PPI edges (live STRING v12 high-confidence >= 0.700) for deterministic synergy scoring
@@ -1369,6 +1665,20 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("IL6", "CYP3A4", 0.719),
     ("NFE2L2", "TNF", 0.716),
     ("NOS3", "TNF", 0.712),
+    # Wave 4 live STRING v12 PPI edges
+    ("CASP3", "XIAP", 0.999),
+    ("XIAP", "AKT1", 0.995),
+    ("CYP2C19", "CYP3A4", 0.975),
+    ("PTGS2", "ALOX5", 0.971),
+    ("CYP2D6", "CYP3A4", 0.963),
+    ("CYP2C19", "CYP2D6", 0.951),
+    ("STAT3", "RORC", 0.941),
+    ("PTGS2", "CYP2C19", 0.927),
+    ("CYP2C19", "ALOX5", 0.925),
+    ("TUBB", "AKT1", 0.892),
+    ("NFKB1", "XIAP", 0.871),
+    ("XIAP", "TNF", 0.859),
+    ("RORC", "IL6", 0.711),
 )
 
 

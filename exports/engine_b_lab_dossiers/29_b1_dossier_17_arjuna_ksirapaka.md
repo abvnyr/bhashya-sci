@@ -1,10 +1,10 @@
-# Lab Validation Dossier #21: Arjuna Kṣīrapāka (Terminalia arjuna Milk Decoction) — PAINS-Clean Arjunolic Acid + PPARG/NOS3 Cardioprotection
+# Lab Validation Dossier #29: Arjuna Kṣīrapāka (Terminalia arjuna Milk Decoction) — PAINS-Clean Arjunolic Acid + PPARG/NOS3 Cardioprotection
 
 - **Claim ID:** `b1_dossier_17_arjuna_ksirapaka` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *arjuna-kṣīrapāka* (Kṣīrapāka (Milk-Water Co-Extraction Decoction))
 - **Composite Discovery Score:** `0.7265`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'arjuna': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `50f6e95e4cc9dcfd519889e06c1a3ac1e39f4cd62121f3ee0ea9f14129f3f9b4`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `470acea5b532c41f3825a11277b1a90ef52221d484f12fff17967bbd7e13ac4a`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasaratnasamuccaya (Rasaratnasamuccaya:curated) & Cakradatta Hṛdroga Kṣīrapāka (`Cakradatta Hṛdroga / Rasaratnasamuccaya:curated`)

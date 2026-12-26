@@ -1,10 +1,10 @@
-# Lab Validation Dossier #11: Punarnavādi Maṇḍūra Botanical-Iron Matrix — Multi-Species Uncertainty (Punarnavā + Dāruharidrā) & ABCB1/PRKAA1 Axis
+# Lab Validation Dossier #15: Punarnavādi Maṇḍūra Botanical-Iron Matrix — Multi-Species Uncertainty (Punarnavā + Dāruharidrā) & ABCB1/PRKAA1 Axis
 
 - **Claim ID:** `b1_dossier_11_punarnavadi_mandura` (`B1` / `SAMSKARA_BIOTRANSFORMATION`)
 - **Formulation:** *punarnavādi-maṇḍūra* (Maṇḍūra Vaṭī (Iron-Vessel Alkaline Reduction + Takra Anupāna))
 - **Composite Discovery Score:** `0.8207`
 - **Species Uncertainty Bounds:** `[0.35, 0.65]` (Entropies: `{'punarnavā': 0.9341, 'haridrā': -0.0, 'dāruharidrā': 0.9341, 'pippalī': -0.0, 'śuṇṭhī': -0.0, 'citraka': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `f05a239c92a58c11cd384ca1ecda48be53ed5b825d4a9f760f65bde1e2d55542`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `7774fd7bac327310c3179b0f52830fd182fee1b2876db4d05cffc63b351fa7e0`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Carakasaṃhitā (Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#12) & Cikitsāsthāna 16.93–96 (`CS Ci 16.93–96 / Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#12`)

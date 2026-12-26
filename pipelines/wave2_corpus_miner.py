@@ -68,6 +68,42 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "dhattura": ("dhattūra", "unmatta", "kanakaphala"),
     "satavari": ("śatāvarī", "abhīru"),
     "vidari": ("vidārī", "kṣīravidārī"),
+    # Wave 4 expanded dravyas (36–45)
+    "vidanga": ("viḍaṅga", "kṛmighna", "vellaṅga"),
+    "musta": ("mustā", "mustaka", "abdamust"),
+    "parpata": ("parpaṭa", "parpaṭaka"),
+    "nagakesara": ("nāgakeśara", "nāgapuṣpa", "keśara"),
+    "devadaru": ("devadāru", "suradāru", "bhadradāru"),
+    "eranda": ("eraṇḍa", "urubūka", "rubūka"),
+    "khadira": ("khadira", "gāyatrī"),
+    "manjistha": ("mañjiṣṭhā", "samaṅgā"),
+    "langali": ("lāṅgalī", "kalihārī", "halinī"),
+    "vaca": ("vacā", "ugragandhā", "haimavatī"),
+}
+
+# Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
+ROGADHIKARA_LEXICON: dict[str, tuple[str, ...]] = {
+    "jvara_fever": ("jvara", "viṣamajvara", "santāpa"),
+    "prameha_metabolic": ("prameha", "madhumeha", "mehaghna", "mehanut", "mehahara", "medoroga", "sthaulya"),
+    "kustha_dermatology": (
+        "kuṣṭhaghna",
+        "kuṣṭhahara",
+        "kuṣṭhanāś",
+        "kuṣṭhajit",
+        "kuṣṭharog",
+        "mahākuṣṭha",
+        "visarpa",
+        "kaṇḍū",
+        "śvitra",
+        "dadru",
+        "tvakdoṣa",
+    ),
+    "svasa_kasa_respiratory": ("śvāsa", "kāsa", "hikkā", "pratiśyāya"),
+    "hrdroga_cardiology": ("hṛdroga", "hṛcchūla", "hṛdgraha", "hṛdāmaya"),
+    "unmada_neurology": ("unmāda", "apasmāra", "smṛti", "medhya"),
+    "grahani_arsas_gi": ("grahaṇī", "arśa", "atīsāra", "atisāra", "pravāhikā", "kṛmi"),
+    "vatavyadhi_rheumatology": ("vātavyādhi", "āmavāta", "vātarakta", "śotha", "śūla"),
+    "pandu_kamala_hepatology": ("pāṇḍu", "kāmalā", "yakṛt", "plīhā", "udara"),
 }
 
 ANUPANA_LEXICON: dict[str, tuple[str, ...]] = {
@@ -144,14 +180,17 @@ def _extract_present_keys(
     lexicon: dict[str, tuple[str, ...]],
     *,
     mask_madhu_compounds: bool = False,
+    mask_short_stems: bool = True,
 ) -> list[str]:
     cleaned = text_lower
-    # Mask known non-botanical substrings colliding with short herb stems
-    for excl in (
-        "śvāsā", "śvāsa", "nivāsā", "nivāsa", "upavāsā", "upavāsa", "prāvās",
-        "abalā", "sabalā", "prabalā", "durbalā", "bālā", "bālak", "śabalā",
-    ):
-        cleaned = cleaned.replace(excl, " ")
+    if mask_short_stems:
+        # Mask known non-botanical substrings colliding with short herb stems
+        for excl in (
+            "śvāsā", "śvāsa", "nivāsā", "nivāsa", "upavāsā", "upavāsa", "prāvās",
+            "abalā", "sabalā", "prabalā", "durbalā", "bālā", "bālak", "śabalā",
+            "uvāca", "vācā", "pravāca", "keśarā", "vatsa",
+        ):
+            cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
         for excl_m in ("yaṣṭimadhu", "madhuyaṣṭī", "yaṣṭīmadhu", "madhura", "madhuka", "madhūka"):
             cleaned = cleaned.replace(excl_m, " ")
@@ -166,10 +205,15 @@ def mine_corpora(
     dcs_dir: Path = DCS_DIR,
     raw_dir: Path = RAW_DIR,
 ) -> dict[str, Any]:
-    """Scan all DCS CoNLL-U files and GRETIL medical/rasashastra witnesses with exact FDR statistics."""
+    """Scan all DCS CoNLL-U files (356+) and GRETIL medical/rasashastra witnesses with exact FDR & Rogādhikāra statistics."""
     total_units = 0
+    sloka_windows = 0
     corpus_unit_counts: Counter[str] = Counter()
     herb_counts: Counter[str] = Counter()
+    sloka_herb_counts: Counter[str] = Counter()
+    indication_counts: Counter[str] = Counter()
+    herb_indication_counts: Counter[tuple[str, str]] = Counter()
+    herb_indication_witnesses: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
     pair_counts: Counter[tuple[str, str]] = Counter()
     pair_witnesses: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
     anupana_herb_counts: Counter[tuple[str, str]] = Counter()
@@ -205,21 +249,48 @@ def mine_corpora(
                 if len(pair_witnesses[pair]) < 2:
                     pair_witnesses[pair].append({"corpus": corpus_name, "ref": ref, "text": text[:220]})
 
+    def _process_sloka_window(corpus_name: str, ref: str, text: str) -> None:
+        """Process an independent 2-hemistich Sanskrit śloka window for Rogādhikāra (herb × disease) enrichment."""
+        nonlocal sloka_windows
+        sloka_windows += 1
+        tl = text.lower()
+        herbs = set(_extract_present_keys(tl, DRAVYA_LEXICON))
+        indications = set(_extract_present_keys(tl, ROGADHIKARA_LEXICON, mask_short_stems=False))
+        for ind in indications:
+            indication_counts[ind] += 1
+        for h in herbs:
+            sloka_herb_counts[h] += 1
+            for ind in indications:
+                herb_indication_counts[(h, ind)] += 1
+                if len(herb_indication_witnesses[(h, ind)]) < 2:
+                    herb_indication_witnesses[(h, ind)].append(
+                        {"corpus": corpus_name, "ref": ref, "text": text[:200]}
+                    )
+
     # 1. Scan all DCS CoNLL-U files (skip Sūryasiddhānta astronomical treatise)
     if dcs_dir.exists():
         for folder in sorted(dcs_dir.iterdir()):
             if not folder.is_dir() or "Sūryasiddhānta" in folder.name:
                 continue
             for conllu in sorted(folder.glob("*.conllu")):
-                for sent in parse_dcs_conllu(conllu):
+                sents = parse_dcs_conllu(conllu)
+                for sent in sents:
                     _process_unit(folder.name, f"{conllu.name}#{sent.sent_id}", sent.text)
+                # Non-overlapping 2-sentence śloka pairs reunite hemistich herb lists with phalāśruti indications
+                for idx in range(0, len(sents), 2):
+                    chunk = sents[idx : idx + 2]
+                    joined = " ".join(s.text for s in chunk)
+                    ref = f"{conllu.name}#{chunk[0].sent_id}"
+                    _process_sloka_window(folder.name, ref, joined)
 
     # 2. Scan GRETIL medical & rasaśāstra HTML witnesses
     for gretil_name in ("caraka.htm", "rasahrdayatantra.htm", "rasaratnakara.htm"):
         gpath = raw_dir / gretil_name
         if gpath.exists():
-            for v in parse_gretil_html_verses(gpath):
+            verses = parse_gretil_html_verses(gpath)
+            for v in verses:
                 _process_unit(f"GRETIL:{gretil_name}", v.verse_id, v.cleaned_iast)
+                _process_sloka_window(f"GRETIL:{gretil_name}", v.verse_id, v.cleaned_iast)
 
     # Compute PMI + Exact Fisher Hypergeometric p-values + Benjamini-Hochberg FDR q-values
     raw_pairs: list[dict[str, Any]] = []
@@ -252,6 +323,37 @@ def mine_corpora(
     raw_pairs.sort(key=lambda x: (x["fdr_q_value"], -x["cooccurrence_count"], -x["pmi_bits"]))
     fdr_sig_count = sum(1 for x in raw_pairs if x["statistically_significant_fdr01"])
 
+    # Rogādhikāra (herb × disease indication) Fisher + BH-FDR enrichment over independent śloka windows
+    raw_indications: list[dict[str, Any]] = []
+    sloka_denom = max(sloka_windows, 1)
+    for (h, ind), cnt in herb_indication_counts.items():
+        if cnt < 3:
+            continue
+        ch, ci = sloka_herb_counts[h], indication_counts[ind]
+        p_xy = cnt / sloka_denom
+        p_x = ch / sloka_denom
+        p_y = ci / sloka_denom
+        pmi = math.log2(p_xy / (p_x * p_y)) if (p_x > 0 and p_y > 0) else 0.0
+        p_val = fisher_exact_enrichment_pvalue(sloka_denom, ch, ci, cnt)
+        raw_indications.append(
+            {
+                "herb": h,
+                "indication": ind,
+                "cooccurrence_count": cnt,
+                "pmi_bits": round(pmi, 3),
+                "fisher_p_value": p_val,
+                "witnesses": herb_indication_witnesses[(h, ind)],
+            }
+        )
+    ind_q_vals = _benjamini_hochberg_fdr([x["fisher_p_value"] for x in raw_indications])
+    for item, q in zip(raw_indications, ind_q_vals, strict=False):
+        item["fdr_q_value"] = q
+        item["statistically_significant_fdr01"] = q < 0.01
+        item["statistically_significant_fdr05"] = q < 0.05
+    raw_indications.sort(key=lambda x: (x["fdr_q_value"], -x["cooccurrence_count"], -x["pmi_bits"]))
+    ind_fdr_sig_01 = sum(1 for x in raw_indications if x["statistically_significant_fdr01"])
+    ind_fdr_sig_05 = sum(1 for x in raw_indications if x["statistically_significant_fdr05"])
+
     top_anupana = [
         {"herb": h, "anupana": a, "count": c}
         for (h, a), c in anupana_herb_counts.most_common(25)
@@ -267,11 +369,17 @@ def mine_corpora(
 
     return {
         "total_text_units_scanned": total_units,
+        "sloka_windows_scanned": sloka_windows,
         "corpora_scanned": dict(corpus_unit_counts.most_common()),
         "tested_herb_pairs_min3": len(raw_pairs),
         "fdr_01_significant_pairs": fdr_sig_count,
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(35)],
-        "top_herb_pairs": raw_pairs[:30],
+        "tested_herb_indications_min3": len(raw_indications),
+        "fdr_01_significant_indications": ind_fdr_sig_01,
+        "fdr_05_significant_indications": ind_fdr_sig_05,
+        "indication_totals": dict(indication_counts.most_common()),
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(45)],
+        "top_herb_pairs": raw_pairs[:35],
+        "top_rogadhikara_enrichments": raw_indications[:35],
         "top_anupana_associations": top_anupana,
         "top_vessel_associations": top_vessels,
         "top_shodhana_contexts": top_shodhana,
@@ -358,7 +466,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 169-file FDR corpus mining + minimal synergistic cocktail optimization."""
+    """Execute full 356-file BH-FDR & Rogādhikāra corpus mining + minimal synergistic cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -374,6 +482,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Gokṣurādi Guggulu", ["goksura", "guggulu", "haritaki", "bibhitaka", "amalaki", "pippali", "sunthi"]),
         ("Śigru-Haridrā-Marica-Āmalakī", ["sigru", "haridra", "marica", "amalaki"]),
         ("Śatāvarī-Aśvagandhā-Vidārī-Balā", ["satavari", "asvagandha", "vidari", "bala"]),
+        # Wave 4 portfolios
+        ("Viḍaṅga + Trikaṭu + Mustā", ["vidanga", "pippali", "marica", "sunthi", "musta"]),
+        ("Ṣaḍaṅga / Mustā-Parpaṭa-Bhūnimba-Śuṇṭhī", ["musta", "parpata", "kalamegha", "sunthi"]),
+        ("Khadirāriṣṭa Core (Khadira-Mañjiṣṭhā-Nimba-Triphalā)", ["khadira", "manjistha", "nimba", "haritaki", "amalaki"]),
+        ("Rāsnā-Devadāru-Eraṇḍa-Guggulu", ["rasna", "devadaru", "eranda", "guggulu"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

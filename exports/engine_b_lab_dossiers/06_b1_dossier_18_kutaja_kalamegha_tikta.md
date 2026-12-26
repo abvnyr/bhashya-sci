@@ -1,10 +1,10 @@
-# Lab Validation Dossier #5: Kālamegha + Kuṭaja (Bhūnimba-Vatsaka) — FDR-Mined PMI 7.57 bits (q = 4.1e-8) 100% PAINS-Clean Nanomolar Lead Dyad
+# Lab Validation Dossier #6: Kālamegha + Kuṭaja (Bhūnimba-Vatsaka) — FDR-Mined PMI 7.57 bits (q = 4.1e-8) 100% PAINS-Clean Nanomolar Lead Dyad
 
 - **Claim ID:** `b1_dossier_18_kutaja_kalamegha_tikta` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *bhūnimba-kuṭaja-kvātha* (Kvātha (FDR-Discovered 100% PAINS-Clean Minimal Dyad))
 - **Composite Discovery Score:** `0.8891`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'kālamegha': -0.0, 'kuṭaja': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `71b3a8f1d0932fe789730c9a8369fea7bdc9cc78cbcd1b9328a195fd2c069280`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `a2c888f08b50b3558a1b0df9e31b5580b30f94161683923ac6d066a6c75732b2`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#28) & Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#158) (`AHS Sū 10.28 / Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#28`)

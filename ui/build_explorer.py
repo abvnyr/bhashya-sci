@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.3 (Wave 3)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.4 (Wave 4)</span>
           <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">100% SIDDHANTA · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning zero-axiom Lean 4 proofs, NASA JPL DE441 empirical ΔT(t) eclipses, BH-FDR DCS/GRETIL mining, and RDKit PAINS/ChEMBL + STRING lab dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 36 zero-axiom Lean 4 proofs, 2,087-year NASA JPL DE441 ΔT(t) eclipses, Rogādhikāra BH-FDR corpus mining, and RDKit PAINS/ChEMBL + STRING lab dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>
@@ -163,7 +163,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                   </label>
                   <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5">
                     Search
-                    <input id="ledger-filter-search" type="search" placeholder="conessine, Cakravāla, Mādhava, Dhattūra..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
+                    <input id="ledger-filter-search" type="search" placeholder="colchicine, protopine, Mādhava, Piṅgala, embelin..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
                   </label>
                 </div>
                 <span class="text-xs text-[var(--muted-foreground)]" id="ledger-count-label"></span>
@@ -215,6 +215,28 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                 </div>
               </section>
             </div>
+
+            <!-- Rogādhikāra Disease-Stratified Herb × Indication BH-FDR Table -->
+            <section class="space-y-2.5">
+              <h2 class="text-sm sm:text-base font-semibold" id="rogadhikara-heading">Rogādhikāra Disease-Stratified Herb × Indication Enrichment (BH-FDR)</h2>
+              <div tabindex="0" role="region" aria-labelledby="rogadhikara-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
+                <table class="responsive-grid text-xs">
+                  <caption id="rogadhikara-caption" class="sr-only">Rogādhikāra Herb by Disease Domain BH-FDR Enrichments</caption>
+                  <thead>
+                    <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                      <th scope="col" class="p-2">Dravya</th>
+                      <th scope="col" class="p-2">Disease Domain (Rogādhikāra)</th>
+                      <th scope="col" class="p-2">Śloka Hits</th>
+                      <th scope="col" class="p-2">PMI (bits)</th>
+                      <th scope="col" class="p-2">BH-FDR q</th>
+                      <th scope="col" class="p-2">Status</th>
+                      <th scope="col" class="p-2">Primary Witness</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rogadhikara-tbody" class="divide-y divide-[var(--border)]"></tbody>
+                </table>
+              </div>
+            </section>
           </div>
         </div>
 
@@ -382,6 +404,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       panel.addEventListener("beforematch", () => selectTab(tabs[i]));
     });
 
+    function formatHistYear(y) {
+      const yr = Math.floor(y);
+      return yr <= 0 ? `${1 - yr} BCE` : `${yr} CE`;
+    }
+
     // Dynamic Tab Labels + Header & KPI Strip
     const ledgerData = DATA.discovery_ledger || { total_discoveries: 0, mean_composite_value_index: 0, count_by_tier: {}, discoveries: [] };
     const ledgerEntries = ledgerData.discoveries || [];
@@ -393,8 +420,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const testedPairs = miningCore.tested_herb_pairs_min3 || 0;
     const dtCurve = DATA.delta_t_curve || {};
     const dtSpanLabel = dtCurve.fit_available
-      ? `${Math.floor(dtCurve.year_span_ce[0])}–${Math.floor(dtCurve.year_span_ce[1])} CE · R²=${dtCurve.r_squared.toFixed(4)}`
-      : "346–1898 CE (+ΔT)";
+      ? `${formatHistYear(dtCurve.year_span_ce[0])} – ${formatHistYear(dtCurve.year_span_ce[1])} · R²=${dtCurve.r_squared.toFixed(4)}`
+      : "190 BCE – 1898 CE (+ΔT)";
 
     document.getElementById("tab-ledger").textContent = `Discovery & Value Ledger (${ledgerEntries.length})`;
     document.getElementById("tab-overview").textContent = `Canonical Graph (${DATA.claims.length})`;
@@ -406,7 +433,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const kpis = [
       { label: "Ledger Discoveries", value: ledgerEntries.length, sub: `Mean CVI ${ledgerData.mean_composite_value_index || 0}/100` },
       { label: "Tier 1 High-IP", value: (ledgerData.count_by_tier || {}).TIER_1_HIGH_COMMERCIAL_IP || 0, sub: "PAINS-Clean & Process IP" },
-      { label: "Lean 4 Proofs (A1)", value: byEng.A1 || 0, sub: "0 sorry / 0 axioms" },
+      { label: "Lean 4 Proofs (A1)", value: byEng.A1 || 0, sub: "0 sorry / JSONL benchmark" },
       { label: "DE441 Eclipses (A2)", value: byEng.A2 || 0, sub: dtSpanLabel },
       { label: "Pharma Dossiers (B)", value: totalB, sub: "RDKit PAINS + ChEMBL" },
       { label: "Sanskrit Units Mined", value: totalUnits.toLocaleString(), sub: `${fdrSigPairs}/${testedPairs} pairs q < 0.01` },
@@ -423,8 +450,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const tierDefs = [
       { key: "TIER_1_HIGH_COMMERCIAL_IP", label: "Tier 1 · High Commercial IP", desc: "PAINS-clean leads, minimal cocktails, Śodhana process/QC IP" },
       { key: "TIER_2_TRANSLATIONAL_BIOTECH", label: "Tier 2 · Translational Biotech", desc: "Multi-target leads, regional chemotaxonomy, BH-FDR atlas" },
-      { key: "TIER_3_ACADEMIC_BENCHMARK", label: "Tier 3 · Academic Benchmark", desc: "Zero-axiom Lean 4 formal math proofs & ATP evals" },
-      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: "NASA JPL DE441 1,552-yr Indian eclipse & ΔT(t) fit" },
+      { key: "TIER_3_ACADEMIC_BENCHMARK", label: "Tier 3 · Academic Benchmark", desc: "Zero-axiom Lean 4 formal math proofs & JSONL ATP evals" },
+      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: "NASA JPL DE441 2,087-yr Indian eclipse & ΔT(t) fit" },
     ];
     document.getElementById("ledger-tier-cards").innerHTML = tierDefs.map(td => {
       const grp = ledgerEntries.filter(e => e.value_tier === td.key);
@@ -600,6 +627,33 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       `;
     }).join("");
 
+    const topRog = miningCore.top_rogadhikara_enrichments || [];
+    const slokaWin = miningCore.sloka_windows_scanned || 0;
+    const indSig01 = miningCore.fdr_01_significant_indications || 0;
+    const indSig05 = miningCore.fdr_05_significant_indications || 0;
+    const testedInds = miningCore.tested_herb_indications_min3 || topRog.length;
+    document.getElementById("rogadhikara-heading").textContent =
+      `Rogādhikāra Disease-Stratified Enrichment (${slokaWin.toLocaleString()} Independent Ślokas · ${indSig01} at q<0.01, ${indSig05} at q<0.05 of ${testedInds})`;
+    document.getElementById("rogadhikara-tbody").innerHTML = topRog.slice(0, 14).map(r => {
+      const qStr = typeof r.fdr_q_value === "number" ? r.fdr_q_value.toExponential(2) : "—";
+      const badge = r.statistically_significant_fdr01
+        ? `<span class="font-mono font-semibold text-[var(--success)]">q &lt; 0.01</span>`
+        : (r.statistically_significant_fdr05
+            ? `<span class="font-mono text-[var(--primary)]">q &lt; 0.05</span>`
+            : `<span class="font-mono text-[var(--muted-foreground)]">Suggestive</span>`);
+      return `
+        <tr>
+          <th scope="row" class="p-2 font-mono">${escapeHtml(r.herb)}</th>
+          <td data-label="Disease Domain" class="p-2 font-mono">${escapeHtml(r.indication)}</td>
+          <td data-label="Śloka Hits" class="p-2 font-mono tabular-nums">${r.cooccurrence_count}</td>
+          <td data-label="PMI (bits)" class="p-2 font-mono tabular-nums text-[var(--primary)]">${r.pmi_bits.toFixed(2)}</td>
+          <td data-label="BH-FDR q" class="p-2 font-mono tabular-nums">${escapeHtml(qStr)}</td>
+          <td data-label="Status" class="p-2">${badge}</td>
+          <td data-label="Primary Witness" class="p-2">${escapeHtml((r.witnesses && r.witnesses[0]) ? r.witnesses[0].corpus : "DCS")}</td>
+        </tr>
+      `;
+    }).join("");
+
     // Panel 1: Canonical Graph List + Inspector
     let selectedClaimId = DATA.claims[0]?.claim_id || null;
 
@@ -724,8 +778,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     const a2Claims = DATA.claims.filter(c => c.engine === "A2");
     const spanTxt = dtCurve.fit_available
-      ? `${Math.floor(dtCurve.year_span_ce[0])} CE – ${Math.floor(dtCurve.year_span_ce[1])} CE (${dtCurve.span_years} yrs)`
-      : "346 CE – 1898 CE";
+      ? `${formatHistYear(dtCurve.year_span_ce[0])} – ${formatHistYear(dtCurve.year_span_ce[1])} (${dtCurve.span_years} yrs)`
+      : "190 BCE – 1898 CE";
     document.getElementById("eclipse-heading").textContent = `Engine A2 — ${a2Claims.length} Historical Indian Eclipses Verified on NASA JPL DE441 (${spanTxt})`;
     const dtBanner = document.getElementById("delta-t-banner");
     if (dtCurve.fit_available) {
@@ -737,7 +791,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
         <div class="text-[var(--muted-foreground)] flex flex-wrap gap-x-4 gap-y-1 font-mono">
           <span>Eclipses: ${dtCurve.eclipse_count}</span>
-          <span>Span: ${dtCurve.span_years} yrs (${dtCurve.year_span_ce[0]}–${dtCurve.year_span_ce[1]} CE)</span>
+          <span>Span: ${dtCurve.span_years} yrs (${formatHistYear(dtCurve.year_span_ce[0])} – ${formatHistYear(dtCurve.year_span_ce[1])})</span>
           <span>ΔT Range: ${dtCurve.delta_t_range_sec[0]} s → ${dtCurve.delta_t_range_sec[1]} s</span>
           <span>Max Lon Shift: ${dtCurve.max_longitude_shift_deg}°</span>
           <span>MSH-2016 ref c₂ ≈ ${dtCurve.msh_2016_reference_c2_sec_per_cy2} s/cy²</span>

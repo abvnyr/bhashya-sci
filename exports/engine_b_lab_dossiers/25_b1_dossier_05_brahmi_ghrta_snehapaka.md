@@ -1,10 +1,10 @@
-# Lab Validation Dossier #19: Brāhmī Ghṛta Snehapāka — Lipid-Phase Neurotrophic Extraction Under Preserved Species Uncertainty
+# Lab Validation Dossier #25: Brāhmī Ghṛta Snehapāka — Lipid-Phase Neurotrophic Extraction Under Preserved Species Uncertainty
 
 - **Claim ID:** `b1_dossier_05_brahmi_ghrta_snehapaka` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *brāhmī-ghṛta* (Ghṛta (Snehapāka Lipid Infusion))
 - **Composite Discovery Score:** `0.7885`
 - **Species Uncertainty Bounds:** `[0.4, 0.6]` (Entropies: `{'brāhmī': 0.971, 'pippalī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1b9ff446238d760006951145dbe366d15b30b149ecae6ab00a6905a3ab86fcbf`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1edb5d7143178d011078bd53720d04a08671296002d9b7867f8c17de7942b569`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26) (`AH Uttarasthāna 6.23`)

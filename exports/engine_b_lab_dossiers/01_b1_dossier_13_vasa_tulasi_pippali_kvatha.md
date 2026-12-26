@@ -4,7 +4,7 @@
 - **Formulation:** *vāsā-tulasī-pippalī-svarasa* (Puṭapāka Svarasa + Madhu Anupāna)
 - **Composite Discovery Score:** `0.9432`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'vāsā': -0.0, 'tulasī': -0.0, 'pippalī': -0.0, 'yaṣṭimadhu': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `6817d8bc28a8946bbe75c433edc480721294538a79ee8d7b5656f860a90f15d9`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c5883a7bdc297d41bdba418c0470f705e0ffb6654027aa8216e6dce881e3c28e`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Śārṅgadharasaṃhitā Madhyama 1.7–9 (Vāsā Puṭapāka / Svarasa) & Bhāvaprakāśa (`ŚdhSaṃh Madhyama 1.7–9 (Vāsā Svarasa + Madhu + Pippalī)`)
@@ -14,11 +14,11 @@
 Steamed leaf extraction (puṭapāka/svarasa) of Justicia adhatoda delivers vasicine/vasicinone (the historical lead scaffold for bromhexine & ambroxol; ADRB2/ACHE) combined with Ocimum tenuiflorum (eugenol/ursolic acid; TRPV1/STAT3) and Pippalī piperine (CYP3A4/ABCB1) in honey anupāna (26 verified STRING PPI edges).
 
 ## Target, PPI & Medicinal Chemistry Triage
-- **Unique Human Targets (15):** ABCB1, ACHE, ADRB2, AKT1, CASP3, CYP3A4, GSTP1, IL6, NFKB1, PTGS2, SOD1, STAT3, TNF, TRPV1, UGT1A1
+- **Unique Human Targets (16):** ABCB1, ACHE, ADRB2, AKT1, CASP3, CYP3A4, GSTP1, IL6, NFKB1, PTGS2, SOD1, STAT3, TNF, TRPV1, TYR, UGT1A1
 - **High-Confidence PPI Edges:** 26
 - **Mean RDKit QED:** 0.6453
 - **RDKit PAINS-Free Ratio:** `100%` (Clean Leads: `vasicine, vasicinone, eugenol, ursolic_acid, piperine, piperlongumine, glabridin` | PAINS Watch: `None (100% PAINS-Clean)`)
-- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** ursolic_acid (`CHEMBL169`) — `pChEMBL 9.12` (IC50 ≈ 0.76 nM on Nuclear receptor ROR-gamma)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** ursolic_acid (`CHEMBL169`) — `pChEMBL 9.12` (IC50 ≈ 0.76 nM on Nuclear receptor ROR-gamma (RORC))
 - **RDKit Śodhana Chemical Detoxification Verified:** False
 
 ## Recommended Wet-Lab Ablation Controls

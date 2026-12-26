@@ -1,10 +1,10 @@
-# Lab Validation Dossier #7: Aṣṭāṅgahṛdaya Tikta Quartet (Kālamegha + Nimba + Kaṭukī + Guḍūcī) — RNF114 PROTAC + NOX2 + FABP4/PPARG Axis
+# Lab Validation Dossier #11: Aṣṭāṅgahṛdaya Tikta Quartet (Kālamegha + Nimba + Kaṭukī + Guḍūcī) — RNF114 PROTAC + NOX2 + FABP4/PPARG Axis
 
 - **Claim ID:** `b1_dossier_19_bhunimba_nimba_katuki_tikta` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *bhūnimba-nimbādi-tikta-kvātha* (Kvātha (Bitter Hepatoprotective / Metabolic Quartet))
 - **Composite Discovery Score:** `0.8474`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'kālamegha': -0.0, 'nimba': -0.0, 'kaṭukī': -0.0, 'guḍūcī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `9167b844922030076744d85eced6cdd9d4997337b0695b65cbbe1f31c77d7e88`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `469b43fd142be4ae02348f8cd8d95a4636b4e0f640f81bd1ba7a3b9c687553cd`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#28) (`AHS Sū 10.28 / Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#28`)

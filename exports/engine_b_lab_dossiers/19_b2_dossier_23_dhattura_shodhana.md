@@ -1,10 +1,10 @@
-# Lab Validation Dossier #14: Dhattūra (Datura metel) Śodhana — Alkaline & Thermal Tropane Ester Hydrolysis (Atropine → Tropine, ΔMW = -148.16 Da)
+# Lab Validation Dossier #19: Dhattūra (Datura metel) Śodhana — Alkaline & Thermal Tropane Ester Hydrolysis (Atropine → Tropine, ΔMW = -148.16 Da)
 
 - **Claim ID:** `b2_dossier_23_dhattura_shodhana` (`B2` / `SHODHANA_DETOXIFICATION`)
 - **Formulation:** *śuddha-dhattūra* (Upaviṣa Śodhana (Alkaline-Thermal Tropane Ester Hydrolysis))
 - **Composite Discovery Score:** `0.7947`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'dhattūra': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `20a587c22a3d8a1d28b19f36afbcb90f1aa077bd31183b1844a158f10206e47c`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `84e9dedc646f92ccbacffaf0840c86e06158bc4f5dcdc9133116b2f25c0b60bb`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205) & Rasataraṅgiṇī Ch. 24.343–347 (`BhPr 6.8.205 / Rasataraṅgiṇī 24.343 / Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205`)

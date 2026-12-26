@@ -1,10 +1,10 @@
-# Lab Validation Dossier #6: Pañcakola Core (Citraka + Pippalī + Śuṇṭhī) — Corpus-Mined High-PMI (4.76 bits) Plumbagin + Piperine Synergy
+# Lab Validation Dossier #10: Pañcakola Core (Citraka + Pippalī + Śuṇṭhī) — Corpus-Mined High-PMI (4.76 bits) Plumbagin + Piperine Synergy
 
 - **Claim ID:** `b1_dossier_14_panchakola_citraka_pippali` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *pañcakola-citraka-pippalī-cūrṇa* (Cūrṇa (Empirically Mined High-PMI Bioenhanced Triad))
 - **Composite Discovery Score:** `0.8687`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'citraka': -0.0, 'pippalī': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `049ffbcede8cdf0ad9ac5310122dbdadfd2b55b411f851e15f18d4642144c749`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `fe207d73c5fcc3dd0c81ccf12eda351762ea1933d6d66b470df60927507c9c03`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73) & Madanapālanighaṇṭu (Madanapālanighaṇṭu-0000-MPālNigh, Abhayādivarga-2430.conllu#235) (`BhPr 6.2.73 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#73`)

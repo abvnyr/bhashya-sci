@@ -1,10 +1,10 @@
-# Lab Validation Dossier #12: Rāsnā-Guḍūcī-Śuṇṭhī-Guggulu Kvātha — 3-Taxon Regional Disambiguation Converging on Flavonoid NFKB1/PTGS2/MAPK14
+# Lab Validation Dossier #16: Rāsnā-Guḍūcī-Śuṇṭhī-Guggulu Kvātha — 3-Taxon Regional Disambiguation Converging on Flavonoid NFKB1/PTGS2/MAPK14
 
 - **Claim ID:** `b1_dossier_12_rasna_saptaka_kvatha` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *rāsnā-guḍūcī-guggulu-kvātha* (Kvātha (Anti-Inflammatory Decoction with Multi-Taxon Disambiguation))
 - **Composite Discovery Score:** `0.8104`
 - **Species Uncertainty Bounds:** `[0.15, 0.5]` (Entropies: `{'rāsnā': 1.4406, 'guḍūcī': -0.0, 'śuṇṭhī': -0.0, 'guggulu': 0.7602}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `37d4772fc4071732e8c661928c62bea830f1db4c5e05d4b85d8cc7377393c025`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `394e6a3e06d8971440d407192e3d342376d1d4769356df8e31a069a2409e2dcd`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#164) & Śārṅgadharasaṃhitā Madhyama 2 (`BhPr 6.2.164 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#164`)

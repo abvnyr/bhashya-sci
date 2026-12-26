@@ -1,10 +1,10 @@
-# Lab Validation Dossier #22: Triphalā Aqueous Decoction — Polyphenol-Tannin (Gallic/Ellagic/Ethyl Gallate) Network Synergy
+# Lab Validation Dossier #30: Triphalā Aqueous Decoction — Polyphenol-Tannin (Gallic/Ellagic/Ethyl Gallate) Network Synergy
 
 - **Claim ID:** `b1_dossier_03_triphala_kvatha_polyphenol` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *triphalā-kvātha* (Kvātha (Iron-Vessel Polyphenol Decoction))
 - **Composite Discovery Score:** `0.6919`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'harītakī': -0.0, 'bibhītaka': -0.0, 'āmalakī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `4677b65a4ee9a7b809493773be39a2e108e4c3d6be8fa8e15469ed1ef873eb25`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `6dd071e3d01022c0ec95a9d8887cd4860b8e28e13199fd969459ad2e10133b5f`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#43) (`Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#43`)

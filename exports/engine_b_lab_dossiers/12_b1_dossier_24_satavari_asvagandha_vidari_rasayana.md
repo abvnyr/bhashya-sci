@@ -1,10 +1,10 @@
-# Lab Validation Dossier #8: Śatāvarī + Aśvagandhā + Vidārī + Balā Rasāyana — 100% PAINS-Clean Dual-Ambiguity Endocrine/Adaptogen Network (41 PPI Edges)
+# Lab Validation Dossier #12: Śatāvarī + Aśvagandhā + Vidārī + Balā Rasāyana — 100% PAINS-Clean Dual-Ambiguity Endocrine/Adaptogen Network (41 PPI Edges)
 
 - **Claim ID:** `b1_dossier_24_satavari_asvagandha_vidari_rasayana` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *śatāvarī-vidārī-aśvagandhā-rasāyana* (Kṣīrapāka + Ghṛta Rasāyana (Endocrine / Adaptogenic Complex))
 - **Composite Discovery Score:** `0.8369`
 - **Species Uncertainty Bounds:** `[0.15, 0.55]` (Entropies: `{'śatāvarī': -0.0, 'aśvagandhā': -0.0, 'vidārī': 0.9341, 'balā': 1.406}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c70c9fa1853cad6d749f175676f6261ef4caca7e19ce6964f3b4a9cd227c8b68`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `5c36e19892a5bb664da376cb5c46846a1f2b150f541019910a2621f2364fc8a4`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#85) (`AHS Sū 6.85 & 10.24 / Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#85`)

@@ -1,10 +1,10 @@
-# Lab Validation Dossier #13: Ārogyavardhinī Core Botanicals (Kaṭukī + Nimba + Triphalā + Citraka) — NOX2/CYBB + NFKB1/STAT3 Hepatoprotection
+# Lab Validation Dossier #17: Ārogyavardhinī Core Botanicals (Kaṭukī + Nimba + Triphalā + Citraka) — NOX2/CYBB + NFKB1/STAT3 Hepatoprotection
 
 - **Claim ID:** `b1_dossier_10_arogyavardhini_katuki_nimba` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *ārogyavardhinī-kāṣṭhauṣadhi-yoga* (Bhāvanā Vaṭī (Juice-Triturated Botanical Core))
 - **Composite Discovery Score:** `0.8012`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'kaṭukī': -0.0, 'nimba': -0.0, 'āmalakī': -0.0, 'harītakī': -0.0, 'bibhītaka': -0.0, 'citraka': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `ff8bfcca771f9064363271ff8363919068a2664c94c8510cff42059841886878`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `00b49e220ab539c6610c0a8c98430420ef258c4409bddff316efed8551b81732`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasaratnasamuccaya Ch. 20.87–93 & Bhāvaprakāśa (Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#48) (`RRS 20.87–93 / Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#48`)

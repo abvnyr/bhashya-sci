@@ -19,10 +19,12 @@ from schemas.provenance import VerifierKind
 
 
 def _parse_year_from_utc(utc_iso: str) -> float:
-    """Extract approximate decimal CE year from ISO UTC timestamp (handles 3- or 4-digit years)."""
-    date_part = utc_iso.split("T", 1)[0]
-    parts = date_part.split("-")
-    year = int(parts[0])
+    """Extract approximate decimal astronomical year from ISO UTC timestamp (supports BCE '-189-03-11')."""
+    date_part = utc_iso.split("T", 1)[0].strip()
+    sign = -1 if date_part.startswith("-") else 1
+    unsigned = date_part[1:] if sign == -1 else date_part
+    parts = unsigned.split("-")
+    year = sign * int(parts[0])
     month = int(parts[1]) if len(parts) > 1 else 6
     day = int(parts[2]) if len(parts) > 2 else 15
     return year + (month - 1) / 12.0 + (day - 1) / 365.25

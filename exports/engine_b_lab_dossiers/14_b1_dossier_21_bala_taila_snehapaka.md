@@ -1,10 +1,10 @@
-# Lab Validation Dossier #10: Balā Taila Snehapāka — 3-Taxon Sida Disambiguation (H=1.40 bits) & PAINS-Clean Transdermal Alkaloid Oil
+# Lab Validation Dossier #14: Balā Taila Snehapāka — 3-Taxon Sida Disambiguation (H=1.40 bits) & PAINS-Clean Transdermal Alkaloid Oil
 
 - **Claim ID:** `b1_dossier_21_bala_taila_snehapaka` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *balā-taila* (Taila (Milk-Sesame Oil Snehapāka Lipid Extraction))
 - **Composite Discovery Score:** `0.8316`
 - **Species Uncertainty Bounds:** `[0.15, 0.55]` (Entropies: `{'balā': 1.406, 'gokṣura': -0.0, 'punarnavā': 0.9341}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `05087bd4b9e5d011e31f0a344378cabd719b88be5414a631b6e9bcd4b6d21aa8`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `9df71ef213e7c4c16043da438925fbaa4e927483e8b2c54fdd7732caadbc6a7b`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Carakasaṃhitā (Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#12) & Aṣṭāṅgahṛdaya Vātavyādhi (Balā Taila) (`CS Sū 2.12 / AH Ci 21 / Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#12`)

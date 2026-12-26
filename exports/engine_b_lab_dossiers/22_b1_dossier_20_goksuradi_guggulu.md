@@ -1,10 +1,10 @@
-# Lab Validation Dossier #17: Gokṣurādi Guggulu — 7→3 Herb Minimal Compression (57% Cut, +24 PPI Lift) & NR1H4/NR1I2 + NOS3 Synergy
+# Lab Validation Dossier #22: Gokṣurādi Guggulu — 7→3 Herb Minimal Compression (57% Cut, +24 PPI Lift) & NR1H4/NR1I2 + NOS3 Synergy
 
 - **Claim ID:** `b1_dossier_20_goksuradi_guggulu` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *gokṣurādi-guggulu* (Guggulu Vaṭī (Gokṣura-Decoction Purified Resin Pill))
 - **Composite Discovery Score:** `0.7912`
 - **Species Uncertainty Bounds:** `[0.22, 0.78]` (Entropies: `{'gokṣura': -0.0, 'guggulu': 0.7602, 'harītakī': -0.0, 'bibhītaka': -0.0, 'āmalakī': -0.0, 'pippalī': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `e9080292ce1c666a62655250be48db3fb6d5db3203844e0ee05c1595c3546345`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `cc5b8c26ac9090294c3c9155a9c534cd6d68a90becd407b5cb873189cf1aa0fd`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#25) & Śārṅgadharasaṃhitā Madhyama 7.84–87 (`ŚdhSaṃh Madhyama 7.84 / Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#25`)

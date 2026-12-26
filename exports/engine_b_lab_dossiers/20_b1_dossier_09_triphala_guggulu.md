@@ -1,10 +1,10 @@
-# Lab Validation Dossier #16: Triphalā Guggulu — FXR (NR1H4) Antagonist + Piperine Bioenhancement & Polyphenol Synergy
+# Lab Validation Dossier #20: Triphalā Guggulu — FXR (NR1H4) Antagonist + Piperine Bioenhancement & Polyphenol Synergy
 
 - **Claim ID:** `b1_dossier_09_triphala_guggulu` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *triphalā-guggulu* (Guggulu Vaṭī (Decoction-Purified Oleo-Gum Resin Pill))
 - **Composite Discovery Score:** `0.7928`
 - **Species Uncertainty Bounds:** `[0.22, 0.78]` (Entropies: `{'guggulu': 0.7602, 'pippalī': -0.0, 'harītakī': -0.0, 'bibhītaka': -0.0, 'āmalakī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `16beef45207c8ad7b5f3a5011a70d9122c29288a565946d5a90f5178c2d9b304`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `e986043103ed8b3e364807633239c95ca31773baf3a5d5e77cd3a3a0af64a1dd`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#32) & Śārṅgadharasaṃhitā Madhyama 7.82–83 (`ŚdhSaṃh Madhyama 7.82 / Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#32`)
