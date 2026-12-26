@@ -14,12 +14,14 @@ from schemas.provenance import VerifierArtifact, VerifierKind, VerifierStatus, s
 from verifiers.chemo.connectors import IMPPATConnector, StringPPIConnector
 from verifiers.chemo.medchem import summarize_formulation_medchem
 
-# SMARTS patterns for carboxylate esters, carboxylic acids, methyl ethers, hydroxyls, & glycosidic acetals (Śodhana transforms)
+# SMARTS patterns for carboxylate esters, carboxylic acids, methyl ethers, hydroxyls, glycosidic acetals, & thioglycoside/isothiocyanate transforms
 _ESTER_SMARTS = Chem.MolFromSmarts("[#6][CX3](=O)[OX2H0][#6]")
 _CARBOXYL_SMARTS = Chem.MolFromSmarts("[CX3](=O)[OX2H1]")
 _METHOXY_SMARTS = Chem.MolFromSmarts("[OX2]([CH3])[#6]")
 _HYDROXYL_SMARTS = Chem.MolFromSmarts("[OX2H1][#6]")
 _ACETAL_SMARTS = Chem.MolFromSmarts("[CX4;!$(C=O)]([OX2])[OX2]")
+_THIOGLYCOSIDE_SMARTS = Chem.MolFromSmarts("[CX4;!$(C=O)]([SX2])[OX2]")
+_ISOTHIOCYANATE_SMARTS = Chem.MolFromSmarts("[NX2]=[CX2]=[SX1]")
 
 
 class ChemoVerifier:
@@ -52,6 +54,12 @@ class ChemoVerifier:
         methoxy_matches = mol.GetSubstructMatches(_METHOXY_SMARTS) if _METHOXY_SMARTS else ()
         hydroxyl_matches = mol.GetSubstructMatches(_HYDROXYL_SMARTS) if _HYDROXYL_SMARTS else ()
         acetal_matches = mol.GetSubstructMatches(_ACETAL_SMARTS) if _ACETAL_SMARTS else ()
+        thioglycoside_matches = (
+            mol.GetSubstructMatches(_THIOGLYCOSIDE_SMARTS) if _THIOGLYCOSIDE_SMARTS else ()
+        )
+        isothiocyanate_matches = (
+            mol.GetSubstructMatches(_ISOTHIOCYANATE_SMARTS) if _ISOTHIOCYANATE_SMARTS else ()
+        )
 
         lipinski_violations = sum(
             [mw > 500.0, logp > 5.0, hbd > 5, hba > 10]
@@ -74,6 +82,8 @@ class ChemoVerifier:
             "methoxy_group_count": len(methoxy_matches),
             "hydroxyl_group_count": len(hydroxyl_matches),
             "acetal_group_count": len(acetal_matches),
+            "thioglycoside_group_count": len(thioglycoside_matches),
+            "isothiocyanate_group_count": len(isothiocyanate_matches),
         }
 
     def verify_shodhana_hydrolysis(
@@ -84,7 +94,7 @@ class ChemoVerifier:
         product_name: str,
         product_smiles: str,
     ) -> VerifierArtifact:
-        """Verify chemically that a Śodhana product reflects de-esterification, decarboxylation, enol-ether O-demethylation, glycosidic acetal cleavage, or thermal ether ring-opening isomerization."""
+        """Verify chemically that a Śodhana/Saṃskāra product reflects de-esterification, decarboxylation, enol-ether O-demethylation, glycosidic/lignan acetal cleavage, thermal ether ring-opening isomerization, or thioglycoside myrosinase isothiocyanate activation."""
         input_payload = {
             "parent_name": parent_name,
             "parent_smiles": parent_smiles,
@@ -107,6 +117,13 @@ class ChemoVerifier:
             hba_delta = parent_desc["hba"] - product_desc["hba"]
             ring_delta = parent_desc["ring_count"] - product_desc["ring_count"]
             hbd_gain = product_desc["hbd"] - parent_desc["hbd"]
+            thioglycoside_delta = (
+                parent_desc["thioglycoside_group_count"] - product_desc["thioglycoside_group_count"]
+            )
+            isothiocyanate_gain = (
+                product_desc["isothiocyanate_group_count"]
+                - parent_desc["isothiocyanate_group_count"]
+            )
 
             is_ester_hydrolysis = (mw_delta > 0.0) and (ester_delta >= 1)
             is_decarboxylation = (mw_delta > 0.0) and (carboxyl_delta >= 1)
@@ -127,12 +144,18 @@ class ChemoVerifier:
                 and (hydroxyl_gain >= 1)
                 and (hbd_gain >= 1)
             )
+            is_thioglycoside_activation = (
+                (mw_delta >= 150.0)
+                and (thioglycoside_delta >= 1)
+                and (isothiocyanate_gain >= 1)
+            )
             passed = (
                 is_ester_hydrolysis
                 or is_decarboxylation
                 or is_enol_ether_demethylation
                 or is_acetal_deglycosylation
                 or is_ether_ring_opening_isomerization
+                or is_thioglycoside_activation
             )
             transform_kind = (
                 "ester_hydrolysis"
@@ -149,7 +172,11 @@ class ChemoVerifier:
                             else (
                                 "ether_ring_opening_isomerization"
                                 if is_ether_ring_opening_isomerization
-                                else "unconfirmed"
+                                else (
+                                    "thioglycoside_isothiocyanate_activation"
+                                    if is_thioglycoside_activation
+                                    else "unconfirmed"
+                                )
                             )
                         )
                     )
@@ -166,6 +193,8 @@ class ChemoVerifier:
                 "hydroxyl_groups_gained": hydroxyl_gain,
                 "acetal_groups_cleaved": acetal_delta,
                 "rings_opened": ring_delta,
+                "thioglycoside_groups_cleaved": thioglycoside_delta,
+                "isothiocyanate_groups_formed": isothiocyanate_gain,
                 "transformation_type": transform_kind,
                 "hydrolysis_confirmed": passed,
             }
@@ -186,7 +215,7 @@ class ChemoVerifier:
                 )
             elif is_acetal_deglycosylation:
                 summary = (
-                    f"RDKit verified Śodhana glycosidic acetal deglycosylation {parent_name} → {product_name} "
+                    f"RDKit verified Śodhana glycosidic/lignan acetal cleavage {parent_name} → {product_name} "
                     f"(ΔMW = -{mw_delta:.3f} Da, -{acetal_delta} acetal/ketal center(s), -{hba_delta} HBA)."
                 )
             elif is_ether_ring_opening_isomerization:
@@ -194,15 +223,20 @@ class ChemoVerifier:
                     f"RDKit verified Śodhana thermal ether ring-opening isomerization {parent_name} → {product_name} "
                     f"(isomeric ΔMW = 0.000 Da, {parent_desc['formula']}, -{ring_delta} cyclic ether ring, +{hydroxyl_gain} allylic -OH)."
                 )
+            elif is_thioglycoside_activation:
+                summary = (
+                    f"RDKit verified classical Saṃskāra thioglycoside → isothiocyanate activation {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.3f} Da, -{thioglycoside_delta} S-glycoside, +{isothiocyanate_gain} -N=C=S)."
+                )
             else:
                 summary = (
-                    f"RDKit did NOT confirm ester hydrolysis, decarboxylation, O-demethylation, acetal deglycosylation, or ether ring-opening isomerization for {parent_name} → {product_name} "
-                    f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta}, carboxyl_delta={carboxyl_delta}, acetal_delta={acetal_delta}, ring_delta={ring_delta})."
+                    f"RDKit did NOT confirm any of the 6 Śodhana/Saṃskāra reaction classes for {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta}, carboxyl_delta={carboxyl_delta}, acetal_delta={acetal_delta}, ring_delta={ring_delta}, thio_delta={thioglycoside_delta})."
                 )
             return VerifierArtifact(
                 artifact_id=artifact_id,
                 verifier=VerifierKind.RDKIT_CHEMO,
-                verifier_version="rdkit-chemo-0.5.0",
+                verifier_version="rdkit-chemo-0.6.0",
                 status=VerifierStatus.PASSED if passed else VerifierStatus.FAILED,
                 input_hash=input_hash,
                 output_hash=sha256_canonical(out_payload),

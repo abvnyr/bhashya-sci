@@ -40,6 +40,8 @@ KNOWN_AMBIGUOUS_DRAVYAS: frozenset[str] = frozenset(
         "sariva",
         "satapuspa",
         "sahacara",
+        "sarsapa",
+        "bhumyamalaki",
     }
 )
 

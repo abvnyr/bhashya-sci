@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-vārāhīkanda-vidārī-rasāyana* (Thermal Svedana Śodhana + Rasāyana Kvātha (Spirostanol Acetal Deglycosylation))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[0.35, 0.65]` (Entropies: `{'vārāhī': -0.0, 'vidārī': 0.9341, 'gokṣura': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1356963b79a65ce3ef0c484337e17158099749023d81225bb8773a93f21613f8`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `f33b9d03a7c3932fb2e1aafcafeb9b2adab78d8556990f44c6a9ff8b35c74b3f`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Ci. 11 (Aṣṭāṅgahṛdayasaṃhitā-0062-AHS, Cikitsitasthāna, 11-4301.conllu#22) & Suśruta Ci. 27 (Vārāhīkanda / Dioscorea bulbifera Thermal Svedana–Kvātha Saponin Detoxification) (`AHS Ci. 11 / Suśruta Ci. 27 / Aṣṭāṅgahṛdayasaṃhitā-0062-AHS, Cikitsitasthāna, 11-4301.conllu#22`)

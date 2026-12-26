@@ -4,8 +4,8 @@ A self-branching, adversarially verified multi-agent research platform that trea
 
 ## Dual-Engine Architecture
 
-- **Engine A — Mathematics & Astronomy (Calibration & Academic Prestige Engine):** Auto-formalizes Sanskrit and Malayalam mathematical derivations (*Baudhāyana Śulbasūtra*, *Bakhshālī Manuscript*, *Āryabhaṭīya*, *Brāhmasphuṭasiddhānta*, *Līlāvatī*, *Tantrasaṅgraha*, *Yuktibhāṣā*, *Kriyākramakarī*) into zero-axiom **Lean 4** / **SymPy** proofs (**150 theorems — Sesquicentennial Milestone!**), and cross-correlates historical Indian solar and total lunar eclipse records against **NASA JPL DE440/DE441** ephemerides to reconstruct secular Earth-rotation $\Delta T(t)$ across **5,393 years** (`3497 BCE – 1898 CE`, `220` records, max shift `381.94°` > 1 full Earth rotation, $R^2 = 0.999971$, $c_2 = 32.999\text{ s/cy}^2$).
-- **Engine B — Ethnopharmacology & Pharmaceutics (Scientific Discovery & Commercial IP Engine):** Parses classical pharmaceutic and toxicological texts (*Caraka Saṃhitā*, *Suśruta Saṃhitā*, *Aṣṭāṅgahṛdaya*, *Śārṅgadhara Saṃhitā*, *Rasataraṅgiṇī*, *Rasaratnasamuccaya*) into directed **state-transition Protocol Graphs** (**96 dossiers**, **125 *dravyas***, **1,340** BH-FDR herb pairs), preserves probability-weighted botanical species distributions via *Nighaṇṭus*, and maps formulations onto modern chemoinformatics and PPI networks (RDKit PAINS/Brenk/SMARTS, PubChem, ChEMBL v37, STRING v12.5).
+- **Engine A — Mathematics & Astronomy (Calibration & Academic Prestige Engine):** Auto-formalizes Sanskrit and Malayalam mathematical derivations (*Baudhāyana Śulbasūtra*, *Bakhshālī Manuscript*, *Āryabhaṭīya*, *Brāhmasphuṭasiddhānta*, *Līlāvatī*, *Tantrasaṅgraha*, *Yuktibhāṣā*, *Kriyākramakarī*) into zero-axiom **Lean 4** / **SymPy** proofs (**165 theorems — Full 10-Order Quadrature Decade $\sum k^1..\sum k^{10}$ & 20-Case Cakravāla!**), and cross-correlates historical Indian solar and total lunar eclipse records against **NASA JPL DE440/DE441** ephemerides to reconstruct secular Earth-rotation $\Delta T(t)$ across **5,802 years** (`3906 BCE – 1898 CE`, `240` records, smashing $\Delta T > 106,352\text{ s}$ / `443.14°`, $R^2 = 0.999978$, $c_2 = 32.913\text{ s/cy}^2$).
+- **Engine B — Ethnopharmacology & Pharmaceutics (Scientific Discovery & Commercial IP Engine):** Parses classical pharmaceutic and toxicological texts (*Caraka Saṃhitā*, *Suśruta Saṃhitā*, *Aṣṭāṅgahṛdaya*, *Śārṅgadharasaṃhitā*, *Rasataraṅgiṇī*, *Rasaratnasamuccaya*) into directed **state-transition Protocol Graphs** (**104 dossiers — Century Milestone!**, **135 *dravyas***, **206 unique RDKit SMILES**, **1,612** BH-FDR herb pairs), preserves probability-weighted botanical species distributions via *Nighaṇṭus*, and maps formulations onto modern chemoinformatics and PPI networks (RDKit PAINS/Brenk/SMARTS, PubChem, ChEMBL v37, STRING v12.5).
 
 ## Non-Negotiable Epistemic Invariants
 
@@ -25,11 +25,11 @@ uv run pytest -v
 
 ## Documentation & Living Outputs
 
-- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 471 scored discoveries across 4 value tiers, mean CVI 80.90/100)
-- [Project Status & Wave 12 Scoreboard](PROJECT_STATUS.md)
-- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (150 zero-axiom Sanskrit-to-Lean4 tasks + automated verifier audit harness [`evals/lean4_benchmark_eval.py`](evals/lean4_benchmark_eval.py))
-- [Unified 17-Mechanism / 5-Class Śodhana Chemistry Atlas](exports/shodhana_chemistry_atlas.json) (RDKit SMARTS/topology + ChEMBL v37 detoxification, isomerization & triple bio-activation proofs across 17 classical *Saṃskāra*/*Śodhana* protocols)
-- [Interactive Provenance Explorer v1.2](ui/provenance_explorer.html)
+- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 514 scored discoveries across 4 value tiers, mean CVI 81.06/100)
+- [Project Status & Wave 13 Scoreboard](PROJECT_STATUS.md)
+- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (165 zero-axiom Sanskrit-to-Lean4 tasks + automated verifier audit harness [`evals/lean4_benchmark_eval.py`](evals/lean4_benchmark_eval.py))
+- [Unified 19-Mechanism / 6-Class Śodhana Chemistry Atlas](exports/shodhana_chemistry_atlas.json) (RDKit SMARTS/topology + ChEMBL v37 detoxification, isomerization & 5 bio-activation proofs across 19 classical *Saṃskāra*/*Śodhana* protocols, including 6th class `thioglycoside_isothiocyanate_activation`)
+- [Interactive Provenance Explorer v1.3](ui/provenance_explorer.html)
 - [Architecture](docs/architecture.md)
 - [Epistemic Standards](docs/epistemic_standards.md)
 - [Corpus Licenses & Audit](docs/corpus_licenses.md)

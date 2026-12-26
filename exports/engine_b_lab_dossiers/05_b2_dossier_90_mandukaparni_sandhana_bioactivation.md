@@ -4,7 +4,7 @@
 - **Formulation:** *maṇḍūkaparṇī-dhātakī-medhya-sandhāna* (Thermal Kvātha + Dhātakī Sandhāna Bio-Activation (C-28 Triterpene Ester Hydrolysis))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[0.4, 0.6]` (Entropies: `{'brāhmī': 0.971, 'dhātakī': -0.0, 'yaṣṭimadhu': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `12f42bfe4fcf11469ac60978eb80af9375287d5326502bbc30a4dc81dd8638d5`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `60dfb725578bef2896da4cf8fe2da88b92ed74d50034607a0ed34ce8ebeef188`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Utt. 39 (Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#44) & Śārṅgadhara Sandhāna (Maṇḍūkaparṇī / Centella asiatica + Dhātakī Ester-Hydrolysis Bio-Activation) (`AHS Utt. 39 / Caraka Ci. 1.3.30 / Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#44`)

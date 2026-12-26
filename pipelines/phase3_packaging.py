@@ -217,6 +217,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "sinigrin allyl isothiocyanate myrosinase Brassica juncea",
+                max_results=2,
+                extra_keywords=["sinigrin", "isothiocyanate", "Brassica", "MIF", "TRPA1"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "sesamolin sesamol Sesamum indicum roasting antioxidant",
+                max_results=2,
+                extra_keywords=["sesamolin", "sesamol", "Sesamum", "HMOX1", "NFE2L2"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -353,7 +367,7 @@ def export_engine_a_benchmark(
         json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    span_str = "3497 BCE – 1898 CE"
+    span_str = "3906 BCE – 1898 CE"
     fit_line = ""
     if dt_report.get("fit_available"):
         y0, y1 = dt_report["year_span_ce"]

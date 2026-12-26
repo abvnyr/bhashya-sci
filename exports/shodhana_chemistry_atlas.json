@@ -1,17 +1,18 @@
 {
-  "atlas_version": "bhashya-sci-shodhana-atlas-v3.3",
-  "mechanisms_verified": 17,
-  "mechanisms_total": 17,
-  "reaction_classes_total": 5,
+  "atlas_version": "bhashya-sci-shodhana-atlas-v3.4",
+  "mechanisms_verified": 19,
+  "mechanisms_total": 19,
+  "reaction_classes_total": 6,
   "all_verified": true,
   "transformation_class_counts": {
     "ester_hydrolysis": 9,
     "thermal_decarboxylation": 2,
     "enol_ether_demethylation": 1,
-    "acetal_deglycosylation": 4,
-    "ether_ring_opening_isomerization": 1
+    "acetal_deglycosylation": 5,
+    "ether_ring_opening_isomerization": 1,
+    "thioglycoside_isothiocyanate_activation": 1
   },
-  "mean_mw_loss_da": 148.976,
+  "mean_mw_loss_da": 159.213,
   "mechanisms": [
     {
       "pharmacological_direction": "detoxification",
@@ -40,6 +41,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 2.707,
       "product_clogp": 2.136,
       "parent_qed": 0.4174,
@@ -53,9 +56,9 @@
       "parent_human_hits_gte5": 0,
       "product_human_hits_gte5": 0,
       "pchembl_drop": 0.0,
-      "parent_top_target": "Documented Upaviṣa toxin",
+      "parent_top_target": "Documented Upaviṣa / prodrug",
       "product_top_target": "Post-Śodhana product",
-      "verifier_output_hash": "5fc67801ef6e254d11a915a8325308544b3d66faf9cf3b5c2fd4a13d2a085836"
+      "verifier_output_hash": "e20d24a09040271b7b1644bbc8f27c554bea8dc500492b246f98a4cb57061cee"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -84,6 +87,8 @@
       "hydroxyl_groups_gained": -1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 6.724,
       "product_clogp": 6.354,
       "parent_qed": 0.3457,
@@ -99,7 +104,7 @@
       "pchembl_drop": 5.66,
       "parent_top_target": "SUMO-activating enzyme SAE1 & PPARA",
       "product_top_target": "Post-Śodhana product",
-      "verifier_output_hash": "f06e7580792d603f28a8e8e16a26318d67aea79759a71940e5c1cacc361871e1"
+      "verifier_output_hash": "b5c157bd3b7bd639e5e657ad060222d0c6c9e9e7010c057062f1359f48eae4e2"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -128,6 +133,8 @@
       "hydroxyl_groups_gained": 0,
       "acetal_groups_cleaved": 0,
       "rings_opened": 1,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 1.931,
       "product_clogp": 0.604,
       "parent_qed": 0.8606,
@@ -143,7 +150,7 @@
       "pchembl_drop": 9.98,
       "parent_top_target": "Muscarinic acetylcholine receptor M4/M1 (toxic prior to Śodhana)",
       "product_top_target": "Post-Śodhana product",
-      "verifier_output_hash": "711b5be42054807c9dcbcf0efb764e18d95782331f22a7c3bef499e075799412"
+      "verifier_output_hash": "253f9df974165b7ba05dfaeda1aff4cf5d39ebcf1d9f52f1a422fa60d5117e19"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -172,6 +179,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 2.872,
       "product_clogp": 2.569,
       "parent_qed": 0.8325,
@@ -187,7 +196,7 @@
       "pchembl_drop": 4.47,
       "parent_top_target": "Tubulin beta chain (TUBB / antimitotic toxin prior to Śodhana)",
       "product_top_target": "Tubulin beta-1 chain (TUBB1, ~30,000x attenuated post-Śodhana)",
-      "verifier_output_hash": "704985cd6da8b6519372d5294516f834ef16cafb58ef63b985a0ee5194126353"
+      "verifier_output_hash": "1a4f082f51b534945cb084a283e52021aa7c4e025f4731eb1831625d97dbe7f0"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -216,6 +225,8 @@
       "hydroxyl_groups_gained": 2,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 5.753,
       "product_clogp": -0.07,
       "parent_qed": 0.1204,
@@ -231,7 +242,7 @@
       "pchembl_drop": 7.57,
       "parent_top_target": "Protein kinase C alpha / STAT3 (potent tumor-promoting diester prior to Śodhana)",
       "product_top_target": "Hydrolyzed diterpene polyol post-Śodhana (0 active ChEMBL binding hits; diester removed)",
-      "verifier_output_hash": "743c670ed998412d9eaa41b76963bcdcc016822e2d9c4f56ff5ee388ee834045"
+      "verifier_output_hash": "c7e5035a835ade34080bd85d0af9efde1636a8f90889fc65e9dc2478f972f132"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -260,6 +271,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 3.681,
       "product_clogp": 3.11,
       "parent_qed": 0.373,
@@ -275,7 +288,7 @@
       "pchembl_drop": 7.85,
       "parent_top_target": "Sodium/potassium-transporting ATPase (ATP1A1; potent cardiotoxic glycoside prior to Śodhana)",
       "product_top_target": "C-16 deacetylated cardenolide post-Śodhana (0 active ChEMBL binding hits; acetyl ester cleaved)",
-      "verifier_output_hash": "3914d64e12aad8a27c176b44c9c76de173703d5a7a6bc9d7a98f555379b999da"
+      "verifier_output_hash": "771b12a72531fa88e38bf367a64d21b47b19cea97745a0de829b3bcfbdee0833"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -304,6 +317,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 2.332,
       "product_clogp": 0.815,
       "parent_qed": 0.3607,
@@ -319,7 +334,7 @@
       "pchembl_drop": 8.39,
       "parent_top_target": "Protein kinase C delta type (PRKCD, IC50 4.07 nM; vesicant Snuhī diterpene ester prior to Śodhana)",
       "product_top_target": "C-3 de-esterified diterpene core post-Śodhana (0 active ChEMBL binding hits; angelate ester cleaved, QED 0.36→0.53)",
-      "verifier_output_hash": "01554f1b9b8112f7d8f4aa289b98604e8f87d0fe517b558c104ad858bd6e826f"
+      "verifier_output_hash": "d0fdee78122e05a70699ef6e4d9e7681aaa60af3fc17ed360115ca42cf39f29c"
     },
     {
       "pharmacological_direction": "thermal_bioactivation",
@@ -348,6 +363,8 @@
       "hydroxyl_groups_gained": -1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 5.545,
       "product_clogp": 5.847,
       "parent_qed": 0.4413,
@@ -363,7 +380,7 @@
       "pchembl_drop": 0.0,
       "parent_top_target": "Raw unheated cannabinoid acid pre-Śodhana (0 ChEMBL binding hits prior to ghṛta-bharjana decarboxylation)",
       "product_top_target": "D(2) dopamine receptor (DRD2, Ki 0.066 nM), CASP1 (18.8 nM), TRPM8 (60 nM) & CNR1 (151 nM; post-Śodhana decarboxylated Vijayā phytocannabinoid)",
-      "verifier_output_hash": "cd487ea7582789efee9f7bdf3f2f4a172f443c4da508de29cc4058669ba9c2b0"
+      "verifier_output_hash": "aa28498766f9723a841ebd753352311ec254806ab2e018477989c9693efecdf3"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -392,6 +409,8 @@
       "hydroxyl_groups_gained": 0,
       "acetal_groups_cleaved": 2,
       "rings_opened": 2,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 2.001,
       "product_clogp": 1.754,
       "parent_qed": 0.2776,
@@ -407,7 +426,7 @@
       "pchembl_drop": 6.1,
       "parent_top_target": "Neurogenic locus notch homolog protein 1 (NOTCH1, IC50 800 nM; toxic Arka doubly-linked cardenolide glycoside pre-Śodhana)",
       "product_top_target": "Deglycosylated cardenolide aglycone post-Śodhana (0 active ChEMBL binding hits; ΔMW -128.13 Da, QED 0.28→0.48)",
-      "verifier_output_hash": "60360301dc429d7ac84aa492ea894c2ab0fa9c2cf3ffcf2df54adaf9ed78b1db"
+      "verifier_output_hash": "811178478d3fbdffd977f7140ba6456997e1d10e2330c4ccd4dd086c4945699b"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -436,6 +455,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 1,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 2.092,
       "product_clogp": 1.996,
       "parent_qed": 0.6813,
@@ -451,7 +472,7 @@
       "pchembl_drop": 8.3,
       "parent_top_target": "Glycine receptor subunit alpha-1 (GLRA1, Ki 5.0 nM; convulsant Kupīlu heptacyclic indole alkaloid prior to ghṛta-bharjana Śodhana)",
       "product_top_target": "Ring-opened allylic alcohol isomer post-Śodhana (0 active ChEMBL binding hits; ΔMW 0.00 Da, 7→6 rings, QED 0.681→0.799, 0 PAINS)",
-      "verifier_output_hash": "3d5733f38444f93c4974286e731f9c08332274c310451fbaf0bccddad6d8721d"
+      "verifier_output_hash": "d8195982abbaeb8a13478b4df4dc5f69de5b5c676b852e57dff428d4ad8861f1"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -480,6 +501,8 @@
       "hydroxyl_groups_gained": 0,
       "acetal_groups_cleaved": 0,
       "rings_opened": 1,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 0.918,
       "product_clogp": -0.409,
       "parent_qed": 0.6618,
@@ -495,7 +518,7 @@
       "pchembl_drop": 9.15,
       "parent_top_target": "Muscarinic acetylcholine receptor M2 (toxic prior to Śodhana)",
       "product_top_target": "Post-Śodhana product",
-      "verifier_output_hash": "98021ebcc578bff587f13de38464bbdf1daffe1fa059cc1d5129e0cde6524b6a"
+      "verifier_output_hash": "898176dc08c2d66a61be4ab9bc62902bc063f88de5ecab3f7be9f04dc9db27fb"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -524,6 +547,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 1.53,
       "product_clogp": 0.959,
       "parent_qed": 0.488,
@@ -539,7 +564,7 @@
       "pchembl_drop": 7.66,
       "parent_top_target": "Protein kinase C gamma type (PRKCG, Ki 21.8 nM; irritant Dantī Baliospermum montanum phorbol ester prior to Puṭapāka Śodhana)",
       "product_top_target": "Post-Śodhana product",
-      "verifier_output_hash": "75a0622aa11134e978a06a78acd3f44d770976bdf24a0da92c53468e1ef85666"
+      "verifier_output_hash": "dcad74b946be25d074497f8dedd7590104437674c802bc2fcb74421de5b37195"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -568,6 +593,8 @@
       "hydroxyl_groups_gained": -7,
       "acetal_groups_cleaved": 3,
       "rings_opened": 3,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 0.815,
       "product_clogp": 5.287,
       "parent_qed": 0.1611,
@@ -583,7 +610,7 @@
       "pchembl_drop": 5.68,
       "parent_top_target": "Cytotoxic steroidal triglycoside glycoalkaloid (Bṛhatī / Kākamācī Solanum nigrum prior to thermal deglycosylation)",
       "product_top_target": "Deglycosylated steroidal alkaloid aglycone post-thermal Pāka/Śodhana (0 active ChEMBL binding hits; ΔMW -454.43 Da, -3 cyclic acetals, QED 0.161→0.531, 0 PAINS)",
-      "verifier_output_hash": "e49979469a78dbf4f7b89d966a1bb3d27daa68e0d875a11827d0c16ef45f4fca"
+      "verifier_output_hash": "895779c9de6a47bcbd7db23e8a32a973af538ec0880e225764a4636ad9424981"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -612,6 +639,8 @@
       "hydroxyl_groups_gained": 1,
       "acetal_groups_cleaved": 0,
       "rings_opened": 0,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 0.421,
       "product_clogp": 0.333,
       "parent_qed": 0.5139,
@@ -627,7 +656,7 @@
       "pchembl_drop": 7.85,
       "parent_top_target": "Muscarinic acetylcholine receptor M1 (CHRM1, Ki 14.0 nM; raw Pūga Areca catechu alkaloid prior to alkaline Ca(OH)2 Cūrṇa hydrolysis; IARC Group 1 betel-quid carcinogenicity watch!)",
       "product_top_target": "Alkaline Ca(OH)2-hydrolyzed Pūga carboxylic acid metabolite (0 active muscarinic ChEMBL hits; ΔMW -14.03 Da, -1 methyl ester, +1 -COOH; retains chronic oral-mucosa fibrosis / IARC Group 1 watch!)",
-      "verifier_output_hash": "c2ede67e8cb4a4dd487b8289241d4ba5a45b53e4208c53b8be7b70262e385a91"
+      "verifier_output_hash": "caa7b78ab2b61165e05a50c8bb9756f9bd7db94ebd9a94b165b416220e3fa921"
     },
     {
       "pharmacological_direction": "bioactivation",
@@ -656,6 +685,8 @@
       "hydroxyl_groups_gained": -2,
       "acetal_groups_cleaved": 1,
       "rings_opened": 1,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 0.194,
       "product_clogp": 1.694,
       "parent_qed": 0.2443,
@@ -671,7 +702,7 @@
       "pchembl_drop": -3.55,
       "parent_top_target": "Tyrosyl-DNA phosphodiesterase 1 (TDP1, Potency 891.3 nM; Kaṭphala Myrica esculenta rhamnoside prodrug prior to thermal/fermentation deglycosylation to myricetin; PAINS pyrogallol watch)",
       "product_top_target": "Muscleblind-like protein 1 (MBNL1, Kd 0.25 nM), Pyruvate kinase PKM (EC50 0.51 nM), ACHE (12 nM) & CYP1B1 (Karkaṭaśṛṅgī flavonol; PAINS catechol watch)",
-      "verifier_output_hash": "f788542fb33d5d99b81aa8a575c432c59ce9bc3a31fd3088b2547ace267ebc80"
+      "verifier_output_hash": "c577699e717b48248c068ac1ace0a7048985526f683b8bc112123736bb63d154"
     },
     {
       "pharmacological_direction": "detoxification",
@@ -700,6 +731,8 @@
       "hydroxyl_groups_gained": -7,
       "acetal_groups_cleaved": 3,
       "rings_opened": 3,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": 1.242,
       "product_clogp": 5.714,
       "parent_qed": 0.1682,
@@ -715,7 +748,7 @@
       "pchembl_drop": 2.14,
       "parent_top_target": "Cytotoxic/hemolytic spirostanol trisaccharide saponin (live ChEMBL 44 hits, max pChEMBL 7.30, 50.1 nM; raw Vārāhīkanda prior to thermal Svedana/Kvātha deglycosylation)",
       "product_top_target": "Steroidal sapogenin aglycone (live ChEMBL 1 hit, pChEMBL 5.16, 6,918 nM; >138x cytotoxicity attenuation post-Svedana deglycosylation; 100% PAINS-clean)",
-      "verifier_output_hash": "53d7520e20abf2e8e91f33cd0a06ec3bd114f89165e3666db78d77abca0b990c"
+      "verifier_output_hash": "91183dc5c7e12819a260bccde7eb4c496f2c2c0f550b00949cfc08804b2b905c"
     },
     {
       "pharmacological_direction": "bioactivation",
@@ -744,6 +777,8 @@
       "hydroxyl_groups_gained": -8,
       "acetal_groups_cleaved": 3,
       "rings_opened": 3,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
       "parent_clogp": -1.033,
       "product_clogp": 5.033,
       "parent_qed": 0.0971,
@@ -759,7 +794,99 @@
       "pchembl_drop": 0.0,
       "parent_top_target": "Trisaccharide ester prodrug (0 direct ChEMBL pChEMBL>=5 hits; bioactivated via Kvātha/Sandhāna ester hydrolysis to asiatic acid; 100% PAINS-clean)",
       "product_top_target": "Glycogen phosphorylase / NFKB1 / COL1A1 (live ChEMBL 4 human hits, pChEMBL 5.40, 3,981 nM; 100% PAINS-clean bioactivated Centella aglycone)",
-      "verifier_output_hash": "e876406ab1c3678fca01c97f8e8fa1f1b9981de232fd97919be0e15a3a3055bf"
+      "verifier_output_hash": "89890785334de6cbe1abb355d465d14ee85a6fea91da88733cfba7e0bef820e3"
+    },
+    {
+      "pharmacological_direction": "bioactivation",
+      "mechanism_id": "shodhana_18_sarsapa_sinigrin",
+      "dossier_claim_id": "b2_dossier_97_sarsapa_kalka_myrosinase_activation",
+      "dravya_iast": "Sarṣapa",
+      "species": "Brassica juncea",
+      "classical_source": "Caraka Saṃhitā Sū. 3 (Āragvadhīya Lepa) & Aṣṭāṅgahṛdaya Sū. 15.1 (Vamana/Pralepa warm-water Kalka Saṃskāra)",
+      "medium_and_thermal_protocol": "Mechanical stone-mortar crushing (Kalka) + tepid aqueous/kāñjī maceration (35–45°C, strictly avoiding boiling that denatures endogenous myrosinase)",
+      "parent_compound": "sinigrin",
+      "product_compound": "allyl_isothiocyanate",
+      "detoxification_rationale": "6th RDKit reaction class (thioglycoside_isothiocyanate_activation) & 4th classical Saṃskāra bio-activation: endogenous myrosinase cleaves the S-glycoside anomeric bond of inactive glucosinolate sinigrin (-260.220 Da, -1 thioglycoside, +1 -N=C=S via Lossen rearrangement) into pungent bioactive allyl isothiocyanate (live ChEMBL CHEMBL233248, 12 human hits, max pChEMBL 6.60 on MIF & TRPA1/NFE2L2; PAINS-free with explicit Brenk covalent-electrophile/rubefacient disclosure).",
+      "rdkit_status": "PASSED",
+      "transformation_type": "thioglycoside_isothiocyanate_activation",
+      "hydrolysis_confirmed": true,
+      "parent_smiles": "C=CCC(=NOS(=O)(=O)O)SC1OC(CO)C(O)C(O)C1O",
+      "product_smiles": "C=CCN=C=S",
+      "parent_formula": "C10H17NO9S2",
+      "product_formula": "C4H5NS",
+      "parent_mw_da": 359.378,
+      "product_mw_da": 99.158,
+      "molecular_weight_loss_da": 260.22,
+      "ester_groups_hydrolyzed": 0,
+      "carboxyl_groups_removed": 0,
+      "methoxy_groups_hydrolyzed": 0,
+      "hydroxyl_groups_gained": -4,
+      "acetal_groups_cleaved": 0,
+      "rings_opened": 1,
+      "thioglycoside_groups_cleaved": 1,
+      "isothiocyanate_groups_formed": 1,
+      "parent_clogp": -1.771,
+      "product_clogp": 1.275,
+      "parent_qed": 0.1203,
+      "product_qed": 0.2884,
+      "parent_pains_count": 0,
+      "product_pains_count": 0,
+      "parent_chembl_id": null,
+      "product_chembl_id": "CHEMBL233248",
+      "parent_max_pchembl": 0.0,
+      "product_max_pchembl": 6.6,
+      "parent_human_hits_gte5": 0,
+      "product_human_hits_gte5": 12,
+      "pchembl_drop": 0.0,
+      "parent_top_target": "Documented Upaviṣa / prodrug",
+      "product_top_target": "Macrophage migration inhibitory factor (MIF) & TRPA1/NFE2L2 (live ChEMBL 12 hits, IC50 251.2 nM; Sarṣapa Brassica juncea myrosinase product; PAINS-free covalent Brenk electrophile)",
+      "verifier_output_hash": "12702b6a79bc94ca59bc71b91f119fd20102ffb1cd6d41c72536955bbed0254b"
+    },
+    {
+      "pharmacological_direction": "bioactivation",
+      "mechanism_id": "shodhana_19_tila_murcchana",
+      "dossier_claim_id": "b2_dossier_98_tila_taila_murcchana_sesamol",
+      "dravya_iast": "Tila",
+      "species": "Sesamum indicum",
+      "classical_source": "Bhaiṣajyaratnāvalī Jvarādhikāra (Taila Mūrcchana Saṃskāra) & Aṣṭāṅgahṛdaya Sū. 6.23",
+      "medium_and_thermal_protocol": "Controlled roasting & thermal Snehapāka oil-curing (120–160°C) with acidic/polyphenolic Mūrcchana herbs hydrolyzing lignan acetal bridge",
+      "parent_compound": "sesamolin",
+      "product_compound": "sesamol",
+      "detoxification_rationale": "5th classical Saṃskāra bio-activation & 5th acetal cleavage proof: thermal Mūrcchana cleaves the phenoxy-tetrahydrofuran acetal center of sesamolin (-232.235 Da, -1 acetal, -3 HBA) into lipophilic radical-scavenging phenol sesamol (100% PAINS-clean CLEAN_LEAD → CLEAN_LEAD, QED 0.823 → 0.583), providing the exact chemical basis for classical Taila Mūrcchana oxidative rancidity stabilization.",
+      "rdkit_status": "PASSED",
+      "transformation_type": "acetal_deglycosylation",
+      "hydrolysis_confirmed": true,
+      "parent_smiles": "c1cc2c(cc1OC1OCC3C(c4ccc5c(c4)OCO5)OCC13)OCO2",
+      "product_smiles": "Oc1ccc2c(c1)OCO2",
+      "parent_formula": "C20H18O7",
+      "product_formula": "C7H6O3",
+      "parent_mw_da": 370.357,
+      "product_mw_da": 138.122,
+      "molecular_weight_loss_da": 232.235,
+      "ester_groups_hydrolyzed": 0,
+      "carboxyl_groups_removed": 0,
+      "methoxy_groups_hydrolyzed": 0,
+      "hydroxyl_groups_gained": 1,
+      "acetal_groups_cleaved": 2,
+      "rings_opened": 4,
+      "thioglycoside_groups_cleaved": 0,
+      "isothiocyanate_groups_formed": 0,
+      "parent_clogp": 2.883,
+      "product_clogp": 1.121,
+      "parent_qed": 0.8231,
+      "product_qed": 0.5834,
+      "parent_pains_count": 0,
+      "product_pains_count": 0,
+      "parent_chembl_id": "CHEMBL2059646",
+      "product_chembl_id": "CHEMBL1517998",
+      "parent_max_pchembl": 0.0,
+      "product_max_pchembl": 0.0,
+      "parent_human_hits_gte5": 0,
+      "product_human_hits_gte5": 0,
+      "pchembl_drop": 0.0,
+      "parent_top_target": "PPARG / NFE2L2 / CYP3A4 lignan acetal precursor (100% PAINS-clean QED 0.823 Tila Sesamum indicum oil)",
+      "product_top_target": "HMOX1 / NFE2L2 / PTGS2 thermal Mūrcchana antioxidant phenol (100% PAINS-clean QED 0.583 Tila Taila curing product)",
+      "verifier_output_hash": "5724f8140fd17788b26460732b75a126e6d8851f0dabf69feb7ad8f113d4c22c"
     }
   ]
 }

@@ -215,6 +215,30 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "pharmacological_direction": "bioactivation",
         "detoxification_rationale": "3rd verified classical Saṃskāra bio-activation (and 1st via ester_hydrolysis, complementing thermal_decarboxylation Vijayā and acetal_deglycosylation Kaṭphala!): C-28 ester hydrolysis (-470.424 Da, -1 ester, +1 -COOH) converts non-penetrant prodrug asiaticoside (0 direct ChEMBL pChEMBL>=5 hits, MW 959.1 Da) into 100% PAINS-clean bioactive ursane aglycone asiatic acid (live ChEMBL 4 human hits, max pChEMBL 5.40, MW 488.7 Da; Veber-compliant oral/CNS lead!).",
     },
+    {
+        "mechanism_id": "shodhana_18_sarsapa_sinigrin",
+        "dossier_claim_id": "b2_dossier_97_sarsapa_kalka_myrosinase_activation",
+        "dravya_iast": "Sarṣapa",
+        "species": "Brassica juncea",
+        "classical_source": "Caraka Saṃhitā Sū. 3 (Āragvadhīya Lepa) & Aṣṭāṅgahṛdaya Sū. 15.1 (Vamana/Pralepa warm-water Kalka Saṃskāra)",
+        "medium_and_thermal_protocol": "Mechanical stone-mortar crushing (Kalka) + tepid aqueous/kāñjī maceration (35–45°C, strictly avoiding boiling that denatures endogenous myrosinase)",
+        "parent_compound": "sinigrin",
+        "product_compound": "allyl_isothiocyanate",
+        "pharmacological_direction": "bioactivation",
+        "detoxification_rationale": "6th RDKit reaction class (thioglycoside_isothiocyanate_activation) & 4th classical Saṃskāra bio-activation: endogenous myrosinase cleaves the S-glycoside anomeric bond of inactive glucosinolate sinigrin (-260.220 Da, -1 thioglycoside, +1 -N=C=S via Lossen rearrangement) into pungent bioactive allyl isothiocyanate (live ChEMBL CHEMBL233248, 12 human hits, max pChEMBL 6.60 on MIF & TRPA1/NFE2L2; PAINS-free with explicit Brenk covalent-electrophile/rubefacient disclosure).",
+    },
+    {
+        "mechanism_id": "shodhana_19_tila_murcchana",
+        "dossier_claim_id": "b2_dossier_98_tila_taila_murcchana_sesamol",
+        "dravya_iast": "Tila",
+        "species": "Sesamum indicum",
+        "classical_source": "Bhaiṣajyaratnāvalī Jvarādhikāra (Taila Mūrcchana Saṃskāra) & Aṣṭāṅgahṛdaya Sū. 6.23",
+        "medium_and_thermal_protocol": "Controlled roasting & thermal Snehapāka oil-curing (120–160°C) with acidic/polyphenolic Mūrcchana herbs hydrolyzing lignan acetal bridge",
+        "parent_compound": "sesamolin",
+        "product_compound": "sesamol",
+        "pharmacological_direction": "bioactivation",
+        "detoxification_rationale": "5th classical Saṃskāra bio-activation & 5th acetal cleavage proof: thermal Mūrcchana cleaves the phenoxy-tetrahydrofuran acetal center of sesamolin (-232.235 Da, -1 acetal, -3 HBA) into lipophilic radical-scavenging phenol sesamol (100% PAINS-clean CLEAN_LEAD → CLEAN_LEAD, QED 0.823 → 0.583), providing the exact chemical basis for classical Taila Mūrcchana oxidative rancidity stabilization.",
+    },
 )
 
 
@@ -226,7 +250,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 17 classical Śodhana/Saṃskāra chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
+    """Verify all 19 classical Śodhana/Saṃskāra chemical transformations across 6 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -277,6 +301,8 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
                 "hydroxyl_groups_gained": payload["hydroxyl_groups_gained"],
                 "acetal_groups_cleaved": payload.get("acetal_groups_cleaved", 0),
                 "rings_opened": payload.get("rings_opened", 0),
+                "thioglycoside_groups_cleaved": payload.get("thioglycoside_groups_cleaved", 0),
+                "isothiocyanate_groups_formed": payload.get("isothiocyanate_groups_formed", 0),
                 "parent_clogp": payload["parent"]["clogp"],
                 "product_clogp": payload["product"]["clogp"],
                 "parent_qed": payload["parent"]["qed"],
@@ -290,7 +316,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
                 "parent_human_hits_gte5": p_hits,
                 "product_human_hits_gte5": d_hits,
                 "pchembl_drop": round(p_pchembl - d_pchembl, 2) if p_pchembl > 0 else 0.0,
-                "parent_top_target": (parent_chembl or {}).get("top_target", "Documented Upaviṣa toxin"),
+                "parent_top_target": (parent_chembl or {}).get("top_target", "Documented Upaviṣa / prodrug"),
                 "product_top_target": (product_chembl or {}).get("top_target", "Post-Śodhana product"),
                 "verifier_output_hash": artifact.output_hash,
             }
@@ -301,7 +327,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v3.3",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v3.4",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
         "reaction_classes_total": len(transformation_counts),

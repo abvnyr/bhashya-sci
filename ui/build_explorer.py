@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v1.2 (Wave 12 — Sesquicentennial 150-Theorem &amp; 17-Mechanism Edition)</span>
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">150 Lean 4 Proofs · 220 DE441 Eclipses · 125 Dravyas · 1,340 BH-FDR Pairs · 18/18 Traps Pruned</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v1.3 (Wave 13 — Century-Dossier, 165-Theorem &amp; 19-Mechanism Edition)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">165 Lean 4 Proofs · 240 DE441 Eclipses · 135 Dravyas · 1,612 BH-FDR Pairs · 104 Dossiers · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 150 zero-axiom Lean 4 proofs, 5,393-year NASA JPL DE441 ΔT(t) eclipses (220 Pre-Indus Harappā 3497 BCE [ΔT &gt; 360° full rotation!] to modern records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (125 dravyas, 1,340 pairs q&lt;0.01, 48 cocktails), and 96 RDKit PAINS/ChEMBL v37 + 17-mechanism / 5-reaction-class Śodhana Chemistry Atlas dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 165 zero-axiom Lean 4 proofs (full 10-order quadrature decade &amp; 20-case Cakravāla), 5,802-year NASA JPL DE441 ΔT(t) eclipses (240 Pre-Indus Rākhīgaṛhī 3906 BCE [ΔT &gt; 106,352 s / 443.1°!] to modern records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (135 dravyas, 1,612 pairs q&lt;0.01, 52 cocktails), and 104 RDKit PAINS/ChEMBL v37 + 19-mechanism / 6-reaction-class Śodhana Chemistry Atlas dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>
@@ -474,7 +474,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       { key: "TIER_1_HIGH_COMMERCIAL_IP", label: "Tier 1 · High Commercial IP", desc: "PAINS-clean leads, minimal cocktails, Śodhana process/QC IP" },
       { key: "TIER_2_TRANSLATIONAL_BIOTECH", label: "Tier 2 · Translational Biotech", desc: "Multi-target leads, regional chemotaxonomy, BH-FDR atlas" },
       { key: "TIER_3_ACADEMIC_BENCHMARK", label: "Tier 3 · Academic Benchmark", desc: "Zero-axiom Lean 4 formal math proofs & JSONL ATP evals" },
-      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: `NASA JPL DE441 ${dtCurve.span_years ? Math.round(dtCurve.span_years).toLocaleString() : "5,393"}-yr Indian eclipse & ΔT(t) fit` },
+      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: `NASA JPL DE441 ${dtCurve.span_years ? Math.round(dtCurve.span_years).toLocaleString() : "5,802"}-yr Indian eclipse & ΔT(t) fit` },
     ];
     document.getElementById("ledger-tier-cards").innerHTML = tierDefs.map(td => {
       const grp = ledgerEntries.filter(e => e.value_tier === td.key);

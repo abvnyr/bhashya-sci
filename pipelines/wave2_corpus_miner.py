@@ -167,6 +167,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "varahi": ("vārāhī", "varāhīkand"),
     "sahacara": ("sahacar", "saireyak", "sairyak", "kuraṇṭak"),
     "tuvaraka": ("tuvarak",),
+    # Wave 13 dravyas (126–135 — Century-Dossier, 165-Theorem & 19-Mechanism Edition!) with homonym-safe stems
+    "yava": ("yava ", "yavaḥ", "yavam", "yavāḥ", "yavāg", "yavakṣār", "yavasur", "yavaud", "yavacūrṇ", "yavānn", "yavasakt"),
+    "sarsapa": ("sarṣap", "siddhārthak"),
+    "tila": ("tilatail", "tilapiṣṭ", "tilakalk", "tilāḥ", "tilam", "tilān", "tilo ", " tila ", "tilasya", "tileṣu", "tilaiḥ", "tilena"),
+    "mudga": ("mudga", "mudgā", "mudgo", "mudge"),
+    "kulattha": ("kulatth",),
+    "aragvadha": ("āragvadh", "ārevat", "kṛtamāl", "śamyāk"),
+    "salmali": ("śālmal", "mocaras"),
+    "sirisa": ("śirīṣ",),
+    "nyagrodha": ("nyagrodh",),
+    "bhumyamalaki": ("bhūmyāmalak", " tāmalak", "tāmalakī", "bhūdhātr"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -472,7 +483,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(125)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(135)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -622,6 +633,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Bhārṅgyādi Śvāsa–Kāsa Core (Bhārṅgī-Puṣkaramūla-Śuṇṭhī-Pippalī-Kaṭphala-Vāsā)", ["bharangi", "puskaramula", "sunthi", "pippali", "katphala", "vasa"]),
         ("Madanaphalādi Vamana–Kapha Kalpa Core (Madanaphala-Vacā-Pippalī-Yaṣṭīmadhu-Nimba)", ["madanaphala", "vaca", "pippali", "yastimadhu", "nimba"]),
         ("Sahacarādi–Badara Vāta & Atisāra Core (Sahacara-Devadāru-Śuṇṭhī-Āmra-Badara-Dhātakī)", ["sahacara", "devadaru", "sunthi", "amra", "badara", "dhataki"]),
+        # Wave 13 portfolios (49–52 — Century-Dossier, 50+ Cocktail Milestone!)
+        ("Complete Āragvadhādi Gaṇa (Āragvadha-Karañja-Saptaparṇa-Paṭola-Nimba-Haridrā)", ["aragvadha", "karanja", "saptaparna", "patola", "nimba", "haridra"]),
+        ("Śirīṣādi Viṣaghna Anti-Envenomation Core (Śirīṣa-Haridrā-Dāruharidrā-Mañjiṣṭhā-Pippalī-Marica)", ["sirisa", "haridra", "daruharidra", "manjistha", "pippali", "marica"]),
+        ("Nyagrodhādi–Śālmalī Hemostatic & Wound Core (Nyagrodha-Śālmalī-Lodhra-Khadira-Āmalakī-Yaṣṭīmadhu)", ["nyagrodha", "salmali", "lodhra", "khadira", "amalaki", "yastimadhu"]),
+        ("Kulattha–Yava–Mudga–Bhūmyāmalakī Renal/Hepatic Core (Kulattha-Yava-Mudga-Bhūmyāmalakī-Pāṣāṇabheda-Gokṣura)", ["kulattha", "yava", "mudga", "bhumyamalaki", "pasanabheda", "goksura"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)
