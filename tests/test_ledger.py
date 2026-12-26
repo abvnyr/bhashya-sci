@@ -168,6 +168,70 @@ def test_rdkit_jayapala_pma_diester_hydrolysis_and_wave5_medchem() -> None:
     assert loturine["chembl_bioactivity"]["max_pchembl"] >= 7.5
 
 
+def test_rdkit_karavira_oleandrin_hydrolysis_and_wave6_medchem() -> None:
+    """Verify 6th RDKit Śodhana mechanism (Karavīra oleandrin → deacetyloleandrin) & Wave 6 ChEMBL triage."""
+    verifier = ChemoVerifier()
+    art = verifier.verify_shodhana_hydrolysis(
+        parent_name="oleandrin",
+        parent_smiles="CC1C(C(CC(O1)OC2CCC3(C(C2)CCC4C3CCC5(C4(CC(C5C6=CC(=O)OC6)OC(=O)C)O)C)C)OC)O",
+        product_name="deacetyloleandrin",
+        product_smiles="CC1C(C(CC(O1)OC2CCC3(C(C2)CCC4C3CCC5(C4(CC(C5C6=CC(=O)OC6)O)O)C)C)OC)O",
+    )
+    assert art.status.value == "PASSED"
+    assert art.payload["hydrolysis_confirmed"] is True
+    assert art.payload["transformation_type"] == "ester_hydrolysis"
+    assert abs(art.payload["molecular_weight_loss_da"] - 42.037) < 0.05
+    assert art.payload["ester_groups_hydrolyzed"] == 1
+    assert art.payload["hydroxyl_groups_gained"] == 1
+
+    apigenin = screen_compound_medchem(
+        "apigenin",
+        "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+        chembl_id="CHEMBL28",
+        allow_network=False,
+    )
+    assert apigenin["medchem_grade"] == "CLEAN_LEAD"
+    assert apigenin["pains_alert_count"] == 0
+    assert apigenin["brenk_alert_count"] == 0
+    assert apigenin["chembl_bioactivity"] is not None
+    assert apigenin["chembl_bioactivity"]["max_pchembl"] >= 7.9
+
+    eucalyptol = screen_compound_medchem(
+        "eucalyptol",
+        "CC1(C2CCC(O1)(CC2)C)C",
+        chembl_id="CHEMBL485259",
+        allow_network=False,
+    )
+    assert eucalyptol["medchem_grade"] == "CLEAN_LEAD"
+    assert eucalyptol["pains_alert_count"] == 0
+    assert eucalyptol["chembl_bioactivity"] is not None
+    assert eucalyptol["chembl_bioactivity"]["max_pchembl"] >= 7.5
+
+    baicalein = screen_compound_medchem(
+        "baicalein",
+        "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O",
+        chembl_id="CHEMBL8260",
+        allow_network=False,
+    )
+    assert baicalein["medchem_grade"] == "PAINS_WATCH"
+    assert baicalein["pains_alert_count"] >= 1
+    assert baicalein["chembl_bioactivity"] is not None
+    assert baicalein["chembl_bioactivity"]["max_pchembl"] >= 6.5
+
+
+def test_lean4_benchmark_audit_harness() -> None:
+    """Verify the 64-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
+    from evals import run_lean4_benchmark_audit
+
+    audit = run_lean4_benchmark_audit(verify_lake_build=False)
+    assert audit["total_tasks"] == 64
+    assert audit["passed_tasks"] == 64
+    assert audit["failed_tasks"] == 0
+    assert audit["pass_rate"] == 1.0
+    assert audit["zero_sorry_verified"] is True
+    assert audit["unique_theorems"] == 64
+
+
 def test_fisher_exact_enrichment_pvalue() -> None:
     """Strongly co-occurring herb pair yields tiny p-value; independent expectation does not."""
     p_enriched = fisher_exact_enrichment_pvalue(n_total=20000, count_a=50, count_b=40, count_ab=10)
@@ -186,16 +250,16 @@ def test_delta_t_curve_fit_handles_sparse_store(tmp_path: Path) -> None:
 def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 20
-    assert mining["corpus_mining"]["total_text_units_scanned"] >= 45000
-    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 350
-    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 3
-    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 3
+    assert len(mining["minimal_synergistic_cocktails"]) >= 24
+    assert mining["corpus_mining"]["total_text_units_scanned"] >= 65000
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 500
+    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 4
+    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 10
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 40
+        assert p2["formulations_admitted"] == 48
         assert p2["exit_gate_passed"] is True
 
         ledger_out = build_and_persist_discovery_ledger(
@@ -204,7 +268,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             mining_report=mining,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 42
+        assert ledger_out["total_discoveries"] >= 50
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -214,7 +278,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 20
+        assert len(tier1) >= 24
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
@@ -223,7 +287,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
                 {
                     "discovery_id": "bad_tier_entry",
                     "claim_id": None,
-                    "wave": "Wave 5",
+                    "wave": "Wave 6",
                     "engine": "B1",
                     "title": "Invalid tier test",
                     "value_tier": "INVALID_TIER",

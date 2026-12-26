@@ -68,3 +68,4 @@ Before Phase 1 and Phase 2 bulk ingestion, the Project Owner must resolve the fo
 | Date | Corpus ID | Decision | Approved By | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | All `approved_open` / Engine A `approved_academic_only` | Baseline audit complete | Antigravity (Automated Audit) | Restricted sources blocked in `corpora/registry.yaml` pending Project Owner approval |
+| 2026-12-26 | `dcs_sanskrit_corpus` (Wave 6: 605 CoNLL-U files, 27 treatises) | Functional ingestion logged (`CC-BY-4.0`) | Project Owner Directive | Added +171 DCS files across 14 additional treatises (`Nibandhasaṃgraha`, `Rasaratnākara`, `Rasahṛdayatantra`, `Rasaprakāśasudhākara`, `Rasamañjarī`, `Rasasaṃketakalikā`, `Rasataraṅgiṇī`, `Rasakāmadhenu`, `Aṣṭāṅgasaṃgraha`, `Rasendrasārasaṃgraha`, `Aṣṭāṅganighaṇṭu`, `Nighaṇṭuśeṣa`, `Carakatattvapradīpikā`, `Ṛgvedavedāṅgajyotiṣa`) |

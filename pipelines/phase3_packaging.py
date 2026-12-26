@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from agents.watcher import ExternalLiteratureAlert, SynthesisWatcherAgent, WatcherTriggerPlan
-from evals import run_concordism_trap_eval
+from evals import run_concordism_trap_eval, run_lean4_benchmark_audit
 from graph import KnowledgeGraphStore
 from verifiers.ephemeris.delta_t_analysis import fit_delta_t_curve_from_store
 
@@ -116,6 +116,20 @@ def run_live_watcher_sweep(
                 "bakuchiol psoralen Psoralea corylifolia",
                 max_results=2,
                 extra_keywords=["bakuchiol", "psoralen", "CYP2A6", "HIF1A"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "oleandrin Nerium oleander ATP1A1",
+                max_results=2,
+                extra_keywords=["oleandrin", "Nerium", "ATP1A1", "deacetyloleandrin"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "baicalein Oroxylum indicum CYP1B1",
+                max_results=2,
+                extra_keywords=["baicalein", "Oroxylum", "CYP1B1", "oroxylin"],
             )
         )
         alerts.extend(
@@ -221,10 +235,12 @@ def export_engine_a_benchmark(
         }
         jsonl_lines.append(json.dumps(jsonl_task, ensure_ascii=False))
 
-    (out_dir / "benchmark_tasks.jsonl").write_text(
+    jsonl_out = out_dir / "benchmark_tasks.jsonl"
+    jsonl_out.write_text(
         "\n".join(jsonl_lines) + ("\n" if jsonl_lines else ""),
         encoding="utf-8",
     )
+    benchmark_audit = run_lean4_benchmark_audit(jsonl_out, verify_lake_build=False)
 
     a2_records: list[dict[str, Any]] = []
     for row in store.list_claims(engine="A2"):
@@ -253,7 +269,7 @@ def export_engine_a_benchmark(
         json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    span_str = "190 BCE – 1898 CE"
+    span_str = "1198 BCE – 1898 CE"
     fit_line = ""
     if dt_report.get("fit_available"):
         y0, y1 = dt_report["year_span_ce"]
@@ -268,6 +284,7 @@ def export_engine_a_benchmark(
         "ephemeris_kernel": "NASA JPL DE441 (de441_part-1.bsp)",
         "lean4_proof_count": len(a1_records),
         "autoformalization_jsonl": "benchmark_tasks.jsonl",
+        "autoformalization_audit": benchmark_audit,
         "de441_eclipse_count": len(a2_records),
         "delta_t_curve": {
             k: v for k, v in dt_report.items() if k != "points"

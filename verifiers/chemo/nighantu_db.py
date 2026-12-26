@@ -994,6 +994,193 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 6 classical Nighaṇṭu additions (56–65; preserves 3 multi-species distributions + Karavīra Upaviṣa)
+    "karavira": {
+        "classical_term_iast": "karavīra",
+        "classical_term_slp1": "karavIra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Nerium oleander",
+                "plant_part": "root bark (strictly after cow-milk dolāyantra Śodhana)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Hayamāra / Aśvamāraka Upaviṣa requiring mandatory Śodhana)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 82-84",
+                    "Rasataraṅgiṇī Ch. 24.487-492 Karavīra Śodhana",
+                ),
+                "taxon_or_db_id": "IMPPAT:Nerium_oleander",
+            }
+        ],
+    },
+    "sallaki": {
+        "classical_term_iast": "śallakī",
+        "classical_term_slp1": "SallakI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Boswellia serrata",
+                "plant_part": "oleo-gum-resin (Kunduru / Śallakī niryāsa)",
+                "probability": 1.0,
+                "region": "Central & Western India (Dry deciduous hills; classical Sandhivāta anti-inflammatory)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Vaṭādi Varga 22-24",),
+                "taxon_or_db_id": "IMPPAT:Boswellia_serrata",
+            }
+        ],
+    },
+    "kantakari": {
+        "classical_term_iast": "kaṇṭakārī",
+        "classical_term_slp1": "kaRwakArI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Solanum virginianum",
+                "plant_part": "whole plant & root (Laghu Pañcamūla / Daśamūla core)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Nidigdhikā / Vyāghrī; classical Kāsa-Śvāsa bronchodilator)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 38-40",),
+                "taxon_or_db_id": "IMPPAT:Solanum_virginianum",
+            }
+        ],
+    },
+    "syonaka": {
+        "classical_term_iast": "śyonāka",
+        "classical_term_slp1": "SyonAka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Oroxylum indicum",
+                "plant_part": "root bark (Bṛhat Pañcamūla / Daśamūla flagship)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Ṭuṇṭuka / Aralu; classical Śotha & Atisāra root bark)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 25-27",),
+                "taxon_or_db_id": "IMPPAT:Oroxylum_indicum",
+            }
+        ],
+    },
+    "agnimantha": {
+        "classical_term_iast": "agnimantha",
+        "classical_term_slp1": "agnimanTa",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Premna integrifolia",
+                "plant_part": "root bark (Bṛhat Agnimantha / Daśamūla)",
+                "probability": 0.60,
+                "region": "Pan-Indian / API primary (Bṛhat Agnimantha, syn. Premna serratifolia)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 22-24",
+                    "Ayurvedic Pharmacopoeia of India Vol. III (Agnimantha)",
+                ),
+                "taxon_or_db_id": "IMPPAT:Premna_integrifolia",
+            },
+            {
+                "scientific_name": "Clerodendrum phlomidis",
+                "plant_part": "root bark (Laghu Agnimantha / Tarkārī)",
+                "probability": 0.40,
+                "region": "Western & North India (Laghu Agnimantha regional substitute)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 22-24",),
+                "taxon_or_db_id": "IMPPAT:Clerodendrum_phlomidis",
+            },
+        ],
+    },
+    "trivrt": {
+        "classical_term_iast": "trivṛt",
+        "classical_term_slp1": "trivft",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Operculina turpethum",
+                "plant_part": "root bark (Śveta / Aruṇa Trivṛt, Caraka Sukhavirecana agrya)",
+                "probability": 0.65,
+                "region": "Pan-Indian (API primary Aruṇa Trivṛt)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 192-196",
+                    "Carakasaṃhitā Sūtrasthāna 25.40 (Trivṛt sukhavirecanānām)",
+                ),
+                "taxon_or_db_id": "IMPPAT:Operculina_turpethum",
+            },
+            {
+                "scientific_name": "Marsdenia tenacissima",
+                "plant_part": "root (Kṛṣṇa / Śyāmā Trivṛt regional trade taxon)",
+                "probability": 0.35,
+                "region": "North & Central India (regional trade substitute for Śyāmā Trivṛt)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 194-196",),
+                "taxon_or_db_id": "IMPPAT:Marsdenia_tenacissima",
+            },
+        ],
+    },
+    "pasanabheda": {
+        "classical_term_iast": "pāṣāṇabheda",
+        "classical_term_slp1": "pAzARaBeda",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Bergenia ciliata",
+                "plant_part": "rhizome (Himalayan Aśmabheda / API primary)",
+                "probability": 0.65,
+                "region": "North India & Himalayan foothills (API primary Pāṣāṇabheda)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 184-185",
+                    "Suśrutasaṃhitā Cikitsāsthāna 7 (Aśmarī Cikitsā)",
+                ),
+                "taxon_or_db_id": "IMPPAT:Bergenia_ciliata",
+            },
+            {
+                "scientific_name": "Aerva lanata",
+                "plant_part": "whole plant & root (South Indian / Kerala Cerūla)",
+                "probability": 0.35,
+                "region": "South India & Kerala Aṣṭavaidya tradition (regional Pāṣāṇabheda)",
+                "nighantu_citations": ("Sahasrayogam & Kerala Aṣṭavaidya Vīratarvādi Gaṇa usage",),
+                "taxon_or_db_id": "IMPPAT:Aerva_lanata",
+            },
+        ],
+    },
+    "tvak": {
+        "classical_term_iast": "tvak",
+        "classical_term_slp1": "tvak",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cinnamomum verum",
+                "plant_part": "inner stem bark (Trijātaka / Caturjātaka aromatic core)",
+                "probability": 1.0,
+                "region": "South India & Western Ghats (Dārusitā / True Ceylon cinnamon)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 66-67",),
+                "taxon_or_db_id": "IMPPAT:Cinnamomum_verum",
+            }
+        ],
+    },
+    "ela": {
+        "classical_term_iast": "elā",
+        "classical_term_slp1": "elA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Elettaria cardamomum",
+                "plant_part": "seed (Sūkṣmailā / Trijātaka aromatic core)",
+                "probability": 1.0,
+                "region": "Western Ghats & Kerala (Malabar Sūkṣmailā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 61-63",),
+                "taxon_or_db_id": "IMPPAT:Elettaria_cardamomum",
+            }
+        ],
+    },
+    "kustha": {
+        "classical_term_iast": "kuṣṭha",
+        "classical_term_slp1": "kuzWa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Dolomiaea costus",
+                "plant_part": "root (Kashmir / Himalayan Vāpya / Pāribhavya, syn. Saussurea costus)",
+                "probability": 1.0,
+                "region": "Kashmir & Western Himalayas (Classical Śirovirecana & Lekhanīya root)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 172-174",),
+                "taxon_or_db_id": "IMPPAT:Dolomiaea_costus",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -1915,6 +2102,192 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "bioavailability_role": "100% PAINS-clean linear furanocoumarin (Bilva marmelosin; live ChEMBL pChEMBL 6.70, IC50 200 nM)",
         }
     ],
+    # Wave 6 species phytochemical profiles (13 species; live PubChem & ChEMBL v35 verified)
+    "Nerium oleander": [
+        {
+            "compound_name": "oleandrin",
+            "smiles": "CC1C(C(CC(O1)OC2CCC3(C(C2)CCC4C3CCC5(C4(CC(C5C6=CC(=O)OC6)OC(=O)C)O)C)C)OC)O",
+            "pubchem_cid": 11541511,
+            "chembl_id": "CHEMBL4285883",
+            "targets": ("ATP1A1", "MAPK1", "NFKB1", "STAT3", "TNF"),
+            "toxicity_class": "Potent cardiotoxic cardiac glycoside (live ChEMBL 12 human hits, ATP1A1 pChEMBL 7.85 / 14.1 nM prior to Śodhana); cow-milk dolāyantra drives C-16 ester hydrolysis to deacetyloleandrin",
+        },
+        {
+            "compound_name": "deacetyloleandrin",
+            "smiles": "CC1C(C(CC(O1)OC2CCC3(C(C2)CCC4C3CCC5(C4(CC(C5C6=CC(=O)OC6)O)O)C)C)OC)O",
+            "pubchem_cid": 76962086,
+            "chembl_id": "CHEMBL4292704",
+            "targets": ("NFKB1",),
+            "toxicity_class": "C-16 deacetylated hydrolysis product post-Śodhana (RDKit ΔMW = -42.037 Da, -1 ester, +1 -OH; 0 active ChEMBL binding hits)",
+        },
+    ],
+    "Boswellia serrata": [
+        {
+            "compound_name": "11_keto_beta_boswellic_acid",
+            "smiles": "CC1CCC2(CCC3(C(=CC(=O)C4C3(CCC5C4(CCC(C5(C)C(=O)O)O)C)C)C2C1C)C)C",
+            "pubchem_cid": 9847548,
+            "chembl_id": "CHEMBL437964",
+            "targets": ("ALOX5", "PTGS2", "NFKB1", "STAT3", "TNF"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpenic acid (KBA; live ChEMBL ALOX5 / 5-LOX pChEMBL 5.52, IC50 3,020 nM)",
+        }
+    ],
+    "Solanum virginianum": [
+        {
+            "compound_name": "solasodine",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CC=C6C5(CCC(C6)O)C)C)C)NC1",
+            "pubchem_cid": 442985,
+            "chembl_id": "CHEMBL514596",
+            "targets": ("NFKB1", "PTGS2", "CASP3", "AKT1", "TNF"),
+            "bioavailability_role": "100% PAINS-clean steroidal glycoalkaloid aglycone (Kaṇṭakārī / Laghu Pañcamūla core)",
+        }
+    ],
+    "Oroxylum indicum": [
+        {
+            "compound_name": "baicalein",
+            "smiles": "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O",
+            "pubchem_cid": 5281605,
+            "chembl_id": "CHEMBL8260",
+            "targets": ("CYP1B1", "ALOX5", "NFKB1", "PTGS2", "AKT1", "TNF"),
+            "bioavailability_role": "Trihydroxyflavone (live ChEMBL 46 human hits, CYP1B1 Ki = 263 nM, pChEMBL 6.58; pyrogallol PAINS watch flagged honestly)",
+        },
+        {
+            "compound_name": "oroxylin_a",
+            "smiles": "COC1=C(C2=C(C=C1O)OC(=CC2=O)C3=CC=CC=C3)O",
+            "pubchem_cid": 5320315,
+            "chembl_id": "CHEMBL183513",
+            "targets": ("FLT3", "STAT3", "NFKB1", "MAPK1"),
+            "bioavailability_role": "100% PAINS-clean O-methylated Śyonāka flavone (live ChEMBL FLT3 pChEMBL 5.83)",
+        },
+    ],
+    "Premna integrifolia": [
+        {
+            "compound_name": "apigenin",
+            "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+            "pubchem_cid": 5280443,
+            "chembl_id": "CHEMBL28",
+            "targets": ("ACHE", "CYP1B1", "ESR1", "MAPK1", "STAT3", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean Daśamūla flavone (live ChEMBL 124 human hits, ACHE IC50 = 12.0 nM, pChEMBL 7.92)",
+        }
+    ],
+    "Clerodendrum phlomidis": [
+        {
+            "compound_name": "apigenin",
+            "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+            "pubchem_cid": 5280443,
+            "chembl_id": "CHEMBL28",
+            "targets": ("ACHE", "ESR1", "MAPK1", "NFKB1", "PTGS2"),
+        },
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "NFKB1", "PTGS2", "TNF"),
+        },
+    ],
+    "Operculina turpethum": [
+        {
+            "compound_name": "scopoletin",
+            "smiles": "COC1=C(C=C2C(=C1)C=CC(=O)O2)O",
+            "pubchem_cid": 5280460,
+            "chembl_id": "CHEMBL168416",
+            "targets": ("ACHE", "NFKB1", "PTGS2", "TNF"),
+        },
+        {
+            "compound_name": "betulin",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)CO",
+            "pubchem_cid": 72326,
+            "chembl_id": None,
+            "targets": ("NFKB1", "STAT3", "PPARG", "TNF"),
+        },
+    ],
+    "Marsdenia tenacissima": [
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "NFKB1", "PTGS2", "TNF"),
+        },
+        {
+            "compound_name": "betulin",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)CO",
+            "pubchem_cid": 72326,
+            "chembl_id": None,
+            "targets": ("NFKB1", "STAT3", "TNF"),
+        },
+    ],
+    "Bergenia ciliata": [
+        {
+            "compound_name": "bergenin",
+            "smiles": "COC1=C(C=C2C(=C1O)C3C(C(C(C(O3)CO)O)O)OC2=O)O",
+            "pubchem_cid": 66065,
+            "chembl_id": "CHEMBL273019",
+            "targets": ("NFKB1", "PTGS2", "IL6", "TNF", "SOD1"),
+            "bioavailability_role": "100% PAINS-clean C-glucoside isocoumarin (live ChEMBL pChEMBL 6.68, IC50 209 nM; anti-urolithic marker)",
+        }
+    ],
+    "Aerva lanata": [
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF"),
+        },
+        {
+            "compound_name": "betulin",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)CO",
+            "pubchem_cid": 72326,
+            "chembl_id": None,
+            "targets": ("NFKB1", "PPARG", "TNF"),
+        },
+    ],
+    "Cinnamomum verum": [
+        {
+            "compound_name": "cinnamaldehyde",
+            "smiles": "C1=CC=C(C=C1)C=CC=O",
+            "pubchem_cid": 637511,
+            "chembl_id": "CHEMBL293492",
+            "targets": ("TRPA1", "MAPK14", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "Aromatic α,β-unsaturated aldehyde (live ChEMBL pChEMBL 6.20; Michael-acceptor/aldehyde Brenk alert flagged honestly)",
+        },
+        {
+            "compound_name": "eugenol",
+            "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+            "pubchem_cid": 3314,
+            "chembl_id": "CHEMBL42710",
+            "targets": ("PTGS2", "TRPV1", "NFKB1", "TNF"),
+        },
+    ],
+    "Elettaria cardamomum": [
+        {
+            "compound_name": "eucalyptol",
+            "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+            "pubchem_cid": 2758,
+            "chembl_id": "CHEMBL485259",
+            "targets": ("MAPK1", "NFKB1", "PTGS2", "IL6", "TNF"),
+            "bioavailability_role": "100% PAINS-clean monoterpene cyclic ether (1,8-cineole; live ChEMBL MAPK1 / ERK2 IC50 = 31.6 nM, pChEMBL 7.50)",
+        }
+    ],
+    "Dolomiaea costus": [
+        {
+            "compound_name": "costunolide",
+            "smiles": "CC1=CCCC(=CC2C(CC1)C(=C)C(=O)O2)C",
+            "pubchem_cid": 5281437,
+            "chembl_id": "CHEMBL86416",
+            "targets": ("PKM", "HIF1A", "STAT3", "NFKB1", "TNF"),
+            "bioavailability_role": "Germacranolide sesquiterpene lactone (live ChEMBL PKM pChEMBL 5.82; exocyclic α-methylene-γ-lactone covalent watch)",
+        },
+        {
+            "compound_name": "dehydrocostus_lactone",
+            "smiles": "C=C1CCC2C(C3C1CCC3=C)OC(=O)C2=C",
+            "pubchem_cid": 73174,
+            "chembl_id": "CHEMBL88985",
+            "targets": ("STAT3", "NFKB1", "CASP3", "TNF"),
+            "bioavailability_role": "Guaianolide sesquiterpene lactone (live ChEMBL pChEMBL 5.28; exocyclic lactone watch)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12 high-confidence >= 0.700) for deterministic synergy scoring
@@ -2023,6 +2396,27 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("PTGS2", "HIF1A", 0.742),
     ("PPARG", "HIF1A", 0.720),
     ("MAOA", "BDNF", 0.716),
+    # Wave 6 live STRING v12 PPI edges (103–122)
+    ("MAPK1", "MAPK14", 0.999),
+    ("MAPK1", "ESR1", 0.995),
+    ("MAPK1", "HIF1A", 0.995),
+    ("MAPK1", "STAT3", 0.994),
+    ("MAPK1", "AKT1", 0.971),
+    ("FLT3", "STAT3", 0.962),
+    ("MAPK1", "CASP3", 0.960),
+    ("MAPK1", "ATP1A1", 0.960),
+    ("MAPK1", "PPARG", 0.901),
+    ("PKM", "HIF1A", 0.900),
+    ("STAT3", "PKM", 0.842),
+    ("MAPK1", "IL6", 0.827),
+    ("FLT3", "AKT1", 0.780),
+    ("CASP3", "HIF1A", 0.757),
+    ("MAPK1", "TNF", 0.746),
+    ("PKM", "TNF", 0.731),
+    ("ESR1", "CYP1B1", 0.727),
+    ("CASP3", "ESR1", 0.709),
+    ("MAPK1", "NFKB1", 0.701),
+    ("PKM", "AKT1", 0.700),
 )
 
 

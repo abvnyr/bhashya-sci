@@ -90,6 +90,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "apamarga": ("apāmārga", "śikharī", "mayūraka", "kharamañjarī"),
     "jayapala": ("jayapāla", "dantībīja", "nepālabīja", "tintiḍīphala"),
     "bilva": ("bilva", "śrīphala", "śāṇḍilya", "śailūṣa"),
+    # Wave 6 expanded dravyas (56–65; strictly unambiguous stems avoiding disease/verb homonyms)
+    "karavira": ("karavīra", "aśvamāraka", "hayamāra"),
+    "sallaki": ("śallakī", "kunduruka", "kunduru"),
+    "kantakari": ("kaṇṭakārī", "kaṇṭakārikā", "nidigdhikā", "vyāghrī"),
+    "syonaka": ("śyonāka", "ṭuṇṭuka", "bhūtavṛkṣa"),
+    "agnimantha": ("agnimantha", "tarkārī"),
+    "trivrt": ("trivṛt", "trivṛtā", "tribhaṇḍī"),
+    "pasanabheda": ("pāṣāṇabheda", "aśmabheda", "aśmaghna"),
+    "tvak": ("tvagelā", "tvakpatr", "tvakpattr", "elātvak", "dārusitā", "trijāt", "caturjāt", "tvaksvādvī", "tanutvak"),
+    "ela": ("sūkṣmailā", "bṛhadelā", "tvagelā", "elātvak", "elāyugma", "truṭi"),
+    "kustha": ("pāribhavya", "kuṣṭhatagara", "tagarakuṣṭha", "kuṣṭhavacā", "vacākuṣṭha", "kuṣṭhaphalinī", "elākuṣṭha", "kuṣṭhaṃ rogāhvaya", "bilvakuṣṭha"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -278,10 +289,10 @@ def mine_corpora(
                         {"corpus": corpus_name, "ref": ref, "text": text[:200]}
                     )
 
-    # 1. Scan all DCS CoNLL-U files (skip Sūryasiddhānta astronomical treatise)
+    # 1. Scan all DCS CoNLL-U files (skip astronomical Jyotiṣa treatises)
     if dcs_dir.exists():
         for folder in sorted(dcs_dir.iterdir()):
-            if not folder.is_dir() or "Sūryasiddhānta" in folder.name:
+            if not folder.is_dir() or "Sūryasiddhānta" in folder.name or "jyotiṣa" in folder.name.lower():
                 continue
             for conllu in sorted(folder.glob("*.conllu")):
                 sents = parse_dcs_conllu(conllu)
@@ -388,7 +399,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(55)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(65)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -477,7 +488,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 434-file 100% Bṛhattrayī BH-FDR & Rogādhikāra corpus mining + minimal cocktail optimization."""
+    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 24-cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -503,6 +514,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Medhya Nervine Quartet (Jyotiṣmatī-Jaṭāmāṃsī-Tagara-Brāhmī)", ["jyotismati", "jatamansi", "tagara", "brahmi"]),
         ("Raktapitta Cooling Quartet (Lodhra-Sārivā-Candana-Uśīra)", ["lodhra", "sariva", "candana", "usira"]),
         ("Śvitra & Kṣāra Dermatology/GI (Bākucī-Khadira-Mañjiṣṭhā-Bilva-Apāmārga)", ["bakuci", "khadira", "manjistha", "bilva", "apamarga"]),
+        # Wave 6 portfolios (21–24)
+        ("Daśamūla / Bṛhat Pañcamūla Core (Bilva-Śyonāka-Agnimantha-Kaṇṭakārī-Gokṣura)", ["bilva", "syonaka", "agnimantha", "kantakari", "goksura"]),
+        ("Trijātaka + Trikaṭu Bioenhancer (Tvak-Elā-Pippalī-Marica-Śuṇṭhī)", ["tvak", "ela", "pippali", "marica", "sunthi"]),
+        ("Aśmarīhara Renal Stone Core (Pāṣāṇabheda-Gokṣura-Punarnavā-Śuṇṭhī)", ["pasanabheda", "goksura", "punarnava", "sunthi"]),
+        ("Sandhivāta Dual-5LOX Core (Śallakī-Guggulu-Rāsnā-Śyonāka)", ["sallaki", "guggulu", "rasna", "syonaka"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)
