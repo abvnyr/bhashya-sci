@@ -33,7 +33,7 @@ def run_all_phases(
     db_path: Path = DEFAULT_DB_PATH,
     allow_network: bool = True,
 ) -> dict[str, Any]:
-    """Execute Phases 0–3 + Waves 2–8 continuously and persist graph, ledger, exports, atlas, and UI."""
+    """Execute Phases 0–3 + Waves 2–9 continuously and persist graph, ledger, exports, atlas, and UI."""
     db_path.parent.mkdir(parents=True, exist_ok=True)
     if db_path.exists():
         db_path.unlink()

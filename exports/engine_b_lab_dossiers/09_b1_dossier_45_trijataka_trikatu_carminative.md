@@ -4,7 +4,7 @@
 - **Formulation:** *tvak-elā-vyoṣa-cūrṇa* (Aromatic Cūrṇa + Madhu Anupāna (100% PAINS-Clean MAPK1/TRPA1/CYP3A4 Enhancer))
 - **Composite Discovery Score:** `0.9120`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'tvak': -0.0, 'elā': -0.0, 'pippalī': -0.0, 'marica': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `926d31e59b5a7f4f32cf439f19f693cfb7f97fdae6ef18dfd16a01c8dd38fa68`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `ca1ffa1fc3febe0c80a0d9a8ad75d6ddc7c34e7710eeadcc67a5a7f8bde5753e`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Cikitsitasthāna 3.31 (Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31) & Bhāvaprakāśa Karpūrādi Varga (Trijātaka + Vyoṣa) (`AHS Ci 3.31 / BhPr Karpūrādi 61–67 / Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31`)

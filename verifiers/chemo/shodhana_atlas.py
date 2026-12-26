@@ -119,6 +119,30 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "pharmacological_direction": "detoxification",
         "detoxification_rationale": "Glycosidic cyclic-acetal deglycosylation (-128.13 Da, -2 cyclic acetal/hemiketal centers, -3 HBA) cleaves the 2-ketosugar ring from cardenolide glycoside calotropin (ChEMBL NOTCH1 IC50 800 nM, pChEMBL 6.10 → 0 active hits; QED rises 0.2776 → 0.4786; Lipinski violations 1 → 0).",
     },
+    {
+        "mechanism_id": "shodhana_10_kupilu",
+        "dossier_claim_id": "b2_dossier_08_kupilu_shodhana",
+        "dravya_iast": "Kupīlu (Viṣatinduka)",
+        "species": "Strychnos nux-vomica",
+        "classical_source": "Rasataraṅgiṇī Ch. 24.131–149 / Rasaratnasamuccaya",
+        "medium_and_thermal_protocol": "Cow-milk dolāyantra boiling (100°C, 3h) + testa/embryo excision + iron-pan ghṛta-bharjana roasting (160–190°C)",
+        "parent_compound": "strychnine",
+        "product_compound": "isostrychnine",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "5th distinct Śodhana reaction class — thermal ether ring-opening isomerization (isomeric ΔMW = 0.000 Da, C21H22N2O2, -1 cyclic ether ring 7→6, +1 allylic -OH / HBD 0→1) breaks ring G of convulsant GLRA1 antagonist strychnine (ChEMBL Ki 5.0 nM, pChEMBL 8.30 → 0 active hits; QED jumps 0.681 → 0.799; 100% PAINS-clean).",
+    },
+    {
+        "mechanism_id": "shodhana_11_parasikayavani",
+        "dossier_claim_id": "b2_dossier_65_parasikayavani_shodhana",
+        "dravya_iast": "Pārasīka Yavānī",
+        "species": "Hyoscyamus niger",
+        "classical_source": "Bhāvaprakāśa Harītakyādi 79–80 / Rasataraṅgiṇī Ch. 24 (Upaviṣa tropane sedative)",
+        "medium_and_thermal_protocol": "Cow-milk dolāyantra thermal swedana (100°C, 3h) + warm-water alkaline wash & shade drying",
+        "parent_compound": "scopolamine",
+        "product_compound": "scopine",
+        "pharmacological_direction": "detoxification",
+        "detoxification_rationale": "Tropane ester hydrolysis (-148.16 Da, -1 tropate ester, +1 -OH, -2 HBA) cleaves the tropic-acid moiety from sub-nanomolar muscarinic anticholinergic toxin scopolamine (ChEMBL CHRM2 AC50 0.7 nM, pChEMBL 9.15; CHRM1/3 Ki 1.29 nM → 0 active hits; 100% PAINS-clean).",
+    },
 )
 
 
@@ -130,7 +154,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 9 classical Śodhana chemical transformations across 4 reaction classes via RDKit + ChEMBL v37."""
+    """Verify all 11 classical Śodhana chemical transformations across 5 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -180,6 +204,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
                 "methoxy_groups_hydrolyzed": payload["methoxy_groups_hydrolyzed"],
                 "hydroxyl_groups_gained": payload["hydroxyl_groups_gained"],
                 "acetal_groups_cleaved": payload.get("acetal_groups_cleaved", 0),
+                "rings_opened": payload.get("rings_opened", 0),
                 "parent_clogp": payload["parent"]["clogp"],
                 "product_clogp": payload["product"]["clogp"],
                 "parent_qed": payload["parent"]["qed"],
@@ -204,7 +229,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v2.0",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v3.0",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
         "reaction_classes_total": len(transformation_counts),

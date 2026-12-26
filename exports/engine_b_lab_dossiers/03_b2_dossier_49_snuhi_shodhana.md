@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-snuhī-kṣīra* (Upaviṣa Śodhana (Vesicant Ingenane Diterpene C-3 Angelate Ester Hydrolysis))
 - **Composite Discovery Score:** `0.9476`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'snuhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `2957cd5b12203bf708d6d227024701d6579d4e81c514282f5ec67f78048ce005`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `eacd27ddc498b37eeece02dd31a875d2beec7a118f6942e4c81966025ad562e7`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasataraṅgiṇī (Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52), Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#31) & Rasataraṅgiṇī Ch. 24.517–522 (Snuhī-kṣīra Śodhana) (`RTar 24.517–522 / AHS Ci 15 / Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#31`)

@@ -4,7 +4,7 @@
 - **Formulation:** *hiṅgvaṣṭaka-carminative-cūrṇa* (Ghṛta-Bharjita Cūrṇa + Ghṛta Anupāna)
 - **Composite Discovery Score:** `0.9170`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'hiṅgu': -0.0, 'yavānī': -0.0, 'pippalī': -0.0, 'marica': -0.0, 'śuṇṭhī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `6b1412047d80aab790a9d9dc4dcd28f01fd4a89d858bb70d85e85b0dca19969c`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `34e142fc773792f640fa822d778254953ead964814b501763a3d792fa7dca7af`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Sū. 14 (Aṣṭāṅgahṛdayasaṃhitā-0013-AHS, Sū., 14-1234.conllu#25) & Bhaiṣajyaratnāvalī Agnimāndya (Hiṅgvaṣṭaka Cūrṇa Core) (`AHS Sū 14 / BR Agnimāndya / Aṣṭāṅgahṛdayasaṃhitā-0013-AHS, Sū., 14-1234.conllu#25`)

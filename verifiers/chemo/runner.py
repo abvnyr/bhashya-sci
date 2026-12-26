@@ -45,6 +45,7 @@ class ChemoVerifier:
         hbd = int(rdMolDescriptors.CalcNumHBD(mol))
         hba = int(rdMolDescriptors.CalcNumHBA(mol))
         rot_bonds = int(rdMolDescriptors.CalcNumRotatableBonds(mol))
+        ring_count = int(mol.GetRingInfo().NumRings())
         qed_score = float(QED.qed(mol))
         ester_matches = mol.GetSubstructMatches(_ESTER_SMARTS) if _ESTER_SMARTS else ()
         carboxyl_matches = mol.GetSubstructMatches(_CARBOXYL_SMARTS) if _CARBOXYL_SMARTS else ()
@@ -65,6 +66,7 @@ class ChemoVerifier:
             "hbd": hbd,
             "hba": hba,
             "rotatable_bonds": rot_bonds,
+            "ring_count": ring_count,
             "qed": round(qed_score, 4),
             "lipinski_violations": lipinski_violations,
             "ester_group_count": len(ester_matches),
@@ -82,7 +84,7 @@ class ChemoVerifier:
         product_name: str,
         product_smiles: str,
     ) -> VerifierArtifact:
-        """Verify chemically that a Śodhana product reflects de-esterification, decarboxylation, enol-ether O-demethylation, or glycosidic acetal cleavage."""
+        """Verify chemically that a Śodhana product reflects de-esterification, decarboxylation, enol-ether O-demethylation, glycosidic acetal cleavage, or thermal ether ring-opening isomerization."""
         input_payload = {
             "parent_name": parent_name,
             "parent_smiles": parent_smiles,
@@ -103,6 +105,8 @@ class ChemoVerifier:
             hydroxyl_gain = product_desc["hydroxyl_group_count"] - parent_desc["hydroxyl_group_count"]
             acetal_delta = parent_desc["acetal_group_count"] - product_desc["acetal_group_count"]
             hba_delta = parent_desc["hba"] - product_desc["hba"]
+            ring_delta = parent_desc["ring_count"] - product_desc["ring_count"]
+            hbd_gain = product_desc["hbd"] - parent_desc["hbd"]
 
             is_ester_hydrolysis = (mw_delta > 0.0) and (ester_delta >= 1)
             is_decarboxylation = (mw_delta > 0.0) and (carboxyl_delta >= 1)
@@ -116,11 +120,19 @@ class ChemoVerifier:
                 and (acetal_delta >= 1)
                 and (hba_delta >= 2)
             )
+            is_ether_ring_opening_isomerization = (
+                (abs(mw_delta) < 0.05)
+                and (parent_desc["formula"] == product_desc["formula"])
+                and (ring_delta >= 1)
+                and (hydroxyl_gain >= 1)
+                and (hbd_gain >= 1)
+            )
             passed = (
                 is_ester_hydrolysis
                 or is_decarboxylation
                 or is_enol_ether_demethylation
                 or is_acetal_deglycosylation
+                or is_ether_ring_opening_isomerization
             )
             transform_kind = (
                 "ester_hydrolysis"
@@ -131,7 +143,15 @@ class ChemoVerifier:
                     else (
                         "enol_ether_demethylation"
                         if is_enol_ether_demethylation
-                        else ("acetal_deglycosylation" if is_acetal_deglycosylation else "unconfirmed")
+                        else (
+                            "acetal_deglycosylation"
+                            if is_acetal_deglycosylation
+                            else (
+                                "ether_ring_opening_isomerization"
+                                if is_ether_ring_opening_isomerization
+                                else "unconfirmed"
+                            )
+                        )
                     )
                 )
             )
@@ -145,6 +165,7 @@ class ChemoVerifier:
                 "methoxy_groups_hydrolyzed": methoxy_delta,
                 "hydroxyl_groups_gained": hydroxyl_gain,
                 "acetal_groups_cleaved": acetal_delta,
+                "rings_opened": ring_delta,
                 "transformation_type": transform_kind,
                 "hydrolysis_confirmed": passed,
             }
@@ -168,15 +189,20 @@ class ChemoVerifier:
                     f"RDKit verified Śodhana glycosidic acetal deglycosylation {parent_name} → {product_name} "
                     f"(ΔMW = -{mw_delta:.3f} Da, -{acetal_delta} acetal/ketal center(s), -{hba_delta} HBA)."
                 )
+            elif is_ether_ring_opening_isomerization:
+                summary = (
+                    f"RDKit verified Śodhana thermal ether ring-opening isomerization {parent_name} → {product_name} "
+                    f"(isomeric ΔMW = 0.000 Da, {parent_desc['formula']}, -{ring_delta} cyclic ether ring, +{hydroxyl_gain} allylic -OH)."
+                )
             else:
                 summary = (
-                    f"RDKit did NOT confirm ester hydrolysis, decarboxylation, O-demethylation, or acetal deglycosylation for {parent_name} → {product_name} "
-                    f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta}, carboxyl_delta={carboxyl_delta}, acetal_delta={acetal_delta})."
+                    f"RDKit did NOT confirm ester hydrolysis, decarboxylation, O-demethylation, acetal deglycosylation, or ether ring-opening isomerization for {parent_name} → {product_name} "
+                    f"(ΔMW = -{mw_delta:.2f} Da, ester_delta={ester_delta}, carboxyl_delta={carboxyl_delta}, acetal_delta={acetal_delta}, ring_delta={ring_delta})."
                 )
             return VerifierArtifact(
                 artifact_id=artifact_id,
                 verifier=VerifierKind.RDKIT_CHEMO,
-                verifier_version="rdkit-chemo-0.4.0",
+                verifier_version="rdkit-chemo-0.5.0",
                 status=VerifierStatus.PASSED if passed else VerifierStatus.FAILED,
                 input_hash=input_hash,
                 output_hash=sha256_canonical(out_payload),

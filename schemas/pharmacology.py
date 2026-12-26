@@ -56,6 +56,7 @@ TOXIC_DRAVYAS_REQUIRING_SHODHANA: frozenset[str] = frozenset(
         "arkaksira",
         "arka",
         "vijaya",
+        "parasikayavani",
         "parada",
         "haritala",
         "manahsila",

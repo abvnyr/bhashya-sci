@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-karavīra* (Upaviṣa Śodhana (Cardiotoxic Cardenolide C-16 Ester Hydrolysis))
 - **Composite Discovery Score:** `0.9542`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'karavīra': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c1456fadaec6654b9eec0cc28430339b2ffb5085acf3746691ac1f68eda1e78e`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `a196bcf3317e2068fc92d8e63945178107f57056e891d78d072ee40a89bf4e08`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasataraṅgiṇī (Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52), Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#62) & Rasataraṅgiṇī Ch. 24.487–492 (Karavīra Śodhana) (`RTar 2.52 & 24.487 / AHS Ci 19.62 / Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52`)

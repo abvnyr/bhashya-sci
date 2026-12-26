@@ -4,7 +4,7 @@
 - **Formulation:** *laśuna-rasona-kṣīrapāka* (Kṣīrapāka (Milk-Decocted Organosulfur MMP2/Nrf2 & Carminative Vātavyādhi Protocol))
 - **Composite Discovery Score:** `0.9052`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'laśuna': -0.0, 'śuṇṭhī': -0.0, 'hiṅgu': -0.0, 'pippalī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `bfc5b005e77250fc64571c37f73a1664cf2870b16c9cce77882d353823d5b1b5`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `897a85793f29cb0ebe784a9a38c432410c7bcfca8ad201029496fa2f768bbec4`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#155) & AHS Utt. 39 (Laśuna / Rasona Kṣīrapāka) (`AHS Ci 1 / Utt 39 / Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#155`)

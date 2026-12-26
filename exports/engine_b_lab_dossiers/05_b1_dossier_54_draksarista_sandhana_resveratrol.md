@@ -4,7 +4,7 @@
 - **Formulation:** *drākṣāriṣṭa-sandhāna* (Ariṣṭa (Self-Generated Hydro-Ethanolic Sandhāna Fermentation))
 - **Composite Discovery Score:** `0.9403`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'drākṣā': -0.0, 'tvak': -0.0, 'elā': -0.0, 'pippalī': -0.0, 'marica': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `4a0c94d71ecb01342e5bcfa25e303de1043a209fca47b51a0e95988c76c05f7a`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `52596f34521cd7d86ad30448f583182d91c050dc02424e8d2df768bf0308b961`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Ci. 3 (Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31) & Śārṅgadharasaṃhitā Madhyama 10.69–72 (Drākṣāriṣṭa Sandhāna) (`AHS Ci 3 / Śārṅg M 10.69 / Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31`)

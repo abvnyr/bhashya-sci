@@ -123,6 +123,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "cavya": ("cavya", "cavikā", "cavyaka"),
     "vijaya": (" bhaṅgā", "bhaṅgāṃ", "bhaṅgāyā", "bhaṅgācūrṇ", "gañjā", "gāñjā", "mātulānī"),
     "arka": ("arkakṣīra", "arkapattra", "arkamūla", "arkapuṣpa", "arkataila", "arkadugdha", "arkapayas", "arkaparṇ", "mandāra"),
+    # Wave 9 dravyas (86–95) with homonym-safe stems
+    "kamala": ("kamala", "puṇḍarīka", "padmakesara", "mṛṇāla"),
+    "palasa": ("palāśa", "kiṃśuka"),
+    "patola": ("paṭola", "paṭolaka", "paṭolī"),
+    "karkatasrngi": ("karkaṭaśṛṅgī", "karkaṭaśṛṅgikā", "kulīraśṛṅgī"),
+    "jiraka": ("śvetajīraka", " jīraka", "jīrakam", "jīrakā", "jīrakahiṅgu", "ajājī"),
+    "patha": (" pāṭhā", "pāṭhāṃ", "pāṭhāyā", "pāṭhāśaṭhī", "pāṭhājājī", "ambaṣṭhakī"),
+    "dhanyaka": ("dhānyaka", "kustumbur", "vitunnaka"),
+    "indravaruni": ("indravāruṇ", "aindrī", "gajacirbhaṭ"),
+    "krsnajiraka": ("kṛṣṇajīr", "upakuñcik", "kālājājī"),
+    "parasikayavani": ("pārasīkayavān", "khurāsānī"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -424,7 +435,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(85)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(95)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -513,7 +524,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 28-cocktail optimization."""
+    """Execute full 602-file medical/Rasaśāstra DCS BH-FDR & Rogādhikāra corpus mining + 36-cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -554,6 +565,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Complete 5/5 Pañcakola (Pippalī-Cavya-Citraka-Śuṇṭhī-Marica)", ["pippali", "cavya", "citraka", "sunthi", "marica"]),
         ("Sarpagandhā–Medhya Calmative Quartet (Sarpagandhā-Jaṭāmāṃsī-Brāhmī-Tagara)", ["sarpagandha", "jatamansi", "brahmi", "tagara"]),
         ("Kuṅkumādi–Lavaṅgādi Aromatic Core (Kuṅkuma-Candana-Mañjiṣṭhā-Lavaṅga-Jātīphala-Karpūra)", ["kunkuma", "candana", "manjistha", "lavanga", "jatiphala", "karpura"]),
+        # Wave 9 portfolios (33–36; Complete 7-Herb Hiṅgvaṣṭaka, Paṭolādi Gaṇa, Karkaṭaśṛṅgī Respiratory & Kamala-Palāśa Cooling Pentad)
+        ("Complete 7-Herb Hiṅgvaṣṭaka (Hiṅgu-Yavānī-Jīraka-Kṛṣṇajīraka-Trikaṭu)", ["hingu", "yavani", "jiraka", "krsnajiraka", "pippali", "marica", "sunthi"]),
+        ("Paṭolādi Gaṇa Hepatoprotective Pentad (Paṭola-Kaṭukī-Candana-Pāṭhā-Guḍūcī)", ["patola", "katuki", "candana", "patha", "guduci"]),
+        ("Karkaṭaśṛṅgī–Vāsā Respiratory Pentad (Karkaṭaśṛṅgī-Vāsā-Pippalī-Yaṣṭimadhu-Kaṇṭakārī)", ["karkatasrngi", "vasa", "pippali", "yastimadhu", "kantakari"]),
+        ("Kamala–Palāśa–Dhānyaka Hemostatic Cooling Pentad (Kamala-Palāśa-Dhānyaka-Lodhra-Uśīra)", ["kamala", "palasa", "dhanyaka", "lodhra", "usira"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

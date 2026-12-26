@@ -1486,6 +1486,157 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 9 expansion (dravyas 86–95): 10 high-frequency Bṛhattrayī & Rasaśāstra botanicals
+    "kamala": {
+        "classical_term_iast": "kamala",
+        "classical_term_slp1": "kamala",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Nelumbo nucifera",
+                "plant_part": "stamen (Padmakesara), rhizome (Mṛṇāla) & leaf (Puṇḍarīka; classical Raktapitta & Hṛdya flagship)",
+                "probability": 1.0,
+                "region": "Pan-Indian wetlands (Aṣṭāṅgahṛdaya Sū. 3/6 & Caraka Sū. 4)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Puṣpavarga 1-10", "Dhanvantarinighaṇṭu Karavīrādi"),
+                "taxon_or_db_id": "IMPPAT:Nelumbo_nucifera",
+            }
+        ],
+    },
+    "palasa": {
+        "classical_term_iast": "palāśa",
+        "classical_term_slp1": "palASa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Butea monosperma",
+                "plant_part": "flower (Kiṃśuka), seed (Palāśabīja) & bark (classical Kṛmighna, Prameha & Rasāyana tree)",
+                "probability": 1.0,
+                "region": "Pan-Indian dry deciduous plains (Aṣṭāṅgahṛdaya Sū. 15 Muṣkakādi & Rodhrādi Gaṇas)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Vaṭādivarga 49-52", "Aṣṭāṅgahṛdaya Sū. 15"),
+                "taxon_or_db_id": "IMPPAT:Butea_monosperma",
+            }
+        ],
+    },
+    "patola": {
+        "classical_term_iast": "paṭola",
+        "classical_term_slp1": "pawola",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Trichosanthes dioica",
+                "plant_part": "bitter leaf & tender fruit (Paṭolapattra; classical Paṭolādi Gaṇa, Jvara, Kuṣṭha & Kāmalā vine)",
+                "probability": 1.0,
+                "region": "Gangetic & Pan-Indian plains (Aṣṭāṅgahṛdaya Sū. 3 & Sū. 6)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Śākavarga 67-69", "Aṣṭāṅgahṛdaya Sū. 15.15"),
+                "taxon_or_db_id": "IMPPAT:Trichosanthes_dioica",
+            }
+        ],
+    },
+    "karkatasrngi": {
+        "classical_term_iast": "karkaṭaśṛṅgī",
+        "classical_term_slp1": "karkawaSfNgI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Pistacia chinensis",
+                "plant_part": "horn-shaped insect gall (Śṛṅgī / Kulīraśṛṅgī; classical Kāsa, Śvāsa & Bālaroga flagship)",
+                "probability": 1.0,
+                "region": "Western Himalayas (Aṣṭāṅgahṛdaya Ci. 3 Kāsa-Cikitsā & Aṣṭāṅganighaṇṭu)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 179-181", "Aṣṭāṅgahṛdaya Ci. 3"),
+                "taxon_or_db_id": "IMPPAT:Pistacia_chinensis",
+            }
+        ],
+    },
+    "jiraka": {
+        "classical_term_iast": "jīraka",
+        "classical_term_slp1": "jIraka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cuminum cyminum",
+                "plant_part": "aromatic mericarp seed (Śvetajīraka / Ajājī; classical Dīpana, Pācana & Grahaṇī carminative)",
+                "probability": 1.0,
+                "region": "Pan-Indian & Western India (Aṣṭāṅgahṛdaya Sū. 15 & Ci. 1 Jvara)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 81-84",),
+                "taxon_or_db_id": "IMPPAT:Cuminum_cyminum",
+            }
+        ],
+    },
+    "patha": {
+        "classical_term_iast": "pāṭhā",
+        "classical_term_slp1": "pAWA",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Cissampelos pareira",
+                "plant_part": "bitter root (Ambaṣṭhakī / Pāṭhā; classical Atisāra, Grahaṇī, Jvara & Stanyaśodhana root)",
+                "probability": 1.0,
+                "region": "Pan-Indian sub-tropical forests (Aṣṭāṅgahṛdaya Sū. 14–15)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 192-194", "Caraka Sū. 4"),
+                "taxon_or_db_id": "IMPPAT:Cissampelos_pareira",
+            }
+        ],
+    },
+    "dhanyaka": {
+        "classical_term_iast": "dhānyaka",
+        "classical_term_slp1": "DAnyaka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Coriandrum sativum",
+                "plant_part": "dried fruit (Kustumburī / Vitunnaka; classical Jvara, Tṛṣṇā & Dhānyapañcaka cooling spice)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Aṣṭāṅgahṛdaya Ci. 1 & Śārṅgadhara Madhyama)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 86-88",),
+                "taxon_or_db_id": "IMPPAT:Coriandrum_sativum",
+            }
+        ],
+    },
+    "indravaruni": {
+        "classical_term_iast": "indravāruṇī",
+        "classical_term_slp1": "indravAruNI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Citrullus colocynthis",
+                "plant_part": "bitter root & pulp (Aindrī / Gavākṣī / Viśālā; classical Virecana, Pāṇḍu & Prameha cucurbit)",
+                "probability": 1.0,
+                "region": "Arid Western & Pan-Indian plains (Aṣṭāṅgahṛdaya Ci. 22 & Utt. 1)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 204-207",),
+                "taxon_or_db_id": "IMPPAT:Citrullus_colocynthis",
+            }
+        ],
+    },
+    "krsnajiraka": {
+        "classical_term_iast": "kṛṣṇajīraka",
+        "classical_term_slp1": "kfzRajIraka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Nigella sativa",
+                "plant_part": "black aromatic seed (Upakuñcikā / Kāravī / Kālājājī; classical Gulma, Śūla & Dīpana seed)",
+                "probability": 1.0,
+                "region": "Northern & Pan-Indian (Aṣṭāṅgahṛdaya Utt. 20 & Bhāvaprakāśa Harītakyādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 83-85", "Aṣṭāṅganighaṇṭu 1"),
+                "taxon_or_db_id": "IMPPAT:Nigella_sativa",
+            }
+        ],
+    },
+    "parasikayavani": {
+        "classical_term_iast": "pārasīkayavānī",
+        "classical_term_slp1": "pArasIkayavAnI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Hyoscyamus niger",
+                "plant_part": "seed (Khurāsānī Ajvāyan / Madakāriṇī; classical tropane sedative Upaviṣa requiring mandatory Śodhana)",
+                "probability": 1.0,
+                "region": "Western Himalayas & Indo-Persian trade (Bhāvaprakāśa Harītakyādi & Rasataraṅgiṇī)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 79-80", "Rasataraṅgiṇī Ch. 24"),
+                "taxon_or_db_id": "IMPPAT:Hyoscyamus_niger",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -1654,9 +1805,17 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "compound_name": "strychnine",
             "smiles": "C1CN2CC3=CCOC4CC(=O)N5C6C4C3CC2C61C7=CC=CC=C75",
             "pubchem_cid": 441071,
-            "chembl_id": "CHEMBL14998",
+            "chembl_id": "CHEMBL227934",
             "targets": ("GLRA1", "PTGS2"),
-            "toxicity_class": "Glycine receptor antagonist neurotoxin; thermal milk/ghṛta Śodhana converts fraction to less toxic isostrychnine/N-oxide & depletes seed coat content",
+            "toxicity_class": "Glycine receptor antagonist neurotoxin (live ChEMBL GLRA1 Ki 5.0 nM, pChEMBL 8.30); ghṛta-bharjana thermal Śodhana opens cyclic ether ring G to isostrychnine",
+        },
+        {
+            "compound_name": "isostrychnine",
+            "smiles": "C1CN2CC(=CCO)C3CC2C14C5C3=CCC(=O)N5C6=CC=CC=C46",
+            "pubchem_cid": 5281371,
+            "chembl_id": "CHEMBL2164628",
+            "targets": ("PTGS2",),
+            "toxicity_class": "Post-Śodhana ring-opened allylic alcohol isomer (RDKit ether_ring_opening_isomerization: ΔMW = 0.000 Da, C21H22N2O2, 7→6 rings, HBD 0→1, QED 0.681→0.799, 0 ChEMBL convulsant hits)",
         },
         {
             "compound_name": "brucine",
@@ -2940,6 +3099,173 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "toxicity_class": "Post-Śodhana deglycosylated cardenolide aglycone (RDKit ΔMW = -128.127 Da, -2 cyclic acetal linkages, QED 0.2776→0.4786, Lipinski 1→0, 0 ChEMBL binding hits)",
         },
     ],
+    # Wave 9 species phytochemicals (10 new species, 19 RDKit-validated SMILES)
+    "Nelumbo nucifera": [
+        {
+            "compound_name": "nuciferine",
+            "smiles": "CN1CCC2=CC(=C(C3=C2C1CC4=CC=CC=C43)OC)OC",
+            "pubchem_cid": 10146,
+            "chembl_id": "CHEMBL464529",
+            "targets": ("PNPLA2", "PPARG", "DRD2", "HTR1A"),
+            "bioavailability_role": "100% PAINS-clean aporphine alkaloid (QED 0.847; live ChEMBL PNPLA2 Ki 31.0 nM, pChEMBL 7.51)",
+        },
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("CA7", "AHR", "CYP1B1", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean flavonol (live ChEMBL CA7 Ki 25 nM, AHR IC50 28 nM, CYP1B1 IC50 47 nM)",
+        },
+    ],
+    "Butea monosperma": [
+        {
+            "compound_name": "butein",
+            "smiles": "C1=CC(=C(C=C1C=CC(=O)C2=C(C=C(C=C2)O)O)O)O",
+            "pubchem_cid": 5281222,
+            "chembl_id": "CHEMBL128000",
+            "targets": ("AKR1C3", "HDAC1", "NFKB1", "STAT3"),
+            "bioavailability_role": "Live ChEMBL AKR1C3 IC50 500 nM & HDAC1 2,146 nM (Palāśa chalcone; PAINS catechol/Michael watch)",
+        },
+        {
+            "compound_name": "betulinic_acid",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C(=O)O",
+            "pubchem_cid": 64971,
+            "chembl_id": "CHEMBL1077204",
+            "targets": ("KIF11", "NFKB1", "TP53", "BCL2"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpenoid (live ChEMBL KIF11 IC50 8.0 nM, pChEMBL 8.10)",
+        },
+    ],
+    "Trichosanthes dioica": [
+        {
+            "compound_name": "cucurbitacin_b",
+            "smiles": "CC(=O)OC(C)(C)C=CC(=O)C(C)(C1C(CC2(C1(CC(=O)C3(C2CC=C4C3CC(C(=O)C4(C)C)O)C)C)C)O)O",
+            "pubchem_cid": 5281316,
+            "chembl_id": "CHEMBL507237",
+            "targets": ("ITGAL", "STAT3", "MAPT", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean cucurbitacin (live ChEMBL ITGAL IC50 300 nM, STAT3 IC50 3,000 nM)",
+        },
+    ],
+    "Pistacia chinensis": [
+        {
+            "compound_name": "myricetin",
+            "smiles": "C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O",
+            "pubchem_cid": 5281672,
+            "chembl_id": "CHEMBL164",
+            "targets": ("PKM", "ACHE", "CYP1B1", "NFKB1"),
+            "bioavailability_role": "Live ChEMBL PKM EC50 0.51 nM & ACHE IC50 12 nM (Karkaṭaśṛṅgī gall flavonol; PAINS pyrogallol watch)",
+        },
+        {
+            "compound_name": "betulinic_acid",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C(=O)O",
+            "pubchem_cid": 64971,
+            "chembl_id": "CHEMBL1077204",
+            "targets": ("KIF11", "NFKB1", "TP53", "BCL2"),
+        },
+    ],
+    "Cuminum cyminum": [
+        {
+            "compound_name": "cuminaldehyde",
+            "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+            "pubchem_cid": 326,
+            "chembl_id": "CHEMBL161577",
+            "targets": ("TYR", "PTGS2", "NFKB1", "TRPA1"),
+            "bioavailability_role": "100% PAINS-clean aromatic carminative aldehyde (live ChEMBL TYR IC50 50 µM)",
+        },
+        {
+            "compound_name": "alpha_terpineol",
+            "smiles": "CC1=CCC(CC1)C(C)(C)O",
+            "pubchem_cid": 17100,
+            "chembl_id": "CHEMBL447597",
+            "targets": ("NFKB1", "IL6", "TNF", "TRPM8"),
+            "bioavailability_role": "100% PAINS-clean cyclic monoterpene alcohol",
+        },
+    ],
+    "Cissampelos pareira": [
+        {
+            "compound_name": "tetrandrine",
+            "smiles": "CN1CCC2=CC(=C3C=C2C1CC4=CC=C(C=C4)OC5=C(C=CC(=C5)CC6C7=C(O3)C(=C(C=C7CCN6C)OC)OC)OC)OC",
+            "pubchem_cid": 73078,
+            "chembl_id": "CHEMBL452076",
+            "targets": ("ADORA3", "NR3C1", "NFKB1", "TNF"),
+            "bioavailability_role": "100% PAINS-clean bisbenzylisoquinoline alkaloid (live ChEMBL ADORA3 AC50 4.8 µM, NR3C1 6.5 µM)",
+        },
+        {
+            "compound_name": "curine",
+            "smiles": "CN1CCC2=CC(=C3C=C2C1CC4=CC=C(C=C4)OC5=C6C(CC7=CC(=C(C=C7)O)O3)N(CCC6=CC(=C5O)OC)C)OC",
+            "pubchem_cid": 442254,
+            "chembl_id": "CHEMBL454476",
+            "targets": ("NFKB1", "PTGS2", "TNF"),
+        },
+    ],
+    "Coriandrum sativum": [
+        {
+            "compound_name": "linalool",
+            "smiles": "CC(=CCCC(C)(C=C)O)C",
+            "pubchem_cid": 6549,
+            "chembl_id": "CHEMBL25306",
+            "targets": ("TRPM8", "GABRA1", "NFKB1", "PTGS2", "TNF"),
+        },
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("CA7", "AHR", "CYP1B1", "NFKB1", "PTGS2"),
+        },
+    ],
+    "Citrullus colocynthis": [
+        {
+            "compound_name": "cucurbitacin_e",
+            "smiles": "CC(=O)OC(C)(C)C=CC(=O)C(C)(C1C(CC2(C1(CC(=O)C3(C2CC=C4C3C=C(C(=O)C4(C)C)O)C)C)C)O)O",
+            "pubchem_cid": 5281319,
+            "chembl_id": "CHEMBL455056",
+            "targets": ("ITGAL", "ICAM1", "STAT3", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean bitter cucurbitacin (live ChEMBL ITGAL / LFA-1 IC50 180 nM, pChEMBL 6.75)",
+        },
+        {
+            "compound_name": "cucurbitacin_b",
+            "smiles": "CC(=O)OC(C)(C)C=CC(=O)C(C)(C1C(CC2(C1(CC(=O)C3(C2CC=C4C3CC(C(=O)C4(C)C)O)C)C)C)O)O",
+            "pubchem_cid": 5281316,
+            "chembl_id": "CHEMBL507237",
+            "targets": ("ITGAL", "STAT3", "MAPT", "NFKB1"),
+        },
+    ],
+    "Nigella sativa": [
+        {
+            "compound_name": "thymoquinone",
+            "smiles": "CC1=CC(=O)C(=CC1=O)C(C)C",
+            "pubchem_cid": 10281,
+            "chembl_id": "CHEMBL1672002",
+            "targets": ("PLK1", "TP53", "NFKB1", "PTGS2", "NFE2L2"),
+            "bioavailability_role": "Live ChEMBL PLK1 IC50 2.18 µM (Kṛṣṇajīraka / Upakuñcikā benzoquinone; PAINS quinone watch)",
+        },
+        {
+            "compound_name": "alpha_terpineol",
+            "smiles": "CC1=CCC(CC1)C(C)(C)O",
+            "pubchem_cid": 17100,
+            "chembl_id": "CHEMBL447597",
+            "targets": ("NFKB1", "IL6", "TNF", "TRPM8"),
+        },
+    ],
+    "Hyoscyamus niger": [
+        {
+            "compound_name": "scopolamine",
+            "smiles": "CN1C2CC(CC1C3C2O3)OC(=O)C(CO)C4=CC=CC=C4",
+            "pubchem_cid": 3000322,
+            "chembl_id": "CHEMBL569713",
+            "targets": ("CHRM1", "CHRM2", "CHRM3"),
+            "toxicity_class": "Sub-nanomolar muscarinic tropane anticholinergic toxin (live ChEMBL CHRM2 AC50 0.7 nM, pChEMBL 9.15; CHRM1/3 Ki 1.29 nM; requires mandatory Śodhana)",
+        },
+        {
+            "compound_name": "scopine",
+            "smiles": "CN1C2CC(CC1C3C2O3)O",
+            "pubchem_cid": 443902,
+            "chembl_id": None,
+            "targets": ("CHRM1",),
+            "toxicity_class": "Post-Śodhana tropate-hydrolyzed epoxy-tropane alcohol (RDKit ester_hydrolysis: ΔMW = -148.16 Da, -1 ester, +1 -OH, 0 ChEMBL binding hits, 0 PAINS)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12.5 high-confidence >= 0.700) for deterministic synergy scoring
@@ -3095,7 +3421,7 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("MAPK1", "PRKCA", 0.951),
     ("PRKCD", "TP53", 0.948),
     ("MAPK1", "PRKCD", 0.938),
-    # Wave 8 live STRING v12.5 PPI edges (148–182)
+    # Wave 8 live STRING v12.5 PPI edges (148–183)
     ("HSP90AA1", "MAPT", 0.999),
     ("CASP3", "MAPT", 0.995),
     ("MAPT", "TUBB", 0.989),
@@ -3132,6 +3458,51 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("NQO1", "TXNRD1", 0.774),
     ("CNR1", "TRPV1", 0.763),
     ("DRD2", "SLC18A2", 0.715),
+    # Wave 9 live STRING v12.5 PPI edges (184–227)
+    ("HDAC1", "NFKB1", 0.999),
+    ("EGFR", "STAT3", 0.999),
+    ("RELA", "STAT3", 0.999),
+    ("ICAM1", "ITGAL", 0.999),
+    ("HDAC1", "TP53", 0.999),
+    ("HDAC1", "RELA", 0.999),
+    ("ICAM1", "NFKB1", 0.996),
+    ("ICAM1", "RELA", 0.996),
+    ("HDAC1", "STAT3", 0.994),
+    ("PLK1", "TP53", 0.992),
+    ("HDAC1", "NR3C1", 0.987),
+    ("NR3C1", "STAT3", 0.986),
+    ("NR3C1", "RELA", 0.984),
+    ("IL1B", "STAT3", 0.980),
+    ("HDAC1", "PPARG", 0.975),
+    ("AHR", "CYP1B1", 0.968),
+    ("EGFR", "NR3C1", 0.958),
+    ("ICAM1", "IL6", 0.946),
+    ("ICAM1", "TNF", 0.943),
+    ("PKM", "TP53", 0.936),
+    ("NR3C1", "TP53", 0.935),
+    ("AKR1C3", "CYP1B1", 0.932),
+    ("ICAM1", "IL1B", 0.920),
+    ("MMP9", "STAT3", 0.914),
+    ("CHRM1", "CHRM3", 0.910),
+    ("NFKB1", "NR3C1", 0.906),
+    ("ICAM1", "STAT3", 0.906),
+    ("KIF11", "PLK1", 0.878),
+    ("AHR", "RELA", 0.868),
+    ("PNPLA2", "PPARG", 0.850),
+    ("HDAC1", "NOTCH1", 0.836),
+    ("AHR", "IL6", 0.814),
+    ("MAPK1", "NR3C1", 0.789),
+    ("PRKCD", "STAT3", 0.787),
+    ("ICAM1", "MMP9", 0.776),
+    ("AKT1", "NR3C1", 0.762),
+    ("AHR", "NFE2L2", 0.761),
+    ("NOS2", "STAT3", 0.749),
+    ("EGFR", "PKM", 0.742),
+    ("ICAM1", "PTGS2", 0.739),
+    ("AHR", "IL1B", 0.735),
+    ("ICAM1", "PPARG", 0.718),
+    ("BCL2", "HDAC1", 0.707),
+    ("BCL2", "NR3C1", 0.701),
 )
 
 

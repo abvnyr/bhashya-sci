@@ -43,7 +43,9 @@ _FORBIDDEN_LEAN_RE = re.compile(r"\b(sorry|admit|axiom)\b")
 def _classify_author(task_id: str) -> str:
     lower = task_id.lower()
     for tag, label in (
+        ("baudhayana", "Baudhāyana / Śulbasūtra (c. 800 BCE)"),
         ("pingala", "Piṅgala (c. 300 BCE)"),
+        ("bakhshali", "Bakhshālī Manuscript (c. 3rd–7th c. CE)"),
         ("aryabhata", "Āryabhaṭa I (499 CE)"),
         ("virahanka", "Virahāṅka / Hemacandra (c. 600–1150 CE)"),
         ("brahmagupta", "Brahmagupta (628–665 CE)"),
