@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-pūga-tāmbūla-cūrṇa-saṃskāra* (Alkaline Saṃskāra / Upaviṣa Audit (Ca(OH)2 Ester Saponification; IARC Group 1 Watch))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'pūga': -0.0, 'tāmbūla': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `069515c4656d2a312f1930bd997e57962303b5c9dc0683612abde43bbe05dd07`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1d82b9ce82d651c4049b12e8ed93e8ab9abe5db9da7513ed2ac4894cd932f88a`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Dhanvantarinighaṇṭu (Dhanvantarinighaṇṭu-0002-DhanvNigh, Candanādivarga-5211.conllu#38), Bhāvaprakāśa Guḍūcyādi & Aṣṭāṅgahṛdaya Sū. 2 (Pūga–Tāmbūla Slaked-Lime Ca(OH)2 Alkaline Processing) (`DhanvNigh Candanādi / AHS Sū. 2 / Dhanvantarinighaṇṭu-0002-DhanvNigh, Candanādivarga-5211.conllu#38`)

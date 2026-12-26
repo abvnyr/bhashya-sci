@@ -4,7 +4,7 @@
 - **Formulation:** *kaṭphalādi-kvātha-saṃskāra* (Thermal/Fermentation Saṃskāra Bio-Activation (Rhamnoside Acetal Deglycosylation))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'kaṭphala': -0.0, 'vacā': -0.0, 'devadāru': -0.0, 'hiṅgu': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1271820b7b9de27449c11d95ff3cecd96d5447ceb2bcfb8498e985a00cafc4bf`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `fdb913bc5b28d4cf7a555044ed2611767b259b1a963d98b22ee2b41e027edf61`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Cikitsā 1 & 3 (Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#62) (Kaṭphala / Myrica esculenta Thermal/Fermentation Deglycosylation Bio-Activation) (`AHS Ci. 1 / Ci. 3 / Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#62`)

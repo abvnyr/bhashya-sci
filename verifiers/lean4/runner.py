@@ -7,7 +7,9 @@ import re
 import shutil
 import subprocess
 import tempfile
+import threading
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -58,19 +60,60 @@ class Lean4Verifier:
         self.project_dir = project_dir
         self.docker_image = docker_image
         self.timeout_seconds = timeout_seconds
+        self._cached_version: str | None = None
+        self._version_lock = threading.Lock()
+        self._prefetch_lock = threading.Lock()
+        self._prefetched: dict[str, VerifierArtifact] = {}
 
     def get_version(self) -> str:
-        lean_bin = _find_lean_binary()
-        if not lean_bin:
-            return "lean4-unavailable"
-        proc = subprocess.run(
-            [lean_bin, "--version"],
-            capture_output=True,
-            text=True,
-            timeout=15,
-            check=False,
-        )
-        return proc.stdout.strip().splitlines()[0] if proc.stdout.strip() else "lean4-unknown"
+        if self._cached_version is not None:
+            return self._cached_version
+        with self._version_lock:
+            if self._cached_version is not None:
+                return self._cached_version
+            lean_bin = _find_lean_binary()
+            if not lean_bin:
+                self._cached_version = "lean4-unavailable"
+                return self._cached_version
+            proc = subprocess.run(
+                [lean_bin, "--version"],
+                capture_output=True,
+                text=True,
+                timeout=15,
+                check=False,
+            )
+            self._cached_version = (
+                proc.stdout.strip().splitlines()[0] if proc.stdout.strip() else "lean4-unknown"
+            )
+            return self._cached_version
+
+    def verify_batch(
+        self,
+        items: list[tuple[str, str]],
+        *,
+        use_docker: bool = False,
+        max_workers: int | None = None,
+    ) -> None:
+        """Compile a batch of isolated (module_name, lean_source) files concurrently across CPU cores."""
+        if not items:
+            return
+        self.get_version()
+        workers = max_workers if max_workers is not None else min(4, os.cpu_count() or 2)
+
+        def _compile_one(pair: tuple[str, str]) -> tuple[str, VerifierArtifact]:
+            module_name, lean_source = pair
+            input_hash = sha256_canonical(
+                {"module_name": module_name, "source": lean_source, "use_docker": use_docker}
+            )
+            art = self._verify_source_uncached(
+                lean_source, module_name=module_name, use_docker=use_docker
+            )
+            return input_hash, art
+
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+            for input_hash, art in pool.map(_compile_one, items):
+                with self._prefetch_lock:
+                    self._prefetched[input_hash] = art
 
     def check_forbidden_tokens(self, lean_source: str) -> list[str]:
         """Reject proofs that rely on `sorry`, `admit`, `axiom`, or `unsafe` escapes."""
@@ -91,6 +134,23 @@ class Lean4Verifier:
         use_docker: bool = False,
     ) -> VerifierArtifact:
         """Type-check a candidate Lean 4 source file and emit an immutable VerifierArtifact."""
+        input_payload = {"module_name": module_name, "source": lean_source, "use_docker": use_docker}
+        input_hash = sha256_canonical(input_payload)
+        with self._prefetch_lock:
+            prefetched = self._prefetched.pop(input_hash, None)
+        if prefetched is not None:
+            return prefetched
+        return self._verify_source_uncached(
+            lean_source, module_name=module_name, use_docker=use_docker
+        )
+
+    def _verify_source_uncached(
+        self,
+        lean_source: str,
+        *,
+        module_name: str = "Candidate",
+        use_docker: bool = False,
+    ) -> VerifierArtifact:
         input_payload = {"module_name": module_name, "source": lean_source, "use_docker": use_docker}
         input_hash = sha256_canonical(input_payload)
         artifact_id = f"lean4-{uuid.uuid4().hex[:12]}"

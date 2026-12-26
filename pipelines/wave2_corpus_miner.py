@@ -156,6 +156,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "jambu": ("jambū", "jambv"),
     "puga": ("pūga", "pūgī", "guvāka"),
     "methika": ("methik", "methī"),
+    # Wave 12 dravyas (116–125 — Sesquicentennial 150-Theorem & 17-Mechanism Edition!) with homonym-safe stems
+    "karanja": ("karañj", "naktamāl", "cirabilv"),
+    "madanaphala": ("madanaphal", "madanabīj", "madana", "piṇḍītak"),
+    "bharangi": ("bhārgī", "bhāraṅg", "bhārṅg"),
+    "dhataki": ("dhātak",),
+    "saptaparna": ("saptaparṇ", "saptacchad"),
+    "amra": ("āmra", "āmrāsth", "cūta"),
+    "badara": ("badar", "karkandh", "sauvīr"),
+    "varahi": ("vārāhī", "varāhīkand"),
+    "sahacara": ("sahacar", "saireyak", "sairyak", "kuraṇṭak"),
+    "tuvaraka": ("tuvarak",),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -272,6 +283,7 @@ def _extract_present_keys(
             "rudantī", "sīdantī", "vadantī", "khādantī",
             "kāmaśok", "lobhaśok", "krodhaśok", "bhayaśok", "dhyānaśok", "duḥkhaśok", "aśokarohiṇ",
             "jambuk", "jambūk", "mitrāvaruṇ", "indravaruṇ", "devavaruṇ", "agnivaruṇ",
+            "tāmra", "tāmrak", "tāmrī", "madanakām", "kāmadev", "acyuta", "cyuta",
         ):
             cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
@@ -311,7 +323,7 @@ def mine_corpora(
         tl = text.lower()
         herbs = _extract_present_keys(tl, DRAVYA_LEXICON)
         anupanas = _extract_present_keys(tl, ANUPANA_LEXICON, mask_madhu_compounds=True)
-        vessels = _extract_present_keys(tl, VESSEL_LEXICON)
+        vessels = _extract_present_keys(tl, VESSEL_LEXICON, mask_short_stems=False)
         has_shodhana = any(tok in tl for tok in SHODHANA_LEXICON)
 
         for h in herbs:
@@ -460,7 +472,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(115)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(125)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -605,6 +617,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Śvāsahara Śaṭyādi Decamer Core (Śaṭī-Puṣkaramūla-Elā-Hiṅgu-Tulasī-Jīvantī-Kaṭphala)", ["sati", "puskaramula", "ela", "hingu", "tulasi", "jivanti", "katphala"]),
         ("Kapittha–Jambū–Bilva Atīsāra Astringent Pentad (Kapittha-Jambū-Bilva-Yavānī-Dāḍima)", ["kapittha", "jambu", "bilva", "yavani", "dadima"]),
         ("Caturbīja–Aśoka Metabolic & Hemostatic Pentad (Methikā-Kṛṣṇajīraka-Yavānī-Aśoka-Lodhra)", ["methika", "krsnajiraka", "yavani", "asoka", "lodhra"]),
+        # Wave 12 portfolios (45–48 — Sesquicentennial 150-Theorem & 17-Mechanism Edition!)
+        ("Āragvadhādi–Karañja Kuṣṭhaghna Core (Karañja-Saptaparṇa-Paṭola-Nimba-Khadira-Tuvaraka)", ["karanja", "saptaparna", "patola", "nimba", "khadira", "tuvaraka"]),
+        ("Bhārṅgyādi Śvāsa–Kāsa Core (Bhārṅgī-Puṣkaramūla-Śuṇṭhī-Pippalī-Kaṭphala-Vāsā)", ["bharangi", "puskaramula", "sunthi", "pippali", "katphala", "vasa"]),
+        ("Madanaphalādi Vamana–Kapha Kalpa Core (Madanaphala-Vacā-Pippalī-Yaṣṭīmadhu-Nimba)", ["madanaphala", "vaca", "pippali", "yastimadhu", "nimba"]),
+        ("Sahacarādi–Badara Vāta & Atisāra Core (Sahacara-Devadāru-Śuṇṭhī-Āmra-Badara-Dhātakī)", ["sahacara", "devadaru", "sunthi", "amra", "badara", "dhataki"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

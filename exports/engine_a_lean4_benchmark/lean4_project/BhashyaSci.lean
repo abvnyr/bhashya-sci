@@ -9,6 +9,7 @@ import BhashyaSci.Wave8Derivations
 import BhashyaSci.Wave9Derivations
 import BhashyaSci.Wave10Derivations
 import BhashyaSci.Wave11Derivations
+import BhashyaSci.Wave12Derivations
 
 /-
   Living Bhāṣya Engine (Engine A1) — Baseline Lean 4 Formalization Smoke Suite

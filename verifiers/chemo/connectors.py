@@ -114,6 +114,8 @@ class StringPPIConnector:
 
     def __init__(self, timeout_seconds: float = 10.0) -> None:
         self.timeout_seconds = timeout_seconds
+        self._client: httpx.Client | None = None
+        self._cache: dict[tuple[tuple[str, ...], int, float, bool], list[dict[str, Any]]] = {}
 
     def fetch_interactions(
         self,
@@ -128,9 +130,16 @@ class StringPPIConnector:
         if len(unique) < 2:
             return []
 
+        cache_key = (tuple(unique), species, min_score, allow_network)
+        cached = self._cache.get(cache_key)
+        if cached is not None:
+            return list(cached)
+
         if allow_network:
             try:
-                resp = httpx.get(
+                if self._client is None:
+                    self._client = httpx.Client(timeout=self.timeout_seconds)
+                resp = self._client.get(
                     self.BASE_URL,
                     params={
                         "identifiers": "%0d".join(unique),
@@ -138,11 +147,10 @@ class StringPPIConnector:
                         "required_score": int(min_score * 1000),
                         "caller_identity": "bhashya_sci",
                     },
-                    timeout=self.timeout_seconds,
                 )
                 if resp.status_code == 200:
                     rows = resp.json()
-                    return [
+                    result = [
                         {
                             "source": "string_live",
                             "gene_a": r.get("preferredName_A"),
@@ -151,15 +159,19 @@ class StringPPIConnector:
                         }
                         for r in rows
                     ]
+                    self._cache[cache_key] = result
+                    return list(result)
             except httpx.HTTPError:
                 pass
 
         symbol_set = set(unique)
-        return [
+        fallback = [
             {"source": "seed_ppi", "gene_a": a, "gene_b": b, "score": score}
             for a, b, score in SEED_PPI_EDGES
             if a in symbol_set and b in symbol_set and score >= min_score
         ]
+        self._cache[cache_key] = fallback
+        return list(fallback)
 
 
 class IMPPATConnector:

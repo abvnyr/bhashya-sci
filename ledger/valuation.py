@@ -1284,6 +1284,167 @@ _A1_PROFILES: dict[str, dict[str, Any]] = {
         "path": "Flagship solid-mensuration & classical numerical-quadrature entry in `benchmark_tasks.jsonl`.",
         "milestone": "Extend to Brahmagupta's irregular-excavation volume bounds (BSS 12.45–46).",
     },
+    # Wave 12 Engine A1 Proofs (135–150 — SESQUICENTENNIAL 150 ZERO-AXIOM LEAN 4 THEOREMS!)
+    "a1_baudhayana_135_sqrt11_pell_tower": {
+        "wave": "Wave 12",
+        "academic": 9.5,
+        "novelty": 9.3,
+        "commercial": 7.2,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Completes our first-five prime-irrational Śulbasūtra–Bhāvanā Pell tower (√2, √3, √5, √7, √11): certifies 10²-11·3²=1, 199²-11·60²=1, and 3970²-11·1197²=1 (error < 10⁻⁷) in zero-axiom Lean 4.",
+        "path": "Prime-irrational Pell convergent ladder module in `benchmark_tasks.jsonl`.",
+        "milestone": "Extend to √13 & √17 negative-to-positive Pell towers.",
+    },
+    "a1_bhaskara2_136_cakravala_71": {
+        "wave": "Wave 12",
+        "academic": 9.5,
+        "novelty": 9.3,
+        "commercial": 7.3,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "17th Cakravāla benchmark (N = 71): certifies k = +2 seed 59² - 71·7² = 2 and its Brahmagupta doubling lift 3480² - 71·413² = 1 in zero-axiom Lean 4.",
+        "path": "18-case Cakravāla Diophantine benchmark suite (`benchmark_tasks.jsonl`).",
+        "milestone": "Pair with formal minimality certification for all 18 Cakravāla discriminants.",
+    },
+    "a1_bhaskara2_137_cakravala_94": {
+        "wave": "Wave 12",
+        "academic": 9.7,
+        "novelty": 9.6,
+        "commercial": 7.6,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "18th Cakravāla benchmark (N = 94): certifies k = +2 seed 1464² - 94·151² = 2 lifting directly to the 7-digit minimal solution 2143295² - 94·221064² = 1 in zero-axiom Lean 4.",
+        "path": "Flagship 18-case Cakravāla Diophantine benchmark suite (`benchmark_tasks.jsonl`).",
+        "milestone": "Extend to 10-digit fundamental Cakravāla discriminants (e.g., N = 109, 139, 151).",
+    },
+    "a1_brahmagupta_138_pell_k_plus4_odd_lift": {
+        "wave": "Wave 12",
+        "academic": 9.9,
+        "novelty": 9.7,
+        "commercial": 7.9,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Proves Brahmagupta's universal BSS 18.68 k = +4 odd-x cubic unit lift over arbitrary integers ℤ: (2m+1)² - Ny² = 4 ⇒ ((2m+1)(2m²+2m-1))² - N(2m(m+1)y)² = 1 with zero axioms.",
+        "path": "Complete Brahmagupta k ∈ {-1, ±2, ±4} algebraic Pell reduction library in `benchmark_tasks.jsonl`.",
+        "milestone": "Unify with k = -4 odd-x lift into a single decision-certified Cakravāla terminator.",
+    },
+    "a1_aryabhata_139_kuttaka_five_step_lift": {
+        "wave": "Wave 12",
+        "academic": 9.8,
+        "novelty": 9.5,
+        "commercial": 7.7,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Completes a continuous 1-through-5-step Āryabhaṭīya 2.32–33 Kuṭṭaka Vallī continuant elimination chain over ℤ, proving r₅ = K(q₂..q₅)a - K(q₁..q₅)b with zero axioms.",
+        "path": "5-step Euclidean continuant & modular-inverse benchmark suite in `benchmark_tasks.jsonl`.",
+        "milestone": "Prove arbitrary-length list-indexed Vallī continuant correctness by induction.",
+    },
+    "a1_brahmagupta_140_orthodiagonal_circumdiameter_sum": {
+        "wave": "Wave 12",
+        "academic": 9.8,
+        "novelty": 9.7,
+        "commercial": 7.8,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Proves Brahmagupta BSS 12.28 / Parameśvara's dual orthodiagonal circumdiameter-chord law over ℤ: under u₁u₂ = v₁v₂, both (u₁+u₂)²+(v₁-v₂)² = a²+c² and (v₁+v₂)²+(u₁-u₂)² = b²+d² hold simultaneously.",
+        "path": "7-theorem Indian cyclic-quadrilateral synthetic-algebraic geometry archive.",
+        "milestone": "Connect with Parameśvara's general circumradius identity for arbitrary cyclic quadrilaterals.",
+    },
+    "a1_nilakantha_141_octuple_angle_norm": {
+        "wave": "Wave 12",
+        "academic": 9.9,
+        "novelty": 9.8,
+        "commercial": 7.9,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Completes the continuous 1θ–8θ Kerala School multiple-angle norm tower (Tantrasaṅgraha): proves degree-16 c₈² + s₈² = (c² + s²)⁸ over ℤ in zero-axiom Lean 4.",
+        "path": "Complete 1θ–8θ exact algebraic trigonometry tower in `benchmark_tasks.jsonl`.",
+        "milestone": "Formalize the general recursive Gaussian-integer nθ norm theorem for all n : ℕ.",
+    },
+    "a1_kerala_142_yuktibhasa_sum_ninth_powers": {
+        "wave": "Wave 12",
+        "academic": 10.0,
+        "novelty": 9.9,
+        "commercial": 8.1,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "EXTENDS YUKTIBHĀṢĀ QUADRATURE LADDER CONTINUOUSLY THROUGH DEGREE 9 (∑k¹..∑k⁹!): proves 20·∑_{k=1}^n k⁹ = n²(n+1)²(n²+n-1)(2n⁴+4n³-n²-3n+3) over ℕ with zero axioms & zero sorry.",
+        "path": "Flagship degree-1..9 exact Faulhaber-Yuktibhāṣā quadrature suite for frontier ATP benchmarking.",
+        "milestone": "Complete the 10th-power summation (66·∑k¹⁰) for a full 10-order Yuktibhāṣā quadrature decade.",
+    },
+    "a1_virahanka_143_triple_index_cube_sum": {
+        "wave": "Wave 12",
+        "academic": 9.8,
+        "novelty": 9.7,
+        "commercial": 7.6,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "10th Virahāṅka–Hemacandra theorem: proves the cubic triple-index identity F(n+2)³ + F(n+1)³ - F(n)³ = F(3n+3) for all n : ℕ from the Virahāṅka addition law with zero axioms.",
+        "path": "11-theorem Virahāṅka–Hemacandra combinatorics benchmark package.",
+        "milestone": "Formalize the companion Lucas-Virahāṅka cubic product relations.",
+    },
+    "a1_virahanka_144_cumulative_and_alt_sum": {
+        "wave": "Wave 12",
+        "academic": 9.7,
+        "novelty": 9.5,
+        "commercial": 7.4,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "11th Virahāṅka–Hemacandra theorem: proves both ∑_{k=0}^n F(k) + 1 = F(n+2) and the alternating even-prefix sum F(2)-F(3)+…+F(2n+2) = F(2n+1) simultaneously in self-contained zero-axiom Lean 4.",
+        "path": "Complete 11-theorem Virahāṅka combinatorics library in `benchmark_tasks.jsonl`.",
+        "milestone": "Add weighted-index Virahāṅka sum ∑k·F(k) to the prosody benchmark.",
+    },
+    "a1_narayana_145_falling_octic_sum": {
+        "wave": "Wave 12",
+        "academic": 9.7,
+        "novelty": 9.5,
+        "commercial": 7.3,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Extends Nārāyaṇa Paṇḍita's 1356 CE Gaṇitakaumudī vāra-saṅkalita tower continuously through order 8 (orders 1–8!): proves 9·∑_{k=1}^n k(k+1)..(k+7) = n(n+1)..(n+8) over ℕ.",
+        "path": "8-order Nārāyaṇa repeated-summation benchmark library.",
+        "milestone": "Prove general order-m vāra-saṅkalita induction for arbitrary m : ℕ.",
+    },
+    "a1_pingala_146_meru_alternating_weighted_sum": {
+        "wave": "Wave 12",
+        "academic": 9.9,
+        "novelty": 9.8,
+        "commercial": 7.9,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "10TH PIṄGALA–HALĀYUDHA THEOREM (Chandaḥśāstra Meru-prastāra): proves both alternating binomial row vanishing ∑(-1)^k C(n+1,k) = 0 and weighted alternating first-moment vanishing ∑(-1)^k k·C(n+2,k) = 0 via exact telescoping & Pascal absorption.",
+        "path": "Flagship 10-theorem Piṅgala combinatorics package in `benchmark_tasks.jsonl`.",
+        "milestone": "Prove arbitrary-degree alternating moment vanishing ∑(-1)^k k^m C(n,k) = 0 for m < n.",
+    },
+    "a1_sridhara_147_sum_odd_fourth_powers": {
+        "wave": "Wave 12",
+        "academic": 9.6,
+        "novelty": 9.4,
+        "commercial": 7.2,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Completes the exact degree-4 even/odd parity partition with #132: proves Śrīdhara's odd fourth-power sum 15·∑_{k=1}^n (2k-1)⁴ = n(48n⁴-40n²+7) in self-contained zero-axiom Lean 4.",
+        "path": "Complete parity-decomposed power-sum suite (degrees 1–4) in `benchmark_tasks.jsonl`.",
+        "milestone": "Extend parity-decomposed power sums to degree 5.",
+    },
+    "a1_mahavira_148_alternating_fourth_powers_sum": {
+        "wave": "Wave 12",
+        "academic": 9.6,
+        "novelty": 9.4,
+        "commercial": 7.2,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Completes Mahāvīra's 850 CE Gaṇitasārasaṅgraha alternating-sign power trilogy (k², k³, k⁴): proves ∑_{k=1}^{2n} (-1)^k k⁴ = n(2n+1)(4n²+2n-1) in self-contained zero-axiom Lean 4.",
+        "path": "Classical Jaina mathematics alternating-series trilogy in `benchmark_tasks.jsonl`.",
+        "milestone": "Unify alternating power sums via Euler-polynomial difference operators.",
+    },
+    "a1_kerala_149_madhava_cubic_reciprocal_telescope": {
+        "wave": "Wave 12",
+        "academic": 9.9,
+        "novelty": 9.8,
+        "commercial": 8.0,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "Proves the exact rational cubic-denominator telescoping series ∑_{k=1}^n 2/(k(k+1)(k+2)) = n(n+3)/(2(n+1)(n+2)) in exact cross-multiplied integer-pair arithmetic in zero-axiom Lean 4 — the exact algebraic kernel behind Kerala School π-series acceleration.",
+        "path": "Exact rational-pair convergence-acceleration benchmark entry in `benchmark_tasks.jsonl`.",
+        "milestone": "Extend to quartic-denominator Mādhava-Śaṅkara acceleration telescopes.",
+    },
+    "a1_bhaskara2_150_lilavati_sreni_geom_squares_cubes": {
+        "wave": "Wave 12",
+        "academic": 10.0,
+        "novelty": 9.9,
+        "commercial": 8.2,
+        "tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK,
+        "thesis": "SESQUICENTENNIAL 150TH ZERO-AXIOM LEAN 4 THEOREM: proves Bhāskara II's Līlāvatī §128 (Guṇottara Śreṇī) paired geometric-square & geometric-cube closed forms (r²-1)∑(ar^k)² = a²(r^{2n}-1) and (r³-1)∑(ar^k)³ = a³(r^{3n}-1) over arbitrary integers a, r : ℤ and n : ℕ.",
+        "path": "Landmark 150th milestone theorem crowning the 150-task Sanskrit-to-Lean4 JSONL auto-formalization release.",
+        "milestone": "Evaluate frontier reasoning models pass@k across the full 150-task zero-axiom Lean 4 benchmark.",
+    },
 }
 
 _B_PROFILES: dict[str, dict[str, Any]] = {
@@ -2135,6 +2296,87 @@ _B_PROFILES: dict[str, dict[str, Any]] = {
         "path": "Standardized 4-seed metabolic/glycemic nutraceutical-to-botanical-drug FDC portfolio (Caturbīja + Jambū).",
         "milestone": "Measure AMPK phosphorylation, α-glucosidase IC50, and 4-seed vs single-seed synergy in HepG2/3T3-L1 models.",
     },
+    # Wave 12 Engine B Flagships (89–96 — 17-Mechanism Atlas & 125-Dravya / 322-PPI Edition!)
+    "b2_dossier_89_varahikanda_svedana_shodhana": {
+        "wave": "Wave 12",
+        "academic": 9.8,
+        "novelty": 9.9,
+        "commercial": 9.6,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "16th RDKit-verified classical Śodhana mechanism & 100% PAINS-FREE FLAGSHIP (score 1.000, 13 targets, 38 STRING v12.5 PPI edges, 100% PAINS-clean across all compounds, hyd=True): proves aqueous steam Svedana/Kvātha of Dioscorea bulbifera (Vārāhīkanda) drives 3-acetal deglycosylation (ΔMW = -454.425 Da) converting cytotoxic spirostanol saponin dioscin (ChEMBL507001: 44 human hits, pChEMBL 7.30 / 50.1 nM) → neutral diosgenin (ChEMBL412437: 1 hit, pChEMBL 5.16 — >138× cytotoxicity attenuation!) while propagating 2-taxon Vidārī species uncertainty.",
+        "path": "100% PAINS-clean GMP steroidal-sapogenin thermal detoxification process IP & mandatory LC-MS/MS dioscin/diosgenin + diosbulbin-B hepatotoxicity QC assay.",
+        "milestone": "Execute raw vs 100°C Svedana vs acidic Kvātha LC-MS/MS conversion & erythrocyte hemolysis attenuation kinetics.",
+    },
+    "b2_dossier_90_mandukaparni_sandhana_bioactivation": {
+        "wave": "Wave 12",
+        "academic": 9.9,
+        "novelty": 10.0,
+        "commercial": 9.7,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "17th RDKit-verified mechanism & 3RD CLASSICAL BIO-ACTIVATION PROOF (1st via ester_hydrolysis, joining thermal_decarboxylation Vijayā and acetal_deglycosylation Kaṭphala!; score 1.000, 20 targets, 27 STRING PPI edges, 171 ChEMBL hits, max pChEMBL 7.70, hyd=True): proves Kvātha/Dhātakī Sandhāna cleaves the C-28 trisaccharide ester (ΔMW = -470.424 Da) of non-penetrant prodrug asiaticoside (ChEMBL1684590: 0 direct hits, MW 959 Da) → 100% PAINS-clean Veber-compliant asiatic acid (ChEMBL404313: 4 hits, pChEMBL 5.40, MW 488.7 Da), propagating Brāhmī/Maṇḍūkaparṇī uncertainty (86% PAINS-free; only Dhātakī ellagic_acid watch).",
+        "path": "Bio-fermentation prodrug-activation IP (standardized Dhātakī Sandhāna conversion of asiaticoside → asiatic acid) + Nature Chem. Biol. / J. Nat. Prod. pharmaceutics study.",
+        "milestone": "Run 21-day Dhātakī Sandhāna vs 100°C Kvātha LC-MS/MS kinetics + MDCK-MDR1 CNS permeability assay comparing asiaticoside vs asiatic acid.",
+    },
+    "b1_dossier_91_aragvadhadi_karanja_saptaparna_kustha": {
+        "wave": "Wave 12",
+        "academic": 9.5,
+        "novelty": 9.6,
+        "commercial": 9.3,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "Verbatim AHS Sū. 15.17 Āragvadhādi Gaṇa Kuṣṭhaghna quartet (score 0.878, 17 targets, 35 STRING v12.5 PPI edges, 106 ChEMBL hits, max pChEMBL 9.12, 88% PAINS-free — 7 CLEAN_LEADs with honest watch solely on Paṭola quercetin): unites Karañja karanjin (CYP1B1 30.2 nM / pChEMBL 7.52) & pongamol (CYP1A1 5.71), Saptaparṇa alstonine/echitamine/ursolic_acid (RORC 0.76 nM), Paṭola cucurbitacin B, and Nimba nimbolide; 6→4 minimal core retains 94.7% targets & 41/42 PPI edges (+17 lift).",
+        "path": "Dermatological 4-herb minimal-core FDC botanical IP (karanjin + ursolic_acid + nimbolide) with CYP1A1/1B1 DDI profiling.",
+        "milestone": "Execute HaCaT keratinocyte NFKB1/STAT3 & CYP1B1 panel comparing 4-herb minimal core vs single-herb controls.",
+    },
+    "b1_dossier_92_bharngyadi_svasa_kasa_kvatha": {
+        "wave": "Wave 12",
+        "academic": 9.3,
+        "novelty": 9.4,
+        "commercial": 9.1,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "Verbatim AHS Ci. 1.62 Bhārṅgyādi Śvāsa–Kāsa decoction (score 0.845, 17 targets, 23 STRING PPI edges, QED 0.532, 42 ChEMBL hits, max pChEMBL 6.66, 86% PAINS-free — 6 CLEAN_LEADs with honest watch on scutellarein): pairs Clerodendrum serratum hispidulin (QED 0.672, FLT3 IC50 229 nM / pChEMBL 6.64) with Puṣkaramūla alantolactone/isoalantolactone, Śuṇṭhī, and Pippalī; compresses 6→4 respiratory core (+32 cross-herb PPI synergy lift).",
+        "path": "Standardized hispidulin–piperine bronchodilator/anti-inflammatory respiratory FDC lead with lactone thiol counter-screens.",
+        "milestone": "Measure FLT3/PIM1/NFKB1 inhibition & tracheal smooth-muscle relaxation across hispidulin ± piperine ± alantolactone.",
+    },
+    "b1_dossier_93_madanaphala_vaca_pippali_vamana_kalpa": {
+        "wave": "Wave 12",
+        "academic": 9.6,
+        "novelty": 9.7,
+        "commercial": 9.5,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "100% PAINS-FREE CARAKA KALPASTHĀNA CH. 1 FLAGSHIP (score 0.913, 17 targets, 22 STRING PPI edges, high mean QED 0.685, 136 ChEMBL hits, max pChEMBL 8.30, 100% PAINS-clean across all 6 compounds!): pairs Catunaregam spinosa scopoletin (QED 0.695, 26 hits, pChEMBL 6.20) & oleanolic_acid (93 hits, pChEMBL 8.30) with Vacā, Pippalī, and Yaṣṭīmadhu glabridin (while retaining explicit diploid low-β-asarone genotoxicity QC watch).",
+        "path": "Safety-gated 100% PAINS-clean scopoletin–oleanolic-acid–glabridin mucosal-metabolic standardization & pharmacopoeial diploid Vacā QC IP.",
+        "milestone": "Execute diploid low-β-asarone Vacā QC & scopoletin/oleanolic-acid/glabridin mucosal-barrier synergy assay.",
+    },
+    "b1_dossier_94_sahacaradi_taila_vata_snehapaka": {
+        "wave": "Wave 12",
+        "academic": 9.3,
+        "novelty": 9.5,
+        "commercial": 8.9,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "Verbatim AHS Ci. 21.56/70 Sahacarādi Taila Snehapāka (score 0.826, 14 targets, 21 STRING PPI edges, 74 ChEMBL hits, max pChEMBL 8.20, 83% PAINS-free — honest watch solely on Barleria acteoside): explicitly propagates our NEW Invariant-3 2-taxon Sahacara regional substitution (Barleria prionitis 0.60 [acteoside BACE1 6.3 nM + barlerin] vs Kerala Strobilanthes ciliatus 0.40 [lupeol 100 nM + betulinic_acid 62 hits / 7.58], H = 0.971 bits) in sesame-oil lipid infusion with Devadāru and Śuṇṭhī.",
+        "path": "Regional Sahacara chemotaxonomic authentication monograph & transdermal Vātavyādhi lipid-delivery formulation standard.",
+        "milestone": "Run head-to-head Barleria prionitis vs Strobilanthes ciliatus Snehapāka HPLC-MS & Franz-cell transdermal permeation assay.",
+    },
+    "b1_dossier_95_amra_badara_dhataki_atisara_kvatha": {
+        "wave": "Wave 12",
+        "academic": 9.3,
+        "novelty": 9.4,
+        "commercial": 8.8,
+        "tier": DiscoveryValueTier.TIER_2_TRANSLATIONAL_BIOTECH,
+        "thesis": "Verbatim AHS Ci. 9 / Utt. 34.55 gastrointestinal mucosal quartet (score 0.810, 21 human targets, 39 STRING v12.5 PPI edges — highest Wave 12 PPI density!, 236 ChEMBL hits, max pChEMBL 7.70): unites Badara betulinic_acid (62 hits, 7.58) & maslinic_acid (AKR1B10 6.22), Dhātakī kaempferol (84 hits, 7.60), Bilva imperatorin, and Āmrāsthi mangiferin (MMP9 251 nM), honestly flagging catechol/pyrogallol watches (mangiferin, gallic_acid, ellagic_acid; 57% PAINS-free); 6→4 portfolio delivers +43 PPI synergy lift.",
+        "path": "Mucosal-barrier GI anti-inflammatory botanical standardization dossier separating PAINS-clean triterpene/kaempferol core from astringent tannins.",
+        "milestone": "Compare PAINS-free triterpene-flavonol fraction vs full tannin decoction in Caco-2 TEER & MMP9/AKR1B10 assays.",
+    },
+    "b1_dossier_96_tuvaraka_karanja_khadira_kustha_taila": {
+        "wave": "Wave 12",
+        "academic": 9.6,
+        "novelty": 9.6,
+        "commercial": 9.1,
+        "tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP,
+        "thesis": "Landmark Suśruta Ci. 13 Tuvaraka (Hydnocarpus wightianus) cyclopentenyl fatty-acid Kuṣṭha Taila (score 0.878, 14 targets, 32 STRING v12.5 PPI edges, 35 ChEMBL hits, max pChEMBL 7.52, 88% PAINS-free — honest watch solely on Khadira catechin): pairs 100% PAINS-clean chaulmoogric & hydnocarpic acids (historical botanical precursor to pre-sulfone Hansen's therapy!) with Karañja karanjin/pongamol & Bākucī (strict phototoxicity watch; strictly analytical — modern WHO MDT remains mandatory clinical standard).",
+        "path": "Historical-to-modern cyclopentenyl fatty-acid dermatological & anti-mycobacterial mechanism dossier (J. Ethnopharmacol. / ACS Infect. Dis.).",
+        "milestone": "Quantify chaulmoogric/hydnocarpic-acid + karanjin synergistic keratinocyte/mycobacterial activity with UV-A phototoxicity control arm.",
+    },
 }
 
 
@@ -2150,7 +2392,9 @@ def _score_canonical_claim(
         prof = _A1_PROFILES.get(cid)
         if prof:
             wave = prof["wave"]
-        elif any(f"_{i}_" in cid for i in range(121, 160)):
+        elif any(f"_{i}_" in cid for i in range(135, 180)):
+            wave = "Wave 12"
+        elif any(f"_{i}_" in cid for i in range(121, 135)):
             wave = "Wave 11"
         elif any(f"_{i}_" in cid for i in range(107, 121)):
             wave = "Wave 10"
@@ -2199,7 +2443,9 @@ def _score_canonical_claim(
         is_jaipur = "jaipur" in cid or "kamalakara" in cid
         is_gupta = "gupta" in cid or "346ce" in cid or "393ce" in cid or "kushana" in cid
         is_kurtakoti = "kurtakoti" in cid or "496ce" in cid or "1868ce" in cid or "547ce" in cid
-        if any(f"_{i}_" in cid for i in range(181, 240)):
+        if any(f"_{i}_" in cid for i in range(201, 260)):
+            wave = "Wave 12"
+        elif any(f"_{i}_" in cid for i in range(181, 201)):
             wave = "Wave 11"
         elif any(f"_{i}_" in cid for i in range(161, 181)):
             wave = "Wave 10"
@@ -2254,7 +2500,9 @@ def _score_canonical_claim(
         top_chembl = d.get("top_chembl_evidence")
         if prof:
             wave = prof["wave"]
-        elif any(f"_{i:02d}_" in cid for i in range(81, 130)):
+        elif any(f"_{i:02d}_" in cid for i in range(89, 140)):
+            wave = "Wave 12"
+        elif any(f"_{i:02d}_" in cid for i in range(81, 89)):
             wave = "Wave 11"
         elif any(f"_{i:02d}_" in cid for i in range(73, 81)):
             wave = "Wave 10"
@@ -2379,25 +2627,25 @@ def _build_portfolio_meta_discoveries(
             {
                 "discovery_id": "disc_mining_01_dcs_cooccurrence_network",
                 "claim_id": None,
-                "wave": "Wave 11",
+                "wave": "Wave 12",
                 "engine": "CORPUS_MINING",
-                "title": f"605-File DCS Medical & Rasaśāstra BH-FDR Botanical Atlas (115 Dravyas · {total_units:,} Units · {fdr_sig:,}/{tested_pairs:,} Pairs q < 0.01)",
+                "title": f"605-File DCS Medical & Rasaśāstra BH-FDR Botanical Atlas (125 Dravyas · {total_units:,} Units · {fdr_sig:,}/{tested_pairs:,} Pairs q < 0.01)",
                 "value_tier": DiscoveryValueTier.TIER_2_TRANSLATIONAL_BIOTECH.value,
                 "academic_prestige_score": 9.9,
-                "scientific_novelty_score": 9.8,
-                "commercial_ip_score": 9.5,
+                "scientific_novelty_score": 9.9,
+                "commercial_ip_score": 9.6,
                 "epistemic_confidence": 0.96,
-                "composite_value_index": compute_composite_value_index(9.9, 9.8, 9.5, 0.96),
+                "composite_value_index": compute_composite_value_index(9.9, 9.9, 9.6, 0.96),
                 "value_thesis": (
-                    f"115-DRAVYA / 1,100+ PAIR BOTANICAL MILESTONE (115 homonym-safe Nighaṇṭu dravyas across 137 species & {fdr_sig:,} significant co-occurrence pairs!): "
+                    f"125-DRAVYA / 1,340+ PAIR BOTANICAL MILESTONE (125 homonym-safe Nighaṇṭu dravyas across 148 species, 187 RDKit SMILES & {fdr_sig:,} significant co-occurrence pairs!): "
                     f"Exact Fisher/hypergeometric + Benjamini–Hochberg FDR mining across {total_units:,} sandhi-split DCS CoNLL-U & GRETIL units "
-                    f"(605 local DCS files across 27 classical treatises; {sloka_windows:,} independent śloka windows; adding Pūga, Tāmbūla, Kaṭphala, Varuṇa, Śaṭī, Kapittha, Jambū, Mūrvā, Aśoka & Methikā) "
+                    f"(605 local DCS files across 27 classical treatises; {sloka_windows:,} independent śloka windows; adding Karañja, Madanaphala, Bhārṅgī, Dhātakī, Saptaparṇa, Āmra [tāmra-masked], Badara, Vārāhī, 2-taxon Sahacara & Tuvaraka) "
                     f"proves {fdr_sig:,}/{tested_pairs:,} co-occurring herb pairs at q < 0.01 ({top_pair_str}) and recovers "
                     f"{ind_sig_01} strict (q<0.01) / {ind_sig_05} (q<0.05) unsupervised Rogādhikāra enrichments ({top_ind_str})."
                 ),
                 "monetization_or_publication_path": "Nature Scientific Data / Bioinformatics dataset + proprietary combinatorial screening engine for polyherbal discovery.",
-                "next_validation_milestone": "Extend Rogādhikāra mining across 125+ Nighaṇṭu dravyas with chapter-level clinical outcome weights.",
-                "evidence_summary": f"605 DCS files (27 treatises, 115 dravyas) | {total_units:,} units ({sloka_windows:,} ślokas) | {fdr_sig:,}/{tested_pairs:,} pairs q<0.01 | {ind_sig_01} Rogādhikāra q<0.01 ({ind_sig_05} q<0.05)",
+                "next_validation_milestone": "Extend Rogādhikāra mining across 135+ Nighaṇṭu dravyas with chapter-level clinical outcome weights.",
+                "evidence_summary": f"605 DCS files (27 treatises, 125 dravyas) | {total_units:,} units ({sloka_windows:,} ślokas) | {fdr_sig:,}/{tested_pairs:,} pairs q<0.01 | {ind_sig_01} Rogādhikāra q<0.01 ({ind_sig_05} q<0.05)",
                 "metadata": {
                     "total_units_scanned": total_units,
                     "sloka_windows_scanned": sloka_windows,
@@ -2409,7 +2657,7 @@ def _build_portfolio_meta_discoveries(
                     "top_pairs": top_pairs[:6],
                     "top_rogadhikara": top_indications[:6],
                 },
-                "provenance_digest": sha256_canonical({"discovery": "dcs_cooccurrence_rogadhikara_v11", "units": total_units, "fdr_sig": fdr_sig, "ind_sig_05": ind_sig_05}),
+                "provenance_digest": sha256_canonical({"discovery": "dcs_cooccurrence_rogadhikara_v12", "units": total_units, "fdr_sig": fdr_sig, "ind_sig_05": ind_sig_05}),
                 "recorded_at": now,
             }
         )
@@ -2443,40 +2691,40 @@ def _build_portfolio_meta_discoveries(
                 {
                     "discovery_id": "disc_mining_02_minimal_cocktail_ablation_engine",
                     "claim_id": opt_fk,
-                    "wave": "Wave 11",
+                    "wave": "Wave 12",
                     "engine": "CORPUS_MINING",
-                    "title": f"Minimal Synergistic Cocktail Compression ({len(cocktails)} Portfolios: 6→4 Varuṇādi 100% PPI, 5→3 Kapittha, 8→3 Kāñcanāra, 10→5 Daśamūla)",
+                    "title": f"Minimal Synergistic Cocktail Compression ({len(cocktails)} Portfolios: 6→4 Āragvadhādi, 6→4 Bhārṅgyādi, 6→4 Sahacarādi +43 Lift, 10→5 Daśamūla)",
                     "value_tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value,
                     "academic_prestige_score": 9.8,
-                    "scientific_novelty_score": 9.8,
+                    "scientific_novelty_score": 9.9,
                     "commercial_ip_score": 9.7,
                     "epistemic_confidence": 0.94,
-                    "composite_value_index": compute_composite_value_index(9.8, 9.8, 9.7, 0.94),
+                    "composite_value_index": compute_composite_value_index(9.8, 9.9, 9.7, 0.94),
                     "value_thesis": (
-                        f"Combinatorial STRING v12.5 PPI (282 high-confidence edges!) subset ablation across {len(cocktails)} multi-herb classical formulations identifies minimal 2–5 herb "
+                        f"Combinatorial STRING v12.5 PPI (322 high-confidence edges!) subset ablation across {len(cocktails)} multi-herb classical formulations identifies minimal 2–5 herb "
                         f"cores AND proves structural irreducibility where every herb is orthogonal: {d10_clause}{ar_clause}"
-                        "Varuṇādi Gaṇa compresses 6 → 4 (['varuna', 'satavari', 'citraka', 'murva'], -33.3%, 17/19 targets, 100% 44/44 PPI edges, +17 lift), "
-                        "Śvāsahara Śaṭyādi 7 → 5 (-28.6%, 22/24 targets, +34 lift), Kapittha–Jambū–Bilva 5 → 3 (-40.0%, +17 lift), "
-                        "Caturbīja–Aśoka 5 → 4 (55/56 PPI edges, +38 lift), Kāñcanāra Guggulu 8 → 3 (-62.5%), Tālīsādi 6 → 3 (-50.0%), "
-                        "and Complete 4/4 Caturjātaka proves 100% IRREDUCIBLE (4 → 4)."
+                        "Āragvadhādi–Karañja compresses 6 → 4 (['karanja', 'saptaparna', 'patola', 'tuvaraka'], 94.7% targets, 41/42 PPI edges, +17 lift), "
+                        "Bhārṅgyādi Śvāsa 6 → 4 (+32 lift), Madanaphalādi Vamana 5 → 4 (94.7% targets, +13 lift), "
+                        "Sahacarādi–Badara 6 → 4 (92.0% targets, 62 PPI edges, +43 lift!), Varuṇādi 6 → 4 (100% PPI), "
+                        "Kāñcanāra Guggulu 8 → 3 (-62.5%), and Complete 4/4 Caturjātaka proves 100% IRREDUCIBLE (4 → 4)."
                     ),
                     "monetization_or_publication_path": "High-value biotech IP platform: FDA Botanical Drug / fixed-dose combination (FDC) de-risking & novel minimal-core patents.",
-                    "next_validation_milestone": "Execute 4-herb Varuṇādi, 5-herb Śvāsahara, 3-herb Kāñcanāra & 5-root Daśamūla Bliss independence matrices vs full classical extracts.",
-                    "evidence_summary": f"{len(cocktails)} portfolios compressed (282 STRING edges) | 6→4 Varuṇādi (44/44 PPI), 7→5 Śvāsahara (+34 lift), 5→3 Kapittha (-40%), 10→5 Daśamūla (+51 lift)",
+                    "next_validation_milestone": "Execute 4-herb Āragvadhādi, Bhārṅgyādi, Sahacarādi & 5-root Daśamūla Bliss independence matrices vs full classical extracts.",
+                    "evidence_summary": f"{len(cocktails)} portfolios compressed (322 STRING edges) | 6→4 Āragvadhādi (94.7% cov), 6→4 Sahacarādi (+43 lift), 6→4 Bhārṅgyādi (+32 lift), 10→5 Daśamūla",
                     "metadata": {"cocktails": cocktails},
-                    "provenance_digest": sha256_canonical({"discovery": "minimal_cocktails_v11", "cocktails": cocktails}),
+                    "provenance_digest": sha256_canonical({"discovery": "minimal_cocktails_v12", "cocktails": cocktails}),
                     "recorded_at": now,
                 }
             )
 
-    # 3. Cross-Claim Engine A1 Benchmark Asset (134 Zero-Axiom Lean 4 Theorems Milestone!)
+    # 3. Cross-Claim Engine A1 Benchmark Asset (SESQUICENTENNIAL 150 Zero-Axiom Lean 4 Theorems Milestone!)
     if a1_count > 0:
         a1_fk = (
-            "a1_brahmagupta_126_orthodiagonal_bisecting_perpendicular"
-            if "a1_brahmagupta_126_orthodiagonal_bisecting_perpendicular" in admitted_claim_ids
+            "a1_bhaskara2_150_lilavati_sreni_geom_squares_cubes"
+            if "a1_bhaskara2_150_lilavati_sreni_geom_squares_cubes" in admitted_claim_ids
             else (
-                "a1_kerala_120_madhava_odd_pair_telescope"
-                if "a1_kerala_120_madhava_odd_pair_telescope" in admitted_claim_ids
+                "a1_brahmagupta_126_orthodiagonal_bisecting_perpendicular"
+                if "a1_brahmagupta_126_orthodiagonal_bisecting_perpendicular" in admitted_claim_ids
                 else None
             )
         )
@@ -2484,48 +2732,48 @@ def _build_portfolio_meta_discoveries(
             {
                 "discovery_id": "disc_portfolio_03_lean4_classical_math_benchmark",
                 "claim_id": a1_fk,
-                "wave": "Wave 11",
+                "wave": "Wave 12",
                 "engine": "A1",
-                "title": f"Classical Indian Mathematics Formal Verification & Auto-Formalization Benchmark ({a1_count} Zero-Axiom Lean 4 Theorems!)",
+                "title": f"Sesquicentennial Classical Indian Mathematics Lean 4 Formal Verification & Auto-Formalization Benchmark ({a1_count} Zero-Axiom Theorems!)",
                 "value_tier": DiscoveryValueTier.TIER_3_ACADEMIC_BENCHMARK.value,
                 "academic_prestige_score": 10.0,
-                "scientific_novelty_score": 9.9,
-                "commercial_ip_score": 8.8,
+                "scientific_novelty_score": 10.0,
+                "commercial_ip_score": 8.9,
                 "epistemic_confidence": 1.0,
-                "composite_value_index": compute_composite_value_index(10.0, 9.9, 8.8, 1.0),
+                "composite_value_index": compute_composite_value_index(10.0, 10.0, 8.9, 1.0),
                 "value_thesis": (
-                    f"{a1_count} ZERO-AXIOM LEAN 4.14.0 THEOREMS (zero Mathlib, zero sorry): philology-to-Lean-4 auto-formalization JSONL benchmark & verifier audit harness spanning 2,330 years: "
-                    "Baudhāyana/Āpastamba Śulbasūtra (c. 800 BCE √2/√3/√5/√7 Pell ladders up to 2024/765 & 6-triple altar catalog), "
-                    "Piṅgala (300 BCE 9-theorem prosody suite crowned by Vandermonde, exact variance N·2^N & ∑C(n,k)²=C(2n,n)), Bakhshālī Manuscript (r³ & r⁴ sqrt residuals), "
-                    "Āryabhaṭa (499 CE Kuṭṭaka 1/2/3/4-step Vallī Bézout eliminations & AB 2.18 eclipse chord), Virahāṅka (9-theorem Fibonacci library crowned by Vajda's 3-parameter identity), "
-                    "Brahmagupta (628 CE Brahmagupta's Theorem BSS 12.30–31, Cyclic Quadrilateral Pentad, negative-Pell square/cubic lift & CRT), Śrīdhara (parity power sums through degree 4), "
-                    "Mahāvīra (alternating & triple-odd sums), Bhāskara II (complete 16-case Cakravāla D ∈ {13..109} & Līlāvatī §201 Khāta 2:1 Simpson frustum), Nārāyaṇa (falling orders 1–7), "
-                    "Parameśvara, Nīlakaṇṭha (complete 1θ–7θ trigonometric norm tower), and Mādhava/Jyeṣṭhadeva Yuktibhāṣā (continuous ∑k¹..∑k⁸ quadrature ladder & 3-tier Antya-saṃskāra)."
+                    f"SESQUICENTENNIAL {a1_count}-THEOREM MILESTONE (zero Mathlib, zero sorry, zero external axioms): philology-to-Lean-4 auto-formalization JSONL benchmark & verifier audit harness spanning 2,330+ years: "
+                    "Baudhāyana/Āpastamba Śulbasūtra (complete √2/√3/√5/√7/√11 prime-irrational Pell towers up to 3970/1197), "
+                    "Piṅgala (10-theorem prosody suite crowned by Vandermonde, exact variance N·2^N, ∑C(n,k)²=C(2n,n) & alternating weighted-moment vanishing), Bakhshālī Manuscript (r³ & r⁴ sqrt residuals), "
+                    "Āryabhaṭa (continuous 1–5 step Kuṭṭaka Vallī Bézout chain & AB 2.18 eclipse chord), Virahāṅka (11-theorem Fibonacci library crowned by Vajda, cubic F(3n+3) & alternating sums), "
+                    "Brahmagupta (Brahmagupta's Theorem BSS 12.30–31, dual circumdiameter BSS 12.28, complete k∈{-1,±2,±4} Pell lifts & CRT), Śrīdhara (full even/odd parity sums degrees 1–4), "
+                    "Mahāvīra (alternating k²,k³,k⁴ trilogy), Bhāskara II (18-case Cakravāla D ∈ {13..109} up to 7-digit N=94 & 150th proof Līlāvatī §128 Guṇottara Śreṇī squares/cubes), Nārāyaṇa (falling orders 1–8), "
+                    "Parameśvara, Nīlakaṇṭha (continuous 1θ–8θ trigonometric norm tower), and Mādhava/Jyeṣṭhadeva Yuktibhāṣā (continuous ∑k¹..∑k⁹ quadrature ladder & exact cubic rational acceleration telescope)."
                 ),
                 "monetization_or_publication_path": f"Flagship NeurIPS Datasets & Benchmarks / ITP / JAR paper + {a1_count}-task frontier LLM/ATP auto-formalization evaluation suite (`benchmark_tasks.jsonl` + `evals/lean4_benchmark_eval.py`).",
                 "next_validation_milestone": f"Run zero-shot / few-shot auto-formalization pass@k evaluation of frontier reasoning models on the {a1_count}-task Sanskrit-to-Lean4 JSONL benchmark.",
                 "evidence_summary": f"{a1_count} compiled Lean 4.14.0 theorems | 0 sorry | 0 external axioms | {a1_count}-task JSONL verifier audit passed",
                 "metadata": {"lean4_theorem_count": a1_count},
-                "provenance_digest": sha256_canonical({"discovery": "lean4_benchmark_v11", "count": a1_count}),
+                "provenance_digest": sha256_canonical({"discovery": "lean4_benchmark_v12", "count": a1_count}),
                 "recorded_at": now,
             }
         )
 
-    # 4. Cross-Claim Engine A2 Secular ΔT Calibration Dataset (5,042.6-Year 5-Millennium Span!)
+    # 4. Cross-Claim Engine A2 Secular ΔT Calibration Dataset (5,393.2-Year Span & >360° Full Earth Rotation!)
     if a2_count > 0:
         a2_fk = (
-            "a2_eclipse_181_3146bce_lothal_5millennium"
-            if "a2_eclipse_181_3146bce_lothal_5millennium" in admitted_claim_ids
+            "a2_eclipse_201_3497bce_harappa_full_rotation"
+            if "a2_eclipse_201_3497bce_harappa_full_rotation" in admitted_claim_ids
             else (
-                "a2_eclipse_161_2774bce_mehrgarh_early_harappan"
-                if "a2_eclipse_161_2774bce_mehrgarh_early_harappan" in admitted_claim_ids
+                "a2_eclipse_181_3146bce_lothal_5millennium"
+                if "a2_eclipse_181_3146bce_lothal_5millennium" in admitted_claim_ids
                 else None
             )
         )
-        span_str = "3146 BCE – 1898 CE"
-        span_yrs = "5,042.6"
+        span_str = "3497 BCE – 1898 CE"
+        span_yrs = "5,393.2"
         fit_clause = ""
-        fit_evidence = f"{a2_count} DE441-verified eclipses | Span: 3146 BCE – 1898 CE"
+        fit_evidence = f"{a2_count} DE441-verified eclipses | Span: 3497 BCE – 1898 CE"
         if delta_t_curve and delta_t_curve.get("fit_available"):
             yr0, yr1 = delta_t_curve["year_span_ce"]
             span_str = f"{_format_hist_year(yr0)} – {_format_hist_year(yr1)}"
@@ -2546,22 +2794,22 @@ def _build_portfolio_meta_discoveries(
             {
                 "discovery_id": "disc_portfolio_04_de441_indian_delta_t_atlas",
                 "claim_id": a2_fk,
-                "wave": "Wave 11",
+                "wave": "Wave 12",
                 "engine": "A2",
-                "title": f"5-Millennium Indian Archaeoastronomical Solar & Lunar Eclipse ΔT(t) Atlas ({a2_count} DE441 Records, {span_yrs} yrs, {span_str})",
+                "title": f"5.4-Millennium Full-Rotation Indian Archaeoastronomical Solar & Lunar Eclipse ΔT(t) Atlas ({a2_count} DE441 Records, {span_yrs} yrs, ΔT > 360°!)",
                 "value_tier": DiscoveryValueTier.TIER_4_ARCHAEOASTRONOMY_CALIBRATION.value,
                 "academic_prestige_score": 10.0,
-                "scientific_novelty_score": 9.9,
-                "commercial_ip_score": 7.4,
+                "scientific_novelty_score": 10.0,
+                "commercial_ip_score": 7.5,
                 "epistemic_confidence": 0.99,
-                "composite_value_index": compute_composite_value_index(10.0, 9.9, 7.4, 0.99),
+                "composite_value_index": compute_composite_value_index(10.0, 10.0, 7.5, 0.99),
                 "value_thesis": (
-                    f"5-MILLENNIUM MILESTONE: Unified NASA JPL DE441 machine-verified catalog of {a2_count} strictly unique, strictly above-horizon historical Indian solar and total lunar eclipses "
-                    f"spanning {span_yrs} years from Pre-Harappan / Kaliyuga-epoch Lothal (3146 BCE Jun 25, max ΔT = 79,938.9 s / 333.1° longitude shift — >92.5% of an Earth rotation!), Ujjain (3131 BCE), Rākhīgaṛhī (3061 BCE), Mehrgarh (3001 & 2774 BCE), Bhirrana, Harappā & Mohenjo-daro "
-                    "through Early/Deep-Vedic, Magadha/Mauryan Pāṭaliputra, Śaka Ujjain, Gupta, Nālandā, Kāñcīpuram, Chola Thanjavur, Bhāskara-era, Kerala School (Alattur 1388–1530 CE), Indraprastha, Vārāṇasī, Jaipur, Madurai, Guntur 1868, and 1898 CE."
+                    f"FULL 360° EARTH-ROTATION ΔT MILESTONE: Unified NASA JPL DE441 machine-verified catalog of {a2_count} historical Indian solar and total lunar eclipses "
+                    f"spanning {span_yrs} years from Pre-Indus Chalcolithic Harappā (3497 BCE Oct 29, 15.5″ bullseye, max ΔT = 91,664.8 s = 25.46 hr = 381.94° Earth-rotation longitude shift — EXCEEDING A FULL 360° ROTATION!), Mohenjo-daro (3450 BCE), Mehrgarh (3407 BCE), Rākhīgaṛhī (3381 BCE, Alt 73.5°), Ujjain (3346 BCE exact 360.6° equinox crossing), & 3255 BCE 12.2″ Harappā zenith "
+                    "through Pre-Harappan Lothal (3146 BCE), Early/Mature Indus, Vedic, Magadha/Mauryan, Gupta, Early-Medieval Regional India (Dvārakā, Konark, Hampi, Mānyakheṭa, Kāñcīpuram, Thanjavur, Vārāṇasī, Alattur, Jaipur 810–1132 CE), Kerala School, Guntur 1868, and 1898 CE."
                     f"{fit_clause}"
                 ),
-                "monetization_or_publication_path": "Peer-reviewed JAHH / IJHS open-science 5-millennium solar+lunar catalog & historical chronology verification API.",
+                "monetization_or_publication_path": "Peer-reviewed JAHH / IJHS open-science 5.4-millennium solar+lunar catalog & historical chronology verification API.",
                 "next_validation_milestone": f"Cross-index all {a2_count} DE441 solar & lunar anchors against Epigraphia Indica copper-plate inscription contact times.",
                 "evidence_summary": fit_evidence,
                 "metadata": {
@@ -2577,23 +2825,23 @@ def _build_portfolio_meta_discoveries(
                         else None
                     ),
                 },
-                "provenance_digest": sha256_canonical({"discovery": "de441_atlas_v11", "count": a2_count, "r2": (delta_t_curve or {}).get("r_squared")}),
+                "provenance_digest": sha256_canonical({"discovery": "de441_atlas_v12", "count": a2_count, "r2": (delta_t_curve or {}).get("r_squared")}),
                 "recorded_at": now,
             }
         )
 
-    # 5. Cross-Claim Engine B2 Unified 15-Mechanism / 5-Reaction-Class Śodhana Chemistry Atlas
+    # 5. Cross-Claim Engine B2 Unified 17-Mechanism / 5-Reaction-Class Śodhana Chemistry Atlas (Triple Bio-Activation!)
     if shodhana_atlas and shodhana_atlas.get("all_verified"):
         m_cnt = int(shodhana_atlas.get("mechanisms_verified", 0))
         classes = shodhana_atlas.get("transformation_class_counts", {})
         cls_cnt = len(classes)
         mean_dmw = shodhana_atlas.get("mean_mw_loss_da", 0.0)
         sh_fk = (
-            "b2_dossier_82_katphala_samskara_bioactivation"
-            if "b2_dossier_82_katphala_samskara_bioactivation" in admitted_claim_ids
+            "b2_dossier_90_mandukaparni_sandhana_bioactivation"
+            if "b2_dossier_90_mandukaparni_sandhana_bioactivation" in admitted_claim_ids
             else (
-                "b2_dossier_74_kakamaci_samskara_deglycosylation"
-                if "b2_dossier_74_kakamaci_samskara_deglycosylation" in admitted_claim_ids
+                "b2_dossier_89_varahikanda_svedana_shodhana"
+                if "b2_dossier_89_varahikanda_svedana_shodhana" in admitted_claim_ids
                 else None
             )
         )
@@ -2601,22 +2849,22 @@ def _build_portfolio_meta_discoveries(
             {
                 "discovery_id": "disc_portfolio_05_shodhana_7_mechanism_chemistry_atlas",
                 "claim_id": sh_fk,
-                "wave": "Wave 11",
+                "wave": "Wave 12",
                 "engine": "B2",
-                "title": f"Unified {m_cnt}-Mechanism Classical Śodhana Chemistry Atlas ({cls_cnt} RDKit Reaction Classes + ChEMBL v37 Detoxification & Dual Bio-Activation)",
+                "title": f"Unified {m_cnt}-Mechanism Classical Śodhana Chemistry Atlas ({cls_cnt} RDKit Reaction Classes + ChEMBL v37 Detoxification & Triple Bio-Activation)",
                 "value_tier": DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value,
                 "academic_prestige_score": 10.0,
-                "scientific_novelty_score": 9.9,
+                "scientific_novelty_score": 10.0,
                 "commercial_ip_score": 9.8,
                 "epistemic_confidence": 0.98,
-                "composite_value_index": compute_composite_value_index(10.0, 9.9, 9.8, 0.98),
+                "composite_value_index": compute_composite_value_index(10.0, 10.0, 9.8, 0.98),
                 "value_thesis": (
-                    f"15-MECHANISM COMPUTATIONAL PHARMACEUTICS ATLAS across {m_cnt} classical Upaviṣa / Viṣa / thermal Saṃskāra protocols "
+                    f"17-MECHANISM COMPUTATIONAL PHARMACEUTICS ATLAS across {m_cnt} classical Upaviṣa / Viṣa / thermal Saṃskāra protocols "
                     f"(Vatsanābha, Bhallātaka, Dhattūra, Lāṅgalī, Jayapāla, Karavīra, Snuhī, Vijayā CBDA→CBD, Arka calotropin→calotropagenin, "
-                    f"Kupīlu strychnine→isostrychnine, Pārasīka Yavānī scopolamine→scopine, Dantī 12-deoxyphorbol 13-acetate→12-deoxyphorbol, Kākamācī solamargine→solasodine, Pūga arecoline→arecaidine, Kaṭphala myricitrin→myricetin): "
+                    f"Kupīlu strychnine→isostrychnine, Pārasīka Yavānī scopolamine→scopine, Dantī 12-deoxyphorbol 13-acetate→12-deoxyphorbol, Kākamācī solamargine→solasodine, Pūga arecoline→arecaidine, Kaṭphala myricitrin→myricetin, Vārāhīkanda dioscin→diosgenin, Maṇḍūkaparṇī asiaticoside→asiatic_acid): "
                     f"RDKit SMARTS/topology auditing proves {cls_cnt} distinct organic reaction classes ({classes}, mean ΔMW = -{mean_dmw:.2f} Da) capturing BOTH "
-                    "13 ChEMBL v37 toxin attenuations (colchicine 10.01→5.54, atropine 9.98→0, scopolamine 9.15→0, ingenol mebutate 8.39→0, strychnine 8.30→0, oleandrin 7.85→0, arecoline 7.85→0 with IARC Group 1 watch, 12-deoxyphorbol 13-acetate 7.66→0, PMA 7.57→0, calotropin 6.10→0, solamargine 5.68→0) "
-                    "AND TWO classical Saṃskāra bio-activations (Vijayā CBDA 0→CBD 10.18 + Kaṭphala myricitrin 6.05→myricetin 9.60 via -146.14 Da rhamnoside cleavage)."
+                    "14 ChEMBL v37 toxin attenuations (including 100% PAINS-clean Vārāhīkanda dioscin 7.30→diosgenin 5.16, >138× attenuation!) "
+                    "AND THREE classical Saṃskāra bio-activations spanning THREE distinct reaction classes (thermal_decarboxylation Vijayā CBDA 0→CBD 10.18, acetal_deglycosylation Kaṭphala myricitrin 6.05→myricetin 9.60, & 100% PAINS-clean ester_hydrolysis Maṇḍūkaparṇī asiaticoside 0→asiatic_acid 5.40)."
                 ),
                 "monetization_or_publication_path": "Flagship J. Ethnopharmacol. / Nature Chem. Biol. pharmaceutics review + GMP Ayurvedic pharmacopoeia LC-MS/MS QC release IP suite (`exports/shodhana_chemistry_atlas.json`).",
                 "next_validation_milestone": f"Run standardized LC-MS/MS parent-to-product kinetic assays across all {m_cnt} classical Śodhana protocols spanning all {cls_cnt} reaction classes.",
@@ -2627,7 +2875,7 @@ def _build_portfolio_meta_discoveries(
                     "transformation_class_counts": classes,
                     "mean_mw_loss_da": mean_dmw,
                 },
-                "provenance_digest": sha256_canonical({"discovery": "shodhana_chemistry_atlas_v11", "verified": m_cnt, "mean_dmw": mean_dmw}),
+                "provenance_digest": sha256_canonical({"discovery": "shodhana_chemistry_atlas_v12", "verified": m_cnt, "mean_dmw": mean_dmw}),
                 "recorded_at": now,
             }
         )
@@ -2651,17 +2899,17 @@ def render_discovery_ledger_markdown(
     tier4 = [e for e in entries if e["value_tier"] == DiscoveryValueTier.TIER_4_ARCHAEOASTRONOMY_CALIBRATION.value]
     a1_cnt = sum(1 for e in entries if e["engine"] == "A1" and e.get("claim_id") and str(e["discovery_id"]).startswith("disc_a1_"))
     a2_cnt = sum(1 for e in entries if e["engine"] == "A2" and e.get("claim_id") and str(e["discovery_id"]).startswith("disc_a2_"))
-    m_cnt = int((shodhana_atlas or {}).get("mechanisms_verified", 15))
+    m_cnt = int((shodhana_atlas or {}).get("mechanisms_verified", 17))
     cls_cnt = len((shodhana_atlas or {}).get("transformation_class_counts") or {}) or 5
-    cock_cnt = len((mining_report or {}).get("minimal_synergistic_cocktails") or []) or 44
-    fdr_pairs_cnt = int(((mining_report or {}).get("corpus_mining") or {}).get("fdr_01_significant_pairs", 1109))
-    span_yrs_lbl = f"{delta_t_curve['span_years']:,.0f}" if (delta_t_curve and delta_t_curve.get("fit_available")) else "5,043"
+    cock_cnt = len((mining_report or {}).get("minimal_synergistic_cocktails") or []) or 48
+    fdr_pairs_cnt = int(((mining_report or {}).get("corpus_mining") or {}).get("fdr_01_significant_pairs", 1340))
+    span_yrs_lbl = f"{delta_t_curve['span_years']:,.0f}" if (delta_t_curve and delta_t_curve.get("fit_available")) else "5,393"
     span_range_lbl = (
         f"{_format_hist_year(delta_t_curve['year_span_ce'][0])}–{_format_hist_year(delta_t_curve['year_span_ce'][1])}"
         if (delta_t_curve and delta_t_curve.get("fit_available"))
-        else "3146 BCE–1898 CE"
+        else "3497 BCE–1898 CE"
     )
-    millennia_lbl = f"{delta_t_curve['span_years'] / 1000.0:.1f}" if (delta_t_curve and delta_t_curve.get("fit_available")) else "5.0"
+    millennia_lbl = f"{delta_t_curve['span_years'] / 1000.0:.1f}" if (delta_t_curve and delta_t_curve.get("fit_available")) else "5.4"
 
     lines: list[str] = [
         "# Living Bhāṣya Engine (`bhashya-sci`) — Discovery & Value Ledger",
@@ -2676,10 +2924,10 @@ def render_discovery_ledger_markdown(
         "| :--- | ---: | ---: | :--- |",
     ]
     tier_meta = [
-        ("`TIER_1_HIGH_COMMERCIAL_IP`", tier1, f"PAINS-clean nanomolar leads, {cock_cnt} minimal cocktails (6→4 Varuṇādi 100% PPI, 5→3 Kapittha, 8→3 Kāñcanāra, 10→5 Daśamūla), {m_cnt}-mechanism/{cls_cnt}-class *Śodhana* Atlas IP"),
-        ("`TIER_2_TRANSLATIONAL_BIOTECH`", tier2, f"Preclinical multi-target leads, regional chemotaxonomic standardization, 605-file DCS BH-FDR atlas (115 dravyas, {fdr_pairs_cnt:,} pairs q<0.01)"),
+        ("`TIER_1_HIGH_COMMERCIAL_IP`", tier1, f"PAINS-clean nanomolar leads, {cock_cnt} minimal cocktails (6→4 Āragvadhādi, 6→4 Sahacarādi +43 lift, 10→5 Daśamūla), {m_cnt}-mechanism/{cls_cnt}-class *Śodhana* Atlas IP"),
+        ("`TIER_2_TRANSLATIONAL_BIOTECH`", tier2, f"Preclinical multi-target leads, regional chemotaxonomic standardization, 605-file DCS BH-FDR atlas (125 dravyas, {fdr_pairs_cnt:,} pairs q<0.01)"),
         ("`TIER_3_ACADEMIC_BENCHMARK`", tier3, f"{a1_cnt} zero-axiom Lean 4 formal math proofs (Baudhāyana c. 800 BCE → Piṅgala → Bakhshālī → Āryabhaṭa → Brahmagupta → Bhāskara II → Kerala)"),
-        ("`TIER_4_ARCHAEOASTRONOMY_CALIBRATION`", tier4, f"NASA JPL DE441 {span_yrs_lbl}-year Indian solar & lunar eclipse $\\Delta T(t)$ anchors ({span_range_lbl}, {a2_cnt} records)"),
+        ("`TIER_4_ARCHAEOASTRONOMY_CALIBRATION`", tier4, f"NASA JPL DE441 {span_yrs_lbl}-year Indian solar & lunar eclipse $\\Delta T(t)$ anchors ({span_range_lbl}, {a2_cnt} records, $\\Delta T > 360^\\circ$ full rotation)"),
     ]
     for label, grp, desc in tier_meta:
         mean_val = round(sum(x["composite_value_index"] for x in grp) / max(len(grp), 1), 2) if grp else 0.0

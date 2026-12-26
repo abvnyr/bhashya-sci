@@ -876,7 +876,139 @@ CHEMBL_VERIFIED_BIOACTIVITY_SEED: dict[str, dict[str, Any]] = {
         "top_assay_type": "IC50",
         "estimated_nm": 16700.0,
     },
+    # Wave 12 live ChEMBL v37 Homo sapiens verified bioactivities (Mechanisms #16–#17 & 10 new dravyas)
+    "CHEMBL507001": {
+        "compound": "dioscin",
+        "human_hits_pchembl_gte5": 44,
+        "max_pchembl": 7.30,
+        "top_target": "Cytotoxic/hemolytic spirostanol trisaccharide saponin (live ChEMBL 44 hits, max pChEMBL 7.30, 50.1 nM; raw Vārāhīkanda prior to thermal Svedana/Kvātha deglycosylation)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 50.1,
+    },
+    "CHEMBL412437": {
+        "compound": "diosgenin",
+        "human_hits_pchembl_gte5": 1,
+        "max_pchembl": 5.16,
+        "top_target": "Steroidal sapogenin aglycone (live ChEMBL 1 hit, pChEMBL 5.16, 6,918 nM; >138x cytotoxicity attenuation post-Svedana deglycosylation; 100% PAINS-clean)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 6918.0,
+    },
+    "CHEMBL1684590": {
+        "compound": "asiaticoside",
+        "human_hits_pchembl_gte5": 0,
+        "max_pchembl": 0.0,
+        "top_target": "Trisaccharide ester prodrug (0 direct ChEMBL pChEMBL>=5 hits; bioactivated via Kvātha/Sandhāna ester hydrolysis to asiatic acid; 100% PAINS-clean)",
+        "top_assay_type": "None",
+        "estimated_nm": 0.0,
+    },
+    "CHEMBL404313": {
+        "compound": "asiatic_acid",
+        "human_hits_pchembl_gte5": 4,
+        "max_pchembl": 5.40,
+        "top_target": "Glycogen phosphorylase / NFKB1 / COL1A1 (live ChEMBL 4 human hits, pChEMBL 5.40, 3,981 nM; 100% PAINS-clean bioactivated Centella aglycone)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 3981.0,
+    },
+    "CHEMBL208484": {
+        "compound": "karanjin",
+        "human_hits_pchembl_gte5": 10,
+        "max_pchembl": 7.52,
+        "top_target": "Cytochrome P450 1B1 (CYP1B1, IC50 30.2 nM; 100% PAINS-clean QED 0.555 Karañja Pongamia pinnata furanoflavonol)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 30.2,
+    },
+    "CHEMBL4285296": {
+        "compound": "pongamol",
+        "human_hits_pchembl_gte5": 5,
+        "max_pchembl": 5.71,
+        "top_target": "Cytochrome P450 1A1 (CYP1A1, Ki 1,950 nM; 100% PAINS-clean Karañja Pongamia pinnata dibenzoylmethane β-diketone)",
+        "top_assay_type": "Ki",
+        "estimated_nm": 1950.0,
+    },
+    "CHEMBL71851": {
+        "compound": "scopoletin",
+        "human_hits_pchembl_gte5": 26,
+        "max_pchembl": 6.20,
+        "top_target": "Lysine-specific demethylase 4E (KDM4E) & MAOB/ACHE (live ChEMBL 26 hits, IC50 631.0 nM; 100% PAINS-clean QED 0.695 Madanaphala / Śaṅkhapuṣpī coumarin)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 631.0,
+    },
+    "CHEMBL293776": {
+        "compound": "hispidulin",
+        "human_hits_pchembl_gte5": 17,
+        "max_pchembl": 6.64,
+        "top_target": "Receptor-type tyrosine-protein kinase FLT3 & PIM1 (live ChEMBL 17 hits, IC50 229.1 nM; 100% PAINS-clean QED 0.672 Bhārṅgī Clerodendrum serratum methoxyflavone)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 229.1,
+    },
+    "CHEMBL55415": {
+        "compound": "scutellarein",
+        "human_hits_pchembl_gte5": 12,
+        "max_pchembl": 6.66,
+        "top_target": "Cytochrome P450 1B1 (CYP1B1, Ki 218.8 nM; Bhārṅgī Clerodendrum serratum trihydroxyflavone; PAINS catechol watch)",
+        "top_assay_type": "Ki",
+        "estimated_nm": 218.8,
+    },
+    "CHEMBL1187439": {
+        "compound": "alstonine",
+        "human_hits_pchembl_gte5": 0,
+        "max_pchembl": 0.0,
+        "top_target": "HTR2A / HTR2C / DRD2 serotonergic-dopaminergic modulator (100% PAINS-clean QED 0.633 Saptaparṇa Alstonia scholaris indole alkaloid)",
+        "top_assay_type": "None",
+        "estimated_nm": 0.0,
+    },
+    "CHEMBL464825": {
+        "compound": "mangiferin",
+        "human_hits_pchembl_gte5": 1,
+        "max_pchembl": 6.60,
+        "top_target": "Matrix metalloproteinase-9 (MMP9, IC50 251.2 nM; Āmra Mangifera indica C-glucosylxanthone; PAINS catechol watch)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 251.2,
+    },
+    "CHEMBL269277": {
+        "compound": "betulinic_acid",
+        "human_hits_pchembl_gte5": 62,
+        "max_pchembl": 7.58,
+        "top_target": "Protein-tyrosine phosphatase 1B (PTPN1) & NFKB1/TOP2A (live ChEMBL 62 human hits, IC50 26.3 nM; 100% PAINS-clean Badara / Sahacara lupane triterpene)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 26.3,
+    },
+    "CHEMBL201515": {
+        "compound": "maslinic_acid",
+        "human_hits_pchembl_gte5": 4,
+        "max_pchembl": 6.22,
+        "top_target": "Aldo-keto reductase family 1 member B10 (AKR1B10, IC50 602.6 nM; 100% PAINS-clean Badara Ziziphus jujuba pentacyclic triterpene)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 602.6,
+    },
+    "CHEMBL444478": {
+        "compound": "acteoside",
+        "human_hits_pchembl_gte5": 7,
+        "max_pchembl": 8.20,
+        "top_target": "Beta-secretase 1 (BACE1, IC50 6.3 nM; Sahacara Barleria prionitis phenylethanoid glycoside; PAINS catechol watch)",
+        "top_assay_type": "IC50",
+        "estimated_nm": 6.3,
+    },
+    "CHEMBL463751": {
+        "compound": "barlerin",
+        "human_hits_pchembl_gte5": 0,
+        "max_pchembl": 0.0,
+        "top_target": "NFKB1 / PTGS2 anti-inflammatory iridoid glycoside (100% PAINS-clean Sahacara Barleria prionitis marker)",
+        "top_assay_type": "None",
+        "estimated_nm": 0.0,
+    },
+    "CHEMBL2204421": {
+        "compound": "chaulmoogric_acid",
+        "human_hits_pchembl_gte5": 0,
+        "max_pchembl": 0.0,
+        "top_target": "Mycobacterial cell-wall cyclopentenyl fatty acid (Suśruta Ci. 13 Tuvaraka Hydnocarpus wightianus Kuṣṭha oil; 100% PAINS-clean)",
+        "top_assay_type": "None",
+        "estimated_nm": 0.0,
+    },
 }
+
+
+_CHEMBL_RUNTIME_CACHE: dict[str, dict[str, Any] | None] = {}
 
 
 def fetch_chembl_potency_summary(
@@ -889,6 +1021,9 @@ def fetch_chembl_potency_summary(
         return None
     if chembl_id in CHEMBL_VERIFIED_BIOACTIVITY_SEED:
         return dict(CHEMBL_VERIFIED_BIOACTIVITY_SEED[chembl_id])
+    if chembl_id in _CHEMBL_RUNTIME_CACHE:
+        cached = _CHEMBL_RUNTIME_CACHE[chembl_id]
+        return dict(cached) if cached is not None else None
     if not allow_network:
         return None
     try:
@@ -904,15 +1039,17 @@ def fetch_chembl_potency_summary(
             timeout=12.0,
         )
         if r.status_code != 200:
+            _CHEMBL_RUNTIME_CACHE[chembl_id] = None
             return None
         data = r.json()
         acts = data.get("activities", [])
         total = int(data.get("page_meta", {}).get("total_count", len(acts)))
         if not acts:
+            _CHEMBL_RUNTIME_CACHE[chembl_id] = None
             return None
         top = acts[0]
         pchembl = float(top.get("pchembl_value") or 5.0)
-        return {
+        summary = {
             "compound": chembl_id,
             "human_hits_pchembl_gte5": total,
             "max_pchembl": round(pchembl, 2),
@@ -920,6 +1057,8 @@ def fetch_chembl_potency_summary(
             "top_assay_type": str(top.get("standard_type") or "IC50"),
             "estimated_nm": round((10.0 ** (9.0 - pchembl)), 2),
         }
+        _CHEMBL_RUNTIME_CACHE[chembl_id] = summary
+        return dict(summary)
     except Exception:
         return None
 

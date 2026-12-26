@@ -1971,6 +1971,165 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 12 classical DCS dravyas (116–125)
+    "karanja": {
+        "classical_term_iast": "karañja",
+        "classical_term_slp1": "karaYja",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Pongamia pinnata",
+                "plant_part": "seed oil, bark & root (Naktamāla / Cirabilva; lead Kuṣṭhaghna, Vraṇaśodhana & Āragvadhādi Gaṇa furanoflavonoid tree)",
+                "probability": 1.0,
+                "region": "Pan-Indian tropical riverbanks & plains (Caraka Sū. 4, Suśruta Sū. 38 Āragvadhādi & AHS Sū. 15)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 119-121", "Suśruta Saṃhitā Sū. 38"),
+                "taxon_or_db_id": "IMPPAT:Pongamia_pinnata",
+            }
+        ],
+    },
+    "madanaphala": {
+        "classical_term_iast": "madanaphala",
+        "classical_term_slp1": "madanaPala",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Catunaregam spinosa",
+                "plant_part": "dried fruit pulp / seed kernel (Madana / Piṇḍītaka; Caraka Kalpasthāna Ch. 1 premier Vamanopaga emetic & Kapha-clearing fruit)",
+                "probability": 1.0,
+                "region": "Pan-Indian dry deciduous forests (Caraka Kalpa 1 Madanakalpa & Suśruta Sū. 38 Āragvadhādi)",
+                "nighantu_citations": ("Caraka Saṃhitā Kalpasthāna 1", "Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 160-162"),
+                "taxon_or_db_id": "IMPPAT:Catunaregam_spinosa",
+            }
+        ],
+    },
+    "bharangi": {
+        "classical_term_iast": "bhārgī",
+        "classical_term_slp1": "BArgI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Clerodendrum serratum",
+                "plant_part": "root bark (Bhāraṅgī / Brāhmaṇayaṣṭikā; premier Śvāsa, Kāsa, Hikkā & Jvara Bhārṅgyādi Kvātha root)",
+                "probability": 1.0,
+                "region": "Pan-Indian sub-Himalayan & peninsular forests (Caraka Ci. 17 Hikkāśvāsa & AHS Ci. 4)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 182-184", "Aṣṭāṅgahṛdaya Ci. 4"),
+                "taxon_or_db_id": "IMPPAT:Clerodendrum_serratum",
+            }
+        ],
+    },
+    "dhataki": {
+        "classical_term_iast": "dhātakī",
+        "classical_term_slp1": "DAtakI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Woodfordia fruticosa",
+                "plant_part": "crimson flower (Dhātakīpuṣpa / Bahupuṣpikā; canonical Sandhāna Āsava-Ariṣṭa fermentation inoculum & Atisāra astringent)",
+                "probability": 1.0,
+                "region": "Pan-Indian hill slopes (Caraka Sū. 25, Śārṅgadhara Madhyama Ch. 10 Sandhāna & AHS Ci. 9)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 185-187", "Śārṅgadhara Saṃhitā Madhyama 10"),
+                "taxon_or_db_id": "IMPPAT:Woodfordia_fruticosa",
+            }
+        ],
+    },
+    "saptaparna": {
+        "classical_term_iast": "saptaparṇa",
+        "classical_term_slp1": "saptaparRa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Alstonia scholaris",
+                "plant_part": "stem bark (Saptacchada / Viśālatvak; classical Kuṣṭha, Viṣamajvara & Āragvadhādi Gaṇa indole-alkaloid bark)",
+                "probability": 1.0,
+                "region": "Pan-Indian humid plains & Western Ghats (Caraka Sū. 4 Kuṣṭhaghna & Suśruta Sū. 38 Āragvadhādi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Vaṭādi Varga 75-77", "Caraka Saṃhitā Sū. 4"),
+                "taxon_or_db_id": "IMPPAT:Alstonia_scholaris",
+            }
+        ],
+    },
+    "amra": {
+        "classical_term_iast": "āmra",
+        "classical_term_slp1": "Amra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Mangifera indica",
+                "plant_part": "stem bark, seed kernel (Āmrāsthi) & leaf (Cūta / Sahakāra; classical Atisāra, Pravāhikā & Pañcapallava astringent)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Caraka Sū. 4 Chardinigrahaṇa, Mūtrasaṅgrahaṇīya & AHS Ci. 9 Atisāra)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Āmrādiphalavarga 1-18", "Aṣṭāṅgahṛdaya Ci. 9"),
+                "taxon_or_db_id": "IMPPAT:Mangifera_indica",
+            }
+        ],
+    },
+    "badara": {
+        "classical_term_iast": "badara",
+        "classical_term_slp1": "badara",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Ziziphus jujuba",
+                "plant_part": "fruit pericarp & seed kernel (Badarī / Karkandhu / Sauvīra; classical Chardinigrahaṇa, Svedopaga & Hṛdya triterpene fruit)",
+                "probability": 1.0,
+                "region": "Pan-Indian arid & semi-arid plains (Caraka Sū. 4 Hṛdya / Svedopaga & Suśruta Sū. 46)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Āmrādiphalavarga 72-76", "Caraka Saṃhitā Sū. 4"),
+                "taxon_or_db_id": "IMPPAT:Ziziphus_jujuba",
+            }
+        ],
+    },
+    "varahi": {
+        "classical_term_iast": "vārāhī",
+        "classical_term_slp1": "vArAhI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Dioscorea bulbifera",
+                "plant_part": "aerial bulbil & subterranean tuber (Vārāhīkanda / Śūkarakanda; Suśruta Ci. 27 Rasāyana requiring thermal Svedana/Kvātha deglycosylation of hemolytic dioscin)",
+                "probability": 1.0,
+                "region": "Pan-Indian moist deciduous forests (Suśruta Ci. 27 Vārāhīkanda Rasāyana & Bhāvaprakāśa Guḍūcyādi)",
+                "nighantu_citations": ("Suśruta Saṃhitā Ci. 27", "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 178-179"),
+                "taxon_or_db_id": "IMPPAT:Dioscorea_bulbifera",
+            }
+        ],
+    },
+    "sahacara": {
+        "classical_term_iast": "sahacara",
+        "classical_term_slp1": "sahacara",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Barleria prionitis",
+                "plant_part": "whole herb & root (Saireyaka / Kuraṇṭaka; North & Pan-Indian API primary source for Sahacarādi Taila Vātavyādhi)",
+                "probability": 0.60,
+                "region": "Northern, Western & Pan-Indian (AHS Ci. 21 Sahacarādi Taila & Bhāvaprakāśa Puṣpavarga)",
+                "nighantu_citations": ("Aṣṭāṅgahṛdaya Ci. 21", "Bhāvaprakāśa Nighaṇṭu Puṣpavarga 54-56"),
+                "taxon_or_db_id": "IMPPAT:Barleria_prionitis",
+            },
+            {
+                "scientific_name": "Strobilanthes ciliatus",
+                "plant_part": "root & stem (Karimkurinji / Nīla-Saireyaka; canonical Kerala Sahasrayogam & AHS Ci. 21 Sahacarādi Taila regional source)",
+                "probability": 0.40,
+                "region": "Kerala & Western Ghats (Sahasrayogam Tailayoga & AHS Ci. 21 Kerala tradition)",
+                "nighantu_citations": ("Aṣṭāṅgahṛdaya Ci. 21 (Kerala Tradition)", "Sahasrayogam Sahacarādi Taila"),
+                "taxon_or_db_id": "IMPPAT:Strobilanthes_ciliatus",
+            },
+        ],
+    },
+    "tuvaraka": {
+        "classical_term_iast": "tuvaraka",
+        "classical_term_slp1": "tuvaraka",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Hydnocarpus wightianus",
+                "plant_part": "cold-pressed seed oil (Tuvaraka Taila; Suśruta Ci. 13 landmark Kuṣṭha/Mahākuṣṭha cyclopentenyl fatty-acid pharmacopoeia oil)",
+                "probability": 1.0,
+                "region": "Western Ghats & Malabar coast (Suśruta Saṃhitā Ci. 13 Tuvarakakalpa & AHS Ci. 19 Kuṣṭha)",
+                "nighantu_citations": ("Suśruta Saṃhitā Ci. 13", "Aṣṭāṅgahṛdaya Ci. 19"),
+                "taxon_or_db_id": "IMPPAT:Hydnocarpus_wightianus",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -2038,20 +2197,30 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
     ],
     "Centella asiatica": [
         {
+            "compound_name": "asiaticoside",
+            "smiles": "CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)CO)O)O)C)C)C2C1C)C)C(=O)OC6C(C(C(C(O6)COC7C(C(C(C(O7)CO)OC8C(C(C(C(O8)C)O)O)O)O)O)O)O)O",
+            "pubchem_cid": 11954171,
+            "chembl_id": "CHEMBL1684590",
+            "targets": ("COL1A1", "TGFB1", "SMAD3", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean C-28 trisaccharide ester prodrug (MW 959.1 Da; 0 direct ChEMBL pChEMBL>=5 hits; bioactivated via Kvātha/Sandhāna ester hydrolysis to asiatic acid!)",
+        },
+        {
             "compound_name": "asiatic_acid",
             "smiles": "CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)CO)O)O)C)C)C2C1C)C)C(=O)O",
             "pubchem_cid": 119034,
-            "chembl_id": "CHEMBL263305",
-            "targets": ("BDNF", "NFKB1", "COL1A1", "ACHE"),
-        }
+            "chembl_id": "CHEMBL404313",
+            "targets": ("BDNF", "NFKB1", "COL1A1", "ACHE", "TGFB1", "SMAD3"),
+            "bioavailability_role": "100% PAINS-clean ester-hydrolysis aglycone (live ChEMBL v37 4 human hits, pChEMBL 5.40; -470.424 Da MW drop into Veber-compliant CNS/neurotrophic space!)",
+        },
     ],
     "Convolvulus prostratus": [
         {
             "compound_name": "scopoletin",
             "smiles": "COC1=C(C=C2C(=C1)C=CC(=O)O2)O",
             "pubchem_cid": 5280460,
-            "chembl_id": "CHEMBL168416",
+            "chembl_id": "CHEMBL71851",
             "targets": ("ACHE", "BDNF", "MAOB", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean coumarin (live ChEMBL v37 26 human hits, max pChEMBL 6.20, QED 0.695)",
         }
     ],
     "Clitoria ternatea": [
@@ -3997,6 +4166,213 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "bioavailability_role": "100% PAINS-clean steroidal sapogenin (Methikā / Caturbīja lipid & metabolic regulator)",
         },
     ],
+    # Wave 12 species phytochemical profiles (138–148)
+    "Pongamia pinnata": [
+        {
+            "compound_name": "karanjin",
+            "smiles": "COC1=C(OC2=C(C1=O)C=CC3=C2C=CO3)C4=CC=CC=C4",
+            "pubchem_cid": 100633,
+            "chembl_id": "CHEMBL208484",
+            "targets": ("CYP1B1", "CYP1A1", "PTGS2", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean QED 0.555 furanoflavonol (live ChEMBL v37 10 human hits, CYP1B1 IC50 30.2 nM / pChEMBL 7.52)",
+        },
+        {
+            "compound_name": "pongamol",
+            "smiles": "COC1=C(C=CC2=C1C=CO2)C(=O)CC(=O)C3=CC=CC=C3",
+            "pubchem_cid": 689051,
+            "chembl_id": "CHEMBL4285296",
+            "targets": ("CYP1A1", "PTGS2", "NFKB1", "TNF"),
+            "bioavailability_role": "100% PAINS-clean QED 0.529 dibenzoylmethane β-diketone (live ChEMBL v37 5 human hits, CYP1A1 Ki 1,950 nM / pChEMBL 5.71)",
+        },
+    ],
+    "Catunaregam spinosa": [
+        {
+            "compound_name": "scopoletin",
+            "smiles": "COC1=C(C=C2C(=C1)C=CC(=O)O2)O",
+            "pubchem_cid": 5280460,
+            "chembl_id": "CHEMBL71851",
+            "targets": ("ACHE", "MAOB", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean QED 0.695 coumarin (live ChEMBL v37 26 human hits, max pChEMBL 6.20; Madanaphala)",
+        },
+        {
+            "compound_name": "oleanolic_acid",
+            "smiles": "CC1(CCC2(CCC3(C(=CCC4C3(CCC5C4(CCC(C5(C)C)O)C)C)C2C1)C)C(=O)O)C",
+            "pubchem_cid": 10494,
+            "chembl_id": "CHEMBL168",
+            "targets": ("NFKB1", "STAT3", "PTGS2", "AKT1", "TNF", "PPARG"),
+            "bioavailability_role": "100% PAINS-clean triterpenoid aglycone (live ChEMBL 93 human hits, pChEMBL 8.30; Madanaphala saponin core)",
+        },
+    ],
+    "Clerodendrum serratum": [
+        {
+            "compound_name": "hispidulin",
+            "smiles": "COC1=C(C2=C(C=C1O)OC(=CC2=O)C3=CC=C(C=C3)O)O",
+            "pubchem_cid": 5281628,
+            "chembl_id": "CHEMBL293776",
+            "targets": ("FLT3", "PIM1", "NFKB1", "PTGS2", "EGFR"),
+            "bioavailability_role": "100% PAINS-clean QED 0.672 methoxyflavone (live ChEMBL v37 17 human hits, FLT3 IC50 229 nM / pChEMBL 6.64; Bhārṅgī airway spasmolytic)",
+        },
+        {
+            "compound_name": "scutellarein",
+            "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O)O",
+            "pubchem_cid": 5281697,
+            "chembl_id": "CHEMBL55415",
+            "targets": ("CYP1B1", "NFKB1", "MAPK14", "STAT3"),
+            "bioavailability_role": "Live ChEMBL v37 12 human hits, CYP1B1 Ki 219 nM (pChEMBL 6.66; Bhārṅgī flavone; carries honest PAINS catechol watch)",
+        },
+    ],
+    "Woodfordia fruticosa": [
+        {
+            "compound_name": "kaempferol",
+            "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+            "pubchem_cid": 5280863,
+            "chembl_id": "CHEMBL150",
+            "targets": ("CYP2C9", "CYP1B1", "AHR", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean flavonol (live ChEMBL 84 human hits, max pChEMBL 7.60–8.90; Dhātakī flower fermentation starter)",
+        },
+        {
+            "compound_name": "ellagic_acid",
+            "smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+            "pubchem_cid": 5281855,
+            "chembl_id": "CHEMBL6246",
+            "targets": ("CSNK2A1", "TP53", "AKT1", "NFKB1"),
+            "bioavailability_role": "Live ChEMBL 80 human hits, CSNK2A1 Ki 20 nM (pChEMBL 7.70; Dhātakī astringent ellagitannin core; PAINS catechol watch)",
+        },
+    ],
+    "Alstonia scholaris": [
+        {
+            "compound_name": "alstonine",
+            "smiles": "CC1C2CN3C=CC4=C5C=CC=CC5=NC4=C3CC2C(=CO1)C(=O)OC",
+            "pubchem_cid": 441979,
+            "chembl_id": "CHEMBL1187439",
+            "targets": ("HTR2A", "HTR2C", "DRD2", "SLC6A4"),
+            "bioavailability_role": "100% PAINS-clean QED 0.633 β-carboline/indole alkaloid (Saptaparṇa stem bark)",
+        },
+        {
+            "compound_name": "echitamine",
+            "smiles": "CC=C1C[N+]2(CCC34C2(C(CC1C3(CO)C(=O)OC)O)NC5=CC=CC=C45)C",
+            "pubchem_cid": 124841315,
+            "chembl_id": None,
+            "targets": ("NFKB1", "TNF", "CASP3", "TP53"),
+            "bioavailability_role": "100% PAINS-clean quaternary indole alkaloid (major Saptaparṇa bark alkaloid)",
+        },
+        {
+            "compound_name": "ursolic_acid",
+            "smiles": "CC1CCC2(CCC3(C(=CCC4C3(CCC5C4(CCC(C5(C)C)O)C)C)C2C1C)C)C(=O)O",
+            "pubchem_cid": 64945,
+            "chembl_id": "CHEMBL169",
+            "targets": ("STAT3", "NFKB1", "AKT1", "CASP3", "IL6"),
+            "bioavailability_role": "100% PAINS-clean ursane triterpene (live ChEMBL 81 human hits, RORC IC50 0.76 nM / pChEMBL 9.12)",
+        },
+    ],
+    "Mangifera indica": [
+        {
+            "compound_name": "mangiferin",
+            "smiles": "C1=C2C(=CC(=C1O)O)OC3=C(C2=O)C(=C(C(=C3)O)C4C(C(C(C(O4)CO)O)O)O)O",
+            "pubchem_cid": 5281647,
+            "chembl_id": "CHEMBL464825",
+            "targets": ("MMP9", "NFKB1", "PPARG", "NFE2L2", "TNF"),
+            "bioavailability_role": "Live ChEMBL v37 MMP9 IC50 251 nM (pChEMBL 6.60; Āmra bark/leaf C-glucosylxanthone; PAINS catechol watch)",
+        },
+        {
+            "compound_name": "gallic_acid",
+            "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+            "pubchem_cid": 370,
+            "chembl_id": "CHEMBL288114",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF"),
+            "bioavailability_role": "Āmrāsthi astringent phenolic acid (PAINS pyrogallol watch)",
+        },
+    ],
+    "Ziziphus jujuba": [
+        {
+            "compound_name": "betulinic_acid",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C(=O)O",
+            "pubchem_cid": 64971,
+            "chembl_id": "CHEMBL269277",
+            "targets": ("PTPN1", "NFKB1", "TOP2A", "CDK2", "BCL2"),
+            "bioavailability_role": "100% PAINS-clean lupane triterpene (live ChEMBL v37 62 human hits, max pChEMBL 7.58 / 26.3 nM; Badara)",
+        },
+        {
+            "compound_name": "maslinic_acid",
+            "smiles": "CC1(CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)C)O)O)C)C)C2C1)C)C(=O)O)C",
+            "pubchem_cid": 73659,
+            "chembl_id": "CHEMBL201515",
+            "targets": ("AKR1B10", "AKR1C3", "NFKB1", "PPARG"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpene (live ChEMBL v37 4 human hits, AKR1B10 IC50 603 nM / pChEMBL 6.22; Badara)",
+        },
+    ],
+    "Dioscorea bulbifera": [
+        {
+            "compound_name": "dioscin",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CC=C6C5(CCC(C6)OC7C(C(C(C(O7)CO)OC8C(C(C(C(O8)C)O)O)O)O)OC9C(C(C(C(O9)C)O)O)O)C)C)C)OC1",
+            "pubchem_cid": 119245,
+            "chembl_id": "CHEMBL507001",
+            "targets": ("CDK2", "TP53", "BCL2", "CASP3"),
+            "toxicity_class": "Raw Vārāhīkanda cytotoxic/hemolytic spirostanol trisaccharide saponin (live ChEMBL v37 44 hits, max pChEMBL 7.30; detoxified by Svedana/Kvātha deglycosylation)",
+        },
+        {
+            "compound_name": "diosgenin",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CC=C6C5(CCC(C6)O)C)C)C)OC1",
+            "pubchem_cid": 99474,
+            "chembl_id": "CHEMBL412437",
+            "targets": ("PPARG", "ESR1", "NFKB1", "STAT3"),
+            "bioavailability_role": "100% PAINS-clean post-Svedana deglycosylated steroidal sapogenin (-454.425 Da, -3 cyclic acetals; ChEMBL pChEMBL 7.30 → 5.16, >138x cytotoxicity attenuation!)",
+        },
+    ],
+    "Barleria prionitis": [
+        {
+            "compound_name": "acteoside",
+            "smiles": "CC1C(C(C(C(O1)OC2C(C(OC(C2OC(=O)C=CC3=CC(=C(C=C3)O)O)CO)OCCC4=CC(=C(C=C4)O)O)O)O)O)O",
+            "pubchem_cid": 5281800,
+            "chembl_id": "CHEMBL444478",
+            "targets": ("BACE1", "NFKB1", "PTGS2", "MMP9"),
+            "bioavailability_role": "Live ChEMBL v37 7 human hits, BACE1 IC50 6.3 nM (pChEMBL 8.20; Sahacara primary taxon; PAINS catechol watch)",
+        },
+        {
+            "compound_name": "barlerin",
+            "smiles": "CC(=O)OC1(CC(C2C1C(OC=C2C(=O)OC)OC3C(C(C(C(O3)CO)O)O)O)O)C",
+            "pubchem_cid": 162823,
+            "chembl_id": "CHEMBL463751",
+            "targets": ("NFKB1", "PTGS2", "TNF", "IL6"),
+            "bioavailability_role": "100% PAINS-clean acetylated iridoid glycoside (Sahacara Barleria prionitis diagnostic marker)",
+        },
+    ],
+    "Strobilanthes ciliatus": [
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "NFKB1", "PTGS2", "STAT3", "TNF"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpenoid (live ChEMBL CES1 IC50 100 nM / pChEMBL 7.00; Kerala Sahacara taxon)",
+        },
+        {
+            "compound_name": "betulinic_acid",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C(=O)O",
+            "pubchem_cid": 64971,
+            "chembl_id": "CHEMBL269277",
+            "targets": ("PTPN1", "NFKB1", "TOP2A", "CDK2", "BCL2"),
+            "bioavailability_role": "100% PAINS-clean lupane triterpene (live ChEMBL v37 62 human hits, max pChEMBL 7.58; Kerala Sahacara taxon)",
+        },
+    ],
+    "Hydnocarpus wightianus": [
+        {
+            "compound_name": "chaulmoogric_acid",
+            "smiles": "C1CC(C=C1)CCCCCCCCCCCCC(=O)O",
+            "pubchem_cid": 441446,
+            "chembl_id": "CHEMBL2204421",
+            "targets": ("PPARG", "PTGS2", "NFKB1", "NR1I2"),
+            "bioavailability_role": "100% PAINS-clean cyclopentenyl fatty acid (Suśruta Ci. 13 Tuvaraka Taila anti-mycobacterial lipid)",
+        },
+        {
+            "compound_name": "hydnocarpic_acid",
+            "smiles": "C1CC(C=C1)CCCCCCCCCCC(=O)O",
+            "pubchem_cid": 164601,
+            "chembl_id": None,
+            "targets": ("PPARG", "PTGS2", "NFKB1"),
+            "bioavailability_role": "100% PAINS-clean C-16 cyclopentenyl fatty acid (Suśruta Ci. 13 Tuvaraka seed oil)",
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12.5 high-confidence >= 0.700) for deterministic synergy scoring
@@ -4291,6 +4667,47 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("TDP1", "PARP1", 0.715),
     ("INSR", "AKT1", 0.704),
     ("CASP3", "SNCA", 0.700),
+    # Wave 12 live STRING v12.5 PPI edges (283–322 — crossing 320+ high-confidence human PPI edges!)
+    ("CDK2", "TP53", 0.999),
+    ("EGFR", "PTPN1", 0.999),
+    ("NFKB1", "MMP9", 0.995),
+    ("TGFB1", "SMAD3", 0.994),
+    ("TGFB1", "MMP9", 0.991),
+    ("EGFR", "ESR1", 0.988),
+    ("HTR2C", "HTR2A", 0.984),
+    ("TP53", "EGFR", 0.977),
+    ("TP53", "SMAD3", 0.967),
+    ("AKR1B10", "AKR1C3", 0.967),
+    ("TGFB1", "PPARG", 0.957),
+    ("CYP1A1", "CYP1B1", 0.947),
+    ("NFKB1", "BCL2", 0.941),
+    ("CDK2", "SMAD3", 0.938),
+    ("TGFB1", "TP53", 0.937),
+    ("CYP2C9", "CYP1A1", 0.936),
+    ("BCL2", "ESR1", 0.934),
+    ("MAPK14", "EGFR", 0.933),
+    ("CYP2C9", "PTGS2", 0.933),
+    ("TP53", "TOP2A", 0.933),
+    ("SLC6A4", "HTR2A", 0.930),
+    ("AKR1C3", "CYP1A1", 0.929),
+    ("CYP2C9", "NR1I2", 0.918),
+    ("EGFR", "PIM1", 0.913),
+    ("PPARG", "SMAD3", 0.909),
+    ("TGFB1", "COL1A1", 0.905),
+    ("TGFB1", "NFKB1", 0.904),
+    ("SLC6A4", "DRD2", 0.895),
+    ("SLC6A4", "HTR2C", 0.872),
+    ("CDK2", "BCL2", 0.854),
+    ("SLC6A4", "MAOB", 0.853),
+    ("NFE2L2", "BCL2", 0.826),
+    ("TP53", "PRKAA1", 0.821),
+    ("CDK2", "CASP3", 0.808),
+    ("TGFB1", "EGFR", 0.799),
+    ("EGFR", "PPARG", 0.796),
+    ("CASP3", "MMP9", 0.792),
+    ("MMP9", "BCL2", 0.792),
+    ("PTGS2", "MMP9", 0.789),
+    ("CDK2", "ESR1", 0.785),
 )
 
 
