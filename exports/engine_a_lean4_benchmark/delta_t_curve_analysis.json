@@ -1,26 +1,122 @@
 {
-  "eclipse_count": 60,
+  "eclipse_count": 80,
   "fit_available": true,
   "year_span_ce": [
-    -188.81,
+    -547.55,
     1898.06
   ],
-  "span_years": 2086.9,
+  "span_years": 2445.6,
   "delta_t_range_sec": [
-    12631.2,
+    17658.6,
     -3.8
   ],
-  "max_longitude_shift_deg": 52.63,
+  "max_longitude_shift_deg": 73.577,
   "model": "ΔT(u) = c0 + c1·u + c2·u², u = (year - 1820) / 100",
   "coefficients": {
-    "c0_sec": -0.49,
-    "c1_sec_per_cy": 42.58,
-    "c2_sec_per_cy2": 33.881
+    "c0_sec": -36.36,
+    "c1_sec_per_cy": 23.97,
+    "c2_sec_per_cy2": 32.745
   },
   "msh_2016_reference_c2_sec_per_cy2": 32.0,
-  "rms_residual_sec": 142.8,
-  "r_squared": 0.998546,
+  "rms_residual_sec": 144.9,
+  "r_squared": 0.999218,
   "points": [
+    {
+      "claim_id": "a2_eclipse_61_549bce_rajagrha_solar",
+      "title": "549 BCE Jun 19 Solar Eclipse at Rājagṛha (Magadha / Bimbisāra Era) — Deepest DE441 Anchor (alt=72.3°, ΔT=17,659 s)",
+      "year_ce": -547.55,
+      "u_centuries_from_1820": -23.6755,
+      "delta_t_sec": 17658.6,
+      "longitude_shift_deg": 73.577,
+      "min_separation_deg": 0.07757,
+      "observer": "Rājagṛha (Magadha)",
+      "fitted_delta_t_sec": 17750.5,
+      "residual_sec": -91.9
+    },
+    {
+      "claim_id": "a2_eclipse_62_466bce_ujjain_solar",
+      "title": "466 BCE Jun 27 Central Solar Eclipse at Ujjain (Avanti Mahājanapada) — DE441 (sep=0.0299°, alt=67.3°)",
+      "year_ce": -464.51,
+      "u_centuries_from_1820": -22.8451,
+      "delta_t_sec": 16411.0,
+      "longitude_shift_deg": 68.379,
+      "min_separation_deg": 0.02994,
+      "observer": "Ujjain (Avanti / Prime Meridian)",
+      "fitted_delta_t_sec": 16505.5,
+      "residual_sec": -94.5
+    },
+    {
+      "claim_id": "a2_eclipse_63_423bce_pataliputra_solar",
+      "title": "423 BCE Mar 05 Central Solar Eclipse at Pāṭaliputra (Magadha) — DE441 (sep=0.0409°, alt=31.6°)",
+      "year_ce": -421.82,
+      "u_centuries_from_1820": -22.4182,
+      "delta_t_sec": 15787.1,
+      "longitude_shift_deg": 65.78,
+      "min_separation_deg": 0.04092,
+      "observer": "Pāṭaliputra (Magadha)",
+      "fitted_delta_t_sec": 15883.0,
+      "residual_sec": -95.9
+    },
+    {
+      "claim_id": "a2_eclipse_64_402bce_ujjain_solar",
+      "title": "402 BCE Jan 18 Solar Eclipse at Ujjain (Vedāṅga Jyotiṣa Era) — DE441 (sep=0.2233°, alt=33.9°)",
+      "year_ce": -400.97,
+      "u_centuries_from_1820": -22.2097,
+      "delta_t_sec": 15486.9,
+      "longitude_shift_deg": 64.529,
+      "min_separation_deg": 0.22333,
+      "observer": "Ujjain (Avanti / Prime Meridian)",
+      "fitted_delta_t_sec": 15583.3,
+      "residual_sec": -96.4
+    },
+    {
+      "claim_id": "a2_eclipse_65_340bce_taksasila_solar",
+      "title": "340 BCE Sep 10 Central Solar Eclipse at Takṣaśilā (Gandhāra) — DE441 (sep=0.0517°, alt=58.5°)",
+      "year_ce": -338.31,
+      "u_centuries_from_1820": -21.5831,
+      "delta_t_sec": 14604.8,
+      "longitude_shift_deg": 60.853,
+      "min_separation_deg": 0.0517,
+      "observer": "Takṣaśilā (Gandhāra)",
+      "fitted_delta_t_sec": 14699.8,
+      "residual_sec": -95.0
+    },
+    {
+      "claim_id": "a2_eclipse_66_331bce_taksasila_lunar",
+      "title": "331 BCE Sep 20 Total Lunar Eclipse at Takṣaśilā (Gaugamela Cross-Eurasian Synchronism) — DE441 (alt=52.0°)",
+      "year_ce": -329.3,
+      "u_centuries_from_1820": -21.493,
+      "delta_t_sec": 14480.4,
+      "longitude_shift_deg": 60.335,
+      "min_separation_deg": 0.37162,
+      "observer": "Takṣaśilā (Gandhāra)",
+      "fitted_delta_t_sec": 14574.9,
+      "residual_sec": -94.5
+    },
+    {
+      "claim_id": "a2_eclipse_67_310bce_ujjain_chandragupta",
+      "title": "310 BCE Aug 15 Solar Eclipse at Ujjain (Candragupta Maurya / Agathocles Synchronism) — DE441 (alt=65.3°)",
+      "year_ce": -308.39,
+      "u_centuries_from_1820": -21.2839,
+      "delta_t_sec": 14194.5,
+      "longitude_shift_deg": 59.144,
+      "min_separation_deg": 0.1208,
+      "observer": "Ujjain (Avanti / Prime Meridian)",
+      "fitted_delta_t_sec": 14287.0,
+      "residual_sec": -92.5
+    },
+    {
+      "claim_id": "a2_eclipse_68_232bce_asoka_pataliputra",
+      "title": "232 BCE Nov 15 Central Solar Eclipse at Pāṭaliputra (Aśoka Maurya Era) — DE441 (sep=0.0437°, alt=41.5°)",
+      "year_ce": -230.13,
+      "u_centuries_from_1820": -20.5013,
+      "delta_t_sec": 13156.8,
+      "longitude_shift_deg": 54.82,
+      "min_separation_deg": 0.04366,
+      "observer": "Pāṭaliputra (Magadha)",
+      "fitted_delta_t_sec": 13234.9,
+      "residual_sec": -78.1
+    },
     {
       "claim_id": "a2_eclipse_41_190bce_ujjain_solar",
       "title": "190 BCE Mar 14 — Early Post-Maurya / Śuṅga Solar Eclipse at Ujjain (ΔT = 12,631 s)",
@@ -30,8 +126,8 @@
       "longitude_shift_deg": 52.63,
       "min_separation_deg": 0.51409,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 12816.2,
-      "residual_sec": -185.0
+      "fitted_delta_t_sec": 12695.7,
+      "residual_sec": -64.5
     },
     {
       "claim_id": "a2_eclipse_42_188bce_ujjain_zenith_solar",
@@ -42,8 +138,8 @@
       "longitude_shift_deg": 52.508,
       "min_separation_deg": 0.37284,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 12785.2,
-      "residual_sec": -183.3
+      "fitted_delta_t_sec": 12665.3,
+      "residual_sec": -63.4
     },
     {
       "claim_id": "a2_eclipse_43_168bce_ujjain_lunar",
@@ -54,8 +150,8 @@
       "longitude_shift_deg": 51.477,
       "min_separation_deg": 0.28786,
       "observer": "Ujjain (Śuṅga Era)",
-      "fitted_delta_t_sec": 12524.2,
-      "residual_sec": -169.7
+      "fitted_delta_t_sec": 12409.7,
+      "residual_sec": -55.2
     },
     {
       "claim_id": "a2_eclipse_44_136bce_pataliputra_solar",
@@ -66,8 +162,32 @@
       "longitude_shift_deg": 49.865,
       "min_separation_deg": 0.45324,
       "observer": "Pāṭaliputra (Śuṅga Era)",
-      "fitted_delta_t_sec": 12112.9,
-      "residual_sec": -145.2
+      "fitted_delta_t_sec": 12006.6,
+      "residual_sec": -38.9
+    },
+    {
+      "claim_id": "a2_eclipse_69_115bce_sunga_vidisa",
+      "title": "115 BCE Aug 16 Central Solar Eclipse at Vidiśā (Śuṅga / Heliodorus Era) — DE441 (sep=0.0399°, alt=39.5°)",
+      "year_ce": -113.38,
+      "u_centuries_from_1820": -19.3338,
+      "delta_t_sec": 11713.9,
+      "longitude_shift_deg": 48.808,
+      "min_separation_deg": 0.03987,
+      "observer": "Vidiśā (Śuṅga Capital)",
+      "fitted_delta_t_sec": 11740.1,
+      "residual_sec": -26.2
+    },
+    {
+      "claim_id": "a2_eclipse_70_69bce_ujjain_vikrama",
+      "title": "69 BCE Feb 23 Central Solar Eclipse at Ujjain (Pre-Vikrama Era) — DE441 (sep=0.0240°, alt=22.8°)",
+      "year_ce": -67.86,
+      "u_centuries_from_1820": -18.8786,
+      "delta_t_sec": 11188.1,
+      "longitude_shift_deg": 46.617,
+      "min_separation_deg": 0.02404,
+      "observer": "Ujjain (Avanti / Prime Meridian)",
+      "fitted_delta_t_sec": 11181.4,
+      "residual_sec": 6.7
     },
     {
       "claim_id": "a2_eclipse_45_63bce_ujjain_lunar",
@@ -78,8 +198,20 @@
       "longitude_shift_deg": 46.303,
       "min_separation_deg": 0.03927,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 11188.4,
-      "residual_sec": -75.6
+      "fitted_delta_t_sec": 11100.6,
+      "residual_sec": 12.2
+    },
+    {
+      "claim_id": "a2_eclipse_71_56ce_satavahana_paithan",
+      "title": "56 CE Dec 23 Central Solar Eclipse at Paithan (Sātavāhana Deccan) — DE441 (sep=0.0394°, alt=20.6°)",
+      "year_ce": 56.98,
+      "u_centuries_from_1820": -17.6302,
+      "delta_t_sec": 9842.2,
+      "longitude_shift_deg": 41.009,
+      "min_separation_deg": 0.03937,
+      "observer": "Paithan (Pratiṣṭhāna, Sātavāhana)",
+      "fitted_delta_t_sec": 9718.9,
+      "residual_sec": 123.3
     },
     {
       "claim_id": "a2_eclipse_46_69ce_satavahana_paithan_lunar",
@@ -90,8 +222,8 @@
       "longitude_shift_deg": 40.461,
       "min_separation_deg": 0.53718,
       "observer": "Pratiṣṭhāna / Paithan",
-      "fitted_delta_t_sec": 9632.8,
-      "residual_sec": 77.9
+      "fitted_delta_t_sec": 9574.6,
+      "residual_sec": 136.1
     },
     {
       "claim_id": "a2_eclipse_47_118ce_kushana_mathura_solar",
@@ -102,8 +234,8 @@
       "longitude_shift_deg": 38.409,
       "min_separation_deg": 0.04606,
       "observer": "Mathurā (Kuṣāṇa Era)",
-      "fitted_delta_t_sec": 9082.0,
-      "residual_sec": 136.1
+      "fitted_delta_t_sec": 9033.9,
+      "residual_sec": 184.2
     },
     {
       "claim_id": "a2_eclipse_48_218ce_ujjain_solar",
@@ -114,8 +246,20 @@
       "longitude_shift_deg": 34.353,
       "min_separation_deg": 0.2072,
       "observer": "Ujjain, Malwa",
-      "fitted_delta_t_sec": 8004.6,
-      "residual_sec": 240.1
+      "fitted_delta_t_sec": 7975.4,
+      "residual_sec": 269.3
+    },
+    {
+      "claim_id": "a2_eclipse_72_247ce_pataliputra_solar",
+      "title": "247 CE Mar 24 Vernal-Equinox Solar Eclipse at Pāṭaliputra — DE441 (sep=0.0647°, alt=44.6°)",
+      "year_ce": 247.23,
+      "u_centuries_from_1820": -15.7277,
+      "delta_t_sec": 7973.9,
+      "longitude_shift_deg": 33.225,
+      "min_separation_deg": 0.06471,
+      "observer": "Pāṭaliputra (Magadha)",
+      "fitted_delta_t_sec": 7686.4,
+      "residual_sec": 287.5
     },
     {
       "claim_id": "a2_eclipse_49_306ce_early_gupta_pataliputra",
@@ -126,8 +270,8 @@
       "longitude_shift_deg": 30.892,
       "min_separation_deg": 0.28672,
       "observer": "Pāṭaliputra (Early Gupta)",
-      "fitted_delta_t_sec": 7115.4,
-      "residual_sec": 298.6
+      "fitted_delta_t_sec": 7101.0,
+      "residual_sec": 313.0
     },
     {
       "claim_id": "a2_eclipse_25_346ce_gupta_pataliputra",
@@ -138,8 +282,8 @@
       "longitude_shift_deg": 29.331,
       "min_separation_deg": 0.49168,
       "observer": "Pataliputra, Bihar",
-      "fitted_delta_t_sec": 6729.0,
-      "residual_sec": 310.4
+      "fitted_delta_t_sec": 6720.7,
+      "residual_sec": 318.7
     },
     {
       "claim_id": "a2_eclipse_26_393ce_gupta_ujjain",
@@ -150,8 +294,20 @@
       "longitude_shift_deg": 27.469,
       "min_separation_deg": 0.30635,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 6282.9,
-      "residual_sec": 309.6
+      "fitted_delta_t_sec": 6281.4,
+      "residual_sec": 311.1
+    },
+    {
+      "claim_id": "a2_eclipse_73_435ce_kumaragupta_pataliputra",
+      "title": "435 CE Feb 15 Central Solar Eclipse at Pāṭaliputra (Kumāragupta I Era) — DE441 (sep=0.0594°, alt=34.7°)",
+      "year_ce": 435.12,
+      "u_centuries_from_1820": -13.8488,
+      "delta_t_sec": 6202.0,
+      "longitude_shift_deg": 25.842,
+      "min_separation_deg": 0.05944,
+      "observer": "Pāṭaliputra (Magadha)",
+      "fitted_delta_t_sec": 5911.8,
+      "residual_sec": 290.2
     },
     {
       "claim_id": "a2_eclipse_01_496ce_ujjain",
@@ -162,8 +318,8 @@
       "longitude_shift_deg": 23.402,
       "min_separation_deg": 0.07367,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 5368.1,
-      "residual_sec": 248.4
+      "fitted_delta_t_sec": 5379.5,
+      "residual_sec": 237.0
     },
     {
       "claim_id": "a2_eclipse_27_512ce_aryabhata_ujjain",
@@ -174,8 +330,20 @@
       "longitude_shift_deg": 22.784,
       "min_separation_deg": 0.18987,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 5234.9,
-      "residual_sec": 233.2
+      "fitted_delta_t_sec": 5248.1,
+      "residual_sec": 220.0
+    },
+    {
+      "claim_id": "a2_eclipse_74_547ce_varahamihira_ujjain",
+      "title": "547 CE Feb 08 Total Solar Eclipse at Ujjain (Varāhamihira Era) — DE441 (sep=0.0174°, alt=48.5°)",
+      "year_ce": 547.1,
+      "u_centuries_from_1820": -12.729,
+      "delta_t_sec": 5142.4,
+      "longitude_shift_deg": 21.427,
+      "min_separation_deg": 0.01741,
+      "observer": "Ujjain (Avanti / Prime Meridian)",
+      "fitted_delta_t_sec": 4964.1,
+      "residual_sec": 178.3
     },
     {
       "claim_id": "a2_eclipse_50_594ce_varahamihira_ujjain",
@@ -186,8 +354,8 @@
       "longitude_shift_deg": 19.589,
       "min_separation_deg": 0.43106,
       "observer": "Ujjain (Varāhamihira Legacy)",
-      "fitted_delta_t_sec": 4565.6,
-      "residual_sec": 135.8
+      "fitted_delta_t_sec": 4587.1,
+      "residual_sec": 114.3
     },
     {
       "claim_id": "a2_eclipse_28_594ce_ujjain",
@@ -198,8 +366,8 @@
       "longitude_shift_deg": 19.589,
       "min_separation_deg": 0.43106,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 4565.6,
-      "residual_sec": 135.8
+      "fitted_delta_t_sec": 4587.1,
+      "residual_sec": 114.3
     },
     {
       "claim_id": "a2_eclipse_02_627ce_kurtakoti_grant",
@@ -210,8 +378,8 @@
       "longitude_shift_deg": 18.343,
       "min_separation_deg": 0.01057,
       "observer": "Kurtakoti, Karnataka",
-      "fitted_delta_t_sec": 4311.3,
-      "residual_sec": 91.1
+      "fitted_delta_t_sec": 4335.7,
+      "residual_sec": 66.7
     },
     {
       "claim_id": "a2_eclipse_51_639ce_harsha_kannauj_solar",
@@ -222,8 +390,8 @@
       "longitude_shift_deg": 17.879,
       "min_separation_deg": 0.23473,
       "observer": "Kānyakubja / Kannauj (Harṣa)",
-      "fitted_delta_t_sec": 4217.1,
-      "residual_sec": 73.8
+      "fitted_delta_t_sec": 4242.6,
+      "residual_sec": 48.3
     },
     {
       "claim_id": "a2_eclipse_52_702ce_chalukya_badami_solar",
@@ -234,8 +402,20 @@
       "longitude_shift_deg": 15.569,
       "min_separation_deg": 0.48655,
       "observer": "Bādāmi, Karnataka",
-      "fitted_delta_t_sec": 3753.0,
-      "residual_sec": -16.4
+      "fitted_delta_t_sec": 3783.2,
+      "residual_sec": -46.6
+    },
+    {
+      "claim_id": "a2_eclipse_75_733ce_pallava_kanchipuram",
+      "title": "733 CE Aug 18 Solar Eclipse at Kāñcīpuram (Pallava Nandivarman II Era) — DE441 (sep=0.1606°, alt=18.1°)",
+      "year_ce": 733.63,
+      "u_centuries_from_1820": -10.8637,
+      "delta_t_sec": 3475.6,
+      "longitude_shift_deg": 14.482,
+      "min_separation_deg": 0.16056,
+      "observer": "Kāñcīpuram (Pallava)",
+      "fitted_delta_t_sec": 3567.8,
+      "residual_sec": -92.2
     },
     {
       "claim_id": "a2_eclipse_03_754ce_badami",
@@ -246,8 +426,8 @@
       "longitude_shift_deg": 13.766,
       "min_separation_deg": 0.00397,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 3392.4,
-      "residual_sec": -88.7
+      "fitted_delta_t_sec": 3425.8,
+      "residual_sec": -122.1
     },
     {
       "claim_id": "a2_eclipse_13_761ce_thanjavur",
@@ -258,8 +438,8 @@
       "longitude_shift_deg": 13.525,
       "min_separation_deg": 0.42148,
       "observer": "Thanjavur, Tamil Nadu",
-      "fitted_delta_t_sec": 3344.2,
-      "residual_sec": -98.2
+      "fitted_delta_t_sec": 3378.0,
+      "residual_sec": -132.0
     },
     {
       "claim_id": "a2_eclipse_14_817ce_ujjain_lunar",
@@ -270,8 +450,8 @@
       "longitude_shift_deg": 11.719,
       "min_separation_deg": 0.18381,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2980.2,
-      "residual_sec": -167.6
+      "fitted_delta_t_sec": 3016.7,
+      "residual_sec": -204.1
     },
     {
       "claim_id": "a2_eclipse_53_822ce_rashtrakuta_manykheta_solar",
@@ -282,8 +462,8 @@
       "longitude_shift_deg": 11.556,
       "min_separation_deg": 0.07379,
       "observer": "Mānyakheṭa, Karnataka",
-      "fitted_delta_t_sec": 2947.0,
-      "residual_sec": -173.5
+      "fitted_delta_t_sec": 2983.7,
+      "residual_sec": -210.2
     },
     {
       "claim_id": "a2_eclipse_54_873ce_rashtrakuta_solar",
@@ -294,8 +474,8 @@
       "longitude_shift_deg": 10.026,
       "min_separation_deg": 0.35955,
       "observer": "Mānyakheṭa, Karnataka",
-      "fitted_delta_t_sec": 2631.3,
-      "residual_sec": -225.2
+      "fitted_delta_t_sec": 2669.8,
+      "residual_sec": -263.7
     },
     {
       "claim_id": "a2_eclipse_29_873ce_rashtrakuta_manyakheta",
@@ -306,8 +486,8 @@
       "longitude_shift_deg": 10.026,
       "min_separation_deg": 0.35966,
       "observer": "Manyakheta, Karnataka",
-      "fitted_delta_t_sec": 2631.3,
-      "residual_sec": -225.2
+      "fitted_delta_t_sec": 2669.8,
+      "residual_sec": -263.7
     },
     {
       "claim_id": "a2_eclipse_55_939ce_chola_thanjavur_solar",
@@ -318,8 +498,8 @@
       "longitude_shift_deg": 8.261,
       "min_separation_deg": 0.36587,
       "observer": "Thañjāvūr (Parāntaka Chola I)",
-      "fitted_delta_t_sec": 2251.0,
-      "residual_sec": -268.3
+      "fitted_delta_t_sec": 2290.9,
+      "residual_sec": -308.2
     },
     {
       "claim_id": "a2_eclipse_30_939ce_ujjain",
@@ -330,8 +510,8 @@
       "longitude_shift_deg": 8.261,
       "min_separation_deg": 0.20463,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2251.0,
-      "residual_sec": -268.3
+      "fitted_delta_t_sec": 2290.9,
+      "residual_sec": -308.2
     },
     {
       "claim_id": "a2_eclipse_04_993ce_karnataka",
@@ -342,8 +522,8 @@
       "longitude_shift_deg": 7.01,
       "min_separation_deg": 0.01917,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 1961.2,
-      "residual_sec": -278.7
+      "fitted_delta_t_sec": 2001.6,
+      "residual_sec": -319.1
     },
     {
       "claim_id": "a2_eclipse_05_1134ce_deccan",
@@ -354,8 +534,8 @@
       "longitude_shift_deg": 4.604,
       "min_separation_deg": 0.00762,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 1299.4,
-      "residual_sec": -194.4
+      "fitted_delta_t_sec": 1337.7,
+      "residual_sec": -232.7
     },
     {
       "claim_id": "a2_eclipse_31_1147ce_bhaskara2_ujjain",
@@ -366,8 +546,20 @@
       "longitude_shift_deg": 4.43,
       "min_separation_deg": 0.0306,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 1244.0,
-      "residual_sec": -180.7
+      "fitted_delta_t_sec": 1281.9,
+      "residual_sec": -218.6
+    },
+    {
+      "claim_id": "a2_eclipse_76_1163ce_chalukya_kalyani",
+      "title": "1163 CE Jul 03 Solar Eclipse at Kalyāṇī (Western Chālukya / Bhāskara II Era) — DE441 (alt=51.2°, ΔT=1,016 s)",
+      "year_ce": 1163.52,
+      "u_centuries_from_1820": -6.5648,
+      "delta_t_sec": 1016.0,
+      "longitude_shift_deg": 4.233,
+      "min_separation_deg": 0.26854,
+      "observer": "Kalyāṇī (Western Chālukya)",
+      "fitted_delta_t_sec": 1217.5,
+      "residual_sec": -201.5
     },
     {
       "claim_id": "a2_eclipse_56_1176ce_bhaskara2_ujjain_solar",
@@ -378,8 +570,8 @@
       "longitude_shift_deg": 4.08,
       "min_separation_deg": 0.3873,
       "observer": "Ujjain (Bhāskara II Era)",
-      "fitted_delta_t_sec": 1129.3,
-      "residual_sec": -150.1
+      "fitted_delta_t_sec": 1166.1,
+      "residual_sec": -186.9
     },
     {
       "claim_id": "a2_eclipse_32_1221ce_varanasi",
@@ -390,8 +582,20 @@
       "longitude_shift_deg": 3.582,
       "min_separation_deg": 0.07747,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": 958.6,
-      "residual_sec": -98.8
+      "fitted_delta_t_sec": 993.4,
+      "residual_sec": -133.6
+    },
+    {
+      "claim_id": "a2_eclipse_77_1267ce_yadava_devagiri",
+      "title": "1267 CE May 25 Solar Eclipse at Devagiri (Yādava / Hemādri Era) — DE441 (sep=0.1970°, alt=29.8°)",
+      "year_ce": 1267.42,
+      "u_centuries_from_1820": -5.5258,
+      "delta_t_sec": 751.7,
+      "longitude_shift_deg": 3.132,
+      "min_separation_deg": 0.19698,
+      "observer": "Devagiri (Yādava)",
+      "fitted_delta_t_sec": 831.0,
+      "residual_sec": -79.3
     },
     {
       "claim_id": "a2_eclipse_06_1268ce_karnataka",
@@ -402,8 +606,8 @@
       "longitude_shift_deg": 3.118,
       "min_separation_deg": 0.01651,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 794.0,
-      "residual_sec": -45.6
+      "fitted_delta_t_sec": 826.1,
+      "residual_sec": -77.7
     },
     {
       "claim_id": "a2_eclipse_07_1322ce_karnataka",
@@ -414,8 +618,8 @@
       "longitude_shift_deg": 2.64,
       "min_separation_deg": 0.01534,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 624.9,
-      "residual_sec": 8.6
+      "fitted_delta_t_sec": 653.5,
+      "residual_sec": -20.0
     },
     {
       "claim_id": "a2_eclipse_33_1344ce_hampi_early_vijayanagara",
@@ -426,8 +630,8 @@
       "longitude_shift_deg": 2.456,
       "min_separation_deg": 0.10019,
       "observer": "Hampi, Karnataka",
-      "fitted_delta_t_sec": 562.3,
-      "residual_sec": 27.2
+      "fitted_delta_t_sec": 589.2,
+      "residual_sec": 0.3
     },
     {
       "claim_id": "a2_eclipse_57_1361ce_madhava_kerala_solar",
@@ -438,8 +642,8 @@
       "longitude_shift_deg": 2.32,
       "min_separation_deg": 0.53597,
       "observer": "Saṅgamagrāma, Kerala (Mādhava)",
-      "fitted_delta_t_sec": 516.9,
-      "residual_sec": 39.9
+      "fitted_delta_t_sec": 542.5,
+      "residual_sec": 14.3
     },
     {
       "claim_id": "a2_eclipse_08_1367ce_ekanathakarana_lunar",
@@ -450,8 +654,8 @@
       "longitude_shift_deg": 2.274,
       "min_separation_deg": 0.15116,
       "observer": "Paithan, Maharashtra",
-      "fitted_delta_t_sec": 501.7,
-      "residual_sec": 44.0
+      "fitted_delta_t_sec": 526.9,
+      "residual_sec": 18.8
     },
     {
       "claim_id": "a2_eclipse_09_1369ce_ekanathakarana_solar",
@@ -462,8 +666,8 @@
       "longitude_shift_deg": 2.254,
       "min_separation_deg": 0.20103,
       "observer": "Paithan, Maharashtra",
-      "fitted_delta_t_sec": 495.4,
-      "residual_sec": 45.7
+      "fitted_delta_t_sec": 520.4,
+      "residual_sec": 20.7
     },
     {
       "claim_id": "a2_eclipse_15_1408ce_paramesvara_solar",
@@ -474,8 +678,8 @@
       "longitude_shift_deg": 1.939,
       "min_separation_deg": 0.24079,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 397.3,
-      "residual_sec": 68.2
+      "fitted_delta_t_sec": 418.7,
+      "residual_sec": 46.8
     },
     {
       "claim_id": "a2_eclipse_16_1414ce_paramesvara_lunar",
@@ -486,8 +690,8 @@
       "longitude_shift_deg": 1.891,
       "min_separation_deg": 0.38464,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 382.8,
-      "residual_sec": 70.9
+      "fitted_delta_t_sec": 403.6,
+      "residual_sec": 50.1
     },
     {
       "claim_id": "a2_eclipse_17_1418ce_paramesvara_lunar",
@@ -498,8 +702,8 @@
       "longitude_shift_deg": 1.864,
       "min_separation_deg": 0.30067,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 375.1,
-      "residual_sec": 72.3
+      "fitted_delta_t_sec": 395.7,
+      "residual_sec": 51.7
     },
     {
       "claim_id": "a2_eclipse_10_1422ce_paramesvara_malabar",
@@ -510,8 +714,8 @@
       "longitude_shift_deg": 1.835,
       "min_separation_deg": 0.47094,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 366.6,
-      "residual_sec": 73.7
+      "fitted_delta_t_sec": 386.7,
+      "residual_sec": 53.6
     },
     {
       "claim_id": "a2_eclipse_34_1422ce_paramesvara_lunar",
@@ -522,8 +726,8 @@
       "longitude_shift_deg": 1.831,
       "min_separation_deg": 0.49757,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 365.3,
-      "residual_sec": 74.0
+      "fitted_delta_t_sec": 385.5,
+      "residual_sec": 53.8
     },
     {
       "claim_id": "a2_eclipse_18_1425ce_paramesvara_lunar",
@@ -534,8 +738,8 @@
       "longitude_shift_deg": 1.804,
       "min_separation_deg": 0.3617,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 357.9,
-      "residual_sec": 75.2
+      "fitted_delta_t_sec": 377.7,
+      "residual_sec": 55.4
     },
     {
       "claim_id": "a2_eclipse_19_1432ce_paramesvara_solar",
@@ -546,8 +750,20 @@
       "longitude_shift_deg": 1.756,
       "min_separation_deg": 0.50596,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 344.1,
-      "residual_sec": 77.3
+      "fitted_delta_t_sec": 363.3,
+      "residual_sec": 58.1
+    },
+    {
+      "claim_id": "a2_eclipse_78_1498ce_vijayanagara_hampi",
+      "title": "1498 CE Dec 22 Solstice Central Solar Eclipse at Hampi (Vijayanagara) — DE441 (sep=0.0247°, alt=30.6°)",
+      "year_ce": 1498.97,
+      "u_centuries_from_1820": -3.2103,
+      "delta_t_sec": 294.3,
+      "longitude_shift_deg": 1.226,
+      "min_separation_deg": 0.02471,
+      "observer": "Hampi (Vijayanagara)",
+      "fitted_delta_t_sec": 224.2,
+      "residual_sec": 70.1
     },
     {
       "claim_id": "a2_eclipse_20_1502ce_vijayanagara_hampi",
@@ -558,8 +774,8 @@
       "longitude_shift_deg": 1.196,
       "min_separation_deg": 0.08801,
       "observer": "Hampi, Karnataka",
-      "fitted_delta_t_sec": 205.4,
-      "residual_sec": 81.6
+      "fitted_delta_t_sec": 217.1,
+      "residual_sec": 69.9
     },
     {
       "claim_id": "a2_eclipse_58_1567ce_akbar_agra_solar",
@@ -570,8 +786,8 @@
       "longitude_shift_deg": 0.685,
       "min_separation_deg": 0.27277,
       "observer": "Āgrā / Fatehpur Sikri (Akbar)",
-      "fitted_delta_t_sec": 108.3,
-      "residual_sec": 56.2
+      "fitted_delta_t_sec": 112.2,
+      "residual_sec": 52.3
     },
     {
       "claim_id": "a2_eclipse_11_1580ce_ujjain_lunar",
@@ -582,8 +798,20 @@
       "longitude_shift_deg": 0.591,
       "min_separation_deg": 0.39455,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 92.3,
-      "residual_sec": 49.7
+      "fitted_delta_t_sec": 94.6,
+      "residual_sec": 47.4
+    },
+    {
+      "claim_id": "a2_eclipse_79_1644ce_agra_solar",
+      "title": "1644 CE Sep 01 Central Solar Eclipse at Āgrā (Munīśvara / Shah Jahan Era) — DE441 (sep=0.0277°, alt=35.3°)",
+      "year_ce": 1644.67,
+      "u_centuries_from_1820": -1.7533,
+      "delta_t_sec": 49.4,
+      "longitude_shift_deg": 0.206,
+      "min_separation_deg": 0.02763,
+      "observer": "Āgrā (Mughal)",
+      "fitted_delta_t_sec": 22.3,
+      "residual_sec": 27.1
     },
     {
       "claim_id": "a2_eclipse_35_1645ce_amber_jaipur",
@@ -594,8 +822,8 @@
       "longitude_shift_deg": 0.201,
       "min_separation_deg": 0.21333,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": 28.3,
-      "residual_sec": 20.0
+      "fitted_delta_t_sec": 21.4,
+      "residual_sec": 26.9
     },
     {
       "claim_id": "a2_eclipse_59_1661ce_kamalakara_varanasi_solar",
@@ -606,8 +834,8 @@
       "longitude_shift_deg": 0.142,
       "min_separation_deg": 0.44532,
       "observer": "Vārāṇasī (Siddhāntatattvaviveka)",
-      "fitted_delta_t_sec": 17.3,
-      "residual_sec": 16.7
+      "fitted_delta_t_sec": 8.1,
+      "residual_sec": 25.9
     },
     {
       "claim_id": "a2_eclipse_36_1661ce_varanasi_kamalakara",
@@ -618,8 +846,8 @@
       "longitude_shift_deg": 0.142,
       "min_separation_deg": 0.44532,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": 17.3,
-      "residual_sec": 16.7
+      "fitted_delta_t_sec": 8.1,
+      "residual_sec": 25.9
     },
     {
       "claim_id": "a2_eclipse_60_1706ce_delhi_solar",
@@ -630,8 +858,8 @@
       "longitude_shift_deg": 0.054,
       "min_separation_deg": 0.57678,
       "observer": "Delhi (Early Jai Singh II)",
-      "fitted_delta_t_sec": -5.1,
-      "residual_sec": 18.0
+      "fitted_delta_t_sec": -21.3,
+      "residual_sec": 34.2
     },
     {
       "claim_id": "a2_eclipse_37_1727ce_jaipur_jantar_mantar",
@@ -642,8 +870,8 @@
       "longitude_shift_deg": 0.053,
       "min_separation_deg": 0.58026,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -10.9,
-      "residual_sec": 23.6
+      "fitted_delta_t_sec": -30.6,
+      "residual_sec": 43.3
     },
     {
       "claim_id": "a2_eclipse_21_1734ce_jaipur_jantar_mantar",
@@ -654,8 +882,8 @@
       "longitude_shift_deg": 0.057,
       "min_separation_deg": 0.13593,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -12.1,
-      "residual_sec": 25.7
+      "fitted_delta_t_sec": -32.9,
+      "residual_sec": 46.5
     },
     {
       "claim_id": "a2_eclipse_22_1748ce_jaipur_observatory",
@@ -666,8 +894,8 @@
       "longitude_shift_deg": 0.069,
       "min_separation_deg": 0.14127,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -13.6,
-      "residual_sec": 30.2
+      "fitted_delta_t_sec": -36.8,
+      "residual_sec": 53.4
     },
     {
       "claim_id": "a2_eclipse_38_1760ce_jaipur",
@@ -678,8 +906,8 @@
       "longitude_shift_deg": 0.08,
       "min_separation_deg": 0.35995,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -13.8,
-      "residual_sec": 32.9
+      "fitted_delta_t_sec": -39.0,
+      "residual_sec": 58.1
     },
     {
       "claim_id": "a2_eclipse_39_1807ce_kanchipuram",
@@ -690,8 +918,20 @@
       "longitude_shift_deg": 0.066,
       "min_separation_deg": 0.35139,
       "observer": "Kanchipuram, Tamil Nadu",
-      "fitted_delta_t_sec": -5.3,
-      "residual_sec": 21.2
+      "fitted_delta_t_sec": -38.9,
+      "residual_sec": 54.8
+    },
+    {
+      "claim_id": "a2_eclipse_80_1814ce_pune_maratha",
+      "title": "1814 CE Jul 17 Near-Zenith Solar Eclipse at Pune (Maratha Era) — DE441 (alt=73.3°, ΔT=16.3 s)",
+      "year_ce": 1814.54,
+      "u_centuries_from_1820": -0.0546,
+      "delta_t_sec": 16.3,
+      "longitude_shift_deg": 0.068,
+      "min_separation_deg": 0.22876,
+      "observer": "Pune (Maratha)",
+      "fitted_delta_t_sec": -37.6,
+      "residual_sec": 53.9
     },
     {
       "claim_id": "a2_eclipse_40_1857ce_varanasi_annular",
@@ -702,8 +942,8 @@
       "longitude_shift_deg": 0.04,
       "min_separation_deg": 0.04297,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": 20.4,
-      "residual_sec": -10.8
+      "fitted_delta_t_sec": -22.7,
+      "residual_sec": 32.3
     },
     {
       "claim_id": "a2_eclipse_12_1868ce_guntur_helium",
@@ -714,8 +954,8 @@
       "longitude_shift_deg": 0.017,
       "min_separation_deg": 0.00691,
       "observer": "Guntur, Andhra Pradesh",
-      "fitted_delta_t_sec": 28.2,
-      "residual_sec": -24.1
+      "fitted_delta_t_sec": -17.0,
+      "residual_sec": 21.1
     },
     {
       "claim_id": "a2_eclipse_23_1871ce_ooty_nilgiri",
@@ -726,8 +966,8 @@
       "longitude_shift_deg": 0.002,
       "min_separation_deg": 0.02006,
       "observer": "Ooty, Tamil Nadu",
-      "fitted_delta_t_sec": 30.8,
-      "residual_sec": -30.2
+      "fitted_delta_t_sec": -15.1,
+      "residual_sec": 15.7
     },
     {
       "claim_id": "a2_eclipse_24_1898ce_varanasi",
@@ -738,8 +978,8 @@
       "longitude_shift_deg": -0.016,
       "min_separation_deg": 0.00938,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": 53.4,
-      "residual_sec": -57.2
+      "fitted_delta_t_sec": 2.3,
+      "residual_sec": -6.1
     }
   ]
 }

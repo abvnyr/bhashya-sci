@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-bhallātaka* (Upaviṣa Śodhana (Porous Adsorption + Thermal Decarboxylation))
 - **Composite Discovery Score:** `0.9389`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'bhallātaka': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `40c5fe574dd9a988e4c9f814777d6c3d35444fcd7368cb3a2b0c3608c558e069`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `f2ba72929318c488e810bd35146299abc4182d214e0092e1b79339d05f61928c`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#230) & Rasataraṅgiṇī Ch. 24.477–482 (`BhPr 6.2.230 / Rasataraṅgiṇī 24.477 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#230`)

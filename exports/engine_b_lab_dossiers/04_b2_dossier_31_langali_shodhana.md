@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-lāṅgalī* (Upaviṣa Śodhana (Acid/Base Hydrolytic Tropolone Enol-Ether O-Demethylation))
 - **Composite Discovery Score:** `0.9063`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'lāṅgalī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `94752630d378ea7903251a3c67272d31c0b76410ce72ac1d1396321b8ce8c81b`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `b3249068055bec77636b07146e9c4b6f4d72447b5552ab7d1269c98ddc57edab`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa Upaviṣa (Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205) & Rasataraṅgiṇī Ch. 24.302–305 (`BhPr 6.8.205 / Rasataraṅgiṇī 24.302 / Bhāvaprakāśa-0003-BhPr, 6, 8-4558.conllu#205`)

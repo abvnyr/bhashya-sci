@@ -1,10 +1,10 @@
 {
   "corpus_mining": {
-    "total_text_units_scanned": 42810,
-    "sloka_windows_scanned": 21493,
+    "total_text_units_scanned": 49317,
+    "sloka_windows_scanned": 24765,
     "corpora_scanned": {
+      "Suśrutasaṃhitā": 15906,
       "Aṣṭāṅgahṛdayasaṃhitā": 14944,
-      "Suśrutasaṃhitā": 9399,
       "Carakasaṃhitā": 8578,
       "Rasaratnasamuccaya": 3840,
       "Bhāvaprakāśa": 1839,
@@ -16,198 +16,238 @@
       "Rājanighaṇṭu": 183,
       "Śārṅgadharasaṃhitādīpikā": 31
     },
-    "tested_herb_pairs_min3": 313,
-    "fdr_01_significant_pairs": 294,
-    "tested_herb_indications_min3": 158,
+    "tested_herb_pairs_min3": 474,
+    "fdr_01_significant_pairs": 431,
+    "tested_herb_indications_min3": 185,
     "fdr_01_significant_indications": 3,
-    "fdr_05_significant_indications": 8,
+    "fdr_05_significant_indications": 3,
     "indication_totals": {
-      "grahani_arsas_gi": 926,
-      "svasa_kasa_respiratory": 751,
-      "jvara_fever": 651,
-      "pandu_kamala_hepatology": 583,
-      "kustha_dermatology": 473,
-      "vatavyadhi_rheumatology": 420,
-      "unmada_neurology": 209,
-      "prameha_metabolic": 127,
-      "hrdroga_cardiology": 99
+      "grahani_arsas_gi": 1055,
+      "svasa_kasa_respiratory": 863,
+      "jvara_fever": 758,
+      "pandu_kamala_hepatology": 641,
+      "kustha_dermatology": 515,
+      "vatavyadhi_rheumatology": 511,
+      "unmada_neurology": 221,
+      "prameha_metabolic": 129,
+      "hrdroga_cardiology": 114
     },
     "top_dravyas": [
       {
         "dravya": "pippali",
-        "mentions": 374
+        "mentions": 438
       },
       {
         "dravya": "vaca",
-        "mentions": 314
+        "mentions": 408
       },
       {
         "dravya": "sunthi",
-        "mentions": 308
+        "mentions": 374
       },
       {
         "dravya": "bala",
-        "mentions": 293
+        "mentions": 344
       },
       {
         "dravya": "haritaki",
-        "mentions": 249
-      },
-      {
-        "dravya": "amalaki",
-        "mentions": 248
+        "mentions": 312
       },
       {
         "dravya": "haridra",
-        "mentions": 245
+        "mentions": 300
+      },
+      {
+        "dravya": "amalaki",
+        "mentions": 290
       },
       {
         "dravya": "marica",
-        "mentions": 239
+        "mentions": 264
       },
       {
         "dravya": "citraka",
-        "mentions": 192
+        "mentions": 219
+      },
+      {
+        "dravya": "candana",
+        "mentions": 209
       },
       {
         "dravya": "nimba",
-        "mentions": 176
+        "mentions": 203
+      },
+      {
+        "dravya": "lodhra",
+        "mentions": 198
       },
       {
         "dravya": "vidanga",
-        "mentions": 160
+        "mentions": 194
+      },
+      {
+        "dravya": "bilva",
+        "mentions": 187
       },
       {
         "dravya": "rasna",
-        "mentions": 131
-      },
-      {
-        "dravya": "guduci",
-        "mentions": 122
+        "mentions": 152
       },
       {
         "dravya": "manjistha",
-        "mentions": 119
+        "mentions": 148
       },
       {
         "dravya": "daruharidra",
-        "mentions": 113
+        "mentions": 142
       },
       {
-        "dravya": "vasa",
-        "mentions": 108
+        "dravya": "guduci",
+        "mentions": 140
       },
       {
         "dravya": "devadaru",
-        "mentions": 101
+        "mentions": 128
       },
       {
-        "dravya": "satavari",
-        "mentions": 93
+        "dravya": "vasa",
+        "mentions": 126
       },
       {
         "dravya": "musta",
-        "mentions": 91
+        "mentions": 113
+      },
+      {
+        "dravya": "sariva",
+        "mentions": 111
+      },
+      {
+        "dravya": "satavari",
+        "mentions": 104
       },
       {
         "dravya": "goksura",
-        "mentions": 89
-      },
-      {
-        "dravya": "sigru",
-        "mentions": 86
+        "mentions": 99
       },
       {
         "dravya": "punarnava",
-        "mentions": 84
+        "mentions": 98
       },
       {
-        "dravya": "gunja",
-        "mentions": 77
+        "dravya": "sigru",
+        "mentions": 94
       },
       {
         "dravya": "vidari",
-        "mentions": 76
+        "mentions": 80
+      },
+      {
+        "dravya": "gunja",
+        "mentions": 79
       },
       {
         "dravya": "bhallataka",
-        "mentions": 66
+        "mentions": 70
       },
       {
         "dravya": "kutaja",
-        "mentions": 65
-      },
-      {
-        "dravya": "khadira",
-        "mentions": 60
-      },
-      {
-        "dravya": "guggulu",
-        "mentions": 58
+        "mentions": 70
       },
       {
         "dravya": "eranda",
-        "mentions": 58
+        "mentions": 68
       },
       {
-        "dravya": "langali",
-        "mentions": 52
+        "dravya": "khadira",
+        "mentions": 64
       },
       {
         "dravya": "tulasi",
-        "mentions": 49
+        "mentions": 63
+      },
+      {
+        "dravya": "guggulu",
+        "mentions": 60
+      },
+      {
+        "dravya": "langali",
+        "mentions": 57
       },
       {
         "dravya": "kalamegha",
-        "mentions": 44
+        "mentions": 56
+      },
+      {
+        "dravya": "apamarga",
+        "mentions": 54
+      },
+      {
+        "dravya": "yastimadhu",
+        "mentions": 51
+      },
+      {
+        "dravya": "katuki",
+        "mentions": 48
+      },
+      {
+        "dravya": "usira",
+        "mentions": 45
       },
       {
         "dravya": "brahmi",
         "mentions": 43
       },
       {
-        "dravya": "yastimadhu",
+        "dravya": "parpata",
+        "mentions": 42
+      },
+      {
+        "dravya": "jatamansi",
+        "mentions": 40
+      },
+      {
+        "dravya": "tagara",
         "mentions": 39
       },
       {
-        "dravya": "katuki",
+        "dravya": "nagakesara",
         "mentions": 38
       },
       {
         "dravya": "sankhapuspi",
-        "mentions": 34
-      },
-      {
-        "dravya": "parpata",
-        "mentions": 33
+        "mentions": 36
       },
       {
         "dravya": "asvagandha",
-        "mentions": 28
+        "mentions": 35
       },
       {
         "dravya": "bibhitaka",
-        "mentions": 28
+        "mentions": 30
       },
       {
-        "dravya": "nagakesara",
-        "mentions": 23
+        "dravya": "jyotismati",
+        "mentions": 26
       },
       {
         "dravya": "dhattura",
         "mentions": 23
       },
       {
+        "dravya": "arjuna",
+        "mentions": 22
+      },
+      {
         "dravya": "bakuci",
         "mentions": 18
       },
       {
-        "dravya": "arjuna",
-        "mentions": 15
-      },
-      {
         "dravya": "kupilu",
         "mentions": 10
+      },
+      {
+        "dravya": "jayapala",
+        "mentions": 9
       },
       {
         "dravya": "vatsanabha",
@@ -218,9 +258,9 @@
       {
         "herb_a": "pippali",
         "herb_b": "sunthi",
-        "cooccurrence_count": 58,
-        "pmi_bits": 4.43,
-        "fisher_p_value": 1.8504963093242666e-59,
+        "cooccurrence_count": 66,
+        "pmi_bits": 4.313,
+        "fisher_p_value": 6.28366024937362e-65,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -233,15 +273,15 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 5.792053448184954e-57,
+        "fdr_q_value": 2.978454958203096e-62,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "kalamegha",
         "herb_b": "nimba",
-        "cooccurrence_count": 22,
-        "pmi_bits": 6.926,
-        "fisher_p_value": 1.6031954475438613e-41,
+        "cooccurrence_count": 30,
+        "pmi_bits": 7.024,
+        "fisher_p_value": 1.7525572179008655e-57,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -254,15 +294,15 @@
             "text": "bhūnimbasairyakapaṭolakarañjayugmasaptacchadāgnisuṣavīphalabāṇaghoṇṭāḥ"
           }
         ],
-        "fdr_q_value": 2.5090008754061432e-39,
+        "fdr_q_value": 4.153560606425051e-55,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "citraka",
         "herb_b": "pippali",
-        "cooccurrence_count": 38,
-        "pmi_bits": 4.502,
-        "fisher_p_value": 5.749799573916985e-40,
+        "cooccurrence_count": 42,
+        "pmi_bits": 4.433,
+        "fisher_p_value": 4.77678408270354e-43,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -275,36 +315,15 @@
             "text": "pippalīpippalīmūlapathyājantughnacitrakaiḥ"
           }
         ],
-        "fdr_q_value": 5.998957555453388e-38,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "pippali",
-        "herb_b": "vidanga",
-        "cooccurrence_count": 33,
-        "pmi_bits": 4.561,
-        "fisher_p_value": 1.8383184651641403e-35,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#12",
-            "text": "viḍaṅgaṃ nāgaraṃ rāsnā pippalī hiṅgu saindhavam"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#46",
-            "text": "śaśāṅkalekhā saviḍaṅgasārā sapippalīkā sahutāśamūlā"
-          }
-        ],
-        "fdr_q_value": 1.4384841989909397e-33,
+        "fdr_q_value": 7.547318850671593e-41,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "haridra",
         "herb_b": "manjistha",
-        "cooccurrence_count": 24,
-        "pmi_bits": 5.139,
-        "fisher_p_value": 2.5953318317931597e-30,
+        "cooccurrence_count": 28,
+        "pmi_bits": 4.959,
+        "fisher_p_value": 1.6349949648947047e-33,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -317,78 +336,57 @@
             "text": "haridrādvayamañjiṣṭhāmiśisaindhavanāgaram"
           }
         ],
-        "fdr_q_value": 1.624677726702518e-28,
+        "fdr_q_value": 1.937469033400225e-31,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "pippali",
-        "herb_b": "vaca",
-        "cooccurrence_count": 35,
-        "pmi_bits": 3.673,
-        "fisher_p_value": 6.657589121280143e-28,
+        "herb_b": "vidanga",
+        "cooccurrence_count": 33,
+        "pmi_bits": 4.259,
+        "fisher_p_value": 3.247463589844714e-32,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0030-AHS, Śār., 1-3934.conllu#89",
-            "text": "śatapuṣpāvacākuṣṭhakaṇāsarṣapakalkitaḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#12",
+            "text": "viḍaṅgaṃ nāgaraṃ rāsnā pippalī hiṅgu saindhavam"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#123",
-            "text": "jīvantīṃ madanaṃ medāṃ pippalīṃ madhukaṃ vacām"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#46",
+            "text": "śaśāṅkalekhā saviḍaṅgasārā sapippalīkā sahutāśamūlā"
           }
         ],
-        "fdr_q_value": 2.976893421372407e-26,
+        "fdr_q_value": 3.078595483172789e-30,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "satavari",
-        "herb_b": "vidari",
-        "cooccurrence_count": 16,
-        "pmi_bits": 6.599,
-        "fisher_p_value": 6.141439093606485e-28,
+        "herb_a": "lodhra",
+        "herb_b": "manjistha",
+        "cooccurrence_count": 24,
+        "pmi_bits": 5.336,
+        "fisher_p_value": 1.2992740825406476e-31,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0064-AHS, Cikitsitasthāna, 13-4376.conllu#16",
-            "text": "drākṣā madhūkaṃ kharjūraṃ vidārī saśatāvarī"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#112",
+            "text": "lodhraṃ tilān mocarasaṃ samaṅgāṃ candanotpalam"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0103-AHS, Utt., 24-4913.conllu#52",
-            "text": "śatāvarīvidārīkṣubṛhatīśārivāyugaiḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#114",
+            "text": "lodhrakaṭvaṅgakuṭajasamaṅgāśālmalītvacam"
           }
         ],
-        "fdr_q_value": 2.976893421372407e-26,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "amalaki",
-        "herb_b": "haritaki",
-        "cooccurrence_count": 28,
-        "pmi_bits": 4.279,
-        "fisher_p_value": 1.3279873174840147e-27,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0007-AHS, Sū., 8-1162.conllu#43",
-            "text": "pathyāmalakamṛdvīkāpaṭolīmudgaśarkarāḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#100",
-            "text": "drākṣādhātrīrasaṃ tadvat sadrākṣāṃ vā harītakīm"
-          }
-        ],
-        "fdr_q_value": 5.195750379656207e-26,
+        "fdr_q_value": 1.0264265252071116e-29,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "marica",
         "herb_b": "pippali",
-        "cooccurrence_count": 31,
-        "pmi_bits": 3.892,
-        "fisher_p_value": 7.19462963300753e-27,
+        "cooccurrence_count": 36,
+        "pmi_bits": 3.941,
+        "fisher_p_value": 1.7344899001592297e-31,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -401,15 +399,99 @@
             "text": "tālīśapattraṃ maricaṃ nāgaraṃ pippalī śubhā"
           }
         ],
-        "fdr_q_value": 2.5021323057015077e-25,
+        "fdr_q_value": 1.1744974466792498e-29,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "haritaki",
+        "cooccurrence_count": 31,
+        "pmi_bits": 4.079,
+        "fisher_p_value": 1.7521750723854423e-28,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0007-AHS, Sū., 8-1162.conllu#43",
+            "text": "pathyāmalakamṛdvīkāpaṭolīmudgaśarkarāḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#100",
+            "text": "drākṣādhātrīrasaṃ tadvat sadrākṣāṃ vā harītakīm"
+          }
+        ],
+        "fdr_q_value": 1.0381637303883745e-26,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "candana",
+        "herb_b": "manjistha",
+        "cooccurrence_count": 22,
+        "pmi_bits": 5.132,
+        "fisher_p_value": 1.2150190173698216e-27,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#48",
+            "text": "dvimedādārumañjiṣṭhākākolīdvayacandanaiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#130",
+            "text": "madhukotpalalodhrāmbu samaṅgā bilvacandanam"
+          }
+        ],
+        "fdr_q_value": 5.759190142332954e-26,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "satavari",
+        "herb_b": "vidari",
+        "cooccurrence_count": 16,
+        "pmi_bits": 6.567,
+        "fisher_p_value": 1.100376200371716e-27,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0064-AHS, Cikitsitasthāna, 13-4376.conllu#16",
+            "text": "drākṣā madhūkaṃ kharjūraṃ vidārī saśatāvarī"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0103-AHS, Utt., 24-4913.conllu#52",
+            "text": "śatāvarīvidārīkṣubṛhatīśārivāyugaiḥ"
+          }
+        ],
+        "fdr_q_value": 5.759190142332954e-26,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "pippali",
+        "herb_b": "vaca",
+        "cooccurrence_count": 38,
+        "pmi_bits": 3.391,
+        "fisher_p_value": 5.826440994062696e-27,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0030-AHS, Śār., 1-3934.conllu#89",
+            "text": "śatapuṣpāvacākuṣṭhakaṇāsarṣapakalkitaḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#123",
+            "text": "jīvantīṃ madanaṃ medāṃ pippalīṃ madhukaṃ vacām"
+          }
+        ],
+        "fdr_q_value": 2.5106663919870166e-25,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "amalaki",
         "herb_b": "pippali",
-        "cooccurrence_count": 30,
-        "pmi_bits": 3.791,
-        "fisher_p_value": 3.985285993922013e-25,
+        "cooccurrence_count": 32,
+        "pmi_bits": 3.635,
+        "fisher_p_value": 3.604813965062487e-25,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -422,15 +504,15 @@
             "text": "cavikāpippalīmūladrākṣāmalakanāgaraiḥ"
           }
         ],
-        "fdr_q_value": 1.2473945160975901e-23,
+        "fdr_q_value": 1.4239015161996823e-23,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "citraka",
         "herb_b": "vidanga",
-        "cooccurrence_count": 21,
-        "pmi_bits": 4.871,
-        "fisher_p_value": 8.857419528462677e-25,
+        "cooccurrence_count": 22,
+        "pmi_bits": 4.675,
+        "fisher_p_value": 1.694884470239606e-24,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -443,15 +525,15 @@
             "text": "citrakatriphalāvyoṣaviḍaṅgaiḥ pālikaiḥ saha"
           }
         ],
-        "fdr_q_value": 2.5203384658261982e-23,
+        "fdr_q_value": 6.179809529950564e-23,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "haritaki",
         "herb_b": "pippali",
-        "cooccurrence_count": 29,
-        "pmi_bits": 3.737,
-        "fisher_p_value": 7.520775449682164e-24,
+        "cooccurrence_count": 32,
+        "pmi_bits": 3.53,
+        "fisher_p_value": 3.56919675684274e-24,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -464,99 +546,15 @@
             "text": "yojayet triphalāṃ pathyāṃ guḍūcīṃ pippalīṃ pṛthak"
           }
         ],
-        "fdr_q_value": 1.9616689297920977e-22,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "guduci",
-        "herb_b": "kalamegha",
-        "cooccurrence_count": 12,
-        "pmi_bits": 6.58,
-        "fisher_p_value": 3.212359934246615e-21,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#46",
-            "text": "pibet tadvacca bhūnimbaguḍūcīmustanāgaram"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#50",
-            "text": "kirātatiktam amṛtā candanaṃ viśvabheṣajam"
-          }
-        ],
-        "fdr_q_value": 7.734374303224542e-20,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "haridra",
-        "herb_b": "vaca",
-        "cooccurrence_count": 25,
-        "pmi_bits": 3.798,
-        "fisher_p_value": 3.767965999836186e-21,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#36",
-            "text": "vacāharidrādigaṇāv āmātīsāranāśanau"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#40",
-            "text": "mustāvacāgnidviniśādvitiktābhallātapāṭhātriphalāviṣākhyāḥ"
-          }
-        ],
-        "fdr_q_value": 8.424095413919474e-20,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "daruharidra",
-        "herb_b": "haridra",
-        "cooccurrence_count": 18,
-        "pmi_bits": 4.799,
-        "fisher_p_value": 4.797001637871571e-21,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0104-AHS, Utt., 25-4921.conllu#67",
-            "text": "jātīnimbapaṭolapattrakaṭukādārvīniśāśārivā"
-          },
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#203",
-            "text": "dārvī dāruharidrā ca parjanyā parjanīti ca"
-          }
-        ],
-        "fdr_q_value": 1.0009743417692011e-19,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "brahmi",
-        "herb_b": "vaca",
-        "cooccurrence_count": 14,
-        "pmi_bits": 5.472,
-        "fisher_p_value": 6.311535875194181e-20,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
-            "text": "aindrībrāhmīvacāśaṅkhapuṣpīkalkaṃ ghṛtaṃ madhu"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
-            "text": "cāmīkaravacābrāhmītāpyapathyā rajīkṛtāḥ"
-          }
-        ],
-        "fdr_q_value": 1.2346942055848617e-18,
+        "fdr_q_value": 1.2084280448167561e-22,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "bala",
         "herb_b": "rasna",
-        "cooccurrence_count": 19,
-        "pmi_bits": 4.405,
-        "fisher_p_value": 7.31816622429604e-20,
+        "cooccurrence_count": 23,
+        "pmi_bits": 4.439,
+        "fisher_p_value": 5.433793359030351e-24,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -569,246 +567,15 @@
             "text": "balā rāsnā ca taccūrṇaṃ samastaṃ samaśarkaram"
           }
         ],
-        "fdr_q_value": 1.3474035460027413e-18,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "citraka",
-        "herb_b": "vaca",
-        "cooccurrence_count": 21,
-        "pmi_bits": 3.898,
-        "fisher_p_value": 1.3771074307813835e-18,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#57",
-            "text": "dve haridre vacā kuṣṭhaṃ citrakaḥ kaṭurohiṇī"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#89",
-            "text": "viḍaṅgaṃ citrakaṃ saktūn saghṛtān saindhavaṃ vacām"
-          }
-        ],
-        "fdr_q_value": 2.3946368101920722e-17,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "haridra",
-        "herb_b": "vidanga",
-        "cooccurrence_count": 18,
-        "pmi_bits": 4.297,
-        "fisher_p_value": 3.0650529496429803e-18,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0064-AHS, Cikitsitasthāna, 13-4376.conllu#35",
-            "text": "paṭolanimbarajanīviḍaṅgakuṭajeṣu ca"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#41",
-            "text": "lākṣādantīmadhurasavarādvīpipāṭhāviḍaṅgapratyakpuṣpītrikaṭurajanīsaptaparṇāṭarūṣam"
-          }
-        ],
-        "fdr_q_value": 5.0492714380960676e-17,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "citraka",
-        "herb_b": "sunthi",
-        "cooccurrence_count": 20,
-        "pmi_bits": 3.856,
-        "fisher_p_value": 1.6688819965654962e-17,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#20",
-            "text": "yavānīpippalībilvamadhyanāgaracitrakaiḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#61",
-            "text": "sīdhuṃ vā gauḍam athavā sacitrakamahauṣadham"
-          }
-        ],
-        "fdr_q_value": 2.6118003246250015e-16,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "devadaru",
-        "herb_b": "sunthi",
-        "cooccurrence_count": 16,
-        "pmi_bits": 4.461,
-        "fisher_p_value": 3.2156250979541274e-17,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#131",
-            "text": "dārvītvaṅ nāgaraṃ māṃsī citrako devadāru ca"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#7",
-            "text": "svarṇakṣīrītrivṛcchyāmābhadradārumahauṣadham"
-          }
-        ],
-        "fdr_q_value": 4.792812645998294e-16,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "bala",
-        "herb_b": "goksura",
-        "cooccurrence_count": 15,
-        "pmi_bits": 4.622,
-        "fisher_p_value": 5.727626655089243e-17,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#56",
-            "text": "pṛśniparṇī balā śigruḥ śvadaṃṣṭrā madhuparṇikā"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#119",
-            "text": "sthirābalāgokṣurakamadanośīravālakaiḥ"
-          }
-        ],
-        "fdr_q_value": 8.148850650195151e-16,
+        "fdr_q_value": 1.7170787014535906e-22,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "guduci",
-        "herb_b": "nimba",
+        "herb_b": "kalamegha",
         "cooccurrence_count": 14,
-        "pmi_bits": 4.803,
-        "fisher_p_value": 1.3549384998341457e-16,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#46",
-            "text": "pibet tadvacca bhūnimbaguḍūcīmustanāgaram"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#13",
-            "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ"
-          }
-        ],
-        "fdr_q_value": 1.8438945671655983e-15,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "amalaki",
-        "herb_b": "bibhitaka",
-        "cooccurrence_count": 10,
-        "pmi_bits": 5.946,
-        "fisher_p_value": 4.2473417026975704e-16,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31",
-            "text": "lājamustāśaṭhīrāsnādhātrīphalavibhītakaiḥ"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
-            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
-          }
-        ],
-        "fdr_q_value": 5.539241470601415e-15,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "haridra",
-        "herb_b": "pippali",
-        "cooccurrence_count": 22,
-        "pmi_bits": 3.362,
-        "fisher_p_value": 5.770378665026934e-16,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0055-AHS, Cikitsitasthāna, 4-4224.conllu#42",
-            "text": "guḍatailaniśādrākṣākaṇārāsnoṣaṇāni vā"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0057-AHS, Cikitsitasthāna, 6-4232.conllu#13",
-            "text": "mudgośīrakaṇādhānyaiḥ saha vā saṃsthitaṃ niśām"
-          }
-        ],
-        "fdr_q_value": 7.224514088613722e-15,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "brahmi",
-        "herb_b": "sankhapuspi",
-        "cooccurrence_count": 7,
-        "pmi_bits": 7.679,
-        "fisher_p_value": 3.2518131506325648e-15,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
-            "text": "aindrībrāhmīvacāśaṅkhapuṣpīkalkaṃ ghṛtaṃ madhu"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0082-AHS, Utt., 3-4582.conllu#54",
-            "text": "śārivāsurabhibrāhmīśaṅkhinīkuṣṭhasarṣapaiḥ"
-          }
-        ],
-        "fdr_q_value": 3.9146827544153563e-14,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "vaca",
-        "herb_b": "vidanga",
-        "cooccurrence_count": 17,
-        "pmi_bits": 3.857,
-        "fisher_p_value": 4.460803128435137e-15,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0060-AHS, Cikitsitasthāna, 9-4254.conllu#104",
-            "text": "vacāviḍaṅgabhūtīkadhānakāmaradāru vā"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#89",
-            "text": "viḍaṅgaṃ citrakaṃ saktūn saghṛtān saindhavaṃ vacām"
-          }
-        ],
-        "fdr_q_value": 5.1712273303711034e-14,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "amalaki",
-        "herb_b": "musta",
-        "cooccurrence_count": 13,
-        "pmi_bits": 4.624,
-        "fisher_p_value": 7.747884590967165e-15,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#50",
-            "text": "dhātrīmustāmṛtākṣaudram ardhaślokasamāpanāḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#56",
-            "text": "mustāmalakahrīverapadmakesarapadmakam"
-          }
-        ],
-        "fdr_q_value": 8.661028132045437e-14,
-        "statistically_significant_fdr01": true
-      },
-      {
-        "herb_a": "guduci",
-        "herb_b": "sunthi",
-        "cooccurrence_count": 15,
-        "pmi_bits": 4.095,
-        "fisher_p_value": 1.5700291801034585e-14,
+        "pmi_bits": 6.461,
+        "fisher_p_value": 5.929619921292294e-24,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -821,78 +588,351 @@
             "text": "kirātatiktam amṛtā candanaṃ viśvabheṣajam"
           }
         ],
-        "fdr_q_value": 1.6945487357668363e-13,
+        "fdr_q_value": 1.7566499016828421e-22,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "marica",
-        "herb_b": "vidanga",
-        "cooccurrence_count": 15,
-        "pmi_bits": 4.07,
-        "fisher_p_value": 2.241442522706927e-14,
+        "herb_a": "haridra",
+        "herb_b": "vaca",
+        "cooccurrence_count": 29,
+        "pmi_bits": 3.547,
+        "fisher_p_value": 3.771365888802873e-22,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0060-AHS, Cikitsitasthāna, 9-4254.conllu#116",
-            "text": "saviḍaṅgaḥ samaricaḥ sakapitthaḥ sanāgaraḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#36",
+            "text": "vacāharidrādigaṇāv āmātīsāranāśanau"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#71",
-            "text": "guggulumaricaviḍaṅgaiḥ sarṣapakāsīsasarjarasamustaiḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#40",
+            "text": "mustāvacāgnidviniśādvitiktābhallātapāṭhātriphalāviṣākhyāḥ"
           }
         ],
-        "fdr_q_value": 2.338571698690894e-13,
+        "fdr_q_value": 1.051545547819154e-20,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "pippali",
-        "herb_b": "sigru",
+        "herb_a": "bala",
+        "herb_b": "goksura",
+        "cooccurrence_count": 19,
+        "pmi_bits": 4.782,
+        "fisher_p_value": 4.180133455888655e-22,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#56",
+            "text": "pṛśniparṇī balā śigruḥ śvadaṃṣṭrā madhuparṇikā"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#119",
+            "text": "sthirābalāgokṣurakamadanośīravālakaiḥ"
+          }
+        ],
+        "fdr_q_value": 1.1007684767173457e-20,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "guduci",
+        "herb_b": "nimba",
+        "cooccurrence_count": 18,
+        "pmi_bits": 4.965,
+        "fisher_p_value": 7.321555421030965e-22,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#46",
+            "text": "pibet tadvacca bhūnimbaguḍūcīmustanāgaram"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#13",
+            "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ"
+          }
+        ],
+        "fdr_q_value": 1.8007432288473982e-20,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "candana",
+        "herb_b": "sariva",
+        "cooccurrence_count": 17,
+        "pmi_bits": 5.175,
+        "fisher_p_value": 7.598072695558641e-22,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#33",
+            "text": "sitābadaramṛdvīkāśārivāmustacandanaiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#110",
+            "text": "tadvad drākṣābalāyaṣṭīśārivākaṇacandanaiḥ"
+          }
+        ],
+        "fdr_q_value": 1.8007432288473982e-20,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "daruharidra",
+        "herb_b": "haridra",
+        "cooccurrence_count": 20,
+        "pmi_bits": 4.533,
+        "fisher_p_value": 1.4635207793633517e-21,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0104-AHS, Utt., 25-4921.conllu#67",
+            "text": "jātīnimbapaṭolapattrakaṭukādārvīniśāśārivā"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#203",
+            "text": "dārvī dāruharidrā ca parjanyā parjanīti ca"
+          }
+        ],
+        "fdr_q_value": 3.303375473420137e-20,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "vaca",
+        "cooccurrence_count": 24,
+        "pmi_bits": 3.728,
+        "fisher_p_value": 7.953035703003858e-20,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#57",
+            "text": "dve haridre vacā kuṣṭhaṃ citrakaḥ kaṭurohiṇī"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#89",
+            "text": "viḍaṅgaṃ citrakaṃ saktūn saghṛtān saindhavaṃ vacām"
+          }
+        ],
+        "fdr_q_value": 1.7135176923744675e-18,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "haritaki",
+        "herb_b": "vaca",
+        "cooccurrence_count": 27,
+        "pmi_bits": 3.387,
+        "fisher_p_value": 1.874557729382004e-19,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#162",
+            "text": "palaṅkaṣā nimbapattraṃ vacā kuṣṭhaṃ harītakī"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#64",
+            "text": "salilasya vahe paktvā prasthārdham abhayātvacām"
+          }
+        ],
+        "fdr_q_value": 3.863218972726391e-18,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "brahmi",
+        "herb_b": "vaca",
         "cooccurrence_count": 14,
-        "pmi_bits": 4.22,
-        "fisher_p_value": 3.041442962723218e-14,
+        "pmi_bits": 5.298,
+        "fisher_p_value": 3.5486932590398375e-19,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0071-AHS, Cikitsitasthāna, 20-4537.conllu#25",
-            "text": "viḍaṅgakṛṣṇāmaricapippalīmūlaśigrubhiḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
+            "text": "aindrībrāhmīvacāśaṅkhapuṣpīkalkaṃ ghṛtaṃ madhu"
           },
           {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu#23",
-            "text": "viḍaṅgapippalīmūlaśigrubhirmaricena ca"
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
+            "text": "cāmīkaravacābrāhmītāpyapathyā rajīkṛtāḥ"
           }
         ],
-        "fdr_q_value": 3.070876281717314e-13,
+        "fdr_q_value": 7.008669186603679e-18,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "goksura",
-        "herb_b": "vidari",
-        "cooccurrence_count": 9,
-        "pmi_bits": 5.832,
-        "fisher_p_value": 6.083322952405667e-14,
+        "herb_a": "bilva",
+        "herb_b": "vaca",
+        "cooccurrence_count": 22,
+        "pmi_bits": 3.83,
+        "fisher_p_value": 5.92652773045693e-19,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0062-AHS, Cikitsitasthāna, 11-4301.conllu#6",
-            "text": "pibed varīṃ gokṣurakaṃ vidārīṃ sakaserukām"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#89",
+            "text": "pippalīṃ madanaṃ bilvaṃ śatāhvāṃ madhukaṃ vacām"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0062-AHS, Cikitsitasthāna, 11-4301.conllu#22",
-            "text": "darbho vidārī vārāhī śālimūlaṃ trikaṇṭakaḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0060-AHS, Cikitsitasthāna, 9-4254.conllu#7",
+            "text": "śuṇṭhīghanavacāmādrībilvavatsakahiṅgu vā"
           }
         ],
-        "fdr_q_value": 5.950250262821793e-13,
+        "fdr_q_value": 1.1236696576946339e-17,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "haridra",
+        "herb_b": "vidanga",
+        "cooccurrence_count": 20,
+        "pmi_bits": 4.083,
+        "fisher_p_value": 8.363544192530805e-19,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0064-AHS, Cikitsitasthāna, 13-4376.conllu#35",
+            "text": "paṭolanimbarajanīviḍaṅgakuṭajeṣu ca"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#41",
+            "text": "lākṣādantīmadhurasavarādvīpipāṭhāviḍaṅgapratyakpuṣpītrikaṭurajanīsaptaparṇāṭarūṣam"
+          }
+        ],
+        "fdr_q_value": 1.524738441253693e-17,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "citraka",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 22,
+        "pmi_bits": 3.728,
+        "fisher_p_value": 2.9119128705700614e-18,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#20",
+            "text": "yavānīpippalībilvamadhyanāgaracitrakaiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#61",
+            "text": "sīdhuṃ vā gauḍam athavā sacitrakamahauṣadham"
+          }
+        ],
+        "fdr_q_value": 5.112024817222996e-17,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "devadaru",
+        "herb_b": "rasna",
+        "cooccurrence_count": 14,
+        "pmi_bits": 5.149,
+        "fisher_p_value": 4.867920652458313e-18,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#49",
+            "text": "devadāruśaṭhīrāsnākarkaṭākhyādurālabhāḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0057-AHS, Cikitsitasthāna, 6-4232.conllu#27",
+            "text": "bilvaṃ rāsnāṃ yavān kolaṃ devadāruṃ punarnavām"
+          }
+        ],
+        "fdr_q_value": 8.240694247375859e-17,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "devadaru",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 18,
+        "pmi_bits": 4.213,
+        "fisher_p_value": 8.12004516548015e-18,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#131",
+            "text": "dārvītvaṅ nāgaraṃ māṃsī citrako devadāru ca"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#7",
+            "text": "svarṇakṣīrītrivṛcchyāmābhadradārumahauṣadham"
+          }
+        ],
+        "fdr_q_value": 1.327207382219859e-16,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "candana",
+        "herb_b": "kalamegha",
+        "cooccurrence_count": 12,
+        "pmi_bits": 5.66,
+        "fisher_p_value": 1.1560436022644633e-17,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#50",
+            "text": "kirātatiktam amṛtā candanaṃ viśvabheṣajam"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#102",
+            "text": "kirātatiktakaṃ śuṇṭhīṃ dhanvayāsaṃ kucandanam"
+          }
+        ],
+        "fdr_q_value": 1.8265488915778518e-16,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "vaca",
+        "herb_b": "vidanga",
+        "cooccurrence_count": 21,
+        "pmi_bits": 3.71,
+        "fisher_p_value": 2.128131675929889e-17,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0060-AHS, Cikitsitasthāna, 9-4254.conllu#104",
+            "text": "vacāviḍaṅgabhūtīkadhānakāmaradāru vā"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#89",
+            "text": "viḍaṅgaṃ citrakaṃ saktūn saghṛtān saindhavaṃ vacām"
+          }
+        ],
+        "fdr_q_value": 3.2311541809552426e-16,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "manjistha",
+        "herb_b": "sariva",
+        "cooccurrence_count": 13,
+        "pmi_bits": 5.286,
+        "fisher_p_value": 2.1813699111934126e-17,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0093-AHS, Utt., 14-4823.conllu#25",
+            "text": "payasyāśārivāpattramañjiṣṭhāmadhuyaṣṭibhiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0097-AHS, Utt., 18-4861.conllu#8",
+            "text": "mṛṇālabisamañjiṣṭhāśārivābhiśca sādhayet"
+          }
+        ],
+        "fdr_q_value": 3.2311541809552426e-16,
         "statistically_significant_fdr01": true
       },
       {
         "herb_a": "bala",
         "herb_b": "satavari",
-        "cooccurrence_count": 13,
-        "pmi_bits": 4.352,
-        "fisher_p_value": 8.816499436193217e-14,
+        "cooccurrence_count": 16,
+        "pmi_bits": 4.463,
+        "fisher_p_value": 3.373384026609996e-17,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -905,49 +945,154 @@
             "text": "balāśatāvarīrāsnādaśamūlaiḥ sapīlubhiḥ"
           }
         ],
-        "fdr_q_value": 8.362316131904475e-13,
+        "fdr_q_value": 4.84540614731254e-16,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "bala",
-        "herb_b": "vidari",
-        "cooccurrence_count": 12,
-        "pmi_bits": 4.528,
-        "fisher_p_value": 1.770884461954795e-13,
+        "herb_a": "lodhra",
+        "herb_b": "sankhapuspi",
+        "cooccurrence_count": 10,
+        "pmi_bits": 6.112,
+        "fisher_p_value": 2.0077600263488177e-16,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#38",
-            "text": "medāṃ vidārīṃ kākolīṃ svayaṅguptāphalaṃ balām"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#13",
+            "text": "gavākṣīṃ śaṅkhinīṃ dantīṃ tilvakasya tvacaṃ vacām"
           },
           {
             "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#10",
-            "text": "aindryṛṣabhyatirasarṣyaproktāpayasyāśvagandhāsthirārohiṇībalātibalā iti daśemāni balyāni bhavanti candanatuṅgapadmakośīramadhukamañjiṣṭhāsārivāpayasyāsitālatā iti daśemāni varṇyāni bhavanti sārivekṣumūlamadhukapippalīdrā"
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#9",
+            "text": "tadyathā jīvakarṣabhakau medā mahāmedā kākolī kṣīrakākolī mudgaparṇīmāṣaparṇyau jīvantī madhukamiti daśemāni jīvanīyāni bhavanti kṣīriṇī rājakṣavakāśvagandhākākolīkṣīrakākolīvāṭyāyanībhadraudanībhāradvājīpayasyarṣyagandh"
           }
         ],
-        "fdr_q_value": 1.6302554017407377e-12,
+        "fdr_q_value": 2.799053683792175e-15,
         "statistically_significant_fdr01": true
       },
       {
-        "herb_a": "guduci",
-        "herb_b": "kutaja",
-        "cooccurrence_count": 9,
-        "pmi_bits": 5.602,
-        "fisher_p_value": 2.566294124256418e-13,
+        "herb_a": "haritaki",
+        "herb_b": "sunthi",
+        "cooccurrence_count": 23,
+        "pmi_bits": 3.281,
+        "fisher_p_value": 4.691837084622205e-16,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0062-AHS, Cikitsitasthāna, 11-4301.conllu#12",
-            "text": "dhavasaptāhvakuṭajaguḍūcīcaturaṅgulam"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#62",
+            "text": "pathyākustumburīmustāśuṇṭhīkaṭtṛṇaparpaṭam"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0101-AHS, Utt., 22-4888.conllu#68",
-            "text": "guḍūcīnimbakuṭajahaṃsapadībalādvayaiḥ"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#50",
+            "text": "pippalī nāgaraṃ mustaṃ pathyā dhātrī sitopalā"
           }
         ],
-        "fdr_q_value": 2.2950001739778826e-12,
+        "fdr_q_value": 6.354087937459786e-15,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "amalaki",
+        "herb_b": "bibhitaka",
+        "cooccurrence_count": 10,
+        "pmi_bits": 5.825,
+        "fisher_p_value": 1.1457701156103642e-15,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#31",
+            "text": "lājamustāśaṭhīrāsnādhātrīphalavibhītakaiḥ"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bhavanti madhumadhukak"
+          }
+        ],
+        "fdr_q_value": 1.5085973188869795e-14,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "candana",
+        "herb_b": "guduci",
+        "cooccurrence_count": 14,
+        "pmi_bits": 4.561,
+        "fisher_p_value": 1.5803278084590158e-15,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#15",
+            "text": "paṭolakaṭurohiṇīcandanaṃ madhusravaguḍūcīpāṭhānvitam"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#16",
+            "text": "guḍūcīpadmakāriṣṭadhānakāraktacandanam"
+          }
+        ],
+        "fdr_q_value": 2.0245280573231715e-14,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "brahmi",
+        "herb_b": "sankhapuspi",
+        "cooccurrence_count": 7,
+        "pmi_bits": 7.801,
+        "fisher_p_value": 1.8764485198156213e-15,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#9",
+            "text": "aindrībrāhmīvacāśaṅkhapuṣpīkalkaṃ ghṛtaṃ madhu"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0082-AHS, Utt., 3-4582.conllu#54",
+            "text": "śārivāsurabhibrāhmīśaṅkhinīkuṣṭhasarṣapaiḥ"
+          }
+        ],
+        "fdr_q_value": 2.3406226273489593e-14,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "devadaru",
+        "herb_b": "haridra",
+        "cooccurrence_count": 15,
+        "pmi_bits": 4.268,
+        "fisher_p_value": 2.902446342069265e-15,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#65",
+            "text": "saṃnipātajvare vyāghrīdevadāruniśāghanam"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#70",
+            "text": "hiṅgūpakulye triphalāṃ devadāru niśādvayam"
+          }
+        ],
+        "fdr_q_value": 3.5275886311303375e-14,
+        "statistically_significant_fdr01": true
+      },
+      {
+        "herb_a": "bhallataka",
+        "herb_b": "vidanga",
+        "cooccurrence_count": 11,
+        "pmi_bits": 5.32,
+        "fisher_p_value": 4.63283200491024e-15,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0056-AHS, Cikitsitasthāna, 5-4230.conllu#29",
+            "text": "bhallātakaṃ viḍaṅgaṃ ca pṛthag aṣṭapalonmitam"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#44",
+            "text": "candraśakalāgnirajanīviḍaṅgatuvarāsthyaruṣkaratriphalābhiḥ"
+          }
+        ],
+        "fdr_q_value": 5.4899059258186346e-14,
         "statistically_significant_fdr01": true
       }
     ],
@@ -955,9 +1100,9 @@
       {
         "herb": "vidanga",
         "indication": "grahani_arsas_gi",
-        "cooccurrence_count": 33,
-        "pmi_bits": 2.286,
-        "fisher_p_value": 2.656811436313834e-14,
+        "cooccurrence_count": 40,
+        "pmi_bits": 2.297,
+        "fisher_p_value": 3.99554807489495e-17,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -970,7 +1115,7 @@
             "text": "kṛmikuṣṭhapraśamano viśeṣād vraṇaśodhanaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇīkaṭphalaṃ kāsamardaḥ"
           }
         ],
-        "fdr_q_value": 4.197762069375858e-12,
+        "fdr_q_value": 7.391763938555657e-15,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -978,8 +1123,8 @@
         "herb": "brahmi",
         "indication": "unmada_neurology",
         "cooccurrence_count": 7,
-        "pmi_bits": 4.134,
-        "fisher_p_value": 1.262762040181158e-07,
+        "pmi_bits": 4.258,
+        "fisher_p_value": 7.11967079571242e-08,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -992,7 +1137,7 @@
             "text": "vāksvarasmṛtimedhākṛddhanyaṃ brāhmīghṛtaṃ smṛtam varāviśālābhadrailādevadārvelavālukaiḥ"
           }
         ],
-        "fdr_q_value": 9.975820117431149e-06,
+        "fdr_q_value": 6.585695486033988e-06,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
@@ -1000,8 +1145,8 @@
         "herb": "citraka",
         "indication": "pandu_kamala_hepatology",
         "cooccurrence_count": 17,
-        "pmi_bits": 1.714,
-        "fisher_p_value": 1.9016647710758108e-05,
+        "pmi_bits": 1.598,
+        "fisher_p_value": 5.466118034363487e-05,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -1014,38 +1159,16 @@
             "text": "darvīm ālimpan hanti līḍho guḍo 'yaṃ gulmaplīhārśaḥkuṣṭhamehāgnisādān toyadroṇe citrakamūlatulārdhaṃ sādhyaṃ yāvat pādadalastham athedam"
           }
         ],
-        "fdr_q_value": 0.0010015434460999269,
+        "fdr_q_value": 0.003370772787857484,
         "statistically_significant_fdr01": true,
         "statistically_significant_fdr05": true
       },
       {
         "herb": "pippali",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 26,
-        "pmi_bits": 1.052,
-        "fisher_p_value": 0.00039857249501070574,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#89",
-            "text": "samasūradalaṃ kvāthaḥ saghṛto jvarakāsahā pippalīndrayavadhāvanitiktāśārivāmalakatāmalakībhiḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#43",
-            "text": "yavamudgakulatthānnairuṣṇarūkṣaiḥ kaṭūtkaṭaiḥ kāsamardakavārtākavyāghrīkṣārakaṇānvitaiḥ"
-          }
-        ],
-        "fdr_q_value": 0.015743613552922878,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": true
-      },
-      {
-        "herb": "pippali",
         "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 21,
-        "pmi_bits": 1.109,
-        "fisher_p_value": 0.0008686262577909089,
+        "cooccurrence_count": 22,
+        "pmi_bits": 1.01,
+        "fisher_p_value": 0.0016218491416956225,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -1058,324 +1181,16 @@
             "text": "vibandhakāsahṛtpārśvaplīhārśograhaṇīgadān tālīśapattraṃ maricaṃ nāgaraṃ pippalī śubhā"
           }
         ],
-        "fdr_q_value": 0.02744858974619272,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": true
-      },
-      {
-        "herb": "nagakesara",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 4,
-        "pmi_bits": 2.982,
-        "fisher_p_value": 0.00147111181555004,
-        "witnesses": [
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#70",
-            "text": "nāgapuṣpaṃ kaṣāyoṣṇaṃ rūkṣaṃ laghvāmapāvanam jvarakaṇḍūtṛṣāsvedacchardihṛllāsanāśanam"
-          },
-          {
-            "corpus": "Madanapālanighaṇṭu",
-            "ref": "Madanapālanighaṇṭu-0000-MPālNigh, Abhayādivarga-2430.conllu#303",
-            "text": "saireyaḥ kuṣṭhavātāsrakaphakaṇḍūviṣāpahaḥ tiktoṣṇo madhuraḥ keśyaḥ susnigdhaḥ keśarañjanaḥ"
-          }
-        ],
-        "fdr_q_value": 0.03873927780948439,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": true
-      },
-      {
-        "herb": "bhallataka",
-        "indication": "grahani_arsas_gi",
-        "cooccurrence_count": 9,
-        "pmi_bits": 1.684,
-        "fisher_p_value": 0.0018013225745713327,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#30",
-            "text": "kaṭuko hiṅgumaricakṛmijitpañcakolakam kuṭherādyā haritakāḥ pittaṃ mūtram aruṣkaram"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#13",
-            "text": "snehaṃ ghṛtaṃ vā kṛmijitpathyābhallātakaiḥ śṛtam āragvadhasya mūlena śatakṛtvaḥ śṛtaṃ ghṛtam"
-          }
-        ],
-        "fdr_q_value": 0.04037022886666129,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": true
-      },
-      {
-        "herb": "punarnava",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 9,
-        "pmi_bits": 1.669,
-        "fisher_p_value": 0.0020440622210967743,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#114",
-            "text": "śophamūtraśakṛdvātavibandhajvarakāsajit vṛścīvabilvavarṣābhūsādhitaṃ jvaraśophanut"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0074-AHS, Kalpasiddhisthāna, 1-3609.conllu#39",
-            "text": "dhānyatumburuyūṣeṇa kalkastasya viṣāpahaḥ bimbyāḥ punarnavāyā vā kāsamardasya vā rase"
-          }
-        ],
-        "fdr_q_value": 0.04037022886666129,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": true
-      },
-      {
-        "herb": "bhallataka",
-        "indication": "unmada_neurology",
-        "cooccurrence_count": 4,
-        "pmi_bits": 2.662,
-        "fisher_p_value": 0.0037019556495874488,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#80",
-            "text": "tilena saha mākṣikeṇa palalena sūpena vā vapuṣkaram aruṣkaraṃ paramamedhyam āyuṣkaram bhallātakāni tīkṣṇāni pākīny agnisamāni ca"
-          },
-          {
-            "corpus": "Suśrutasaṃhitā",
-            "ref": "Suśrutasaṃhitā-0081-Su, Cik., 10-3619.conllu#14",
-            "text": "amṛtavallīsvarasaṃ kvāthaṃ vā prātaḥ prātarupaseveta tatsiddhaṃ vā sarpiḥ aparāhṇe sasarpiṣkamodanam āmalakayūṣeṇa bhuñjīta evaṃ māsam upayujya sarvakuṣṭhair vimucyata iti kṛṣṇatilabhallātakatailāmala"
-          }
-        ],
-        "fdr_q_value": 0.06498988807053521,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "sankhapuspi",
-        "indication": "unmada_neurology",
-        "cooccurrence_count": 3,
-        "pmi_bits": 3.182,
-        "fisher_p_value": 0.004343737870311566,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#46",
-            "text": "siddhaṃ sārasvataṃ sarpir vāṅmedhāsmṛtivahnikṛt vacāmṛtāśaṭhīpathyāśaṅkhinīvellanāgaraiḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#49",
-            "text": "sarpiś catuṣkuvalayaṃ sahiraṇyapattraṃ medhyaṃ gavām api bhavet kimu mānuṣāṇām brāhmīvacāsaindhavaśaṅkhapuṣpīmatsyākṣakabrahmasuvarcalaindryaḥ"
-          }
-        ],
-        "fdr_q_value": 0.06863105835092274,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "nimba",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 10,
-        "pmi_bits": 1.385,
-        "fisher_p_value": 0.005307705335568438,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#2",
-            "text": "pracchardanaṃ visarpaghnaṃ sayaṣṭīndrayavaṃ phalam paṭolapippalīnimbapallavair vā samanvitam"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
-            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
-          }
-        ],
-        "fdr_q_value": 0.07623794936543757,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "yastimadhu",
-        "indication": "unmada_neurology",
-        "cooccurrence_count": 3,
-        "pmi_bits": 3.021,
-        "fisher_p_value": 0.005951987123708825,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#43",
-            "text": "triphalā sarvarogaghnī medhāyuḥsmṛtibuddhidā maṇḍūkaparṇyāḥ svarasaṃ yathāgni kṣīreṇa yaṣṭīmadhukasya cūrṇam"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0076-Ca, Cik., 1, 3-1519.conllu#29",
-            "text": "medhāsmṛtijñānaharāśca rogāḥ śāmyantyanenātibalāśca vātāḥ maṇḍūkaparṇyāḥ svarasaḥ prayojyaḥ kṣīreṇa yaṣṭīmadhukasya cūrṇam"
-          }
-        ],
-        "fdr_q_value": 0.0783678304621662,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vasa",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 8,
-        "pmi_bits": 1.463,
-        "fisher_p_value": 0.008716635781412527,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#13",
-            "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ kvāthaḥ kṣaudrayuto hanti pāṇḍupittāsrakāmalāḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
-            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
-          }
-        ],
-        "fdr_q_value": 0.09837346096165567,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "kutaja",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 6,
-        "pmi_bits": 1.767,
-        "fisher_p_value": 0.00828503192519356,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0086-AHS, Utt., 7-4596.conllu#19",
-            "text": "apasmārajvaronmādakāmalāntakaraṃ pibet dvipañcamūlatriphalādviniśākuṭajatvacaḥ"
-          },
-          {
-            "corpus": "Suśrutasaṃhitā",
-            "ref": "Suśrutasaṃhitā-0042-Su, Sū., 43-3590.conllu#4",
-            "text": "jīmūtakakusumacūrṇaṃ pūrvavadeva kṣīreṇa nirvṛtteṣu kṣīrayavāgūṃ romaśeṣu saṃtānikām aromaśeṣu dadhyuttaraṃ haritapāṇḍuṣu dadhi tatkaṣāyasaṃsṛṣṭāṃ vā surāṃ kaphārocakakāsaśvāsapāṇḍurogayakṣmasu paryāg"
-          }
-        ],
-        "fdr_q_value": 0.09837346096165567,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "musta",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 7,
-        "pmi_bits": 1.552,
-        "fisher_p_value": 0.009978566015407211,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#37",
-            "text": "kāmalāṃ saṃnipātaṃ ca mukharogāṃśca nāśayet bhūnimbakaṭukāmustātryūṣaṇendrayavān samān"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#39",
-            "text": "kāmalājvarapāṇḍutvamehārucyatisārajit nāgarātiviṣāmustāpāṭhābilvaṃ rasāñjanam"
-          }
-        ],
-        "fdr_q_value": 0.10510756202895595,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vidanga",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 10,
-        "pmi_bits": 1.232,
-        "fisher_p_value": 0.01071595316187058,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#43",
-            "text": "viḍaṅgaṃ citrako dantī cavyaṃ vyoṣaṃ ca taiḥ payaḥ kalkaiḥ kolasamaiḥ pītvā pravṛddham udaraṃ jayet"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#40",
-            "text": "kuṣṭhī pītvā māsam aruk syād gudakīlī mehī śophī pāṇḍurajīrṇī kṛmimāṃśca lākṣādantīmadhurasavarādvīpipāṭhāviḍaṅgapratyakpuṣpītrikaṭurajanīsaptaparṇāṭarūṣam"
-          }
-        ],
-        "fdr_q_value": 0.10582003747347198,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "musta",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 6,
-        "pmi_bits": 1.631,
-        "fisher_p_value": 0.013091358099738602,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#66",
-            "text": "tathāsya kaṇḍūḥ piṭikāḥ sakoṭhāḥ kuṣṭhāni śophāśca śamaṃ vrajanti mustāmṛtāsaṅgakaṭaṅkaṭerīkāsīsakampillakakuṣṭhalodhrāḥ"
-          },
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#91",
-            "text": "kaṇḍūkuṣṭhāśmarīdāhaviṣahṛd gudaraktahṛt mustakaṃ na striyāṃ mustaṃ triṣu vāridanāmakam"
-          }
-        ],
-        "fdr_q_value": 0.12015764633296161,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "bibhitaka",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 4,
-        "pmi_bits": 2.084,
-        "fisher_p_value": 0.013688845784767778,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#174",
-            "text": "pathyāśuṇṭhīghanaguḍair guṭikāṃ dhārayen mukhe sarveṣu śvāsakāseṣu kevalaṃ vā vibhītakam"
-          },
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#37",
-            "text": "vibhītakaṃ svādupākaṃ kaṣāyaṃ kaphapittanut uṣṇavīryaṃ himasparśaṃ bhedanaṃ kāsanāśanam"
-          }
-        ],
-        "fdr_q_value": 0.12015764633296161,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vasa",
-        "indication": "jvara_fever",
-        "cooccurrence_count": 8,
-        "pmi_bits": 1.304,
-        "fisher_p_value": 0.0160876546624721,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
-            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0100-AHS, Utt., 21-4880.conllu#50",
-            "text": "kṛcchrocchvāsābhyavahṛtiḥ pṛthumūlo gilāyukaḥ bhūrimāṃsāṅkuravṛtā tīvratṛḍjvaramūrdharuk"
-          }
-        ],
-        "fdr_q_value": 0.12709247183352962,
+        "fdr_q_value": 0.06000841824273804,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
       {
         "herb": "parpata",
         "indication": "jvara_fever",
-        "cooccurrence_count": 4,
-        "pmi_bits": 2.045,
-        "fisher_p_value": 0.015303497962418937,
+        "cooccurrence_count": 6,
+        "pmi_bits": 2.257,
+        "fisher_p_value": 0.0014533156502350949,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -1388,16 +1203,236 @@
             "text": "ata ūrdhvaṃ pravakṣyante kaṣāyā jvaranāśanāḥ pākyaṃ śītakaṣāyaṃ vā mustaparpaṭakaṃ pibet"
           }
         ],
-        "fdr_q_value": 0.12709247183352962,
+        "fdr_q_value": 0.06000841824273804,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "bhallataka",
+        "indication": "grahani_arsas_gi",
+        "cooccurrence_count": 9,
+        "pmi_bits": 1.614,
+        "fisher_p_value": 0.0025481033420821685,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0009-AHS, Sū., 10-1184.conllu#30",
+            "text": "kaṭuko hiṅgumaricakṛmijitpañcakolakam kuṭherādyā haritakāḥ pittaṃ mūtram aruṣkaram"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#13",
+            "text": "snehaṃ ghṛtaṃ vā kṛmijitpathyābhallātakaiḥ śṛtam āragvadhasya mūlena śatakṛtvaḥ śṛtaṃ ghṛtam"
+          }
+        ],
+        "fdr_q_value": 0.07856651971420019,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "pippali",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 26,
+        "pmi_bits": 0.822,
+        "fisher_p_value": 0.0038404324528023763,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#89",
+            "text": "samasūradalaṃ kvāthaḥ saghṛto jvarakāsahā pippalīndrayavadhāvanitiktāśārivāmalakatāmalakībhiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#43",
+            "text": "yavamudgakulatthānnairuṣṇarūkṣaiḥ kaṭūtkaṭaiḥ kāsamardakavārtākavyāghrīkṣārakaṇānvitaiḥ"
+          }
+        ],
+        "fdr_q_value": 0.0828166418952232,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "bhallataka",
+        "indication": "unmada_neurology",
+        "cooccurrence_count": 4,
+        "pmi_bits": 2.7,
+        "fisher_p_value": 0.003391171524260729,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#80",
+            "text": "tilena saha mākṣikeṇa palalena sūpena vā vapuṣkaram aruṣkaraṃ paramamedhyam āyuṣkaram bhallātakāni tīkṣṇāni pākīny agnisamāni ca"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0081-Su, Cik., 10-3619.conllu#14",
+            "text": "amṛtavallīsvarasaṃ kvāthaṃ vā prātaḥ prātarupaseveta tatsiddhaṃ vā sarpiḥ aparāhṇe sasarpiṣkamodanam āmalakayūṣeṇa bhuñjīta evaṃ māsam upayujya sarvakuṣṭhair vimucyata iti kṛṣṇatilabhallātakatailāmala"
+          }
+        ],
+        "fdr_q_value": 0.0828166418952232,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "sankhapuspi",
+        "indication": "unmada_neurology",
+        "cooccurrence_count": 3,
+        "pmi_bits": 3.223,
+        "fisher_p_value": 0.004028917713821669,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0080-AHS, Utt., 1-4574.conllu#46",
+            "text": "siddhaṃ sārasvataṃ sarpir vāṅmedhāsmṛtivahnikṛt vacāmṛtāśaṭhīpathyāśaṅkhinīvellanāgaraiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#49",
+            "text": "sarpiś catuṣkuvalayaṃ sahiraṇyapattraṃ medhyaṃ gavām api bhavet kimu mānuṣāṇām brāhmīvacāsaindhavaśaṅkhapuṣpīmatsyākṣakabrahmasuvarcalaindryaḥ"
+          }
+        ],
+        "fdr_q_value": 0.0828166418952232,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vasa",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 9,
+        "pmi_bits": 1.476,
+        "fisher_p_value": 0.005283784947985314,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#13",
+            "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ kvāthaḥ kṣaudrayuto hanti pāṇḍupittāsrakāmalāḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
+            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
+          }
+        ],
+        "fdr_q_value": 0.09775002153772831,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "punarnava",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 9,
+        "pmi_bits": 1.443,
+        "fisher_p_value": 0.005905084488801071,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#114",
+            "text": "śophamūtraśakṛdvātavibandhajvarakāsajit vṛścīvabilvavarṣābhūsādhitaṃ jvaraśophanut"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0074-AHS, Kalpasiddhisthāna, 1-3609.conllu#39",
+            "text": "dhānyatumburuyūṣeṇa kalkastasya viṣāpahaḥ bimbyāḥ punarnavāyā vā kāsamardasya vā rase"
+          }
+        ],
+        "fdr_q_value": 0.09931278458438166,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "nagakesara",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 4,
+        "pmi_bits": 2.34,
+        "fisher_p_value": 0.007799639089137595,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#70",
+            "text": "nāgapuṣpaṃ kaṣāyoṣṇaṃ rūkṣaṃ laghvāmapāvanam jvarakaṇḍūtṛṣāsvedacchardihṛllāsanāśanam"
+          },
+          {
+            "corpus": "Madanapālanighaṇṭu",
+            "ref": "Madanapālanighaṇṭu-0000-MPālNigh, Abhayādivarga-2430.conllu#303",
+            "text": "saireyaḥ kuṣṭhavātāsrakaphakaṇḍūviṣāpahaḥ tiktoṣṇo madhuraḥ keśyaḥ susnigdhaḥ keśarañjanaḥ"
+          }
+        ],
+        "fdr_q_value": 0.12024443595753792,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "nimba",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 10,
+        "pmi_bits": 1.258,
+        "fisher_p_value": 0.009676103122871227,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#2",
+            "text": "pracchardanaṃ visarpaghnaṃ sayaṣṭīndrayavaṃ phalam paṭolapippalīnimbapallavair vā samanvitam"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
+            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
+          }
+        ],
+        "fdr_q_value": 0.12451617136168745,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "kutaja",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 6,
+        "pmi_bits": 1.728,
+        "fisher_p_value": 0.009492977967426375,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0086-AHS, Utt., 7-4596.conllu#19",
+            "text": "apasmārajvaronmādakāmalāntakaraṃ pibet dvipañcamūlatriphalādviniśākuṭajatvacaḥ"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0042-Su, Sū., 43-3590.conllu#4",
+            "text": "jīmūtakakusumacūrṇaṃ pūrvavadeva kṣīreṇa nirvṛtteṣu kṣīrayavāgūṃ romaśeṣu saṃtānikām aromaśeṣu dadhyuttaraṃ haritapāṇḍuṣu dadhi tatkaṣāyasaṃsṛṣṭāṃ vā surāṃ kaphārocakakāsaśvāsapāṇḍurogayakṣmasu paryāg"
+          }
+        ],
+        "fdr_q_value": 0.12451617136168745,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "yastimadhu",
+        "indication": "unmada_neurology",
+        "cooccurrence_count": 3,
+        "pmi_bits": 2.749,
+        "fisher_p_value": 0.010095905786082767,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0118-AHS, Utt., 39-1193.conllu#43",
+            "text": "triphalā sarvarogaghnī medhāyuḥsmṛtibuddhidā maṇḍūkaparṇyāḥ svarasaṃ yathāgni kṣīreṇa yaṣṭīmadhukasya cūrṇam"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0076-Ca, Cik., 1, 3-1519.conllu#29",
+            "text": "medhāsmṛtijñānaharāśca rogāḥ śāmyantyanenātibalāśca vātāḥ maṇḍūkaparṇyāḥ svarasaḥ prayojyaḥ kṣīreṇa yaṣṭīmadhukasya cūrṇam"
+          }
+        ],
+        "fdr_q_value": 0.12451617136168745,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
       {
         "herb": "nimba",
         "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 10,
-        "pmi_bits": 1.083,
-        "fisher_p_value": 0.02063985227161699,
+        "cooccurrence_count": 11,
+        "pmi_bits": 1.08,
+        "fisher_p_value": 0.01598962807221649,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -1410,258 +1445,16 @@
             "text": "vāsāguḍūcītriphalākaṭvībhūnimbanimbajaḥ kvāthaḥ kṣaudrayuto hanti pāṇḍupittāsrakāmalāḥ"
           }
         ],
-        "fdr_q_value": 0.14823166631434018,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vasa",
-        "indication": "unmada_neurology",
-        "cooccurrence_count": 4,
-        "pmi_bits": 1.943,
-        "fisher_p_value": 0.020619720890671014,
-        "witnesses": [
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0007-Ca, Sū., 8-3429.conllu#18",
-            "text": "taddhyanutiṣṭhan yugapat sampādayatyarthadvayam ārogyam indriyavijayaṃ ceti tat sadvṛttam akhilenopadekṣyāmo 'gniveśa tadyathā devagobrāhmaṇaguruvṛddhasiddhācāryānarcayet agnimupacaret oṣadhīḥ praśast"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0050-Ca, Śār., 5-3411.conllu#12",
-            "text": "tatra mumukṣūṇāmudayanāni vyākhyāsyāmaḥ tatra lokadoṣadarśino mumukṣorādita evācāryābhigamanaṃ tasyopadeśānuṣṭhānam agnerevopacaryā dharmaśāstrānugamanaṃ tadārthāvabodhaḥ tenāvaṣṭambhaḥ tatra yathoktā"
-          }
-        ],
-        "fdr_q_value": 0.14823166631434018,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vidanga",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 8,
-        "pmi_bits": 1.211,
-        "fisher_p_value": 0.023150245643972188,
-        "witnesses": [
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0002-Ca, Sū., 3-3425.conllu#12",
-            "text": "manaḥśilāle maricāni tailamārkaṃ payaḥ kuṣṭhaharaḥ pradehaḥ tutthaṃ viḍaṅgaṃ maricāni kuṣṭhaṃ lodhraṃ ca tadvat samanaḥśilaṃ syāt"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
-            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirā"
-          }
-        ],
-        "fdr_q_value": 0.1590321222498959,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "tulasi",
-        "indication": "svasa_kasa_respiratory",
-        "cooccurrence_count": 5,
-        "pmi_bits": 1.546,
-        "fisher_p_value": 0.027626107481153954,
-        "witnesses": [
-          {
-            "corpus": "Bhāvaprakāśa",
-            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#166",
-            "text": "kāsajvaraviṣāśītivātikāmayasidhmahṛt nākulī surasā nāgasugandhā gandhanākulī"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#15",
-            "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
-          }
-        ],
-        "fdr_q_value": 0.1818718742509302,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "vasa",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 6,
-        "pmi_bits": 1.349,
-        "fisher_p_value": 0.030973534628641792,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
-            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0017-Ca, Sū., 18-5106.conllu#5",
-            "text": "te punaryathāsvaṃ hetuvyañjanair ādāvupalabhyante nijavyañjanaikadeśaviparītaiḥ bandham antrāgadapralepapratāpanirvāpaṇādibhiś copakramair upakramyamāṇāḥ praśāntimāpadyante nijāḥ punaḥ snehasvedavaman"
-          }
-        ],
-        "fdr_q_value": 0.19575273885301614,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "parpata",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 3,
-        "pmi_bits": 2.091,
-        "fisher_p_value": 0.03276781310036964,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#6",
-            "text": "durālabhāṃ parpaṭakaṃ guḍūcīṃ viśvabheṣajam pākyaṃ śītakaṣāyaṃ vā tṛṣṇāvisarpavān pibet"
-          },
-          {
-            "corpus": "Suśrutasaṃhitā",
-            "ref": "Suśrutasaṃhitā-0080-Su, Cik., 9-3589.conllu#7",
-            "text": "meṣaśṛṅgīśvadaṃṣṭrāśārṅgeṣṭāguḍūcīdvipañcamūlīsiddhaṃ tailaṃ ghṛtaṃ vā vātakuṣṭhināṃ pānābhyaṅgayor vidadhyād dhavāśvakarṇakakubhapalāśapicumardaparpaṭakamadhukarodhrasamaṅgāsiddhaṃ sarpiḥ pittakuṣṭhi"
-          }
-        ],
-        "fdr_q_value": 0.1991274796099386,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "haritaki",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 12,
-        "pmi_bits": 0.864,
-        "fisher_p_value": 0.03403572641901373,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#16",
-            "text": "saṃdhānakārī madhuro godhūmaḥ sthairyakṛt saraḥ pathyā nandīmukhī śītā kaṣāyamadhurā laghuḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#30",
-            "text": "harītakīnāṃ kvāthena dadhnā cāmlena saṃyutam udaraṃ garaṃ aṣṭhīlām ānāhaṃ gulmavidradhī"
-          }
-        ],
-        "fdr_q_value": 0.19917202867422848,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "pippali",
-        "indication": "grahani_arsas_gi",
-        "cooccurrence_count": 23,
-        "pmi_bits": 0.572,
-        "fisher_p_value": 0.038476540888905855,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#165",
-            "text": "cavikāpippalīmūlaṃ maricālpāntaraṃ guṇaiḥ citrako 'gnisamaḥ pāke śophārśaḥkṛmikuṣṭhahā"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0017-AHS, Sū., 18-1264.conllu#22",
-            "text": "pittasya darśanaṃ yāvac chedo vā śleṣmaṇo bhavet hīnavegaḥ kaṇādhātrīsiddhārthalavaṇodakaiḥ"
-          }
-        ],
-        "fdr_q_value": 0.20264311534823748,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "citraka",
-        "indication": "grahani_arsas_gi",
-        "cooccurrence_count": 14,
-        "pmi_bits": 0.767,
-        "fisher_p_value": 0.03725295620646859,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#153",
-            "text": "aṣṭau dattvā jīrṇaguḍasya palāni kvāthyaṃ bhūyaḥ sāndratayā samam etat trikaṭukamiśipathyākuṣṭhamustāvarāṅgakṛmiripudahanailācūrṇakīrṇo 'valehaḥ"
-          },
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0017-Ca, Sū., 18-5106.conllu#3",
-            "text": "trayaḥ śothā bhavanti vātapittaśleṣmanimittāḥ te punardvividhā nijāgantubhedena tatrāgantavaś chedanabhedanakṣaṇanabhañjanapicchanotpeṣaṇaprahāravadhabandhanaveṣṭanavyadhanapīḍanādibhir vā bhallātakap"
-          }
-        ],
-        "fdr_q_value": 0.20264311534823748,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "satavari",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 6,
-        "pmi_bits": 1.281,
-        "fisher_p_value": 0.03736412171662664,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#20",
-            "text": "pāṇḍurogaṃ pramehaṃ ca medodoṣanibarhaṇaḥ varuṇasairyakayugmaśatāvarīdahanamoraṭabilvaviṣāṇikāḥ"
-          },
-          {
-            "corpus": "Suśrutasaṃhitā",
-            "ref": "Suśrutasaṃhitā-0045-Su, Sū., 46-3663.conllu#3",
-            "text": "dhanvantarimabhivādya suśruta uvāca prāgabhihitaḥ prāṇināṃ punarmūlamāhāro balavarṇaujasāṃ ca sa ṣaṭsu raseṣvāyattaḥ rasāḥ punardravyāśrayiṇaḥ dravyarasaguṇavīryavipākanimitte ca kṣayavṛddhī doṣāṇāṃ s"
-          }
-        ],
-        "fdr_q_value": 0.20264311534823748,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "khadira",
-        "indication": "kustha_dermatology",
-        "cooccurrence_count": 4,
-        "pmi_bits": 1.623,
-        "fisher_p_value": 0.04082279427883511,
-        "witnesses": [
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#18",
-            "text": "kaphaṃ kaṇḍūṃ pramehaṃ ca duṣṭavraṇaviśodhanaḥ asanatiniśabhūrjaśvetavāhaprakīryāḥ khadirakadarabhaṇḍīśiṃśapāmeṣaśṛṅgyaḥ"
-          },
-          {
-            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#15",
-            "text": "nalamūlānyanantā ca lepaḥ śleṣmavisarpahā dhavasaptāhvakhadiradevadārukuraṇṭakam"
-          }
-        ],
-        "fdr_q_value": 0.20806456438890153,
-        "statistically_significant_fdr01": false,
-        "statistically_significant_fdr05": false
-      },
-      {
-        "herb": "haridra",
-        "indication": "prameha_metabolic",
-        "cooccurrence_count": 4,
-        "pmi_bits": 1.502,
-        "fisher_p_value": 0.05356111751807998,
-        "witnesses": [
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0018-Ca, Sū., 19-5109.conllu#4",
-            "text": "viṃśatiḥ kṛmijātaya iti yūkā pipīlikāśceti dvividhā bahirmalajāḥ keśādā lomādā lomadvīpāḥ saurasā audumbarā jantumātaraśceti ṣaṭ śoṇitajāḥ antrādā udarāveṣṭā hṛdayādāścuravo darbhapuṣpāḥ saugandhikā m"
-          },
-          {
-            "corpus": "Dhanvantarinighaṇṭu",
-            "ref": "Dhanvantarinighaṇṭu-0000-DhanvNigh, 1-5209.conllu#54",
-            "text": "viṣaghnī ca jayantī ca dīrgharaṅgā tu raṅgiṇī haridrā svarase tiktā rūkṣoṣṇā viṣamehanut"
-          }
-        ],
-        "fdr_q_value": 0.2559398349064172,
+        "fdr_q_value": 0.17400477608000298,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
       {
         "herb": "kutaja",
         "indication": "kustha_dermatology",
-        "cooccurrence_count": 4,
-        "pmi_bits": 1.484,
-        "fisher_p_value": 0.0549016129216801,
+        "cooccurrence_count": 5,
+        "pmi_bits": 1.78,
+        "fisher_p_value": 0.015263732428661489,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
@@ -1674,21 +1467,395 @@
             "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirā"
           }
         ],
-        "fdr_q_value": 0.2559398349064172,
+        "fdr_q_value": 0.17400477608000298,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "guduci",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 10,
+        "pmi_bits": 1.099,
+        "fisher_p_value": 0.019015764724777534,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#66",
+            "text": "nāgaraṃ pauṣkaraṃ mūlaṃ guḍūcī kaṇṭakārikā sakāsaśvāsapārśvārtau vātaśleṣmottare jvare"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#164",
+            "text": "vṛṣavyāghrīguḍūcīnāṃ pattramūlaphalāṅkurāt rasakalkair ghṛtaṃ pakvaṃ hanti kāsajvarārucīḥ"
+          }
+        ],
+        "fdr_q_value": 0.17589582370419218,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vidanga",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 9,
+        "pmi_bits": 1.18,
+        "fisher_p_value": 0.018898553420678952,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0002-Ca, Sū., 3-3425.conllu#12",
+            "text": "manaḥśilāle maricāni tailamārkaṃ payaḥ kuṣṭhaharaḥ pradehaḥ tutthaṃ viḍaṅgaṃ maricāni kuṣṭhaṃ lodhraṃ ca tadvat samanaḥśilaṃ syāt"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#11",
+            "text": "nāgaracavyacitrakaviḍaṅgamūrvāguḍūcīvacāmustapippalīpaṭolānīti daśemāni tṛptighnāni bhavanti kuṭajabilvacitrakanāgarātiviṣābhayādhanvayāsakadāruharidrāvacācavyānīti daśemānyarśoghnāni bhavanti khadirā"
+          }
+        ],
+        "fdr_q_value": 0.17589582370419218,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "bibhitaka",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 4,
+        "pmi_bits": 1.985,
+        "fisher_p_value": 0.01739315066840479,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#174",
+            "text": "pathyāśuṇṭhīghanaguḍair guṭikāṃ dhārayen mukhe sarveṣu śvāsakāseṣu kevalaṃ vā vibhītakam"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#37",
+            "text": "vibhītakaṃ svādupākaṃ kaṣāyaṃ kaphapittanut uṣṇavīryaṃ himasparśaṃ bhedanaṃ kāsanāśanam"
+          }
+        ],
+        "fdr_q_value": 0.17589582370419218,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "bilva",
+        "indication": "grahani_arsas_gi",
+        "cooccurrence_count": 14,
+        "pmi_bits": 0.845,
+        "fisher_p_value": 0.02517078576774128,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#78",
+            "text": "sabilvair dadhni cāṅgerīsvarase ca caturguṇe hantyājyaṃ siddham ānāhaṃ mūtrakṛcchraṃ pravāhikām"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0060-AHS, Cikitsitasthāna, 9-4254.conllu#7",
+            "text": "viḍapāṭhāvacāpathyākṛmijinnāgarāṇi vā śuṇṭhīghanavacāmādrībilvavatsakahiṅgu vā"
+          }
+        ],
+        "fdr_q_value": 0.20348911940420572,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vidanga",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 10,
+        "pmi_bits": 1.016,
+        "fisher_p_value": 0.027488245442732297,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#43",
+            "text": "viḍaṅgaṃ citrako dantī cavyaṃ vyoṣaṃ ca taiḥ payaḥ kalkaiḥ kolasamaiḥ pītvā pravṛddham udaraṃ jayet"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#40",
+            "text": "kuṣṭhī pītvā māsam aruk syād gudakīlī mehī śophī pāṇḍurajīrṇī kṛmimāṃśca lākṣādantīmadhurasavarādvīpipāṭhāviḍaṅgapratyakpuṣpītrikaṭurajanīsaptaparṇāṭarūṣam"
+          }
+        ],
+        "fdr_q_value": 0.20348911940420572,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "musta",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 7,
+        "pmi_bits": 1.298,
+        "fisher_p_value": 0.02433935529704724,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#37",
+            "text": "kāmalāṃ saṃnipātaṃ ca mukharogāṃśca nāśayet bhūnimbakaṭukāmustātryūṣaṇendrayavān samān"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#39",
+            "text": "kāmalājvarapāṇḍutvamehārucyatisārajit nāgarātiviṣāmustāpāṭhābilvaṃ rasāñjanam"
+          }
+        ],
+        "fdr_q_value": 0.20348911940420572,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "musta",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 6,
+        "pmi_bits": 1.391,
+        "fisher_p_value": 0.02749852964921699,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#66",
+            "text": "tathāsya kaṇḍūḥ piṭikāḥ sakoṭhāḥ kuṣṭhāni śophāśca śamaṃ vrajanti mustāmṛtāsaṅgakaṭaṅkaṭerīkāsīsakampillakakuṣṭhalodhrāḥ"
+          },
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#91",
+            "text": "kaṇḍūkuṣṭhāśmarīdāhaviṣahṛd gudaraktahṛt mustakaṃ na striyāṃ mustaṃ triṣu vāridanāmakam"
+          }
+        ],
+        "fdr_q_value": 0.20348911940420572,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vasa",
+        "indication": "unmada_neurology",
+        "cooccurrence_count": 4,
+        "pmi_bits": 1.842,
+        "fisher_p_value": 0.025904643223487425,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0007-Ca, Sū., 8-3429.conllu#18",
+            "text": "taddhyanutiṣṭhan yugapat sampādayatyarthadvayam ārogyam indriyavijayaṃ ceti tat sadvṛttam akhilenopadekṣyāmo 'gniveśa tadyathā devagobrāhmaṇaguruvṛddhasiddhācāryānarcayet agnimupacaret oṣadhīḥ praśast"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0050-Ca, Śār., 5-3411.conllu#12",
+            "text": "tatra mumukṣūṇāmudayanāni vyākhyāsyāmaḥ tatra lokadoṣadarśino mumukṣorādita evācāryābhigamanaṃ tasyopadeśānuṣṭhānam agnerevopacaryā dharmaśāstrānugamanaṃ tadārthāvabodhaḥ tenāvaṣṭambhaḥ tatra yathoktā"
+          }
+        ],
+        "fdr_q_value": 0.20348911940420572,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "haritaki",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 14,
+        "pmi_bits": 0.822,
+        "fisher_p_value": 0.02917132877023099,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#16",
+            "text": "saṃdhānakārī madhuro godhūmaḥ sthairyakṛt saraḥ pathyā nandīmukhī śītā kaṣāyamadhurā laghuḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0066-AHS, Cikitsitasthāna, 15-4516.conllu#30",
+            "text": "harītakīnāṃ kvāthena dadhnā cāmlena saṃyutam udaraṃ garaṃ aṣṭhīlām ānāhaṃ gulmavidradhī"
+          }
+        ],
+        "fdr_q_value": 0.2075652239420282,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vasa",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 9,
+        "pmi_bits": 1.047,
+        "fisher_p_value": 0.030958291005011074,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bh"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0007-Ca, Sū., 8-3429.conllu#18",
+            "text": "taddhyanutiṣṭhan yugapat sampādayatyarthadvayam ārogyam indriyavijayaṃ ceti tat sadvṛttam akhilenopadekṣyāmo 'gniveśa tadyathā devagobrāhmaṇaguruvṛddhasiddhācāryānarcayet agnimupacaret oṣadhīḥ praśast"
+          }
+        ],
+        "fdr_q_value": 0.21212162355285363,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "amalaki",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 16,
+        "pmi_bits": 0.724,
+        "fisher_p_value": 0.03513897492045488,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#89",
+            "text": "samasūradalaṃ kvāthaḥ saghṛto jvarakāsahā pippalīndrayavadhāvanitiktāśārivāmalakatāmalakībhiḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#62",
+            "text": "śṛṅgītāmalakībhārgīrāsnāgokṣurakaiḥ pacet kalkais tat sarvakāseṣu śvāsahidhmāsu ceṣyate"
+          }
+        ],
+        "fdr_q_value": 0.23216822715300547,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vasa",
+        "indication": "jvara_fever",
+        "cooccurrence_count": 8,
+        "pmi_bits": 1.064,
+        "fisher_p_value": 0.038496233429546035,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
+            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0100-AHS, Utt., 21-4880.conllu#50",
+            "text": "kṛcchrocchvāsābhyavahṛtiḥ pṛthumūlo gilāyukaḥ bhūrimāṃsāṅkuravṛtā tīvratṛḍjvaramūrdharuk"
+          }
+        ],
+        "fdr_q_value": 0.24557942015400058,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "khadira",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 4,
+        "pmi_bits": 1.61,
+        "fisher_p_value": 0.04210048474045786,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#18",
+            "text": "kaphaṃ kaṇḍūṃ pramehaṃ ca duṣṭavraṇaviśodhanaḥ asanatiniśabhūrjaśvetavāhaprakīryāḥ khadirakadarabhaṇḍīśiṃśapāmeṣaśṛṅgyaḥ"
+          },
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#15",
+            "text": "nalamūlānyanantā ca lepaḥ śleṣmavisarpahā dhavasaptāhvakhadiradevadārukuraṇṭakam"
+          }
+        ],
+        "fdr_q_value": 0.2512448282898292,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "usira",
+        "indication": "jvara_fever",
+        "cooccurrence_count": 4,
+        "pmi_bits": 1.604,
+        "fisher_p_value": 0.04190660236390951,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0001-BhPr, 6, Karpūrādivarga-1973.conllu#87",
+            "text": "uśīraṃ pācanaṃ śītaṃ stambhanaṃ laghu tiktakam madhuraṃ jvarahṛd vāntimadanut kaphapittahṛt"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0068-Ca, Cik., 3-5342.conllu#199",
+            "text": "pāṭhāmuśīraṃ sodīcyaṃ pibedvā jvaraśāntaye jvaraghnā dīpanāścaite kaṣāyā doṣapācanāḥ"
+          }
+        ],
+        "fdr_q_value": 0.2512448282898292,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "goksura",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 7,
+        "pmi_bits": 1.08,
+        "fisher_p_value": 0.0481595778482472,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#62",
+            "text": "śṛṅgītāmalakībhārgīrāsnāgokṣurakaiḥ pacet kalkais tat sarvakāseṣu śvāsahidhmāsu ceṣyate"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bh"
+          }
+        ],
+        "fdr_q_value": 0.2683587837025697,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vasa",
+        "indication": "kustha_dermatology",
+        "cooccurrence_count": 6,
+        "pmi_bits": 1.207,
+        "fisher_p_value": 0.04670578470927818,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0070-AHS, Cikitsitasthāna, 19-4534.conllu#18",
+            "text": "vāsāmṛtānimbavarāpaṭolavyāghrīkarañjodakakalkapakvam sarpir visarpajvarakāmalāsrakuṣṭhāpahaṃ vajrakam āmananti"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0017-Ca, Sū., 18-5106.conllu#5",
+            "text": "te punaryathāsvaṃ hetuvyañjanair ādāvupalabhyante nijavyañjanaikadeśaviparītaiḥ bandham antrāgadapralepapratāpanirvāpaṇādibhiś copakramair upakramyamāṇāḥ praśāntimāpadyante nijāḥ punaḥ snehasvedavaman"
+          }
+        ],
+        "fdr_q_value": 0.2683587837025697,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "satavari",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 6,
+        "pmi_bits": 1.184,
+        "fisher_p_value": 0.04931999268047227,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#20",
+            "text": "pāṇḍurogaṃ pramehaṃ ca medodoṣanibarhaṇaḥ varuṇasairyakayugmaśatāvarīdahanamoraṭabilvaviṣāṇikāḥ"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0045-Su, Sū., 46-3663.conllu#3",
+            "text": "dhanvantarimabhivādya suśruta uvāca prāgabhihitaḥ prāṇināṃ punarmūlamāhāro balavarṇaujasāṃ ca sa ṣaṭsu raseṣvāyattaḥ rasāḥ punardravyāśrayiṇaḥ dravyarasaguṇavīryavipākanimitte ca kṣayavṛddhī doṣāṇāṃ s"
+          }
+        ],
+        "fdr_q_value": 0.2683587837025697,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
       {
         "herb": "parpata",
-        "indication": "pandu_kamala_hepatology",
+        "indication": "kustha_dermatology",
         "cooccurrence_count": 3,
-        "pmi_bits": 1.789,
-        "fisher_p_value": 0.05507566067606447,
+        "pmi_bits": 1.815,
+        "fisher_p_value": 0.053255790123530704,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0119-AHS, Utt., 40-5018.conllu#48",
-            "text": "mustā parpaṭakaṃ jvare tṛṣi jalaṃ mṛdbhṛṣṭaloṣṭodbhavaṃ lājāśchardiṣu vastijeṣu girijaṃ meheṣu dhātrīniśe pāṇḍau śreṣṭham ayo 'bhayānilakaphe plīhāmaye pippalī saṃdhāne kṛmijā viṣe śukatarur medo'nile"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0069-AHS, Cikitsitasthāna, 18-4530.conllu#6",
+            "text": "durālabhāṃ parpaṭakaṃ guḍūcīṃ viśvabheṣajam pākyaṃ śītakaṣāyaṃ vā tṛṣṇāvisarpavān pibet"
           },
           {
             "corpus": "Suśrutasaṃhitā",
@@ -1696,29 +1863,117 @@
             "text": "meṣaśṛṅgīśvadaṃṣṭrāśārṅgeṣṭāguḍūcīdvipañcamūlīsiddhaṃ tailaṃ ghṛtaṃ vā vātakuṣṭhināṃ pānābhyaṅgayor vidadhyād dhavāśvakarṇakakubhapalāśapicumardaparpaṭakamadhukarodhrasamaṅgāsiddhaṃ sarpiḥ pittakuṣṭhi"
           }
         ],
-        "fdr_q_value": 0.2559398349064172,
+        "fdr_q_value": 0.281494890652948,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       },
       {
-        "herb": "amalaki",
-        "indication": "pandu_kamala_hepatology",
-        "cooccurrence_count": 11,
-        "pmi_bits": 0.775,
-        "fisher_p_value": 0.05926571688760359,
+        "herb": "pippali",
+        "indication": "grahani_arsas_gi",
+        "cooccurrence_count": 25,
+        "pmi_bits": 0.476,
+        "fisher_p_value": 0.06164167409649365,
         "witnesses": [
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0004-AHS, Sū., 5-309.conllu#32",
-            "text": "na cānāmalakaṃ nāpi nityaṃ no mandam anyathā jvarāsṛkpittavīsarpakuṣṭhapāṇḍubhramapradam"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#165",
+            "text": "cavikāpippalīmūlaṃ maricālpāntaraṃ guṇaiḥ citrako 'gnisamaḥ pāke śophārśaḥkṛmikuṣṭhahā"
           },
           {
             "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0067-AHS, Cikitsitasthāna, 16-4521.conllu#41",
-            "text": "prasthaḥ siddho ghṛtād gulmakāmalāpāṇḍuroganut āragvadhaṃ rasenekṣor vidāryāmalakasya vā"
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0017-AHS, Sū., 18-1264.conllu#22",
+            "text": "pittasya darśanaṃ yāvac chedo vā śleṣmaṇo bhavet hīnavegaḥ kaṇādhātrīsiddhārthalavaṇodakaiḥ"
           }
         ],
-        "fdr_q_value": 0.25843069395280677,
+        "fdr_q_value": 0.31676971410698124,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "haridra",
+        "indication": "prameha_metabolic",
+        "cooccurrence_count": 4,
+        "pmi_bits": 1.4,
+        "fisher_p_value": 0.06602730700806402,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0018-Ca, Sū., 19-5109.conllu#4",
+            "text": "viṃśatiḥ kṛmijātaya iti yūkā pipīlikāśceti dvividhā bahirmalajāḥ keśādā lomādā lomadvīpāḥ saurasā audumbarā jantumātaraśceti ṣaṭ śoṇitajāḥ antrādā udarāveṣṭā hṛdayādāścuravo darbhapuṣpāḥ saugandhikā m"
+          },
+          {
+            "corpus": "Dhanvantarinighaṇṭu",
+            "ref": "Dhanvantarinighaṇṭu-0000-DhanvNigh, 1-5209.conllu#54",
+            "text": "viṣaghnī ca jayantī ca dīrgharaṅgā tu raṅgiṇī haridrā svarase tiktā rūkṣoṣṇā viṣamehanut"
+          }
+        ],
+        "fdr_q_value": 0.32144873148662745,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "sankhapuspi",
+        "indication": "pandu_kamala_hepatology",
+        "cooccurrence_count": 3,
+        "pmi_bits": 1.687,
+        "fisher_p_value": 0.06564212704292262,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0086-AHS, Utt., 7-4596.conllu#24",
+            "text": "śophārśaḥkāmalāpāṇḍugulmakāsagrahāpaham brāhmīrasavacākuṣṭhaśaṅkhapuṣpīśṛtaṃ ghṛtam"
+          },
+          {
+            "corpus": "Suśrutasaṃhitā",
+            "ref": "Suśrutasaṃhitā-0085-Su, Cik., 14-3629.conllu#7",
+            "text": "śleṣmodariṇaṃ tu pippalyādikaṣāyasiddhena sarpiṣopasnehya snuhīkṣīravipakvenānulomya trikaṭukamūtrakṣāratailapragāḍhena muṣkakādikaṣāyeṇāsthāpayedanuvāsayecca śaṇātasīdhātakīkiṇvasarṣapamūlakabījakalk"
+          }
+        ],
+        "fdr_q_value": 0.32144873148662745,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "tulasi",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 5,
+        "pmi_bits": 1.187,
+        "fisher_p_value": 0.06829141290462878,
+        "witnesses": [
+          {
+            "corpus": "Bhāvaprakāśa",
+            "ref": "Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#166",
+            "text": "kāsajvaraviṣāśītivātikāmayasidhmahṛt nākulī surasā nāgasugandhā gandhanākulī"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#15",
+            "text": "priyaṅgvanantāmrāsthikaṭvaṅgalodhramocarasasamaṅgādhātakīpuṣpapadmāpadmakesarāṇīti daśemāni purīṣasaṃgrahaṇīyāni bhavanti jambuśallakītvakkacchurāmadhūkaśālmalīśrīveṣṭakabhṛṣṭamṛtpayasyotpalatilakaṇā "
+          }
+        ],
+        "fdr_q_value": 0.3239464458296493,
+        "statistically_significant_fdr01": false,
+        "statistically_significant_fdr05": false
+      },
+      {
+        "herb": "vidanga",
+        "indication": "svasa_kasa_respiratory",
+        "cooccurrence_count": 11,
+        "pmi_bits": 0.725,
+        "fisher_p_value": 0.07154686204197323,
+        "witnesses": [
+          {
+            "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+            "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#29",
+            "text": "kṛmikuṣṭhapraśamano viśeṣād vraṇaśodhanaḥ surasayugaphaṇijjaṃ kālamālā viḍaṅgaṃ kharabusavṛṣakarṇīkaṭphalaṃ kāsamardaḥ"
+          },
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu#13",
+            "text": "mṛdvīkāmadhukamadhuparṇīmedāvidārīkākolīkṣīrakākolījīvakajīvantīśālaparṇya iti daśemāni snehopagāni bhavanti śobhāñjanakairaṇḍārkavṛścīrapunarnavāyavatilakulatthamāṣabadarāṇīti daśemāni svedopagāni bh"
+          }
+        ],
+        "fdr_q_value": 0.3309042369441262,
         "statistically_significant_fdr01": false,
         "statistically_significant_fdr05": false
       }
@@ -1727,61 +1982,81 @@
       {
         "herb": "pippali",
         "anupana": "madhu",
-        "count": 67
+        "count": 79
       },
       {
         "herb": "amalaki",
         "anupana": "madhu",
-        "count": 41
+        "count": 47
       },
       {
         "herb": "pippali",
         "anupana": "ghrta",
-        "count": 32
-      },
-      {
-        "herb": "vaca",
-        "anupana": "madhu",
-        "count": 26
-      },
-      {
-        "herb": "eranda",
-        "anupana": "taila",
-        "count": 26
-      },
-      {
-        "herb": "sunthi",
-        "anupana": "madhu",
-        "count": 25
-      },
-      {
-        "herb": "haridra",
-        "anupana": "madhu",
-        "count": 25
+        "count": 35
       },
       {
         "herb": "amalaki",
         "anupana": "ghrta",
-        "count": 25
+        "count": 32
       },
       {
         "herb": "haritaki",
         "anupana": "ghrta",
-        "count": 25
+        "count": 31
       },
       {
-        "herb": "vidanga",
+        "herb": "sunthi",
         "anupana": "madhu",
-        "count": 24
+        "count": 29
+      },
+      {
+        "herb": "vaca",
+        "anupana": "madhu",
+        "count": 29
+      },
+      {
+        "herb": "eranda",
+        "anupana": "taila",
+        "count": 29
       },
       {
         "herb": "bala",
         "anupana": "taila",
-        "count": 24
+        "count": 29
+      },
+      {
+        "herb": "haritaki",
+        "anupana": "madhu",
+        "count": 27
+      },
+      {
+        "herb": "haridra",
+        "anupana": "madhu",
+        "count": 27
+      },
+      {
+        "herb": "vidanga",
+        "anupana": "madhu",
+        "count": 25
+      },
+      {
+        "herb": "marica",
+        "anupana": "madhu",
+        "count": 25
       },
       {
         "herb": "sigru",
         "anupana": "madhu",
+        "count": 24
+      },
+      {
+        "herb": "pippali",
+        "anupana": "godugdha",
+        "count": 23
+      },
+      {
+        "herb": "pippali",
+        "anupana": "taila",
         "count": 23
       },
       {
@@ -1790,44 +2065,34 @@
         "count": 22
       },
       {
-        "herb": "marica",
-        "anupana": "madhu",
-        "count": 21
-      },
-      {
-        "herb": "pippali",
-        "anupana": "godugdha",
-        "count": 21
-      },
-      {
-        "herb": "pippali",
-        "anupana": "taila",
-        "count": 21
-      },
-      {
         "herb": "vidanga",
         "anupana": "taila",
-        "count": 21
-      },
-      {
-        "herb": "haritaki",
-        "anupana": "madhu",
-        "count": 20
+        "count": 22
       },
       {
         "herb": "vaca",
         "anupana": "ghrta",
-        "count": 20
+        "count": 21
+      },
+      {
+        "herb": "manjistha",
+        "anupana": "madhu",
+        "count": 21
       },
       {
         "herb": "citraka",
         "anupana": "madhu",
-        "count": 20
+        "count": 21
       },
       {
         "herb": "vidanga",
         "anupana": "ghrta",
-        "count": 19
+        "count": 20
+      },
+      {
+        "herb": "lodhra",
+        "anupana": "madhu",
+        "count": 20
       },
       {
         "herb": "bala",
@@ -1835,19 +2100,9 @@
         "count": 19
       },
       {
-        "herb": "manjistha",
+        "herb": "daruharidra",
         "anupana": "madhu",
         "count": 19
-      },
-      {
-        "herb": "goksura",
-        "anupana": "madhu",
-        "count": 17
-      },
-      {
-        "herb": "guduci",
-        "anupana": "madhu",
-        "count": 17
       }
     ],
     "top_vessel_associations": [
@@ -1859,7 +2114,7 @@
       {
         "herb": "vidanga",
         "vessel": "loha_iron",
-        "count": 5
+        "count": 6
       },
       {
         "herb": "amalaki",
@@ -1872,9 +2127,24 @@
         "count": 5
       },
       {
+        "herb": "haritaki",
+        "vessel": "loha_iron",
+        "count": 4
+      },
+      {
+        "herb": "lodhra",
+        "vessel": "tamra_copper",
+        "count": 4
+      },
+      {
         "herb": "citraka",
         "vessel": "loha_iron",
         "count": 4
+      },
+      {
+        "herb": "satavari",
+        "vessel": "loha_iron",
+        "count": 3
       },
       {
         "herb": "satavari",
@@ -1883,11 +2153,6 @@
       },
       {
         "herb": "guggulu",
-        "vessel": "loha_iron",
-        "count": 3
-      },
-      {
-        "herb": "haritaki",
         "vessel": "loha_iron",
         "count": 3
       },
@@ -1912,7 +2177,12 @@
         "count": 3
       },
       {
-        "herb": "satavari",
+        "herb": "marica",
+        "vessel": "tamra_copper",
+        "count": 3
+      },
+      {
+        "herb": "yastimadhu",
         "vessel": "loha_iron",
         "count": 2
       },
@@ -1952,29 +2222,14 @@
         "count": 2
       },
       {
-        "herb": "yastimadhu",
+        "herb": "lodhra",
         "vessel": "loha_iron",
-        "count": 1
+        "count": 2
       },
       {
-        "herb": "sigru",
+        "herb": "nimba",
         "vessel": "tamra_copper",
-        "count": 1
-      },
-      {
-        "herb": "khadira",
-        "vessel": "tamra_copper",
-        "count": 1
-      },
-      {
-        "herb": "bala",
-        "vessel": "loha_iron",
-        "count": 1
-      },
-      {
-        "herb": "bakuci",
-        "vessel": "loha_iron",
-        "count": 1
+        "count": 2
       }
     ],
     "top_shodhana_contexts": [
@@ -1996,7 +2251,7 @@
       },
       {
         "herb": "amalaki",
-        "count": 6,
+        "count": 7,
         "witnesses": [
           {
             "corpus": "Carakasaṃhitā",
@@ -2059,6 +2314,22 @@
         ]
       },
       {
+        "herb": "bala",
+        "count": 4,
+        "witnesses": [
+          {
+            "corpus": "Carakasaṃhitā",
+            "ref": "Carakasaṃhitā-0078-Ca, Cik., 2, 1-1578.conllu#51",
+            "text": "tasmāt purā śodhanameva kāryaṃ balānurūpaṃ na hi vṛṣyayogāḥ"
+          },
+          {
+            "corpus": "Rasaratnasamuccaya",
+            "ref": "Rasaratnasamuccaya-0009-RRS, 10-1626.conllu#64",
+            "text": "anuktapuṭamāne tu sādhyadravyabalābalāt"
+          }
+        ]
+      },
+      {
         "herb": "nimba",
         "count": 3,
         "witnesses": [
@@ -2103,22 +2374,6 @@
             "corpus": "Suśrutasaṃhitā",
             "ref": "Suśrutasaṃhitā-0082-Su, Cik., 11-3624.conllu#8",
             "text": "tataḥ śuddhadehamāmalakarasena haridrāṃ madhusaṃyuktāṃ pāyayet triphalāviśālādevadārumustakaṣāyaṃ vā śālakampillakamuṣkakakalkamakṣamātraṃ vā madhumadhuramāmalakarasena haridrāyutaṃ kuṭajakapittharohītakabibhītakasaptapa"
-          }
-        ]
-      },
-      {
-        "herb": "bala",
-        "count": 3,
-        "witnesses": [
-          {
-            "corpus": "Carakasaṃhitā",
-            "ref": "Carakasaṃhitā-0078-Ca, Cik., 2, 1-1578.conllu#51",
-            "text": "tasmāt purā śodhanameva kāryaṃ balānurūpaṃ na hi vṛṣyayogāḥ"
-          },
-          {
-            "corpus": "Rasaratnasamuccaya",
-            "ref": "Rasaratnasamuccaya-0009-RRS, 10-1626.conllu#64",
-            "text": "anuktapuṭamāne tu sādhyadravyabalābalāt"
           }
         ]
       },
@@ -2561,30 +2816,133 @@
       "full_ppi_edges": 20,
       "minimal_ppi_edges": 20,
       "cross_herb_synergy_edge_lift": 6
+    },
+    {
+      "formulation": "Complete Ṣaḍaṅgapānīya (Mustā-Parpaṭa-Uśīra-Candana-Śuṇṭhī-Bhūnimba)",
+      "full_herbs": [
+        "musta",
+        "parpata",
+        "usira",
+        "candana",
+        "sunthi",
+        "kalamegha"
+      ],
+      "minimal_cocktail": [
+        "musta",
+        "parpata",
+        "sunthi",
+        "kalamegha"
+      ],
+      "herb_reduction_pct": 33.3,
+      "target_coverage_ratio": 0.8667,
+      "full_target_count": 15,
+      "minimal_target_count": 13,
+      "full_ppi_edges": 31,
+      "minimal_ppi_edges": 23,
+      "cross_herb_synergy_edge_lift": 15
+    },
+    {
+      "formulation": "Medhya Nervine Quartet (Jyotiṣmatī-Jaṭāmāṃsī-Tagara-Brāhmī)",
+      "full_herbs": [
+        "jyotismati",
+        "jatamansi",
+        "tagara",
+        "brahmi"
+      ],
+      "minimal_cocktail": [
+        "jyotismati",
+        "tagara",
+        "brahmi"
+      ],
+      "herb_reduction_pct": 25.0,
+      "target_coverage_ratio": 1.0,
+      "full_target_count": 14,
+      "minimal_target_count": 14,
+      "full_ppi_edges": 15,
+      "minimal_ppi_edges": 15,
+      "cross_herb_synergy_edge_lift": 6
+    },
+    {
+      "formulation": "Raktapitta Cooling Quartet (Lodhra-Sārivā-Candana-Uśīra)",
+      "full_herbs": [
+        "lodhra",
+        "sariva",
+        "candana",
+        "usira"
+      ],
+      "minimal_cocktail": [
+        "lodhra",
+        "sariva",
+        "candana"
+      ],
+      "herb_reduction_pct": 25.0,
+      "target_coverage_ratio": 1.0,
+      "full_target_count": 11,
+      "minimal_target_count": 11,
+      "full_ppi_edges": 20,
+      "minimal_ppi_edges": 20,
+      "cross_herb_synergy_edge_lift": 10
+    },
+    {
+      "formulation": "Śvitra & Kṣāra Dermatology/GI (Bākucī-Khadira-Mañjiṣṭhā-Bilva-Apāmārga)",
+      "full_herbs": [
+        "bakuci",
+        "khadira",
+        "manjistha",
+        "bilva",
+        "apamarga"
+      ],
+      "minimal_cocktail": [
+        "bakuci",
+        "manjistha",
+        "apamarga"
+      ],
+      "herb_reduction_pct": 40.0,
+      "target_coverage_ratio": 0.9333,
+      "full_target_count": 15,
+      "minimal_target_count": 14,
+      "full_ppi_edges": 47,
+      "minimal_ppi_edges": 46,
+      "cross_herb_synergy_edge_lift": 23
     }
   ],
   "top_mined_synergistic_dyads": [
     {
-      "herb_a": "citraka",
-      "herb_b": "sunthi",
-      "corpus_cooccurrences": 20,
-      "pmi_bits": 3.856,
-      "fdr_q_value": 2.6118003246250015e-16,
-      "combined_targets": 9,
-      "ppi_edges": 23,
-      "synergy_edge_lift": 16,
+      "herb_a": "bala",
+      "herb_b": "goksura",
+      "corpus_cooccurrences": 19,
+      "pmi_bits": 4.782,
+      "fdr_q_value": 1.1007684767173457e-20,
+      "combined_targets": 10,
+      "ppi_edges": 19,
+      "synergy_edge_lift": 11,
       "sample_witness": {
         "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0054-AHS, Cikitsitasthāna, 3-4209.conllu#20",
-        "text": "yavānīpippalībilvamadhyanāgaracitrakaiḥ"
+        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#56",
+        "text": "pṛśniparṇī balā śigruḥ śvadaṃṣṭrā madhuparṇikā"
+      }
+    },
+    {
+      "herb_a": "candana",
+      "herb_b": "manjistha",
+      "corpus_cooccurrences": 22,
+      "pmi_bits": 5.132,
+      "fdr_q_value": 5.759190142332954e-26,
+      "combined_targets": 8,
+      "ppi_edges": 20,
+      "synergy_edge_lift": 10,
+      "sample_witness": {
+        "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0031-AHS, Śār., 2-3942.conllu#48",
+        "text": "dvimedādārumañjiṣṭhākākolīdvayacandanaiḥ"
       }
     },
     {
       "herb_a": "pippali",
       "herb_b": "sunthi",
-      "corpus_cooccurrences": 58,
-      "pmi_bits": 4.43,
-      "fdr_q_value": 5.792053448184954e-57,
+      "corpus_cooccurrences": 66,
+      "pmi_bits": 4.313,
+      "fdr_q_value": 2.978454958203096e-62,
       "combined_targets": 10,
       "ppi_edges": 11,
       "synergy_edge_lift": 8,
@@ -2597,9 +2955,9 @@
     {
       "herb_a": "citraka",
       "herb_b": "vidanga",
-      "corpus_cooccurrences": 21,
-      "pmi_bits": 4.871,
-      "fdr_q_value": 2.5203384658261982e-23,
+      "corpus_cooccurrences": 22,
+      "pmi_bits": 4.675,
+      "fdr_q_value": 6.179809529950564e-23,
       "combined_targets": 9,
       "ppi_edges": 15,
       "synergy_edge_lift": 8,
@@ -2612,9 +2970,9 @@
     {
       "herb_a": "kalamegha",
       "herb_b": "nimba",
-      "corpus_cooccurrences": 22,
-      "pmi_bits": 6.926,
-      "fdr_q_value": 2.5090008754061432e-39,
+      "corpus_cooccurrences": 30,
+      "pmi_bits": 7.024,
+      "fdr_q_value": 4.153560606425051e-55,
       "combined_targets": 10,
       "ppi_edges": 29,
       "synergy_edge_lift": 7,
@@ -2627,9 +2985,9 @@
     {
       "herb_a": "guduci",
       "herb_b": "kalamegha",
-      "corpus_cooccurrences": 12,
-      "pmi_bits": 6.58,
-      "fdr_q_value": 7.734374303224542e-20,
+      "corpus_cooccurrences": 14,
+      "pmi_bits": 6.461,
+      "fdr_q_value": 1.7566499016828421e-22,
       "combined_targets": 9,
       "ppi_edges": 13,
       "synergy_edge_lift": 6,
@@ -2640,26 +2998,41 @@
       }
     },
     {
-      "herb_a": "haridra",
-      "herb_b": "vidanga",
-      "corpus_cooccurrences": 18,
-      "pmi_bits": 4.297,
-      "fdr_q_value": 5.0492714380960676e-17,
+      "herb_a": "candana",
+      "herb_b": "sariva",
+      "corpus_cooccurrences": 17,
+      "pmi_bits": 5.175,
+      "fdr_q_value": 1.8007432288473982e-20,
       "combined_targets": 8,
-      "ppi_edges": 12,
-      "synergy_edge_lift": 3,
+      "ppi_edges": 16,
+      "synergy_edge_lift": 6,
       "sample_witness": {
         "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0064-AHS, Cikitsitasthāna, 13-4376.conllu#35",
-        "text": "paṭolanimbarajanīviḍaṅgakuṭajeṣu ca"
+        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0052-AHS, Cikitsitasthāna, 1-4195.conllu#33",
+        "text": "sitābadaramṛdvīkāśārivāmustacandanaiḥ"
+      }
+    },
+    {
+      "herb_a": "lodhra",
+      "herb_b": "manjistha",
+      "corpus_cooccurrences": 24,
+      "pmi_bits": 5.336,
+      "fdr_q_value": 1.0264265252071116e-29,
+      "combined_targets": 9,
+      "ppi_edges": 13,
+      "synergy_edge_lift": 4,
+      "sample_witness": {
+        "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
+        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0059-AHS, Cikitsitasthāna, 8-4244.conllu#112",
+        "text": "lodhraṃ tilān mocarasaṃ samaṅgāṃ candanotpalam"
       }
     },
     {
       "herb_a": "citraka",
       "herb_b": "pippali",
-      "corpus_cooccurrences": 38,
-      "pmi_bits": 4.502,
-      "fdr_q_value": 5.998957555453388e-38,
+      "corpus_cooccurrences": 42,
+      "pmi_bits": 4.433,
+      "fdr_q_value": 7.547318850671593e-41,
       "combined_targets": 10,
       "ppi_edges": 9,
       "synergy_edge_lift": 2,
@@ -2673,8 +3046,8 @@
       "herb_a": "pippali",
       "herb_b": "vidanga",
       "corpus_cooccurrences": 33,
-      "pmi_bits": 4.561,
-      "fdr_q_value": 1.4384841989909397e-33,
+      "pmi_bits": 4.259,
+      "fdr_q_value": 3.078595483172789e-30,
       "combined_targets": 11,
       "ppi_edges": 7,
       "synergy_edge_lift": 2,
@@ -2687,9 +3060,9 @@
     {
       "herb_a": "amalaki",
       "herb_b": "pippali",
-      "corpus_cooccurrences": 30,
-      "pmi_bits": 3.791,
-      "fdr_q_value": 1.2473945160975901e-23,
+      "corpus_cooccurrences": 32,
+      "pmi_bits": 3.635,
+      "fdr_q_value": 1.4239015161996823e-23,
       "combined_targets": 11,
       "ppi_edges": 12,
       "synergy_edge_lift": 2,
@@ -2702,9 +3075,9 @@
     {
       "herb_a": "haritaki",
       "herb_b": "pippali",
-      "corpus_cooccurrences": 29,
-      "pmi_bits": 3.737,
-      "fdr_q_value": 1.9616689297920977e-22,
+      "corpus_cooccurrences": 32,
+      "pmi_bits": 3.53,
+      "fdr_q_value": 1.2084280448167561e-22,
       "combined_targets": 10,
       "ppi_edges": 9,
       "synergy_edge_lift": 2,
@@ -2715,26 +3088,11 @@
       }
     },
     {
-      "herb_a": "daruharidra",
-      "herb_b": "haridra",
-      "corpus_cooccurrences": 18,
-      "pmi_bits": 4.799,
-      "fdr_q_value": 1.0009743417692011e-19,
-      "combined_targets": 7,
-      "ppi_edges": 11,
-      "synergy_edge_lift": 2,
-      "sample_witness": {
-        "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0104-AHS, Utt., 25-4921.conllu#67",
-        "text": "jātīnimbapaṭolapattrakaṭukādārvīniśāśārivā"
-      }
-    },
-    {
       "herb_a": "bala",
       "herb_b": "rasna",
-      "corpus_cooccurrences": 19,
-      "pmi_bits": 4.405,
-      "fdr_q_value": 1.3474035460027413e-18,
+      "corpus_cooccurrences": 23,
+      "pmi_bits": 4.439,
+      "fdr_q_value": 1.7170787014535906e-22,
       "combined_targets": 9,
       "ppi_edges": 16,
       "synergy_edge_lift": 2,
@@ -2747,9 +3105,9 @@
     {
       "herb_a": "pippali",
       "herb_b": "vaca",
-      "corpus_cooccurrences": 35,
-      "pmi_bits": 3.673,
-      "fdr_q_value": 2.976893421372407e-26,
+      "corpus_cooccurrences": 38,
+      "pmi_bits": 3.391,
+      "fdr_q_value": 2.5106663919870166e-25,
       "combined_targets": 10,
       "ppi_edges": 4,
       "synergy_edge_lift": 1,
@@ -2762,9 +3120,9 @@
     {
       "herb_a": "haridra",
       "herb_b": "vaca",
-      "corpus_cooccurrences": 25,
-      "pmi_bits": 3.798,
-      "fdr_q_value": 8.424095413919474e-20,
+      "corpus_cooccurrences": 29,
+      "pmi_bits": 3.547,
+      "fdr_q_value": 1.051545547819154e-20,
       "combined_targets": 8,
       "ppi_edges": 10,
       "synergy_edge_lift": 1,
@@ -2772,21 +3130,6 @@
         "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
         "ref": "Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#36",
         "text": "vacāharidrādigaṇāv āmātīsāranāśanau"
-      }
-    },
-    {
-      "herb_a": "citraka",
-      "herb_b": "vaca",
-      "corpus_cooccurrences": 21,
-      "pmi_bits": 3.898,
-      "fdr_q_value": 2.3946368101920722e-17,
-      "combined_targets": 8,
-      "ppi_edges": 8,
-      "synergy_edge_lift": 1,
-      "sample_witness": {
-        "corpus": "Aṣṭāṅgahṛdayasaṃhitā",
-        "ref": "Aṣṭāṅgahṛdayasaṃhitā-0061-AHS, Cikitsitasthāna, 10-4274.conllu#57",
-        "text": "dve haridre vacā kuṣṭhaṃ citrakaḥ kaṭurohiṇī"
       }
     }
   ]

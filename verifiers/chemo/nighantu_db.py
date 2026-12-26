@@ -824,6 +824,176 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    # Wave 5 classical dravyas (46–55)
+    "jatamansi": {
+        "classical_term_iast": "jaṭāmāṃsī",
+        "classical_term_slp1": "jawAmAMsI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Nardostachys jatamansi",
+                "plant_part": "rhizome",
+                "probability": 1.0,
+                "region": "Himalayan alpine (Bhūtajāṭā / Medhya & Hṛdya nervine)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 89-90",),
+                "taxon_or_db_id": "IMPPAT:Nardostachys_jatamansi",
+            }
+        ],
+    },
+    "tagara": {
+        "classical_term_iast": "tagara",
+        "classical_term_slp1": "tagara",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Valeriana jatamansi",
+                "plant_part": "rhizome",
+                "probability": 0.65,
+                "region": "Himalayan / North Indian API canonical Tagara (Sugandhabālā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 27-28",),
+                "taxon_or_db_id": "IMPPAT:Valeriana_jatamansi",
+            },
+            {
+                "scientific_name": "Tabernaemontana divaricata",
+                "plant_part": "root",
+                "probability": 0.35,
+                "region": "South Indian / Kerala regional Tagara (Nandīyāvaṭṭam)",
+                "nighantu_citations": ("Kerala Vaidya / Dravyaguṇa Regional Tradition",),
+                "taxon_or_db_id": "IMPPAT:Tabernaemontana_divaricata",
+            },
+        ],
+    },
+    "jyotismati": {
+        "classical_term_iast": "jyotiṣmatī",
+        "classical_term_slp1": "jyotizmatI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Celastrus paniculatus",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Mālakaṅgaṇī / Medhya intelligence oil)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 171-172",),
+                "taxon_or_db_id": "IMPPAT:Celastrus_paniculatus",
+            }
+        ],
+    },
+    "lodhra": {
+        "classical_term_iast": "lodhra",
+        "classical_term_slp1": "loDra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Symplocos racemosa",
+                "plant_part": "stem bark",
+                "probability": 1.0,
+                "region": "Pan-Indian (Śābara Lodhra / Raktapitta & Strīroga astringent)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga 215-217",),
+                "taxon_or_db_id": "IMPPAT:Symplocos_racemosa",
+            }
+        ],
+    },
+    "sariva": {
+        "classical_term_iast": "sārivā",
+        "classical_term_slp1": "sArivA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Hemidesmus indicus",
+                "plant_part": "root",
+                "probability": 0.60,
+                "region": "Pan-Indian Śveta Sārivā (Anantamūla / API primary)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 237-239",),
+                "taxon_or_db_id": "IMPPAT:Hemidesmus_indicus",
+            },
+            {
+                "scientific_name": "Ichnocarpus frutescens",
+                "plant_part": "root",
+                "probability": 0.40,
+                "region": "Pan-Indian Kṛṣṇa Sārivā (Sārivā-dvaya classical pair)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 237-239",),
+                "taxon_or_db_id": "IMPPAT:Ichnocarpus_frutescens",
+            },
+        ],
+    },
+    "candana": {
+        "classical_term_iast": "candana",
+        "classical_term_slp1": "candana",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Santalum album",
+                "plant_part": "heartwood",
+                "probability": 1.0,
+                "region": "Deccan / Karnataka Śveta Candana (Śrīkhaṇḍa cooling heartwood)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 11-14",),
+                "taxon_or_db_id": "IMPPAT:Santalum_album",
+            }
+        ],
+    },
+    "usira": {
+        "classical_term_iast": "uśīra",
+        "classical_term_slp1": "uSIra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Chrysopogon zizanioides",
+                "plant_part": "root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Vīraṇa / Khas cooling antipyretic root)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Karpūrādi Varga 86-88",),
+                "taxon_or_db_id": "IMPPAT:Chrysopogon_zizanioides",
+            }
+        ],
+    },
+    "apamarga": {
+        "classical_term_iast": "apāmārga",
+        "classical_term_slp1": "apAmArga",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Achyranthes aspera",
+                "plant_part": "whole plant & seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Śikhari / Suśruta Kṣāra & Śirovirecana classic)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 219-221",),
+                "taxon_or_db_id": "IMPPAT:Achyranthes_aspera",
+            }
+        ],
+    },
+    "jayapala": {
+        "classical_term_iast": "jayapāla",
+        "classical_term_slp1": "jayapAla",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Croton tiglium",
+                "plant_part": "seed kernel (embryo removed)",
+                "probability": 1.0,
+                "region": "Pan-Indian (Dantībīja / Upaviṣa requiring mandatory cow-milk dolāyantra Śodhana)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 204-206",
+                    "Rasataraṅgiṇī Ch. 24.307-314 Jayapāla Śodhana",
+                ),
+                "taxon_or_db_id": "IMPPAT:Croton_tiglium",
+            }
+        ],
+    },
+    "bilva": {
+        "classical_term_iast": "bilva",
+        "classical_term_slp1": "bilva",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Aegle marmelos",
+                "plant_part": "unripe fruit pulp & root bark",
+                "probability": 1.0,
+                "region": "Pan-Indian (Śrīphala / Daśamūla & Grahaṇī flagship)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 12-14",),
+                "taxon_or_db_id": "IMPPAT:Aegle_marmelos",
+            }
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -1287,7 +1457,16 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "smiles": "C1=CC(=O)OC2=CC3=C(C=CO3)C=C21",
             "pubchem_cid": 6199,
             "chembl_id": "CHEMBL164660",
-            "targets": ("CYP3A4", "NFKB1", "IL6", "TNF"),
+            "targets": ("CYP2A6", "CYP3A4", "NFKB1", "IL6", "TNF"),
+            "bioavailability_role": "Linear furanocoumarin PUVA melanogenesis active (live ChEMBL CYP2A6 Ki = 603 nM, pChEMBL 6.22)",
+        },
+        {
+            "compound_name": "bakuchiol",
+            "smiles": "CC(=CCCC(C)(C=C)C=CC1=CC=C(C=C1)O)C",
+            "pubchem_cid": 5468522,
+            "chembl_id": "CHEMBL262344",
+            "targets": ("HIF1A", "ESR1", "NFKB1", "PTGS2"),
+            "bioavailability_role": "Meroterpene retinoid-mimetic dermal active (live ChEMBL HIF1A pChEMBL 5.21)",
         },
         {
             "compound_name": "bavachin",
@@ -1587,6 +1766,155 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "toxicity_class": "Phenylpropanoid CNS marker (ChEMBL HMGCR pChEMBL 7.44); carries genotoxicity/carcinogenicity watch requiring low-β-asarone chemotype & Śodhana QC",
         }
     ],
+    # Wave 5 species phytochemical profiles (live PubChem & ChEMBL v35 verified)
+    "Nardostachys jatamansi": [
+        {
+            "compound_name": "jatamansone",
+            "smiles": "CC(C)C1CCC2(CCCC(=O)C2(C1)C)C",
+            "pubchem_cid": 171455,
+            "chembl_id": None,
+            "targets": ("GABRA1", "MAOA", "BDNF", "NFKB1"),
+            "bioavailability_role": "Sesquiterpene ketone neuro-calming active (Valeranone / Jaṭāmāṃsī)",
+        }
+    ],
+    "Valeriana jatamansi": [
+        {
+            "compound_name": "valerenic_acid",
+            "smiles": "CC1CCC(C2=C(CCC12)C)C=C(C)C(=O)O",
+            "pubchem_cid": 6440940,
+            "chembl_id": "CHEMBL1545045",
+            "targets": ("GABRA1", "RXRB", "BDNF", "NFKB1"),
+            "bioavailability_role": "Sesquiterpenoid GABA-A / RXRB allosteric modulator (live ChEMBL pChEMBL 5.30)",
+        }
+    ],
+    "Tabernaemontana divaricata": [
+        {
+            "compound_name": "tabernaemontanine",
+            "smiles": "CCC1CN(C2CC3=C(C(=O)CC1C2C(=O)OC)NC4=CC=CC=C34)C",
+            "pubchem_cid": 45268651,
+            "chembl_id": "CHEMBL564301",
+            "targets": ("ACHE", "MAOA", "NFKB1"),
+        },
+        {
+            "compound_name": "coronaridine",
+            "smiles": "CCC1CC2CC3(C1N(C2)CCC4=C3NC5=CC=CC=C45)C(=O)OC",
+            "pubchem_cid": 73489,
+            "chembl_id": "CHEMBL364613",
+            "targets": ("ACHE", "BDNF", "NFKB1"),
+        },
+    ],
+    "Celastrus paniculatus": [
+        {
+            "compound_name": "celastrol",
+            "smiles": "CC1=C(C(=O)C=C2C1=CC=C3C2(CCC4(C3(CCC5(C4CC(CC5)(C)C(=O)O)C)C)C)C)O",
+            "pubchem_cid": 122724,
+            "chembl_id": "CHEMBL301982",
+            "targets": ("CASP1", "HIF1A", "HSP90AA1", "NFKB1", "STAT3", "TNF"),
+            "bioavailability_role": "Quinone-methide triterpenoid (live ChEMBL 191 human hits, CASP1 IC50 40 nM, HIF1A 250 nM; covalent quinone-methide watch)",
+        }
+    ],
+    "Symplocos racemosa": [
+        {
+            "compound_name": "loturine",
+            "smiles": "CC1=NC=CC2=C1NC3=CC=CC=C23",
+            "pubchem_cid": 5281404,
+            "chembl_id": "CHEMBL12014",
+            "targets": ("MAOA", "MAOB", "CYP3A4", "NFKB1", "PTGS2"),
+            "bioavailability_role": "100% PAINS-clean β-carboline alkaloid (harman/loturine; live ChEMBL MAOA IC50 = 28.8 nM, pChEMBL 7.54)",
+        }
+    ],
+    "Hemidesmus indicus": [
+        {
+            "compound_name": "vanillin_isomer_2h4mb",
+            "smiles": "COC1=CC(=C(C=C1)C=O)O",
+            "pubchem_cid": 69600,
+            "chembl_id": "CHEMBL350966",
+            "targets": ("NFKB1", "PTGS2", "SOD1", "TNF"),
+            "bioavailability_role": "2-hydroxy-4-methoxybenzaldehyde aromatic marker (live ChEMBL pChEMBL 6.66)",
+        },
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "NFKB1", "PTGS2", "STAT3", "TNF"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpenoid (live ChEMBL CES1 IC50 = 100 nM, pChEMBL 7.00)",
+        },
+    ],
+    "Ichnocarpus frutescens": [
+        {
+            "compound_name": "lupeol",
+            "smiles": "CC(=C)C1CCC2(C1C3CCC4C5(CCC(C(C5CCC4(C3(CC2)C)C)(C)C)O)C)C",
+            "pubchem_cid": 259846,
+            "chembl_id": "CHEMBL289191",
+            "targets": ("CES1", "NFKB1", "PTGS2", "TNF"),
+        }
+    ],
+    "Santalum album": [
+        {
+            "compound_name": "alpha_santalol",
+            "smiles": "CC(=CCCC1(C2CC3C1(C3C2)C)C)CO",
+            "pubchem_cid": 11085337,
+            "chembl_id": "CHEMBL512210",
+            "targets": ("NFKB1", "PTGS2", "TNF", "IL6", "AKT1"),
+            "bioavailability_role": "100% PAINS-clean cooling sesquiterpene alcohol (α-santalol)",
+        }
+    ],
+    "Chrysopogon zizanioides": [
+        {
+            "compound_name": "khusimol",
+            "smiles": "CC1(C2CCC3(C2)C(CCC3C1=C)CO)C",
+            "pubchem_cid": 167519,
+            "chembl_id": "CHEMBL511334",
+            "targets": ("PTGS2", "NFKB1", "TNF", "SOD1"),
+            "bioavailability_role": "100% PAINS-clean vetiver tricyclic sesquiterpene alcohol",
+        }
+    ],
+    "Achyranthes aspera": [
+        {
+            "compound_name": "oleanolic_acid",
+            "smiles": "CC1(CCC2(CCC3(C(=CCC4C3(CCC5C4(CCC(C5(C)C)O)C)C)C2C1)C)C(=O)O)C",
+            "pubchem_cid": 10494,
+            "chembl_id": "CHEMBL168",
+            "targets": ("NFKB1", "STAT3", "PTGS2", "AKT1", "TNF", "PPARG"),
+            "bioavailability_role": "100% PAINS-clean pentacyclic triterpenoid (live ChEMBL 93 human hits, F3 IC50 = 5.0 nM, pChEMBL 8.30)",
+        },
+        {
+            "compound_name": "ecdysterone",
+            "smiles": "CC12CCC3C(=CC(=O)C4C3(CC(C(C4)O)O)C)C1(CCC2C(C)(C(CCC(C)(C)O)O)O)O",
+            "pubchem_cid": 5459840,
+            "chembl_id": "CHEMBL224128",
+            "targets": ("AKT1", "ESR1", "NFKB1", "NOS3"),
+        },
+    ],
+    "Croton tiglium": [
+        {
+            "compound_name": "phorbol_12_myristate_13_acetate",
+            "smiles": "CCCCCCCCCCCCCC(=O)OC1C(C2(C(C=C(CC3(C2C=C(C3=O)C)O)CO)C4C1(C4(C)C)OC(=O)C)O)C",
+            "pubchem_cid": 27924,
+            "chembl_id": "CHEMBL222863",
+            "targets": ("STAT3", "NFKB1", "TNF", "IL6"),
+            "toxicity_class": "Potent tumor-promoting tigliane phorbol diester (ChEMBL 27 human hits, pChEMBL 7.57); embryo removal + cow-milk dolāyantra + earthen-tile oil absorption removes/hydrolyzes diesters to phorbol",
+        },
+        {
+            "compound_name": "phorbol",
+            "smiles": "CC1C(C2(C(C2(C)C)C3C1(C4C=C(C(=O)C4(CC(=C3)CO)O)C)O)O)O",
+            "pubchem_cid": 442070,
+            "chembl_id": "CHEMBL124518",
+            "targets": ("NFKB1",),
+            "toxicity_class": "Hydrolyzed diterpene polyol post-Śodhana (RDKit ΔMW = -252.398 Da, -2 ester groups; 0 ChEMBL binding hits)",
+        },
+    ],
+    "Aegle marmelos": [
+        {
+            "compound_name": "imperatorin",
+            "smiles": "CC(=CCOC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2)C",
+            "pubchem_cid": 10212,
+            "chembl_id": "CHEMBL453805",
+            "targets": ("CYP2A6", "ACHE", "NFKB1", "PTGS2", "TNF"),
+            "bioavailability_role": "100% PAINS-clean linear furanocoumarin (Bilva marmelosin; live ChEMBL pChEMBL 6.70, IC50 200 nM)",
+        }
+    ],
 }
 
 # Curated human PPI edges (live STRING v12 high-confidence >= 0.700) for deterministic synergy scoring
@@ -1679,6 +2007,22 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("NFKB1", "XIAP", 0.871),
     ("XIAP", "TNF", 0.859),
     ("RORC", "IL6", 0.711),
+    # Wave 5 live STRING v12 PPI edges (88–102)
+    ("HSP90AA1", "HIF1A", 0.999),
+    ("STAT3", "HIF1A", 0.998),
+    ("MAOA", "MAOB", 0.996),
+    ("ESR1", "HIF1A", 0.971),
+    ("CYP2A6", "CYP3A4", 0.961),
+    ("CES1", "CYP3A4", 0.959),
+    ("MAOA", "CYP3A4", 0.950),
+    ("HIF1A", "AKT1", 0.946),
+    ("NFKB1", "HIF1A", 0.891),
+    ("IL6", "HIF1A", 0.787),
+    ("TNF", "HIF1A", 0.760),
+    ("ACHE", "MAOA", 0.758),
+    ("PTGS2", "HIF1A", 0.742),
+    ("PPARG", "HIF1A", 0.720),
+    ("MAOA", "BDNF", 0.716),
 )
 
 

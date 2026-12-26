@@ -4,7 +4,7 @@
 - **Formulation:** *aśvagandhāriṣṭa* (Ariṣṭa (Fermented Hydro-Alcoholic Decoction))
 - **Composite Discovery Score:** `0.9133`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'aśvagandhā': -0.0, 'haridrā': -0.0, 'pippalī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `74dc2cc19a10adb31da9ab472d0cfcd0a9af141720daa2779aeef2b0da1e85c3`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `d417f1648a8d2a95b4cff3255771f6b0cadc64f79e3565a1dbdbada1d2868892`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Śārṅgadharasaṃhitā (Śārṅgadharasaṃhitā-0001-ŚdhSaṃh, 2, 11-3358.conllu#38) & Madhyama Khaṇḍa Ch. 10 (`ŚdhSaṃh Madhyama 10 (Āsava-Ariṣṭa Sandhāna)`)

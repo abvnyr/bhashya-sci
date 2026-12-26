@@ -4,7 +4,7 @@
 - **Formulation:** *vāsā-tulasī-pippalī-svarasa* (Puṭapāka Svarasa + Madhu Anupāna)
 - **Composite Discovery Score:** `0.9432`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'vāsā': -0.0, 'tulasī': -0.0, 'pippalī': -0.0, 'yaṣṭimadhu': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c5883a7bdc297d41bdba418c0470f705e0ffb6654027aa8216e6dce881e3c28e`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `f7dbf0a1773b57b0158ea9661101876b2f9ccfb51c100f8cc6b526e72fd61785`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Śārṅgadharasaṃhitā Madhyama 1.7–9 (Vāsā Puṭapāka / Svarasa) & Bhāvaprakāśa (`ŚdhSaṃh Madhyama 1.7–9 (Vāsā Svarasa + Madhu + Pippalī)`)

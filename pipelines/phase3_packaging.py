@@ -105,6 +105,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "celastrol Celastrus paniculatus HIF1A CASP1",
+                max_results=2,
+                extra_keywords=["celastrol", "Celastrus", "HIF1A", "CASP1"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "bakuchiol psoralen Psoralea corylifolia",
+                max_results=2,
+                extra_keywords=["bakuchiol", "psoralen", "CYP2A6", "HIF1A"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,

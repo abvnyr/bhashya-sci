@@ -25,10 +25,10 @@ uv run pytest -v
 
 ## Documentation & Living Outputs
 
-- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 132 scored discoveries across 4 value tiers, mean CVI 78.08/100)
-- [Project Status & Wave 4 Scoreboard](PROJECT_STATUS.md)
-- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (36 zero-axiom Sanskrit-to-Lean4 tasks)
-- [Interactive Provenance Explorer v0.4](ui/provenance_explorer.html)
+- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 174 scored discoveries across 4 value tiers, mean CVI 78.72/100)
+- [Project Status & Wave 5 Scoreboard](PROJECT_STATUS.md)
+- [Lean 4 Auto-Formalization Benchmark](exports/engine_a_lean4_benchmark/benchmark_tasks.jsonl) (50 zero-axiom Sanskrit-to-Lean4 tasks)
+- [Interactive Provenance Explorer v0.5](ui/provenance_explorer.html)
 - [Architecture](docs/architecture.md)
 - [Epistemic Standards](docs/epistemic_standards.md)
 - [Corpus Licenses & Audit](docs/corpus_licenses.md)

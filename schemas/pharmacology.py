@@ -36,6 +36,8 @@ KNOWN_AMBIGUOUS_DRAVYAS: frozenset[str] = frozenset(
         "trivrt",
         "nagakesara",
         "talisapatra",
+        "tagara",
+        "sariva",
     }
 )
 
@@ -49,6 +51,7 @@ TOXIC_DRAVYAS_REQUIRING_SHODHANA: frozenset[str] = frozenset(
         "dhattura",
         "karavira",
         "jayapala",
+        "langali",
         "snuhi",
         "arkaksira",
         "parada",

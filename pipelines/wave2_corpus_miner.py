@@ -79,6 +79,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "manjistha": ("mañjiṣṭhā", "samaṅgā"),
     "langali": ("lāṅgalī", "kalihārī", "halinī"),
     "vaca": ("vacā", "ugragandhā", "haimavatī"),
+    # Wave 5 expanded dravyas (46–55)
+    "jatamansi": ("jaṭāmāṃsī", "māṃsī", "bhūtajaṭā", "tapasvinī"),
+    "tagara": ("tagara", "kālanusār"),
+    "jyotismati": ("jyotiṣmatī", "kāṅguṇī", "mālakaṅgaṇī"),
+    "lodhra": ("lodhra", "rodhra", "śābaralodhra", "tilvaka"),
+    "sariva": ("sārivā", "anantamūla", "śārivā", "utpalasārivā"),
+    "candana": ("candana", "śrīkhaṇḍa", "śvetacandana", "malayaja"),
+    "usira": ("uśīra", "vīraṇa", "lāmajjaka"),
+    "apamarga": ("apāmārga", "śikharī", "mayūraka", "kharamañjarī"),
+    "jayapala": ("jayapāla", "dantībīja", "nepālabīja", "tintiḍīphala"),
+    "bilva": ("bilva", "śrīphala", "śāṇḍilya", "śailūṣa"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -377,9 +388,9 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(45)],
-        "top_herb_pairs": raw_pairs[:35],
-        "top_rogadhikara_enrichments": raw_indications[:35],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(55)],
+        "top_herb_pairs": raw_pairs[:40],
+        "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
         "top_vessel_associations": top_vessels,
         "top_shodhana_contexts": top_shodhana,
@@ -466,7 +477,7 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full 356-file BH-FDR & Rogādhikāra corpus mining + minimal synergistic cocktail optimization."""
+    """Execute full 434-file 100% Bṛhattrayī BH-FDR & Rogādhikāra corpus mining + minimal cocktail optimization."""
     mining = mine_corpora()
 
     formulation_portfolios: list[tuple[str, list[str]]] = [
@@ -487,6 +498,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Ṣaḍaṅga / Mustā-Parpaṭa-Bhūnimba-Śuṇṭhī", ["musta", "parpata", "kalamegha", "sunthi"]),
         ("Khadirāriṣṭa Core (Khadira-Mañjiṣṭhā-Nimba-Triphalā)", ["khadira", "manjistha", "nimba", "haritaki", "amalaki"]),
         ("Rāsnā-Devadāru-Eraṇḍa-Guggulu", ["rasna", "devadaru", "eranda", "guggulu"]),
+        # Wave 5 portfolios (17–20)
+        ("Complete Ṣaḍaṅgapānīya (Mustā-Parpaṭa-Uśīra-Candana-Śuṇṭhī-Bhūnimba)", ["musta", "parpata", "usira", "candana", "sunthi", "kalamegha"]),
+        ("Medhya Nervine Quartet (Jyotiṣmatī-Jaṭāmāṃsī-Tagara-Brāhmī)", ["jyotismati", "jatamansi", "tagara", "brahmi"]),
+        ("Raktapitta Cooling Quartet (Lodhra-Sārivā-Candana-Uśīra)", ["lodhra", "sariva", "candana", "usira"]),
+        ("Śvitra & Kṣāra Dermatology/GI (Bākucī-Khadira-Mañjiṣṭhā-Bilva-Apāmārga)", ["bakuci", "khadira", "manjistha", "bilva", "apamarga"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

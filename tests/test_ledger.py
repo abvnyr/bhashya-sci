@@ -130,6 +130,44 @@ def test_rdkit_langali_colchicine_enol_ether_demethylation() -> None:
     assert art.payload["hydroxyl_groups_gained"] == 1
 
 
+def test_rdkit_jayapala_pma_diester_hydrolysis_and_wave5_medchem() -> None:
+    """Verify 5th RDKit Śodhana mechanism (Jayapāla PMA → phorbol, ΔMW = -252.40 Da) & Wave 5 live ChEMBL triage."""
+    verifier = ChemoVerifier()
+    art = verifier.verify_shodhana_hydrolysis(
+        parent_name="phorbol_12_myristate_13_acetate",
+        parent_smiles="CCCCCCCCCCCCCC(=O)OC1C(C2(C(C=C(CC3(C2C=C(C3=O)C)O)CO)C4C1(C4(C)C)OC(=O)C)O)C",
+        product_name="phorbol",
+        product_smiles="CC1C(C2(C(C2(C)C)C3C1(C4C=C(C(=O)C4(CC(=C3)CO)O)C)O)O)O",
+    )
+    assert art.status.value == "PASSED"
+    assert art.payload["hydrolysis_confirmed"] is True
+    assert art.payload["transformation_type"] == "ester_hydrolysis"
+    assert abs(art.payload["molecular_weight_loss_da"] - 252.398) < 0.1
+    assert art.payload["ester_groups_hydrolyzed"] == 2
+    assert art.payload["hydroxyl_groups_gained"] == 2
+
+    oleanolic = screen_compound_medchem(
+        "oleanolic_acid",
+        "CC1(CCC2(CCC3(C(=CCC4C3(CCC5C4(CCC(C5(C)C)O)C)C)C2C1)C)C(=O)O)C",
+        chembl_id="CHEMBL168",
+        allow_network=False,
+    )
+    assert oleanolic["pains_alert_count"] == 0
+    assert oleanolic["chembl_bioactivity"] is not None
+    assert oleanolic["chembl_bioactivity"]["max_pchembl"] >= 8.0
+
+    loturine = screen_compound_medchem(
+        "loturine",
+        "CC1=NC=CC2=C1NC3=CC=CC=C23",
+        chembl_id="CHEMBL12014",
+        allow_network=False,
+    )
+    assert loturine["medchem_grade"] == "CLEAN_LEAD"
+    assert loturine["pains_alert_count"] == 0
+    assert loturine["chembl_bioactivity"] is not None
+    assert loturine["chembl_bioactivity"]["max_pchembl"] >= 7.5
+
+
 def test_fisher_exact_enrichment_pvalue() -> None:
     """Strongly co-occurring herb pair yields tiny p-value; independent expectation does not."""
     p_enriched = fisher_exact_enrichment_pvalue(n_total=20000, count_a=50, count_b=40, count_ab=10)
@@ -148,15 +186,16 @@ def test_delta_t_curve_fit_handles_sparse_store(tmp_path: Path) -> None:
 def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 16
-    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 200
-    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 2
-    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 5
+    assert len(mining["minimal_synergistic_cocktails"]) >= 20
+    assert mining["corpus_mining"]["total_text_units_scanned"] >= 45000
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 350
+    assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 3
+    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 3
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 32
+        assert p2["formulations_admitted"] == 40
         assert p2["exit_gate_passed"] is True
 
         ledger_out = build_and_persist_discovery_ledger(
@@ -165,7 +204,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             mining_report=mining,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 34
+        assert ledger_out["total_discoveries"] >= 42
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -175,7 +214,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 15
+        assert len(tier1) >= 20
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
@@ -184,7 +223,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
                 {
                     "discovery_id": "bad_tier_entry",
                     "claim_id": None,
-                    "wave": "Wave 4",
+                    "wave": "Wave 5",
                     "engine": "B1",
                     "title": "Invalid tier test",
                     "value_tier": "INVALID_TIER",
