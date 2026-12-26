@@ -2,9 +2,9 @@
 
 - **Claim ID:** `b1_dossier_12_rasna_saptaka_kvatha` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *rāsnā-guḍūcī-guggulu-kvātha* (Kvātha (Anti-Inflammatory Decoction with Multi-Taxon Disambiguation))
-- **Composite Discovery Score:** `0.7858`
+- **Composite Discovery Score:** `0.8104`
 - **Species Uncertainty Bounds:** `[0.15, 0.5]` (Entropies: `{'rāsnā': 1.4406, 'guḍūcī': -0.0, 'śuṇṭhī': -0.0, 'guggulu': 0.7602}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `d3a52c0ef0136e01774360f784522a7bd87d503a285620b3b9d2b6934a3cdb74`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `37d4772fc4071732e8c661928c62bea830f1db4c5e05d4b85d8cc7377393c025`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Bhāvaprakāśa (Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#164) & Śārṅgadharasaṃhitā Madhyama 2 (`BhPr 6.2.164 / Bhāvaprakāśa-0000-BhPr, 6, 2-1917.conllu#164`)
@@ -13,10 +13,12 @@
 ## Mechanistic Synthesis
 Preserves the famous 3-way pan-Indian Rāsnā species controversy (0.50 Pluchea lanceolata North / 0.35 Alpinia galanga Kerala / 0.15 Vanda tessellata East, H = 1.44 bits) alongside Guggulu (0.78/0.22), revealing chemotaxonomic convergence: quercetin, galangin, and luteolin across ALL three regional Rāsnā taxa target NFKB1/PTGS2/IL6/MAPK14.
 
-## Target & PPI Summary
+## Target, PPI & Medicinal Chemistry Triage
 - **Unique Human Targets (13):** ACHE, AKT1, IL6, LDLR, MAPK14, NFKB1, NR1H4, PRKAA1, PTGS2, SOD1, STAT3, TNF, TRPV1
 - **High-Confidence PPI Edges:** 20
 - **Mean RDKit QED:** 0.5852
+- **RDKit PAINS-Free Ratio:** `75%` (Clean Leads: `beta_sitosterol, galangin, berberine, magnoflorine, 6-gingerol, guggulsterone` | PAINS Watch: `quercetin, luteolin`)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** guggulsterone (`CHEMBL410683`) — `pChEMBL 8.62` (IC50 ≈ 2.4 nM on Nuclear receptor NR1I2 (PXR) & Mineralocorticoid receptor)
 - **RDKit Śodhana Chemical Detoxification Verified:** False
 
 ## Recommended Wet-Lab Ablation Controls

@@ -1,12 +1,13 @@
-"""Wave 2 Corpus Co-Occurrence Miner & Minimal Synergistic Cocktail Optimizer.
+"""Wave 2 + Wave 3 Empirical Corpus Co-Occurrence Miner, Statistical FDR Engine & Minimal Cocktail Optimizer.
 
 Empirically scans all downloaded DCS CoNLL-U Sanskrit medical/alchemical corpora
-(65+ files across 13 classical treatises) and GRETIL HTML witnesses to discover:
-1. High-PMI herb–herb co-occurrences with verbatim witness sentences
-2. Vessel × herb (loha, tāmra, mṛt, kāṃsya) & Anupāna × herb (ghṛta, madhu, godugdha, gomūtra) matrices
-3. Toxic dravya × Śodhana processing context frequencies
-4. Minimal Synergistic Cocktail Ablation: identifies the smallest 2- or 3-herb sub-cocktail
-   retaining >= 85% of a full classical formulation's STRING PPI target coverage & inter-herb lift.
+(169+ files across 13 classical treatises, ~35,000+ parsed text units) and GRETIL HTML witnesses:
+1. High-PMI herb–herb co-occurrences with exact one-sided Fisher/hypergeometric p-values
+   and Benjamini–Hochberg FDR q-values + verbatim Sanskrit witness citations.
+2. Vessel × herb (loha, tāmra, mṛt, kāṃsya) & Anupāna × herb (ghṛta, madhu, godugdha, gomūtra) matrices.
+3. Toxic dravya × Śodhana processing context frequencies.
+4. Minimal Synergistic Cocktail Ablation across 14+ multi-herb classical formulations retaining >= 85%
+   of STRING PPI target coverage and quantifying cross-herb synergy edge lift.
 """
 
 from __future__ import annotations
@@ -29,8 +30,8 @@ from verifiers.chemo.nighantu_db import (
 RAW_DIR = Path(__file__).resolve().parents[1] / "corpora" / "bundles" / "raw"
 DCS_DIR = RAW_DIR / "dcs"
 
-# Unambiguous classical botanical stems/synonyms (IAST lowercase), excluding generic homonyms
-# (e.g., 'akṣa', 'viṣa', 'pura', 'yuktā', 'vahni', 'ariṣṭa', 'pīta') to prevent false positives.
+# Unambiguous classical botanical stems/synonyms (IAST lowercase) across 35 Nighaṇṭu dravyas,
+# excluding generic Sanskrit homonyms to prevent substring false positives.
 DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "haridra": ("haridrā", "niśā", "rajanī"),
     "daruharidra": ("dāruharidrā", "dārvī", "rasāñjana"),
@@ -58,6 +59,15 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "tulasi": ("tulasī", "surasā"),
     "citraka": ("citraka", "agnika", "dahana"),
     "bakuci": ("bākucī", "avalguja", "somarājī"),
+    "arjuna": ("arjuna", "kakubha"),
+    "kutaja": ("kuṭaja", "vatsaka", "indrayava"),
+    "kalamegha": ("kālamegha", "bhūnimba", "kirātatikta"),
+    "goksura": ("gokṣura", "śvadaṃṣṭrā", "trikaṇṭaka"),
+    "bala": ("balā", "atibalā", "mahābalā", "vātyāl"),
+    "sigru": ("śigru", "śobhāñjana"),
+    "dhattura": ("dhattūra", "unmatta", "kanakaphala"),
+    "satavari": ("śatāvarī", "abhīru"),
+    "vidari": ("vidārī", "kṣīravidārī"),
 }
 
 ANUPANA_LEXICON: dict[str, tuple[str, ...]] = {
@@ -90,6 +100,45 @@ SHODHANA_LEXICON: tuple[str, ...] = (
 )
 
 
+def _log_choose(n: int, k: int) -> float:
+    if k < 0 or k > n:
+        return float("-inf")
+    return math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
+
+
+def fisher_exact_enrichment_pvalue(n_total: int, count_a: int, count_b: int, count_ab: int) -> float:
+    """Exact one-sided hypergeometric (Fisher exact) p-value for co-occurrence enrichment P(X >= count_ab)."""
+    if count_ab <= 0 or n_total <= 0:
+        return 1.0
+    max_k = min(count_a, count_b)
+    denom = _log_choose(n_total, count_b)
+    p_sum = 0.0
+    for k in range(count_ab, max_k + 1):
+        rem = count_b - k
+        if rem > n_total - count_a:
+            continue
+        log_p = _log_choose(count_a, k) + _log_choose(n_total - count_a, rem) - denom
+        p_sum += math.exp(log_p)
+    return min(1.0, max(1e-300, p_sum))
+
+
+def _benjamini_hochberg_fdr(p_values: list[float]) -> list[float]:
+    """Compute Benjamini–Hochberg FDR-adjusted q-values preserving original order."""
+    m = len(p_values)
+    if m == 0:
+        return []
+    indexed = sorted(enumerate(p_values), key=lambda x: x[1])
+    q_vals = [1.0] * m
+    running_min = 1.0
+    for rank_idx in range(m - 1, -1, -1):
+        orig_idx, p = indexed[rank_idx]
+        rank = rank_idx + 1
+        q = min(running_min, (p * m) / rank)
+        running_min = q
+        q_vals[orig_idx] = min(1.0, q)
+    return q_vals
+
+
 def _extract_present_keys(
     text_lower: str,
     lexicon: dict[str, tuple[str, ...]],
@@ -97,13 +146,15 @@ def _extract_present_keys(
     mask_madhu_compounds: bool = False,
 ) -> list[str]:
     cleaned = text_lower
-    # Prevent 'śvāsa'/'śvāsā'/'nivāsa'/'upavāsa' from falsely matching 'vāsā'
-    for excl_v in ("śvāsā", "śvāsa", "nivāsā", "nivāsa", "upavāsā", "upavāsa", "prāvās"):
-        cleaned = cleaned.replace(excl_v, " ")
+    # Mask known non-botanical substrings colliding with short herb stems
+    for excl in (
+        "śvāsā", "śvāsa", "nivāsā", "nivāsa", "upavāsā", "upavāsa", "prāvās",
+        "abalā", "sabalā", "prabalā", "durbalā", "bālā", "bālak", "śabalā",
+    ):
+        cleaned = cleaned.replace(excl, " ")
     if mask_madhu_compounds:
-        # Prevent 'yaṣṭimadhu' / 'madhuyaṣṭī' / 'madhuka' / 'madhura' from falsely triggering honey ('madhu')
-        for excl in ("yaṣṭimadhu", "madhuyaṣṭī", "yaṣṭīmadhu", "madhura", "madhuka", "madhūka"):
-            cleaned = cleaned.replace(excl, " ")
+        for excl_m in ("yaṣṭimadhu", "madhuyaṣṭī", "yaṣṭīmadhu", "madhura", "madhuka", "madhūka"):
+            cleaned = cleaned.replace(excl_m, " ")
     found: list[str] = []
     for key, forms in lexicon.items():
         if any(f in cleaned for f in forms):
@@ -115,7 +166,7 @@ def mine_corpora(
     dcs_dir: Path = DCS_DIR,
     raw_dir: Path = RAW_DIR,
 ) -> dict[str, Any]:
-    """Scan all DCS CoNLL-U files and GRETIL medical/rasashastra HTML witnesses."""
+    """Scan all DCS CoNLL-U files and GRETIL medical/rasashastra witnesses with exact FDR statistics."""
     total_units = 0
     corpus_unit_counts: Counter[str] = Counter()
     herb_counts: Counter[str] = Counter()
@@ -154,7 +205,7 @@ def mine_corpora(
                 if len(pair_witnesses[pair]) < 2:
                     pair_witnesses[pair].append({"corpus": corpus_name, "ref": ref, "text": text[:220]})
 
-    # 1. Scan all DCS CoNLL-U files (skip Sūryasiddhānta astronomical text)
+    # 1. Scan all DCS CoNLL-U files (skip Sūryasiddhānta astronomical treatise)
     if dcs_dir.exists():
         for folder in sorted(dcs_dir.iterdir()):
             if not folder.is_dir() or "Sūryasiddhānta" in folder.name:
@@ -170,26 +221,36 @@ def mine_corpora(
             for v in parse_gretil_html_verses(gpath):
                 _process_unit(f"GRETIL:{gretil_name}", v.verse_id, v.cleaned_iast)
 
-    # Compute Pointwise Mutual Information (PMI) for co-occurring herb pairs (min support >= 3)
-    top_pairs: list[dict[str, Any]] = []
+    # Compute PMI + Exact Fisher Hypergeometric p-values + Benjamini-Hochberg FDR q-values
+    raw_pairs: list[dict[str, Any]] = []
     denom = max(total_units, 1)
-    for (h1, h2), cnt in pair_counts.most_common(40):
-        if cnt < 2:
+    for (h1, h2), cnt in pair_counts.items():
+        if cnt < 3:
             continue
+        c1, c2 = herb_counts[h1], herb_counts[h2]
         p_xy = cnt / denom
-        p_x = herb_counts[h1] / denom
-        p_y = herb_counts[h2] / denom
+        p_x = c1 / denom
+        p_y = c2 / denom
         pmi = math.log2(p_xy / (p_x * p_y)) if (p_x > 0 and p_y > 0) else 0.0
-        top_pairs.append(
+        p_val = fisher_exact_enrichment_pvalue(denom, c1, c2, cnt)
+        raw_pairs.append(
             {
                 "herb_a": h1,
                 "herb_b": h2,
                 "cooccurrence_count": cnt,
                 "pmi_bits": round(pmi, 3),
+                "fisher_p_value": p_val,
                 "witnesses": pair_witnesses[(h1, h2)],
             }
         )
-    top_pairs.sort(key=lambda x: (-x["cooccurrence_count"], -x["pmi_bits"]))
+
+    q_vals = _benjamini_hochberg_fdr([p["fisher_p_value"] for p in raw_pairs])
+    for item, q in zip(raw_pairs, q_vals, strict=False):
+        item["fdr_q_value"] = q
+        item["statistically_significant_fdr01"] = q < 0.01
+
+    raw_pairs.sort(key=lambda x: (x["fdr_q_value"], -x["cooccurrence_count"], -x["pmi_bits"]))
+    fdr_sig_count = sum(1 for x in raw_pairs if x["statistically_significant_fdr01"])
 
     top_anupana = [
         {"herb": h, "anupana": a, "count": c}
@@ -207,8 +268,10 @@ def mine_corpora(
     return {
         "total_text_units_scanned": total_units,
         "corpora_scanned": dict(corpus_unit_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(26)],
-        "top_herb_pairs": top_pairs[:25],
+        "tested_herb_pairs_min3": len(raw_pairs),
+        "fdr_01_significant_pairs": fdr_sig_count,
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(35)],
+        "top_herb_pairs": raw_pairs[:30],
         "top_anupana_associations": top_anupana,
         "top_vessel_associations": top_vessels,
         "top_shodhana_contexts": top_shodhana,
@@ -240,10 +303,7 @@ def optimize_minimal_cocktail(
     herb_terms: list[str],
     coverage_threshold: float = 0.85,
 ) -> dict[str, Any]:
-    """Find the smallest herb subset retaining >= coverage_threshold of full formulation PPI targets.
-
-    Quantifies cross-herb PPI synergy lift = E(union) - max(E(single_herb)) and reduction ratio.
-    """
+    """Find the smallest herb subset retaining >= coverage_threshold of full formulation PPI targets."""
     herb_targets = {h: _targets_for_herb(h) for h in herb_terms}
     full_targets: set[str] = set().union(*herb_targets.values()) if herb_targets else set()
     full_edges = _ppi_edges_for_targets(full_targets)
@@ -253,6 +313,7 @@ def optimize_minimal_cocktail(
             "formulation": formulation_name,
             "full_herbs": herb_terms,
             "minimal_cocktail": herb_terms,
+            "herb_reduction_pct": 0.0,
             "target_coverage_ratio": 0.0,
             "full_target_count": 0,
             "minimal_target_count": 0,
@@ -297,10 +358,9 @@ def optimize_minimal_cocktail(
 
 
 def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) -> dict[str, Any]:
-    """Execute full corpus mining + minimal synergistic cocktail optimization across Wave 2 portfolios."""
+    """Execute full 169-file FDR corpus mining + minimal synergistic cocktail optimization."""
     mining = mine_corpora()
 
-    # Evaluate minimal synergistic cocktails across multi-herb classical formulations
     formulation_portfolios: list[tuple[str, list[str]]] = [
         ("Haridrā + Trikaṭu", ["haridra", "pippali", "marica", "sunthi"]),
         ("Medhya Rasāyana Quartet", ["sankhapuspi", "brahmi", "guduci", "yastimadhu"]),
@@ -310,15 +370,18 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Rāsnā-Śuṇṭhī-Guḍūcī-Guggulu", ["rasna", "sunthi", "guduci", "guggulu"]),
         ("Vāsā-Tulasī-Pippalī-Yaṣṭimadhu", ["vasa", "tulasi", "pippali", "yastimadhu"]),
         ("Niśāmalakī + Dāruharidrā", ["haridra", "amalaki", "daruharidra"]),
+        ("Kālamegha-Guḍūcī-Kaṭukī-Nimba", ["kalamegha", "guduci", "katuki", "nimba"]),
+        ("Gokṣurādi Guggulu", ["goksura", "guggulu", "haritaki", "bibhitaka", "amalaki", "pippali", "sunthi"]),
+        ("Śigru-Haridrā-Marica-Āmalakī", ["sigru", "haridra", "marica", "amalaki"]),
+        ("Śatāvarī-Aśvagandhā-Vidārī-Balā", ["satavari", "asvagandha", "vidari", "bala"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)
         for name, herbs in formulation_portfolios
     ]
 
-    # Also score top corpus-mined pairs that map to Nighaṇṭu phytochemicals for novel dyad synergy
     mined_dyad_synergies: list[dict[str, Any]] = []
-    for pair in mining["top_herb_pairs"][:15]:
+    for pair in mining["top_herb_pairs"][:20]:
         ha, hb = pair["herb_a"], pair["herb_b"]
         if ha in NIGHANTU_SEED_RESOLUTIONS and hb in NIGHANTU_SEED_RESOLUTIONS:
             opt = optimize_minimal_cocktail(f"{ha} + {hb}", [ha, hb], coverage_threshold=0.85)
@@ -328,18 +391,19 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
                     "herb_b": hb,
                     "corpus_cooccurrences": pair["cooccurrence_count"],
                     "pmi_bits": pair["pmi_bits"],
+                    "fdr_q_value": pair["fdr_q_value"],
                     "combined_targets": opt["full_target_count"],
                     "ppi_edges": opt["full_ppi_edges"],
                     "synergy_edge_lift": opt["cross_herb_synergy_edge_lift"],
                     "sample_witness": pair["witnesses"][0] if pair["witnesses"] else None,
                 }
             )
-    mined_dyad_synergies.sort(key=lambda x: (-x["synergy_edge_lift"], -x["corpus_cooccurrences"]))
+    mined_dyad_synergies.sort(key=lambda x: (-x["synergy_edge_lift"], x["fdr_q_value"]))
 
     report = {
         "corpus_mining": mining,
         "minimal_synergistic_cocktails": cocktails,
-        "top_mined_synergistic_dyads": mined_dyad_synergies[:12],
+        "top_mined_synergistic_dyads": mined_dyad_synergies[:15],
     }
 
     if output_dir is not None:

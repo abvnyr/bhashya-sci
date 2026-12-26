@@ -1,10 +1,10 @@
-# Lab Validation Dossier #9: Niśāmalakī + Dāruharidrā Kvātha — Chemotaxonomic Convergence on Berberine/AMPK (PRKAA1)
+# Lab Validation Dossier #18: Niśāmalakī + Dāruharidrā Kvātha — Chemotaxonomic Convergence on Berberine/AMPK (PRKAA1)
 
 - **Claim ID:** `b1_dossier_02_nisamalaki_daruharidra_berberine` (`B1` / `MINIMAL_SYNERGY`)
 - **Formulation:** *niśāmalakī-dāruharidrā-kvātha* (Kvātha (Quarter-Reduced Aqueous Decoction))
-- **Composite Discovery Score:** `0.8007`
+- **Composite Discovery Score:** `0.7901`
 - **Species Uncertainty Bounds:** `[0.35, 0.65]` (Entropies: `{'haridrā': -0.0, 'āmalakī': -0.0, 'dāruharidrā': 0.9341}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `ca70bb48edcf280752bf70dc64410c88d96046fb8b952499708232ab91a6f4c1`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `d2d58a97e3420d2059d342750f28e855f6abb69c1603a44e48999b48050bc322`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26) & Bhāvaprakāśa Nighaṇṭu (`AH Ci 12.5 / Prameha Cikitsā`)
@@ -13,10 +13,12 @@
 ## Mechanistic Synthesis
 Despite regional botanical drift of Dāruharidrā (0.65 Berberis aristata Himalayan vs 0.35 Coscinium fenestratum Kerala), BOTH candidate taxa converge chemically on berberine (PRKAA1/LDLR), synergizing with curcumin and ellagic/gallic acids on NFKB1/PTGS2/STAT3.
 
-## Target & PPI Summary
+## Target, PPI & Medicinal Chemistry Triage
 - **Unique Human Targets (8):** LDLR, MAPK14, NFKB1, PRKAA1, PTGS2, SOD1, STAT3, TNF
 - **High-Confidence PPI Edges:** 9
 - **Mean RDKit QED:** 0.5284
+- **RDKit PAINS-Free Ratio:** `60%` (Clean Leads: `curcumin, demethoxycurcumin, berberine` | PAINS Watch: `gallic_acid, ellagic_acid`)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** ellagic_acid (`CHEMBL6246`) — `pChEMBL 7.85` (Potency ≈ 14.13 nM on DNA repair nuclease/redox regulator APEX1)
 - **RDKit Śodhana Chemical Detoxification Verified:** False
 
 ## Recommended Wet-Lab Ablation Controls

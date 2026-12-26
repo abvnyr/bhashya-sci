@@ -1,10 +1,10 @@
-# Lab Validation Dossier #11: Brāhmī Ghṛta Snehapāka — Lipid-Phase Neurotrophic Extraction Under Preserved Species Uncertainty
+# Lab Validation Dossier #19: Brāhmī Ghṛta Snehapāka — Lipid-Phase Neurotrophic Extraction Under Preserved Species Uncertainty
 
 - **Claim ID:** `b1_dossier_05_brahmi_ghrta_snehapaka` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *brāhmī-ghṛta* (Ghṛta (Snehapāka Lipid Infusion))
-- **Composite Discovery Score:** `0.7889`
+- **Composite Discovery Score:** `0.7885`
 - **Species Uncertainty Bounds:** `[0.4, 0.6]` (Entropies: `{'brāhmī': 0.971, 'pippalī': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `3f586ac9141b6671f6c13380687b05c17264c360c5597e0df89b877affbed974`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `1b9ff446238d760006951145dbe366d15b30b149ecae6ab00a6905a3ab86fcbf`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā (Aṣṭāṅgahṛdayasaṃhitā-0000-AHS, Sū., 1-276.conllu#26) (`AH Uttarasthāna 6.23`)
@@ -13,10 +13,12 @@
 ## Mechanistic Synthesis
 Mild-heat Snehapāka transfers lipophilic saponins/triterpenes from Brāhmī (retaining 0.60 Bacopa monnieri / 0.40 Centella asiatica Nighaṇṭu distribution, H=0.971 bits) into ghṛta lipid phase targeting BDNF/ACHE/GRIN1/SOD1.
 
-## Target & PPI Summary
+## Target, PPI & Medicinal Chemistry Triage
 - **Unique Human Targets (12):** ABCB1, ACHE, BDNF, COL1A1, CYP3A4, GRIN1, GSTP1, NFKB1, SOD1, STAT3, TRPV1, UGT1A1
 - **High-Confidence PPI Edges:** 6
 - **Mean RDKit QED:** 0.6322
+- **RDKit PAINS-Free Ratio:** `100%` (Clean Leads: `bacoside_a3_aglycone_jujubogenin, asiatic_acid, piperine, piperlongumine` | PAINS Watch: `None (100% PAINS-Clean)`)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** piperine (`CHEMBL43185`) — `pChEMBL 6.32` (IC50 ≈ 479.0 nM on Monoamine oxidase B (MAOB) & DHODH)
 - **RDKit Śodhana Chemical Detoxification Verified:** False
 
 ## Recommended Wet-Lab Ablation Controls

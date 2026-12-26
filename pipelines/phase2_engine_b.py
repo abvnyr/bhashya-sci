@@ -15,6 +15,7 @@ from agents import BranchingOrchestrator, OrchestratorRunResult, RawPassageInput
 from corpora.ingest.parsers import parse_dcs_conllu
 from graph import KnowledgeGraphStore
 from pipelines.wave2_engine_b import build_wave2_formulations
+from pipelines.wave3_engine_b import build_wave3_formulations
 from schemas.pharmacology import (
     ProcessOperation,
     ProtocolEdge,
@@ -531,7 +532,7 @@ def build_phase2_formulations() -> list[dict[str, Any]]:
                 ),
             ),
         },
-    ] + build_wave2_formulations(_extract_dcs_quote)
+    ] + build_wave2_formulations(_extract_dcs_quote) + build_wave3_formulations(_extract_dcs_quote)
 
 
 def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, Any]) -> dict[str, Any]:
@@ -549,21 +550,28 @@ def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, An
     bounds = net_payload.get("uncertainty_bounds", [0.0, 1.0])
     entropies = net_payload.get("species_entropies_bits", {})
     descriptors = net_payload.get("sample_descriptors", [])
+    medchem = net_payload.get("medchem_triage", {})
 
     avg_qed = (
         sum(float(d.get("qed", 0.5)) for d in descriptors) / len(descriptors)
         if descriptors
         else 0.5
     )
+    pains_free_ratio = float(medchem.get("pains_free_ratio", 1.0))
+    max_pchembl = float(medchem.get("max_pchembl", 0.0))
+    chembl_norm = min(1.0, max(0.0, (max_pchembl - 4.5) / 4.5)) if max_pchembl > 0 else 0.0
     hydrolysis_bonus = 0.20 if (hyd_payload and hyd_payload.get("hydrolysis_confirmed")) else 0.0
-    # Composite score balances target convergence, PPI density, drug-likeness, botanical certainty, & hydrolysis verification
+    # Composite score balances target convergence, PPI density, drug-likeness, PAINS-clean medchem,
+    # live ChEMBL potency, botanical certainty, & hydrolysis verification
     certainty_mid = 0.5 * (float(bounds[0]) + float(bounds[1]))
     composite = round(
-        0.30 * min(1.0, len(unique_targets) / 8.0)
-        + 0.25 * min(1.0, ppi_edges / 8.0)
-        + 0.20 * avg_qed
-        + 0.15 * certainty_mid
-        + 0.10 * (1.0 if meta["requires_shodhana"] or meta["hypothesis_type"] == "ANUPANA_BIOAVAILABILITY" else 0.7)
+        0.26 * min(1.0, len(unique_targets) / 8.0)
+        + 0.22 * min(1.0, ppi_edges / 8.0)
+        + 0.16 * avg_qed
+        + 0.10 * pains_free_ratio
+        + 0.08 * chembl_norm
+        + 0.10 * certainty_mid
+        + 0.08 * (1.0 if meta["requires_shodhana"] or meta["hypothesis_type"] == "ANUPANA_BIOAVAILABILITY" else 0.7)
         + hydrolysis_bonus,
         4,
     )
@@ -578,6 +586,13 @@ def _score_dossier(claim_id: str, store: KnowledgeGraphStore, meta: dict[str, An
         "unique_targets": unique_targets,
         "ppi_edge_count": ppi_edges,
         "avg_qed": round(avg_qed, 4),
+        "pains_free_ratio": round(pains_free_ratio, 4),
+        "clean_lead_compounds": medchem.get("clean_lead_compounds", []),
+        "pains_flagged_compounds": medchem.get("pains_flagged_compounds", []),
+        "bbb_permeant_compounds": medchem.get("bbb_permeant_compounds", []),
+        "total_chembl_human_hits_gte5": int(medchem.get("total_chembl_human_hits_gte5", 0)),
+        "max_pchembl": round(max_pchembl, 2),
+        "top_chembl_evidence": medchem.get("top_chembl_evidence"),
         "species_uncertainty_bounds": bounds,
         "species_entropies_bits": entropies,
         "shodhana_hydrolysis_verified": bool(hyd_payload and hyd_payload.get("hydrolysis_confirmed")),
@@ -662,6 +677,15 @@ def run_phase2_pipeline(
         ("edge_b1_panchakola_trikatu", "b1_dossier_14_panchakola_citraka_pippali", "b1_dossier_01_haridra_trikatu_ghrta", "SYNERGIZES_WITH"),
         ("edge_b2_bhallataka_vatsanabha", "b2_dossier_15_bhallataka_shodhana", "b2_dossier_07_vatsanabha_shodhana", "DETOXIFIES"),
         ("edge_b2_gunja_kupilu", "b2_dossier_16_gunja_shodhana", "b2_dossier_08_kupilu_shodhana", "DETOXIFIES"),
+        # Wave 3 pharmacology edges
+        ("edge_b1_arjuna_triphala", "b1_dossier_17_arjuna_ksirapaka", "b1_dossier_03_triphala_kvatha_polyphenol", "SHARES_TARGET_PATHWAY"),
+        ("edge_b1_kutaja_tikta", "b1_dossier_18_kutaja_kalamegha_tikta", "b1_dossier_19_bhunimba_nimba_katuki_tikta", "SYNERGIZES_WITH"),
+        ("edge_b1_tikta_arogyavardhini", "b1_dossier_19_bhunimba_nimba_katuki_tikta", "b1_dossier_10_arogyavardhini_katuki_nimba", "SHARES_TARGET_PATHWAY"),
+        ("edge_b1_goksuradi_triphala_guggulu", "b1_dossier_20_goksuradi_guggulu", "b1_dossier_09_triphala_guggulu", "SYNERGIZES_WITH"),
+        ("edge_b1_bala_rasayana", "b1_dossier_21_bala_taila_snehapaka", "b1_dossier_24_satavari_asvagandha_vidari_rasayana", "DISAMBIGUATES"),
+        ("edge_b1_sigru_haridra", "b1_dossier_22_sigru_haridra_marica_nrf2", "b1_dossier_01_haridra_trikatu_ghrta", "SYNERGIZES_WITH"),
+        ("edge_b2_dhattura_vatsanabha", "b2_dossier_23_dhattura_shodhana", "b2_dossier_07_vatsanabha_shodhana", "DETOXIFIES"),
+        ("edge_b1_satavari_asvagandha", "b1_dossier_24_satavari_asvagandha_vidari_rasayana", "b1_dossier_04_asvagandharista_sandhana", "SYNERGIZES_WITH"),
     ]
     for eid, src, tgt, rel in pharma_edges:
         if src in admitted and tgt in admitted:
@@ -669,10 +693,10 @@ def run_phase2_pipeline(
 
     ranked = sorted(dossiers, key=lambda d: -d["composite_discovery_score"])
     return {
-        "phase": "Phase 2 + Wave 2: Engine B Discovery & Minimal-Cocktail Suite",
+        "phase": "Phase 2 + Wave 2/3: Engine B Discovery, PAINS/ChEMBL Triage & Minimal-Cocktail Suite",
         "formulations_attempted": len(results),
         "formulations_admitted": len(ranked),
-        "exit_gate_passed": len(ranked) >= 14,
+        "exit_gate_passed": len(ranked) >= 22,
         "ranked_dossiers": ranked,
         "results": results,
     }

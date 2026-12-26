@@ -12,6 +12,7 @@ from rdkit.Chem import QED, Crippen, Descriptors, rdMolDescriptors
 from schemas.pharmacology import ProtocolGraph
 from schemas.provenance import VerifierArtifact, VerifierKind, VerifierStatus, sha256_canonical
 from verifiers.chemo.connectors import IMPPATConnector, StringPPIConnector
+from verifiers.chemo.medchem import summarize_formulation_medchem
 
 # SMARTS patterns for carboxylate esters & carboxylic acids (Śodhana hydrolysis & decarboxylation)
 _ESTER_SMARTS = Chem.MolFromSmarts("[#6][CX3](=O)[OX2H0][#6]")
@@ -159,6 +160,7 @@ class ChemoVerifier:
         graph = nx.DiGraph()
         target_weights: dict[str, float] = {}
         compound_descriptors: list[dict[str, Any]] = []
+        raw_compounds_for_medchem: list[dict[str, Any]] = []
         species_entropies: dict[str, float] = {}
 
         for sr in protocol.species_resolutions:
@@ -173,6 +175,7 @@ class ChemoVerifier:
 
                 phytos = self.imppat.get_phytochemicals_for_species(cand.scientific_name)
                 for p in phytos:
+                    raw_compounds_for_medchem.append(p)
                     desc = self.analyze_molecule(p["compound_name"], p["smiles"])
                     desc["source_species"] = cand.scientific_name
                     desc["propagated_probability"] = cand.probability
@@ -200,6 +203,10 @@ class ChemoVerifier:
                 score=edge["score"],
             )
 
+        medchem_triage = summarize_formulation_medchem(
+            raw_compounds_for_medchem, allow_network=allow_network_ppi
+        )
+
         # Compute uncertainty bounds from worst-case vs best-case botanical candidate weights
         top_probs = [sr.candidates[0].probability for sr in protocol.species_resolutions]
         min_probs = [sr.candidates[-1].probability for sr in protocol.species_resolutions]
@@ -220,12 +227,15 @@ class ChemoVerifier:
             "ppi_edges": ppi_edges,
             "species_entropies_bits": species_entropies,
             "uncertainty_bounds": [uncertainty_low, uncertainty_high],
+            "medchem_triage": medchem_triage,
             "sample_descriptors": compound_descriptors[:6],
         }
         summary = (
             f"Chemo network verified for '{protocol.formulation_name_iast}': "
             f"{len(compound_descriptors)} RDKit-valid phytochemical links, "
             f"{len(all_targets)} targets, {len(ppi_edges)} PPI edges, "
+            f"PAINS-free={medchem_triage['pains_free_ratio']:.0%}, "
+            f"max pChEMBL={medchem_triage['max_pchembl']}, "
             f"uncertainty=[{uncertainty_low}, {uncertainty_high}]."
             if passed
             else f"Chemo network produced insufficient compound/target grounding for '{protocol.formulation_name_iast}'."

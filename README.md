@@ -19,12 +19,15 @@ A self-branching, adversarially verified multi-agent research platform that trea
 
 ```bash
 uv sync --extra dev
-uv run pytest
+uv run python -m pipelines.run_all
+uv run pytest -v
 ```
 
-## Documentation
+## Documentation & Living Outputs
 
+- [Discovery & Value Ledger](ledger/DISCOVERY_LEDGER.md) (`ledger/discoveries.json` — 94 scored discoveries across 4 value tiers)
+- [Project Status & Wave 3 Scoreboard](PROJECT_STATUS.md)
+- [Interactive Provenance Explorer](ui/provenance_explorer.html)
 - [Architecture](docs/architecture.md)
 - [Epistemic Standards](docs/epistemic_standards.md)
 - [Corpus Licenses & Audit](docs/corpus_licenses.md)
-- [Project Status](PROJECT_STATUS.md)

@@ -48,15 +48,17 @@ def run_all_phases(
         assert phase2["exit_gate_passed"], f"Phase 2 exit gate failed: {phase2}"
 
         mining_report = run_corpus_mining_and_cocktail_optimization(EXPORTS_DIR / "corpus_mining")
+        delta_t_curve = phase1["delta_t_curve"]
         discovery_ledger = build_and_persist_discovery_ledger(
             store,
             ranked_dossiers=phase2["ranked_dossiers"],
             mining_report=mining_report,
+            delta_t_curve=delta_t_curve,
             ledger_dir=LEDGER_DIR,
         )
 
         watcher_plans = run_live_watcher_sweep(store, allow_network=allow_network)
-        bench_a = export_engine_a_benchmark(store)
+        bench_a = export_engine_a_benchmark(store, delta_t_curve=delta_t_curve)
         dossiers_b = export_engine_b_dossiers(store, phase2["ranked_dossiers"])
         ui_snapshot = build_ui_snapshot_data(
             store,
@@ -64,6 +66,7 @@ def run_all_phases(
             watcher_plans,
             discovery_ledger=discovery_ledger,
             mining_report=mining_report,
+            delta_t_curve=delta_t_curve,
         )
 
         snapshot_path = EXPORTS_DIR / "ui_snapshot.json"
@@ -79,9 +82,12 @@ def run_all_phases(
             "phase0_traps_rejected": phase0_traps["rejected_count"],
             "phase1_lean4_admitted": phase1["lean4_derivations_admitted"],
             "phase1_de441_eclipses_admitted": phase1["de441_eclipses_admitted"],
+            "phase1_delta_t_r_squared": delta_t_curve.get("r_squared"),
+            "phase1_delta_t_c2_sec_per_cy2": (delta_t_curve.get("coefficients") or {}).get("c2_sec_per_cy2"),
             "phase2_formulations_admitted": phase2["formulations_admitted"],
             "phase2_top_dossier": phase2["ranked_dossiers"][0]["claim_id"] if phase2["ranked_dossiers"] else None,
             "corpus_units_mined": mining_report["corpus_mining"]["total_text_units_scanned"],
+            "corpus_fdr_01_significant_pairs": mining_report["corpus_mining"]["fdr_01_significant_pairs"],
             "minimal_cocktails_computed": len(mining_report["minimal_synergistic_cocktails"]),
             "ledger_total_discoveries": discovery_ledger["total_discoveries"],
             "ledger_mean_cvi": discovery_ledger["mean_composite_value_index"],

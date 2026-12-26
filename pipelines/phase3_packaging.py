@@ -17,6 +17,7 @@ from typing import Any
 from agents.watcher import ExternalLiteratureAlert, SynthesisWatcherAgent, WatcherTriggerPlan
 from evals import run_concordism_trap_eval
 from graph import KnowledgeGraphStore
+from verifiers.ephemeris.delta_t_analysis import fit_delta_t_curve_from_store
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 LEAN_PROJECT_SRC = REPO_ROOT / "verifiers" / "lean4" / "project"
@@ -70,6 +71,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "conessine Holarrhena HRH3",
+                max_results=2,
+                extra_keywords=["conessine", "Holarrhena", "HRH3"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "andrographolide Andrographis NFKB1",
+                max_results=2,
+                extra_keywords=["andrographolide", "Andrographis", "NFKB1"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -104,6 +119,8 @@ def run_live_watcher_sweep(
 def export_engine_a_benchmark(
     store: KnowledgeGraphStore,
     out_dir: Path = EXPORTS_DIR / "engine_a_lean4_benchmark",
+    *,
+    delta_t_curve: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Package standalone Engine A Lean 4 & NASA JPL DE441 academic benchmark release."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -162,6 +179,19 @@ def export_engine_a_benchmark(
             }
         )
 
+    dt_report = delta_t_curve or fit_delta_t_curve_from_store(store)
+    (out_dir / "delta_t_curve_analysis.json").write_text(
+        json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+    span_str = "346 CE – 1898 CE"
+    fit_line = ""
+    if dt_report.get("fit_available"):
+        y0, y1 = dt_report["year_span_ce"]
+        span_str = f"{int(y0)} CE – {int(y1)} CE"
+        c2 = dt_report["coefficients"]["c2_sec_per_cy2"]
+        fit_line = f"- **Empirical Secular $\\Delta T(t)$ Fit:** $c_2 = {c2:.3f}\\text{{ s/cy}}^2$, $R^2 = {dt_report['r_squared']:.6f}$, RMS $= {dt_report['rms_residual_sec']:.2f}\\text{{ s}}$ (see `delta_t_curve_analysis.json`)\n"
+
     manifest = {
         "benchmark_name": "bhashya-sci Engine A: Classical Indian Mathematics (Lean 4) & Historical Ephemerides (JPL DE441)",
         "generated_at": datetime.now(UTC).isoformat(),
@@ -169,6 +199,9 @@ def export_engine_a_benchmark(
         "ephemeris_kernel": "NASA JPL DE441 (de441_part-1.bsp)",
         "lean4_proof_count": len(a1_records),
         "de441_eclipse_count": len(a2_records),
+        "delta_t_curve": {
+            k: v for k, v in dt_report.items() if k != "points"
+        },
         "derivations": a1_records,
         "eclipses": a2_records,
     }
@@ -182,8 +215,8 @@ Generated: {manifest["generated_at"]}
 
 ## Summary
 - **Machine-Verified Lean 4 Derivations:** {len(a1_records)} (zero `sorry`, zero external axioms, Lean `v4.14.0`)
-- **NASA JPL DE441 Historical Indian Eclipses Verified:** {len(a2_records)} (496 CE – 1898 CE, with Morrison–Stephenson ΔT diagnostics)
-- **Provenance Standard:** Every entry carries an immutable SHA-256 provenance chain and `SIDDHANTA` *Pūrvapakṣa* clearance.
+- **NASA JPL DE441 Historical Indian Eclipses Verified:** {len(a2_records)} ({span_str}, with Morrison–Stephenson ΔT diagnostics)
+{fit_line}- **Provenance Standard:** Every entry carries an immutable SHA-256 provenance chain and `SIDDHANTA` *Pūrvapakṣa* clearance.
 
 ## Reproduce Lean 4 Verification
 ```bash
@@ -231,6 +264,17 @@ def export_engine_b_dossiers(
         }
         full_dossiers.append(dossier_obj)
 
+        pains_free_pct = float(d.get("pains_free_ratio", 1.0)) * 100.0
+        clean_leads = ", ".join(d.get("clean_lead_compounds") or []) or "None"
+        pains_flagged = ", ".join(d.get("pains_flagged_compounds") or []) or "None (100% PAINS-Clean)"
+        top_chembl = d.get("top_chembl_evidence")
+        chembl_line = (
+            f"{top_chembl['compound']} (`{top_chembl['chembl_id']}`) — "
+            f"`pChEMBL {top_chembl['max_pchembl']}` ({top_chembl['top_assay_type']} ≈ {top_chembl['estimated_nm']} nM on {top_chembl['top_target']})"
+            if top_chembl
+            else "No curated ChEMBL Homo sapiens pChEMBL >= 5.0 hit mapped yet"
+        )
+
         md = f"""# Lab Validation Dossier #{rank}: {d['title']}
 
 - **Claim ID:** `{d['claim_id']}` (`{d['engine']}` / `{d['hypothesis_type']}`)
@@ -246,10 +290,12 @@ def export_engine_b_dossiers(
 ## Mechanistic Synthesis
 {claim.synthesis_statement}
 
-## Target & PPI Summary
+## Target, PPI & Medicinal Chemistry Triage
 - **Unique Human Targets ({len(d['unique_targets'])}):** {', '.join(d['unique_targets'])}
 - **High-Confidence PPI Edges:** {d['ppi_edge_count']}
 - **Mean RDKit QED:** {d['avg_qed']}
+- **RDKit PAINS-Free Ratio:** `{pains_free_pct:.0f}%` (Clean Leads: `{clean_leads}` | PAINS Watch: `{pains_flagged}`)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** {chembl_line}
 - **RDKit Śodhana Chemical Detoxification Verified:** {d['shodhana_hydrolysis_verified']}
 
 ## Recommended Wet-Lab Ablation Controls
@@ -274,6 +320,7 @@ def build_ui_snapshot_data(
     *,
     discovery_ledger: dict[str, Any] | None = None,
     mining_report: dict[str, Any] | None = None,
+    delta_t_curve: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Assemble JSON snapshot payload embedded in the interactive Provenance Explorer UI."""
     trap_report = run_concordism_trap_eval()
@@ -328,6 +375,7 @@ def build_ui_snapshot_data(
         "ranked_dossiers": ranked_dossiers,
         "discovery_ledger": discovery_ledger or {"total_discoveries": 0, "discoveries": []},
         "corpus_mining": mining_report or {},
+        "delta_t_curve": delta_t_curve or {},
         "concordism_trap_eval": {
             "total_traps": trap_report["total_traps"],
             "rejected_count": trap_report["rejected_count"],

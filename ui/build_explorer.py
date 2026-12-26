@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.2 (Wave 2)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v0.3 (Wave 3)</span>
           <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">100% SIDDHANTA · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning Lean 4 proofs, NASA JPL DE441 ΔT eclipses, DCS/GRETIL co-occurrence mining, and RDKit/STRING lab dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning zero-axiom Lean 4 proofs, NASA JPL DE441 empirical ΔT(t) eclipses, BH-FDR DCS/GRETIL mining, and RDKit PAINS/ChEMBL + STRING lab dossiers.</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>
@@ -163,7 +163,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                   </label>
                   <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5">
                     Search
-                    <input id="ledger-filter-search" type="search" placeholder="FXR, Kuṭṭaka, Bhallātaka, minimal..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
+                    <input id="ledger-filter-search" type="search" placeholder="conessine, Cakravāla, Mādhava, Dhattūra..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
                   </label>
                 </div>
                 <span class="text-xs text-[var(--muted-foreground)]" id="ledger-count-label"></span>
@@ -197,7 +197,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               </section>
 
               <section class="space-y-2.5">
-                <h2 class="text-sm sm:text-base font-semibold" id="mining-heading">Empirical DCS/GRETIL Botanical Co-Occurrences (PMI)</h2>
+                <h2 class="text-sm sm:text-base font-semibold" id="mining-heading">Empirical DCS/GRETIL Botanical Co-Occurrences (BH-FDR)</h2>
                 <div tabindex="0" role="region" aria-labelledby="mining-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
                   <table class="responsive-grid text-xs">
                     <caption id="mining-caption" class="sr-only">Empirical Herb Pair Co-Occurrences</caption>
@@ -206,6 +206,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                         <th scope="col" class="p-2">Herb Pair</th>
                         <th scope="col" class="p-2">Count</th>
                         <th scope="col" class="p-2">PMI (bits)</th>
+                        <th scope="col" class="p-2">BH-FDR q</th>
                         <th scope="col" class="p-2">Primary Witness</th>
                       </tr>
                     </thead>
@@ -234,7 +235,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                 </label>
                 <label class="text-xs text-[var(--muted-foreground)] flex items-center gap-2">
                   Search
-                  <input id="filter-search" type="search" placeholder="Āryabhaṭa, Kurtakoti, curcumin..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
+                  <input id="filter-search" type="search" placeholder="Bhāskara, Cakravāla, Kuṭaja, Dhattūra..." class="bg-[var(--background)] border border-[var(--border)] rounded-md px-2.5 py-1.5 text-xs text-[var(--foreground)] w-52 sm:w-64" />
                 </label>
               </div>
               <span class="text-xs text-[var(--muted-foreground)]" id="claim-count-label"></span>
@@ -257,7 +258,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="lean4-cards"></div>
             </section>
             <section class="space-y-3">
-              <h2 class="text-base font-semibold" id="eclipse-heading">Engine A2 — Historical Indian Eclipses Verified on NASA JPL DE441 (496 CE – 1898 CE)</h2>
+              <h2 class="text-base font-semibold" id="eclipse-heading">Engine A2 — Historical Indian Eclipses Verified on NASA JPL DE441 (346 CE – 1898 CE)</h2>
+              <div id="delta-t-banner" class="bg-[var(--background)] border border-[var(--border)] rounded-lg p-3.5 text-xs space-y-1.5"></div>
               <div tabindex="0" role="region" aria-labelledby="eclipse-table-caption" class="table-wrapper border border-[var(--border)] rounded-lg">
                 <table class="responsive-grid text-xs">
                   <caption id="eclipse-table-caption" class="sr-only">NASA JPL DE441 Verified Historical Indian Eclipses</caption>
@@ -385,7 +387,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const ledgerEntries = ledgerData.discoveries || [];
     const byEng = DATA.analytics.claims_by_engine || {};
     const totalB = (byEng.B1 || 0) + (byEng.B2 || 0);
-    const totalUnits = DATA.corpus_mining?.corpus_mining?.total_text_units_scanned || 0;
+    const miningCore = DATA.corpus_mining?.corpus_mining || {};
+    const totalUnits = miningCore.total_text_units_scanned || 0;
+    const fdrSigPairs = miningCore.fdr_01_significant_pairs || 0;
+    const testedPairs = miningCore.tested_herb_pairs_min3 || 0;
+    const dtCurve = DATA.delta_t_curve || {};
+    const dtSpanLabel = dtCurve.fit_available
+      ? `${Math.floor(dtCurve.year_span_ce[0])}–${Math.floor(dtCurve.year_span_ce[1])} CE · R²=${dtCurve.r_squared.toFixed(4)}`
+      : "346–1898 CE (+ΔT)";
 
     document.getElementById("tab-ledger").textContent = `Discovery & Value Ledger (${ledgerEntries.length})`;
     document.getElementById("tab-overview").textContent = `Canonical Graph (${DATA.claims.length})`;
@@ -396,11 +405,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     const kpis = [
       { label: "Ledger Discoveries", value: ledgerEntries.length, sub: `Mean CVI ${ledgerData.mean_composite_value_index || 0}/100` },
-      { label: "Tier 1 High-IP", value: (ledgerData.count_by_tier || {}).TIER_1_HIGH_COMMERCIAL_IP || 0, sub: "Commercial / Patentable" },
+      { label: "Tier 1 High-IP", value: (ledgerData.count_by_tier || {}).TIER_1_HIGH_COMMERCIAL_IP || 0, sub: "PAINS-Clean & Process IP" },
       { label: "Lean 4 Proofs (A1)", value: byEng.A1 || 0, sub: "0 sorry / 0 axioms" },
-      { label: "DE441 Eclipses (A2)", value: byEng.A2 || 0, sub: "496–1898 CE (+ΔT)" },
-      { label: "Pharma Dossiers (B)", value: totalB, sub: "RDKit + STRING PPI" },
-      { label: "Sanskrit Units Mined", value: totalUnits.toLocaleString(), sub: "65 DCS + GRETIL texts" },
+      { label: "DE441 Eclipses (A2)", value: byEng.A2 || 0, sub: dtSpanLabel },
+      { label: "Pharma Dossiers (B)", value: totalB, sub: "RDKit PAINS + ChEMBL" },
+      { label: "Sanskrit Units Mined", value: totalUnits.toLocaleString(), sub: `${fdrSigPairs}/${testedPairs} pairs q < 0.01` },
     ];
     document.getElementById("kpi-strip").innerHTML = kpis.map(k => `
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1">
@@ -412,10 +421,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     // Panel 0: Discovery & Value Ledger
     const tierDefs = [
-      { key: "TIER_1_HIGH_COMMERCIAL_IP", label: "Tier 1 · High Commercial IP", desc: "Minimal cocktails, Śodhana process/QC IP, bioenhancement" },
-      { key: "TIER_2_TRANSLATIONAL_BIOTECH", label: "Tier 2 · Translational Biotech", desc: "Multi-target leads, regional chemotaxonomy, PMI atlas" },
+      { key: "TIER_1_HIGH_COMMERCIAL_IP", label: "Tier 1 · High Commercial IP", desc: "PAINS-clean leads, minimal cocktails, Śodhana process/QC IP" },
+      { key: "TIER_2_TRANSLATIONAL_BIOTECH", label: "Tier 2 · Translational Biotech", desc: "Multi-target leads, regional chemotaxonomy, BH-FDR atlas" },
       { key: "TIER_3_ACADEMIC_BENCHMARK", label: "Tier 3 · Academic Benchmark", desc: "Zero-axiom Lean 4 formal math proofs & ATP evals" },
-      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: "NASA JPL DE441 1,402-yr Indian eclipse calibration" },
+      { key: "TIER_4_ARCHAEOASTRONOMY_CALIBRATION", label: "Tier 4 · Archaeoastronomy ΔT", desc: "NASA JPL DE441 1,552-yr Indian eclipse & ΔT(t) fit" },
     ];
     document.getElementById("ledger-tier-cards").innerHTML = tierDefs.map(td => {
       const grp = ledgerEntries.filter(e => e.value_tier === td.key);
@@ -435,7 +444,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     let selectedDiscId = ledgerEntries[0]?.discovery_id || null;
 
     function scoreBar(label, val, maxVal) {
-      const pct = Math.min(100, Math.max(0, (val / maxVal) * 100)).toFixed(0);
+      const pct = Math.min(100, Math.max(0, (parseFloat(val) / maxVal) * 100)).toFixed(0);
       return `
         <div class="space-y-0.5">
           <div class="flex justify-between text-xs">
@@ -449,12 +458,35 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       `;
     }
 
+    function medchemChips(meta) {
+      if (!meta || meta.pains_free_ratio === undefined) return "";
+      const pf = Math.round(meta.pains_free_ratio * 100);
+      const isClean = pf === 100;
+      const painsBadge = isClean
+        ? `<span class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--success)] font-mono">100% PAINS-Clean</span>`
+        : `<span class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--warning)] font-mono">PAINS-Free ${pf}% (${(meta.pains_flagged_compounds || []).length} Watch)</span>`;
+      const chemblBadge = meta.max_pchembl && meta.max_pchembl >= 5.0
+        ? `<span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--primary)] font-mono font-semibold">ChEMBL pChEMBL ${meta.max_pchembl.toFixed(2)}</span>`
+        : "";
+      return painsBadge + chemblBadge;
+    }
+
     function renderLedgerInspector(item) {
       const box = document.getElementById("ledger-inspector");
       if (!item) {
         box.innerHTML = `<p class="text-xs text-[var(--muted-foreground)]">Select any discovery to inspect its valuation breakdown, IP/publication pathway, and SHA-256 provenance.</p>`;
         return;
       }
+      const md = item.metadata || {};
+      const tc = md.top_chembl_evidence;
+      const medchemPanel = md.pains_free_ratio !== undefined ? `
+        <div class="border border-[var(--border)] rounded-md p-2.5 bg-[var(--card)] space-y-1 text-xs">
+          <div class="font-semibold">RDKit MedChem &amp; ChEMBL v35 Triage</div>
+          <div class="flex flex-wrap gap-1.5">${medchemChips(md)}</div>
+          ${tc ? `<div class="text-[var(--muted-foreground)]"><span class="font-mono font-semibold text-[var(--foreground)]">${escapeHtml(tc.compound)}</span> (${escapeHtml(tc.chembl_id)}): ${escapeHtml(tc.top_assay_type)} ≈ ${escapeHtml(tc.estimated_nm)} nM on ${escapeHtml(tc.top_target)}</div>` : ""}
+          ${(md.pains_flagged_compounds || []).length ? `<div class="text-[var(--muted-foreground)]">PAINS Watch (orthogonal assay req.): <span class="font-mono">${escapeHtml(md.pains_flagged_compounds.join(", "))}</span></div>` : ""}
+        </div>
+      ` : "";
       box.innerHTML = `
         <div class="flex items-start justify-between gap-2">
           <div class="space-y-1">
@@ -476,6 +508,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           ${scoreBar("Commercial / Translational IP", item.commercial_ip_score.toFixed(1), 10)}
           ${scoreBar("Epistemic Confidence (Verifier)", (item.epistemic_confidence * 100).toFixed(1) + "%", 100)}
         </div>
+        ${medchemPanel}
         <div class="space-y-2 text-xs">
           <div><span class="font-semibold">Value Thesis:</span> <p class="text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.value_thesis)}</p></div>
           <div><span class="font-semibold">IP / Publication Path:</span> <p class="text-[var(--muted-foreground)] mt-0.5">${escapeHtml(item.monetization_or_publication_path)}</p></div>
@@ -493,7 +526,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       const filtered = ledgerEntries.filter(e => {
         if (tier !== "ALL" && e.value_tier !== tier) return false;
         if (eng !== "ALL" && e.engine !== eng) return false;
-        if (q && !(e.title + " " + e.value_thesis + " " + e.monetization_or_publication_path + " " + e.discovery_id).toLowerCase().includes(q)) return false;
+        if (q && !(e.title + " " + e.value_thesis + " " + e.monetization_or_publication_path + " " + e.discovery_id + " " + e.evidence_summary).toLowerCase().includes(q)) return false;
         return true;
       });
       document.getElementById("ledger-count-label").textContent = `Showing ${filtered.length} of ${ledgerEntries.length} valued discoveries`;
@@ -507,6 +540,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               <div class="flex items-center gap-1.5 min-w-0">
                 <span class="font-mono font-bold text-[var(--primary)]">#${idx + 1}</span>
                 <span class="px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] font-mono">${escapeHtml(e.engine)}</span>
+                <span class="px-1.5 py-0.5 rounded border border-[var(--border)] font-mono text-[var(--muted-foreground)]">${escapeHtml(e.wave)}</span>
                 <span class="font-mono text-[var(--muted-foreground)] truncate">${escapeHtml(shortTier)}</span>
               </div>
               <span class="font-mono font-bold tabular-nums shrink-0">CVI ${e.composite_value_index.toFixed(1)}</span>
@@ -551,16 +585,20 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </tr>
     `).join("");
 
-    const topPairs = DATA.corpus_mining?.corpus_mining?.top_herb_pairs || [];
-    document.getElementById("mining-heading").textContent = `Empirical DCS/GRETIL Herb Co-Occurrences (${totalUnits.toLocaleString()} Units)`;
-    document.getElementById("mining-tbody").innerHTML = topPairs.slice(0, 12).map(p => `
-      <tr>
-        <th scope="row" class="p-2 font-mono">${escapeHtml(p.herb_a)} + ${escapeHtml(p.herb_b)}</th>
-        <td data-label="Count" class="p-2 font-mono tabular-nums">${p.cooccurrence_count}</td>
-        <td data-label="PMI" class="p-2 font-mono tabular-nums text-[var(--primary)]">${p.pmi_bits.toFixed(2)}</td>
-        <td data-label="Witness" class="p-2">${escapeHtml((p.witnesses && p.witnesses[0]) ? p.witnesses[0].corpus : "DCS")}</td>
-      </tr>
-    `).join("");
+    const topPairs = miningCore.top_herb_pairs || [];
+    document.getElementById("mining-heading").textContent = `Empirical DCS/GRETIL Co-Occurrences (${totalUnits.toLocaleString()} Units · ${fdrSigPairs}/${testedPairs} q < 0.01)`;
+    document.getElementById("mining-tbody").innerHTML = topPairs.slice(0, 15).map(p => {
+      const qStr = typeof p.fdr_q_value === "number" ? p.fdr_q_value.toExponential(1) : "—";
+      return `
+        <tr>
+          <th scope="row" class="p-2 font-mono">${escapeHtml(p.herb_a)} + ${escapeHtml(p.herb_b)}</th>
+          <td data-label="Count" class="p-2 font-mono tabular-nums">${p.cooccurrence_count}</td>
+          <td data-label="PMI" class="p-2 font-mono tabular-nums text-[var(--primary)]">${p.pmi_bits.toFixed(2)}</td>
+          <td data-label="BH-FDR q" class="p-2 font-mono tabular-nums text-[var(--success)]">${escapeHtml(qStr)}</td>
+          <td data-label="Witness" class="p-2">${escapeHtml((p.witnesses && p.witnesses[0]) ? p.witnesses[0].corpus : "DCS")}</td>
+        </tr>
+      `;
+    }).join("");
 
     // Panel 1: Canonical Graph List + Inspector
     let selectedClaimId = DATA.claims[0]?.claim_id || null;
@@ -664,7 +702,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     document.getElementById("filter-search").addEventListener("input", renderClaimsList);
     renderClaimsList();
 
-    // Panel 2: Engine A Lean 4 Cards + DE441 Eclipse Table (with ΔT)
+    // Panel 2: Engine A Lean 4 Cards + Empirical ΔT(t) Fit Banner + DE441 Eclipse Table
     const a1Claims = DATA.claims.filter(c => c.engine === "A1");
     document.getElementById("lean4-heading").textContent = `Engine A1 — ${a1Claims.length} Machine-Verified Lean 4 Derivations (Zero Sorry / Zero Axioms)`;
     document.getElementById("lean4-cards").innerHTML = a1Claims.map(c => {
@@ -685,7 +723,30 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }).join("");
 
     const a2Claims = DATA.claims.filter(c => c.engine === "A2");
-    document.getElementById("eclipse-heading").textContent = `Engine A2 — ${a2Claims.length} Historical Indian Eclipses Verified on NASA JPL DE441 (496 CE – 1898 CE)`;
+    const spanTxt = dtCurve.fit_available
+      ? `${Math.floor(dtCurve.year_span_ce[0])} CE – ${Math.floor(dtCurve.year_span_ce[1])} CE (${dtCurve.span_years} yrs)`
+      : "346 CE – 1898 CE";
+    document.getElementById("eclipse-heading").textContent = `Engine A2 — ${a2Claims.length} Historical Indian Eclipses Verified on NASA JPL DE441 (${spanTxt})`;
+    const dtBanner = document.getElementById("delta-t-banner");
+    if (dtCurve.fit_available) {
+      const cf = dtCurve.coefficients;
+      dtBanner.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-semibold">Empirical Secular Earth-Rotation Fit: <span class="font-mono text-[var(--primary)]">ΔT(u) = ${cf.c0_sec} + (${cf.c1_sec_per_cy})·u + ${cf.c2_sec_per_cy2}·u²</span></span>
+          <span class="font-mono text-[var(--success)]">R² = ${dtCurve.r_squared.toFixed(6)} · RMS = ${dtCurve.rms_residual_sec} s</span>
+        </div>
+        <div class="text-[var(--muted-foreground)] flex flex-wrap gap-x-4 gap-y-1 font-mono">
+          <span>Eclipses: ${dtCurve.eclipse_count}</span>
+          <span>Span: ${dtCurve.span_years} yrs (${dtCurve.year_span_ce[0]}–${dtCurve.year_span_ce[1]} CE)</span>
+          <span>ΔT Range: ${dtCurve.delta_t_range_sec[0]} s → ${dtCurve.delta_t_range_sec[1]} s</span>
+          <span>Max Lon Shift: ${dtCurve.max_longitude_shift_deg}°</span>
+          <span>MSH-2016 ref c₂ ≈ ${dtCurve.msh_2016_reference_c2_sec_per_cy2} s/cy²</span>
+        </div>
+      `;
+    } else {
+      dtBanner.style.display = "none";
+    }
+
     document.getElementById("eclipse-tbody").innerHTML = a2Claims.map(c => {
       const jpl = (c.verifiers.find(v => v.verifier === "JPL_EPHEMERIS") || {}).payload || {};
       const alt = jpl.topocentric_sun_altitude_deg ?? jpl.observer_moon_altitude_deg ?? "—";
@@ -704,7 +765,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }).join("");
 
     // Panel 3: Engine B Ranked Dossiers
-    document.getElementById("dossiers-heading").textContent = `Engine B — ${DATA.ranked_dossiers.length} Ranked Wet-Lab Validation Dossiers (Protocol Graphs + Species Uncertainty + STRING PPI)`;
+    document.getElementById("dossiers-heading").textContent = `Engine B — ${DATA.ranked_dossiers.length} Ranked Wet-Lab Validation Dossiers (Protocol Graphs + PAINS/ChEMBL + STRING PPI)`;
     document.getElementById("dossiers-container").innerHTML = DATA.ranked_dossiers.map((d, idx) => {
       const claim = DATA.claims.find(c => c.claim_id === d.claim_id);
       const pg = claim?.domain_payload?.protocol_graph;
@@ -732,6 +793,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
       `).join("");
 
+      const tc = d.top_chembl_evidence;
+      const chemblLine = tc
+        ? `<div class="text-xs text-[var(--muted-foreground)] pt-1"><span class="font-semibold text-[var(--foreground)]">Top ChEMBL v35 Lead:</span> <span class="font-mono">${escapeHtml(tc.compound)} (${escapeHtml(tc.chembl_id)})</span> — pChEMBL ${tc.max_pchembl} (${escapeHtml(tc.top_assay_type)} ≈ ${escapeHtml(tc.estimated_nm)} nM on ${escapeHtml(tc.top_target)})</div>`
+        : "";
+      const painsWatchLine = (d.pains_flagged_compounds || []).length
+        ? `<div class="text-xs text-[var(--muted-foreground)]"><span class="font-semibold text-[var(--warning)]">PAINS Watch (orthogonal assay req.):</span> <span class="font-mono">${escapeHtml(d.pains_flagged_compounds.join(", "))}</span></div>`
+        : "";
+
       return `
         <article class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 space-y-3">
           <div class="flex flex-wrap items-start justify-between gap-2">
@@ -740,6 +809,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
                 <span class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-bold">Rank #${idx + 1}</span>
                 <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-mono">${escapeHtml(d.hypothesis_type)}</span>
                 <span class="font-mono text-[var(--muted-foreground)]">${escapeHtml(d.formulation_class)}</span>
+                ${medchemChips(d)}
                 ${d.shodhana_hydrolysis_verified ? `<span class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--success)] font-mono">RDKit Śodhana Verified</span>` : ""}
               </div>
               <h3 class="text-sm sm:text-base font-bold mt-1.5">${escapeHtml(d.title)}</h3>
@@ -762,6 +832,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               <div class="flex flex-wrap gap-1.5">
                 ${d.unique_targets.map(t => `<span class="px-2 py-0.5 rounded text-xs font-mono bg-[var(--card)] border border-[var(--border)]">${escapeHtml(t)}</span>`).join("")}
               </div>
+              ${chemblLine}
+              ${painsWatchLine}
               <div class="text-xs text-[var(--muted-foreground)] pt-1">
                 <span class="font-semibold text-[var(--foreground)]">Wet-Lab Ablations:</span>
                 ${escapeHtml(d.ablation_controls.join(" | "))}

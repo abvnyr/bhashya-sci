@@ -1,10 +1,10 @@
-# Lab Validation Dossier #2: Vāsā + Tulasī + Pippalī + Madhu — Quinazoline (Vasicine) Bronchodilator & Piperine/Eugenol Airway Synergy
+# Lab Validation Dossier #1: Vāsā + Tulasī + Pippalī + Madhu — Quinazoline (Vasicine) Bronchodilator & Piperine/Eugenol Airway Synergy
 
 - **Claim ID:** `b1_dossier_13_vasa_tulasi_pippali_kvatha` (`B1` / `ANUPANA_BIOAVAILABILITY`)
 - **Formulation:** *vāsā-tulasī-pippalī-svarasa* (Puṭapāka Svarasa + Madhu Anupāna)
-- **Composite Discovery Score:** `0.9291`
+- **Composite Discovery Score:** `0.9432`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'vāsā': -0.0, 'tulasī': -0.0, 'pippalī': -0.0, 'yaṣṭimadhu': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `2825906281868f85469b016f9abf541d52c929c400a5d25ba851de14f52b33ac`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `6817d8bc28a8946bbe75c433edc480721294538a79ee8d7b5656f860a90f15d9`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Śārṅgadharasaṃhitā Madhyama 1.7–9 (Vāsā Puṭapāka / Svarasa) & Bhāvaprakāśa (`ŚdhSaṃh Madhyama 1.7–9 (Vāsā Svarasa + Madhu + Pippalī)`)
@@ -13,10 +13,12 @@
 ## Mechanistic Synthesis
 Steamed leaf extraction (puṭapāka/svarasa) of Justicia adhatoda delivers vasicine/vasicinone (the historical lead scaffold for bromhexine & ambroxol; ADRB2/ACHE) combined with Ocimum tenuiflorum (eugenol/ursolic acid; TRPV1/STAT3) and Pippalī piperine (CYP3A4/ABCB1) in honey anupāna (26 verified STRING PPI edges).
 
-## Target & PPI Summary
+## Target, PPI & Medicinal Chemistry Triage
 - **Unique Human Targets (15):** ABCB1, ACHE, ADRB2, AKT1, CASP3, CYP3A4, GSTP1, IL6, NFKB1, PTGS2, SOD1, STAT3, TNF, TRPV1, UGT1A1
 - **High-Confidence PPI Edges:** 26
 - **Mean RDKit QED:** 0.6453
+- **RDKit PAINS-Free Ratio:** `100%` (Clean Leads: `vasicine, vasicinone, eugenol, ursolic_acid, piperine, piperlongumine, glabridin` | PAINS Watch: `None (100% PAINS-Clean)`)
+- **ChEMBL v35 Human Bioactivity (pChEMBL ≥ 5.0):** ursolic_acid (`CHEMBL169`) — `pChEMBL 9.12` (IC50 ≈ 0.76 nM on Nuclear receptor ROR-gamma)
 - **RDKit Śodhana Chemical Detoxification Verified:** False
 
 ## Recommended Wet-Lab Ablation Controls

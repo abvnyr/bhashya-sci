@@ -500,6 +500,168 @@ NIGHANTU_SEED_RESOLUTIONS: dict[str, dict[str, Any]] = {
             }
         ],
     },
+    "arjuna": {
+        "classical_term_iast": "arjuna",
+        "classical_term_slp1": "arjuna",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Terminalia arjuna",
+                "plant_part": "stem_bark",
+                "probability": 1.0,
+                "region": "Pan-Indian (Kakubha / Pārtha; classic Hṛdya bark)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Vaṭādi Varga 26-28",),
+                "taxon_or_db_id": "IMPPAT:Terminalia_arjuna",
+            }
+        ],
+    },
+    "kutaja": {
+        "classical_term_iast": "kuṭaja",
+        "classical_term_slp1": "kuwaja",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Holarrhena pubescens",
+                "plant_part": "stem_bark",
+                "probability": 1.0,
+                "region": "Pan-Indian (Kalinga / Vatsaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 116-119",),
+                "taxon_or_db_id": "IMPPAT:Holarrhena_pubescens",
+            }
+        ],
+    },
+    "kalamegha": {
+        "classical_term_iast": "kālamegha",
+        "classical_term_slp1": "kAlameGa",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Andrographis paniculata",
+                "plant_part": "aerial_parts",
+                "probability": 1.0,
+                "region": "Pan-Indian / East & South India (Bhūnimba / Kirātatikta-pratinidhi)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Harītakyādi Varga (Bhūnimba tradition)",),
+                "taxon_or_db_id": "IMPPAT:Andrographis_paniculata",
+            }
+        ],
+    },
+    "goksura": {
+        "classical_term_iast": "gokṣura",
+        "classical_term_slp1": "gokzura",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Tribulus terrestris",
+                "plant_part": "fruit",
+                "probability": 1.0,
+                "region": "Pan-Indian (Śvadaṃṣṭrā / Trikaṇṭaka)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 44-46",),
+                "taxon_or_db_id": "IMPPAT:Tribulus_terrestris",
+            }
+        ],
+    },
+    "bala": {
+        "classical_term_iast": "balā",
+        "classical_term_slp1": "balA",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Sida cordifolia",
+                "plant_part": "root",
+                "probability": 0.55,
+                "region": "Pan-Indian (Vātyālakā / API standard Balā)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 142-145",),
+                "taxon_or_db_id": "IMPPAT:Sida_cordifolia",
+            },
+            {
+                "scientific_name": "Sida rhombifolia",
+                "plant_part": "root",
+                "probability": 0.30,
+                "region": "Kerala Aṣṭavaidya tradition (Kurunthotti / Mahābalā)",
+                "nighantu_citations": ("Sahasrayogam & Kerala Aṣṭavaidya pharmacopoeia",),
+                "taxon_or_db_id": "IMPPAT:Sida_rhombifolia",
+            },
+            {
+                "scientific_name": "Sida acuta",
+                "plant_part": "root",
+                "probability": 0.15,
+                "region": "South & Central India regional Balā substitute",
+                "nighantu_citations": ("Rāja Nighaṇṭu Śatāhvādi Varga",),
+                "taxon_or_db_id": "IMPPAT:Sida_acuta",
+            },
+        ],
+    },
+    "sigru": {
+        "classical_term_iast": "śigru",
+        "classical_term_slp1": "Sigru",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Moringa oleifera",
+                "plant_part": "leaf_and_seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Śobhāñjana)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 105-110",),
+                "taxon_or_db_id": "IMPPAT:Moringa_oleifera",
+            }
+        ],
+    },
+    "dhattura": {
+        "classical_term_iast": "dhattūra",
+        "classical_term_slp1": "DattUra",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Datura metel",
+                "plant_part": "seed",
+                "probability": 1.0,
+                "region": "Pan-Indian (Kanakaphala / Upaviṣa requiring Śodhana)",
+                "nighantu_citations": (
+                    "Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 85-87",
+                    "Rasataraṅgiṇī Ch. 24 Dhattūra Śodhana",
+                ),
+                "taxon_or_db_id": "IMPPAT:Datura_metel",
+            }
+        ],
+    },
+    "satavari": {
+        "classical_term_iast": "śatāvarī",
+        "classical_term_slp1": "SatAvarI",
+        "is_known_ambiguous": False,
+        "candidates": [
+            {
+                "scientific_name": "Asparagus racemosus",
+                "plant_part": "tuberous_root",
+                "probability": 1.0,
+                "region": "Pan-Indian (Abhīru / Nārāyaṇī)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 184-187",),
+                "taxon_or_db_id": "IMPPAT:Asparagus_racemosus",
+            }
+        ],
+    },
+    "vidari": {
+        "classical_term_iast": "vidārī",
+        "classical_term_slp1": "vidArI",
+        "is_known_ambiguous": True,
+        "candidates": [
+            {
+                "scientific_name": "Pueraria tuberosa",
+                "plant_part": "tuber",
+                "probability": 0.65,
+                "region": "North & Central India (Vidārīkanda API)",
+                "nighantu_citations": ("Bhāvaprakāśa Nighaṇṭu Guḍūcyādi Varga 180-182",),
+                "taxon_or_db_id": "IMPPAT:Pueraria_tuberosa",
+            },
+            {
+                "scientific_name": "Ipomoea mauritiana",
+                "plant_part": "tuber",
+                "probability": 0.35,
+                "region": "Kerala & South India (Kṣīravidārī / Paalmuthukku)",
+                "nighantu_citations": ("Kerala Aṣṭavaidya & Dhanvantari Nighaṇṭu Guḍūcyādi",),
+                "taxon_or_db_id": "IMPPAT:Ipomoea_mauritiana",
+            },
+        ],
+    },
 }
 
 # Curated IMPPAT / PubChem seed phytochemicals indexed by Latin binomial.
@@ -973,23 +1135,186 @@ SPECIES_PHYTOCHEMICALS_SEED: dict[str, list[dict[str, Any]]] = {
             "targets": ("NFKB1", "IL6", "PTGS2", "AKT1"),
         },
     ],
+    "Terminalia arjuna": [
+        {
+            "compound_name": "arjunolic_acid",
+            "smiles": "CC1(CCC2(CCC3(C(=CCC4C3(CCC5C4(CC(C(C5(C)CO)O)O)C)C)C2C1)C)C(=O)O)C",
+            "pubchem_cid": 73641,
+            "chembl_id": "CHEMBL464466",
+            "targets": ("PPARG", "NOS3", "SOD1", "NFKB1", "AKT1"),
+            "bioavailability_role": "Cardioprotective triterpenoid saponin aglycone extracted into milk lipid-protein micelles (Kṣīrapāka)",
+        },
+        {
+            "compound_name": "ellagic_acid",
+            "smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+            "pubchem_cid": 5281855,
+            "chembl_id": "CHEMBL6246",
+            "targets": ("NFKB1", "STAT3", "SOD1", "NOS3"),
+        },
+    ],
+    "Holarrhena pubescens": [
+        {
+            "compound_name": "conessine",
+            "smiles": "CC1C2CCC3C2(CCC4C3CC=C5C4(CCC(C5)N(C)C)C)CN1C",
+            "pubchem_cid": 441082,
+            "chembl_id": "CHEMBL191703",
+            "targets": ("HRH3", "ACHE", "NFKB1", "AKT1"),
+            "bioavailability_role": "PAINS-clean steroidal alkaloid with live ChEMBL HRH3 Ki = 3.5 nM (pChEMBL 8.46)",
+        }
+    ],
+    "Andrographis paniculata": [
+        {
+            "compound_name": "andrographolide",
+            "smiles": "CC12CCC(C(C1CCC(=C)C2CC=C3C(COC3=O)O)(C)CO)O",
+            "pubchem_cid": 5318517,
+            "chembl_id": "CHEMBL186141",
+            "targets": ("NFKB1", "FABP4", "PPARG", "STAT3", "IL6"),
+        }
+    ],
+    "Tribulus terrestris": [
+        {
+            "compound_name": "diosgenin",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CC=C6C5(CCC(C6)O)C)C)C)OC1",
+            "pubchem_cid": 99474,
+            "chembl_id": None,
+            "targets": ("NOS3", "PPARG", "ESR1", "NFKB1", "AKT1"),
+        }
+    ],
+    "Sida cordifolia": [
+        {
+            "compound_name": "ephedrine",
+            "smiles": "CC(C(C1=CC=CC=C1)O)NC",
+            "pubchem_cid": 9294,
+            "chembl_id": "CHEMBL211456",
+            "targets": ("ADRB2", "MAOB", "AKT1"),
+        },
+        {
+            "compound_name": "vasicine",
+            "smiles": "C1CN2CC3=CC=CC=C3N=C2C1O",
+            "pubchem_cid": 667496,
+            "chembl_id": "CHEMBL2163791",
+            "targets": ("ADRB2", "ACHE", "PTGS2"),
+        },
+    ],
+    "Sida rhombifolia": [
+        {
+            "compound_name": "cryptolepine",
+            "smiles": "CN1C2=CC=CC=C2C=C3C1=C4C=CC=CC4=N3",
+            "pubchem_cid": 82143,
+            "chembl_id": "CHEMBL119096",
+            "targets": ("NFKB1", "PTGS2", "TNF", "AKT1"),
+        }
+    ],
+    "Sida acuta": [
+        {
+            "compound_name": "cryptolepine",
+            "smiles": "CN1C2=CC=CC=C2C=C3C1=C4C=CC=CC4=N3",
+            "pubchem_cid": 82143,
+            "chembl_id": "CHEMBL119096",
+            "targets": ("NFKB1", "PTGS2", "TNF", "AKT1"),
+        }
+    ],
+    "Moringa oleifera": [
+        {
+            "compound_name": "sulforaphane",
+            "smiles": "CS(=O)CCCCN=C=S",
+            "pubchem_cid": 5350,
+            "chembl_id": "CHEMBL48802",
+            "targets": ("NFE2L2", "NQO1", "NFKB1", "SOD1", "AKT1"),
+            "bioavailability_role": "Isothiocyanate Nrf2 (NFE2L2) electrophilic activator (moringin/sulforaphane class, ChEMBL EC50 pChEMBL 6.24)",
+        },
+        {
+            "compound_name": "quercetin",
+            "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+            "pubchem_cid": 5280343,
+            "chembl_id": "CHEMBL50",
+            "targets": ("NFKB1", "PTGS2", "NFE2L2", "IL6"),
+        },
+    ],
+    "Datura metel": [
+        {
+            "compound_name": "atropine",
+            "smiles": "CN1C2CCC1CC(C2)OC(=O)C(CO)C3=CC=CC=C3",
+            "pubchem_cid": 174174,
+            "chembl_id": "CHEMBL517712",
+            "targets": ("CHRM1", "CHRM2", "ACHE"),
+            "toxicity_class": "Potent anticholinergic tropane ester (ChEMBL Ki = 0.1 nM); alkaline/thermal Śodhana hydrolyzes ester bond to tropine",
+        },
+        {
+            "compound_name": "scopolamine",
+            "smiles": "CN1C2CC(CC1C3C2O3)OC(=O)C(CO)C4=CC=CC=C4",
+            "pubchem_cid": 3000322,
+            "chembl_id": "CHEMBL569713",
+            "targets": ("CHRM1", "CHRM2"),
+            "toxicity_class": "CNS-penetrant anticholinergic tropane ester (ChEMBL AC50 = 0.7 nM); requires mandatory Śodhana leaching/hydrolysis",
+        },
+        {
+            "compound_name": "tropine",
+            "smiles": "CN1C2CCC1CC(C2)O",
+            "pubchem_cid": 449293,
+            "chembl_id": None,
+            "targets": ("CHRM2",),
+            "toxicity_class": "Hydrolyzed alkamine product post-Śodhana (ΔMW = -148.161 Da, -1 tropic-acid ester, markedly reduced anticholinergic toxicity)",
+        },
+    ],
+    "Asparagus racemosus": [
+        {
+            "compound_name": "sarsasapogenin",
+            "smiles": "CC1CCC2(C(C3C(O2)CC4C3(CCC5C4CCC6C5(CCC(C6)O)C)C)C)OC1",
+            "pubchem_cid": 92095,
+            "chembl_id": "CHEMBL1171146",
+            "targets": ("ESR1", "NFKB1", "SOD1", "AKT1"),
+        }
+    ],
+    "Pueraria tuberosa": [
+        {
+            "compound_name": "puerarin",
+            "smiles": "C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3C4C(C(C(C(O4)CO)O)O)O)O)O",
+            "pubchem_cid": 5281807,
+            "chembl_id": "CHEMBL486386",
+            "targets": ("ESR1", "NOS3", "PPARG", "NFKB1", "SOD1"),
+        }
+    ],
+    "Ipomoea mauritiana": [
+        {
+            "compound_name": "scopoletin",
+            "smiles": "COC1=C(C=C2C(=C1)C=CC(=O)O2)O",
+            "pubchem_cid": 5280460,
+            "chembl_id": "CHEMBL168416",
+            "targets": ("ESR1", "NFKB1", "ACHE", "SOD1"),
+        },
+        {
+            "compound_name": "beta_sitosterol",
+            "smiles": "CCC(CCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C)C(C)C",
+            "pubchem_cid": 222284,
+            "chembl_id": "CHEMBL221542",
+            "targets": ("ESR1", "PPARG", "NFKB1", "IL6"),
+        },
+    ],
 }
 
 # Curated human PPI edges (live STRING v12 high-confidence >= 0.700) for deterministic synergy scoring
 SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("NFKB1", "TNF", 0.999),
     ("MAPK14", "AKT1", 0.999),
+    ("NOS3", "AKT1", 0.999),
     ("NFKB1", "IL6", 0.998),
     ("NFKB1", "STAT3", 0.997),
     ("STAT3", "IL6", 0.995),
     ("IL6", "TNF", 0.995),
+    ("ESR1", "AKT1", 0.995),
     ("UGT1A1", "CYP3A4", 0.992),
     ("NFKB1", "AKT1", 0.990),
     ("TNF", "MAPK14", 0.989),
+    ("FABP4", "PPARG", 0.989),
+    ("NQO1", "NFE2L2", 0.984),
     ("STAT3", "HSP90AA1", 0.982),
+    ("MAPK14", "ESR1", 0.981),
     ("STAT3", "AKT1", 0.972),
     ("CASP3", "AKT1", 0.971),
+    ("NFKB1", "PPARG", 0.970),
     ("NFKB1", "HSP90AA1", 0.968),
+    ("NFKB1", "ESR1", 0.966),
     ("NFKB1", "PTGS2", 0.961),
     ("PTGS2", "IL6", 0.959),
     ("STAT3", "TNF", 0.952),
@@ -997,7 +1322,13 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("STAT3", "PTGS2", 0.949),
     ("CASP3", "TNF", 0.937),
     ("MAPK14", "CASP3", 0.936),
+    ("STAT3", "ESR1", 0.935),
+    ("NFKB1", "NFE2L2", 0.925),
     ("PTGS2", "TNF", 0.919),
+    ("CHRM1", "CHRM2", 0.908),
+    ("NFE2L2", "AKT1", 0.908),
+    ("STAT3", "NFE2L2", 0.906),
+    ("NQO1", "AKT1", 0.899),
     ("PRKAA1", "NFKB1", 0.892),
     ("STAT3", "CASP3", 0.890),
     ("IL6", "AKT1", 0.880),
@@ -1007,20 +1338,37 @@ SEED_PPI_EDGES: tuple[tuple[str, str, float], ...] = (
     ("PRKAA1", "LDLR", 0.865),
     ("NFKB1", "CASP3", 0.857),
     ("SOD1", "NFKB1", 0.854),
+    ("PPARG", "PTGS2", 0.849),
+    ("ESR1", "NR1H4", 0.843),
+    ("PPARG", "IL6", 0.819),
+    ("SOD1", "NFE2L2", 0.816),
     ("BDNF", "GRIN1", 0.976),
     ("BDNF", "SOD1", 0.812),
+    ("PPARG", "AKT1", 0.807),
     ("SOD1", "CYBB", 0.806),
+    ("STAT3", "PPARG", 0.803),
     ("CYBB", "AKT1", 0.799),
+    ("NQO1", "TNF", 0.799),
+    ("PPARG", "TNF", 0.793),
     ("MAPK14", "CYBB", 0.787),
     ("ACHE", "MAOB", 0.785),
     ("NFKB1", "MAPK14", 0.784),
+    ("NOS3", "IL6", 0.780),
     ("PTGS2", "AKT1", 0.764),
     ("MAPK14", "IL6", 0.757),
+    ("NOS3", "PTGS2", 0.751),
     ("ADRB2", "AKT1", 0.750),
+    ("NFE2L2", "IL6", 0.748),
     ("BDNF", "ACHE", 0.742),
+    ("NOS3", "ESR1", 0.741),
     ("CASP3", "PTGS2", 0.736),
+    ("TNF", "ESR1", 0.734),
+    ("PTGS2", "NFE2L2", 0.729),
+    ("CASP3", "NFE2L2", 0.726),
     ("CYBB", "TNF", 0.720),
     ("IL6", "CYP3A4", 0.719),
+    ("NFE2L2", "TNF", 0.716),
+    ("NOS3", "TNF", 0.712),
 )
 
 

@@ -1,4 +1,4 @@
-"""Tests for Wave 2 corpus miner, minimal cocktail optimizer, and Discovery & Value Ledger."""
+"""Tests for Wave 2–3 corpus miner, RDKit PAINS/ChEMBL triage, ΔT fit, and Discovery & Value Ledger."""
 
 from __future__ import annotations
 
@@ -16,9 +16,12 @@ from ledger import (
 )
 from pipelines.phase2_engine_b import run_phase2_pipeline
 from pipelines.wave2_corpus_miner import (
+    fisher_exact_enrichment_pvalue,
     optimize_minimal_cocktail,
     run_corpus_mining_and_cocktail_optimization,
 )
+from verifiers.chemo.medchem import screen_compound_medchem
+from verifiers.ephemeris.delta_t_analysis import fit_delta_t_curve_from_store
 
 
 def test_composite_value_index_bounds_and_monotonicity() -> None:
@@ -40,15 +43,77 @@ def test_minimal_cocktail_optimizer_compresses_arogyavardhini() -> None:
     assert res["cross_herb_synergy_edge_lift"] > 0
 
 
+def test_rdkit_medchem_pains_and_chembl_triage() -> None:
+    """Ensure clean drug-like scaffolds pass CLEAN_LEAD while PAINS traps trigger honest PAINS_WATCH."""
+    conessine = screen_compound_medchem(
+        "conessine",
+        "CC1C2CCC3C2(CCC4C3CC=C5C4(CCC(C5)N(C)C)C)CN1C",
+        chembl_id="CHEMBL191703",
+        allow_network=False,
+    )
+    assert conessine["medchem_grade"] == "CLEAN_LEAD"
+    assert conessine["pains_alert_count"] == 0
+    assert conessine["lipinski_violations"] == 0
+    assert conessine["veber_oral_pass"] is True
+    assert conessine["tpsa"] < 15.0
+    assert conessine["chembl_bioactivity"] is not None
+    assert conessine["chembl_bioactivity"]["max_pchembl"] >= 8.0
+
+    vasicine = screen_compound_medchem(
+        "vasicine",
+        "OC1CCN2Cc3ccccc3N=C12",
+        chembl_id="CHEMBL2163791",
+        allow_network=False,
+    )
+    assert vasicine["medchem_grade"] == "CLEAN_LEAD"
+    assert vasicine["pains_alert_count"] == 0
+    assert vasicine["brenk_alert_count"] == 0
+    assert vasicine["bbb_permeant_heuristic"] is True
+
+    # Naphthoquinone (plumbagin) & catechol flavonoid (quercetin) must honestly flag PAINS_WATCH
+    plumbagin = screen_compound_medchem(
+        "plumbagin",
+        "CC1=CC(=O)C2=C(C1=O)C=CC=C2O",
+        chembl_id="CHEMBL295316",
+        allow_network=False,
+    )
+    assert plumbagin["medchem_grade"] == "PAINS_WATCH"
+    assert plumbagin["pains_alert_count"] >= 1
+
+    quercetin = screen_compound_medchem(
+        "quercetin",
+        "O=C1C(O)=C(C2=CC(O)=C(O)C=C2)OC3=CC(O)=CC(O)=C13",
+        allow_network=False,
+    )
+    assert quercetin["medchem_grade"] == "PAINS_WATCH"
+    assert quercetin["pains_alert_count"] >= 1
+
+
+def test_fisher_exact_enrichment_pvalue() -> None:
+    """Strongly co-occurring herb pair yields tiny p-value; independent expectation does not."""
+    p_enriched = fisher_exact_enrichment_pvalue(n_total=20000, count_a=50, count_b=40, count_ab=10)
+    assert p_enriched < 1e-10
+    p_random = fisher_exact_enrichment_pvalue(n_total=1000, count_a=200, count_b=200, count_ab=40)
+    assert p_random > 0.4
+
+
+def test_delta_t_curve_fit_handles_sparse_store(tmp_path: Path) -> None:
+    with KnowledgeGraphStore(tmp_path / "empty_dt.db") as store:
+        report = fit_delta_t_curve_from_store(store)
+        assert report["fit_available"] is False
+        assert report["eclipse_count"] == 0
+
+
 def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 6
+    assert len(mining["minimal_synergistic_cocktails"]) >= 10
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 40
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 16
+        assert p2["formulations_admitted"] == 24
         assert p2["exit_gate_passed"] is True
 
         ledger_out = build_and_persist_discovery_ledger(
@@ -57,7 +122,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             mining_report=mining,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 18
+        assert ledger_out["total_discoveries"] >= 26
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -67,7 +132,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 4
+        assert len(tier1) >= 10
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
@@ -76,7 +141,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
                 {
                     "discovery_id": "bad_tier_entry",
                     "claim_id": None,
-                    "wave": "Wave 2",
+                    "wave": "Wave 3",
                     "engine": "B1",
                     "title": "Invalid tier test",
                     "value_tier": "INVALID_TIER",
