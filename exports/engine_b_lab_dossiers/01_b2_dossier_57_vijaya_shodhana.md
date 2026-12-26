@@ -4,7 +4,7 @@
 - **Formulation:** *śuddha-vijayā-ghṛta-bharjita* (Upaviṣa Śodhana (Thermal Decarboxylation & Lipid Extraction of Phytocannabinoid Acids))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'vijayā': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `3a51a5edd26cccda02642eb11dacfa1d7d64634b209591f86cc6302f3bb786d1`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c8a631f80eef53ed3c0acfcd78229c547f87663ca77ca19d1547e993bbd1db53`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Rasataraṅgiṇī (Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52) & Rasataraṅgiṇī Ch. 24.391–404 (Vijayā / Bhaṅgā Babbūla-kvātha + Godugdha + Ghṛta-bharjana Śodhana) (`RTar 24.391–404 / Rasataraṅgiṇī-0000-RTar, 2-5270.conllu#52`)

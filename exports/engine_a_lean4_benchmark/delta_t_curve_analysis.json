@@ -1,26 +1,146 @@
 {
-  "eclipse_count": 240,
+  "eclipse_count": 260,
   "fit_available": true,
   "year_span_ce": [
-    -3904.2,
+    -4316.55,
     1898.06
   ],
-  "span_years": 5802.3,
+  "span_years": 6214.6,
   "delta_t_range_sec": [
-    106352.7,
+    122260.3,
     -3.8
   ],
-  "max_longitude_shift_deg": 443.136,
+  "max_longitude_shift_deg": 509.418,
   "model": "ΔT(u) = c0 + c1·u + c2·u², u = (year - 1820) / 100",
   "coefficients": {
-    "c0_sec": -113.97,
-    "c1_sec_per_cy": 21.38,
-    "c2_sec_per_cy2": 32.913
+    "c0_sec": -116.61,
+    "c1_sec_per_cy": 18.93,
+    "c2_sec_per_cy2": 32.847
   },
   "msh_2016_reference_c2_sec_per_cy2": 32.0,
-  "rms_residual_sec": 144.8,
-  "r_squared": 0.999978,
+  "rms_residual_sec": 145.46,
+  "r_squared": 0.999983,
   "points": [
+    {
+      "claim_id": "a2_eclipse_241_4318bce_lothal_6millennium_122ks",
+      "title": "4318 BCE Jun 13 5th-Millennium BCE Solar Eclipse at Lothal (6,215-yr Span! ΔT = 122,260 s / 509.4°!) — DE441",
+      "year_ce": -4316.55,
+      "u_centuries_from_1820": -61.3655,
+      "delta_t_sec": 122260.3,
+      "longitude_shift_deg": 509.418,
+      "min_separation_deg": 0.01878,
+      "observer": "Lothal (Saurāṣṭra)",
+      "fitted_delta_t_sec": 122413.0,
+      "residual_sec": -152.7
+    },
+    {
+      "claim_id": "a2_eclipse_242_4315bce_harappa_35arcsec_122ks",
+      "title": "4315 BCE Apr 12 34.9-Arcsec Solar Eclipse at Harappā (Alt 51.3°, ΔT = 122,147 s) — DE441",
+      "year_ce": -4313.72,
+      "u_centuries_from_1820": -61.3372,
+      "delta_t_sec": 122147.3,
+      "longitude_shift_deg": 508.947,
+      "min_separation_deg": 0.00956,
+      "observer": "Harappā (Ravi Valley)",
+      "fitted_delta_t_sec": 122299.5,
+      "residual_sec": -152.2
+    },
+    {
+      "claim_id": "a2_eclipse_243_4287bce_ujjain_21arcsec_bullseye",
+      "title": "4287 BCE Sep 28 20.9-Arcsec Bullseye Solar Eclipse at Ujjain (ΔT = 121,014 s) — DE441",
+      "year_ce": -4285.26,
+      "u_centuries_from_1820": -61.0526,
+      "delta_t_sec": 121014.4,
+      "longitude_shift_deg": 504.227,
+      "min_separation_deg": 0.00553,
+      "observer": "Ujjain (Avanti Prime Meridian)",
+      "fitted_delta_t_sec": 121160.8,
+      "residual_sec": -146.4
+    },
+    {
+      "claim_id": "a2_eclipse_244_4273bce_rakhigarhi_20arcsec_solstice",
+      "title": "4273 BCE Dec 20 20.2-Arcsec Solstice Solar Eclipse at Rākhīgaṛhī (ΔT = 120,450 s) — DE441",
+      "year_ce": -4271.03,
+      "u_centuries_from_1820": -60.9103,
+      "delta_t_sec": 120449.9,
+      "longitude_shift_deg": 501.875,
+      "min_separation_deg": 0.00559,
+      "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
+      "fitted_delta_t_sec": 120593.4,
+      "residual_sec": -143.5
+    },
+    {
+      "claim_id": "a2_eclipse_245_4257bce_harappa_19arcsec_bullseye",
+      "title": "4257 BCE Mar 03 18.7-Arcsec Bullseye Solar Eclipse at Harappā (ΔT = 119,848 s) — DE441",
+      "year_ce": -4255.83,
+      "u_centuries_from_1820": -60.7583,
+      "delta_t_sec": 119848.4,
+      "longitude_shift_deg": 499.368,
+      "min_separation_deg": 0.00511,
+      "observer": "Harappā (Ravi Valley)",
+      "fitted_delta_t_sec": 119988.8,
+      "residual_sec": -140.4
+    },
+    {
+      "claim_id": "a2_eclipse_246_4242bce_ujjain_23arcsec_bullseye",
+      "title": "4242 BCE May 15 22.7-Arcsec Bullseye Solar Eclipse at Ujjain (ΔT = 119,248 s) — DE441",
+      "year_ce": -4240.63,
+      "u_centuries_from_1820": -60.6063,
+      "delta_t_sec": 119248.4,
+      "longitude_shift_deg": 496.869,
+      "min_separation_deg": 0.0062,
+      "observer": "Ujjain (Avanti Prime Meridian)",
+      "fitted_delta_t_sec": 119385.8,
+      "residual_sec": -137.4
+    },
+    {
+      "claim_id": "a2_eclipse_247_4231bce_varanasi_high_sun",
+      "title": "4231 BCE Apr 14 High-Altitude Solar Eclipse at Vārāṇasī (Alt 65.3°, ΔT = 118,819 s) — DE441",
+      "year_ce": -4229.71,
+      "u_centuries_from_1820": -60.4971,
+      "delta_t_sec": 118818.5,
+      "longitude_shift_deg": 495.077,
+      "min_separation_deg": 0.02706,
+      "observer": "Vārāṇasī (Kāśī)",
+      "fitted_delta_t_sec": 118953.5,
+      "residual_sec": -135.0
+    },
+    {
+      "claim_id": "a2_eclipse_248_4174bce_harappa_autumn",
+      "title": "4174 BCE Sep 10 Autumn Solar Eclipse at Harappā (Alt 53.9°, ΔT = 116,570 s) — DE441",
+      "year_ce": -4172.31,
+      "u_centuries_from_1820": -59.9231,
+      "delta_t_sec": 116570.1,
+      "longitude_shift_deg": 485.709,
+      "min_separation_deg": 0.02342,
+      "observer": "Harappā (Ravi Valley)",
+      "fitted_delta_t_sec": 116693.9,
+      "residual_sec": -123.8
+    },
+    {
+      "claim_id": "a2_eclipse_249_4144bce_mehrgarh_monsoon",
+      "title": "4144 BCE Aug 09 Monsoon Solar Eclipse at Mehrgarh (Alt 42.8°, ΔT = 115,407 s) — DE441",
+      "year_ce": -4142.39,
+      "u_centuries_from_1820": -59.6239,
+      "delta_t_sec": 115406.9,
+      "longitude_shift_deg": 480.862,
+      "min_separation_deg": 0.01471,
+      "observer": "Mehrgarh (Indus Piedmont)",
+      "fitted_delta_t_sec": 115524.7,
+      "residual_sec": -117.8
+    },
+    {
+      "claim_id": "a2_eclipse_250_4064bce_mehrgarh_18arcsec_bullseye",
+      "title": "4064 BCE Apr 29 18.0-Arcsec Bullseye Solar Eclipse at Mehrgarh (Alt 50.6°) — DE441",
+      "year_ce": -4062.67,
+      "u_centuries_from_1820": -58.8267,
+      "delta_t_sec": 112335.5,
+      "longitude_shift_deg": 468.065,
+      "min_separation_deg": 0.00473,
+      "observer": "Mehrgarh (Indus Piedmont)",
+      "fitted_delta_t_sec": 112438.1,
+      "residual_sec": -102.6
+    },
     {
       "claim_id": "a2_eclipse_221_3906bce_rakhigarhi_100ks_dt",
       "title": "3906 BCE Oct 18 Early-Chalcolithic Solar Eclipse at Rākhīgaṛhī (ΔT = 106,353 s / 443.1°!) — DE441",
@@ -30,8 +150,8 @@
       "longitude_shift_deg": 443.136,
       "min_separation_deg": 0.01805,
       "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
-      "fitted_delta_t_sec": 106507.0,
-      "residual_sec": -154.3
+      "fitted_delta_t_sec": 106426.5,
+      "residual_sec": -73.8
     },
     {
       "claim_id": "a2_eclipse_222_3844bce_mehrgarh_zenith_26arcsec",
@@ -42,8 +162,8 @@
       "longitude_shift_deg": 433.616,
       "min_separation_deg": 0.00725,
       "observer": "Mehrgarh (Indus Piedmont)",
-      "fitted_delta_t_sec": 104208.2,
-      "residual_sec": -140.3
+      "fitted_delta_t_sec": 104130.9,
+      "residual_sec": -63.0
     },
     {
       "claim_id": "a2_eclipse_223_3836bce_ujjain_winter_103ks",
@@ -54,8 +174,8 @@
       "longitude_shift_deg": 432.45,
       "min_separation_deg": 0.01612,
       "observer": "Ujjain (Avanti Prime Meridian)",
-      "fitted_delta_t_sec": 103927.1,
-      "residual_sec": -139.0
+      "fitted_delta_t_sec": 103850.2,
+      "residual_sec": -62.1
     },
     {
       "claim_id": "a2_eclipse_224_3801bce_lothal_autumn_102ks",
@@ -66,8 +186,8 @@
       "longitude_shift_deg": 427.014,
       "min_separation_deg": 0.02719,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 102614.4,
-      "residual_sec": -131.0
+      "fitted_delta_t_sec": 102539.3,
+      "residual_sec": -55.9
     },
     {
       "claim_id": "a2_eclipse_225_3790bce_lothal_monsoon_102ks",
@@ -78,8 +198,8 @@
       "longitude_shift_deg": 425.354,
       "min_separation_deg": 0.02704,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 102213.2,
-      "residual_sec": -128.3
+      "fitted_delta_t_sec": 102138.7,
+      "residual_sec": -53.8
     },
     {
       "claim_id": "a2_eclipse_226_3750bce_harappa_100ks_threshold",
@@ -90,8 +210,8 @@
       "longitude_shift_deg": 419.315,
       "min_separation_deg": 0.01427,
       "observer": "Harappā (Ravi Valley)",
-      "fitted_delta_t_sec": 100755.4,
-      "residual_sec": -119.8
+      "fitted_delta_t_sec": 100682.8,
+      "residual_sec": -47.2
     },
     {
       "claim_id": "a2_eclipse_227_3696bce_lothal_zenith_82deg",
@@ -102,8 +222,8 @@
       "longitude_shift_deg": 411.19,
       "min_separation_deg": 0.03454,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 98793.9,
-      "residual_sec": -108.3
+      "fitted_delta_t_sec": 98724.0,
+      "residual_sec": -38.4
     },
     {
       "claim_id": "a2_eclipse_228_3653bce_mehrgarh_equinox",
@@ -114,8 +234,8 @@
       "longitude_shift_deg": 404.762,
       "min_separation_deg": 0.01431,
       "observer": "Mehrgarh (Indus Piedmont)",
-      "fitted_delta_t_sec": 97242.2,
-      "residual_sec": -99.4
+      "fitted_delta_t_sec": 97174.4,
+      "residual_sec": -31.6
     },
     {
       "claim_id": "a2_eclipse_229_3622bce_lothal_400deg_solstice",
@@ -126,8 +246,8 @@
       "longitude_shift_deg": 400.134,
       "min_separation_deg": 0.029,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 96125.2,
-      "residual_sec": -93.0
+      "fitted_delta_t_sec": 96058.9,
+      "residual_sec": -26.7
     },
     {
       "claim_id": "a2_eclipse_230_3544bce_ujjain_bridge",
@@ -138,8 +258,8 @@
       "longitude_shift_deg": 388.806,
       "min_separation_deg": 0.01513,
       "observer": "Ujjain (Avanti Prime Meridian)",
-      "fitted_delta_t_sec": 93390.5,
-      "residual_sec": -77.2
+      "fitted_delta_t_sec": 93327.9,
+      "residual_sec": -14.6
     },
     {
       "claim_id": "a2_eclipse_201_3497bce_harappa_full_rotation",
@@ -150,8 +270,8 @@
       "longitude_shift_deg": 381.937,
       "min_separation_deg": 0.00442,
       "observer": "Harappā (Indus)",
-      "fitted_delta_t_sec": 91732.7,
-      "residual_sec": -67.9
+      "fitted_delta_t_sec": 91672.3,
+      "residual_sec": -7.5
     },
     {
       "claim_id": "a2_eclipse_202_3450bce_mohenjodaro_chalcolithic",
@@ -162,8 +282,8 @@
       "longitude_shift_deg": 375.268,
       "min_separation_deg": 0.02074,
       "observer": "Mohenjo-daro (Sindh)",
-      "fitted_delta_t_sec": 90123.2,
-      "residual_sec": -59.0
+      "fitted_delta_t_sec": 90064.9,
+      "residual_sec": -0.7
     },
     {
       "claim_id": "a2_eclipse_203_3407bce_mehrgarh_solstice",
@@ -174,8 +294,8 @@
       "longitude_shift_deg": 369.127,
       "min_separation_deg": 0.03995,
       "observer": "Mehrgarh (Kacchi Plain)",
-      "fitted_delta_t_sec": 88641.3,
-      "residual_sec": -50.9
+      "fitted_delta_t_sec": 88585.0,
+      "residual_sec": 5.4
     },
     {
       "claim_id": "a2_eclipse_204_3385bce_lothal_autumn",
@@ -186,8 +306,8 @@
       "longitude_shift_deg": 365.972,
       "min_separation_deg": 0.05051,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 87880.0,
-      "residual_sec": -46.7
+      "fitted_delta_t_sec": 87824.6,
+      "residual_sec": 8.7
     },
     {
       "claim_id": "a2_eclipse_205_3381bce_rakhigarhi_zenith",
@@ -198,8 +318,8 @@
       "longitude_shift_deg": 365.437,
       "min_separation_deg": 0.00929,
       "observer": "Rākhīgaṛhī (Sarasvatī)",
-      "fitted_delta_t_sec": 87750.7,
-      "residual_sec": -45.9
+      "fitted_delta_t_sec": 87695.5,
+      "residual_sec": 9.3
     },
     {
       "claim_id": "a2_eclipse_206_3359bce_mehrgarh_summer",
@@ -210,8 +330,8 @@
       "longitude_shift_deg": 362.366,
       "min_separation_deg": 0.04508,
       "observer": "Mehrgarh (Kacchi Plain)",
-      "fitted_delta_t_sec": 87009.8,
-      "residual_sec": -41.9
+      "fitted_delta_t_sec": 86955.6,
+      "residual_sec": 12.3
     },
     {
       "claim_id": "a2_eclipse_207_3356bce_mohenjodaro_spring",
@@ -222,8 +342,8 @@
       "longitude_shift_deg": 361.969,
       "min_separation_deg": 0.01179,
       "observer": "Mohenjo-daro (Sindh)",
-      "fitted_delta_t_sec": 86913.9,
-      "residual_sec": -41.3
+      "fitted_delta_t_sec": 86859.9,
+      "residual_sec": 12.7
     },
     {
       "claim_id": "a2_eclipse_208_3346bce_ujjain_equinox_360deg",
@@ -234,8 +354,8 @@
       "longitude_shift_deg": 360.575,
       "min_separation_deg": 0.02051,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 86577.5,
-      "residual_sec": -39.4
+      "fitted_delta_t_sec": 86523.9,
+      "residual_sec": 14.2
     },
     {
       "claim_id": "a2_eclipse_209_3316bce_ujjain_winter",
@@ -246,8 +366,8 @@
       "longitude_shift_deg": 356.399,
       "min_separation_deg": 0.01447,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 85570.3,
-      "residual_sec": -34.5
+      "fitted_delta_t_sec": 85518.0,
+      "residual_sec": 17.8
     },
     {
       "claim_id": "a2_eclipse_210_3255bce_harappa_12arcsec_zenith",
@@ -258,8 +378,8 @@
       "longitude_shift_deg": 347.93,
       "min_separation_deg": 0.00345,
       "observer": "Harappā (Indus)",
-      "fitted_delta_t_sec": 83526.4,
-      "residual_sec": -23.2
+      "fitted_delta_t_sec": 83476.8,
+      "residual_sec": 26.4
     },
     {
       "claim_id": "a2_eclipse_181_3146bce_lothal_5millennium",
@@ -270,8 +390,8 @@
       "longitude_shift_deg": 333.079,
       "min_separation_deg": 0.07868,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 79943.9,
-      "residual_sec": -5.0
+      "fitted_delta_t_sec": 79898.8,
+      "residual_sec": 40.1
     },
     {
       "claim_id": "a2_eclipse_182_3131bce_ujjain_equinox",
@@ -282,8 +402,8 @@
       "longitude_shift_deg": 331.101,
       "min_separation_deg": 0.00797,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 79466.7,
-      "residual_sec": -2.4
+      "fitted_delta_t_sec": 79422.3,
+      "residual_sec": 42.0
     },
     {
       "claim_id": "a2_eclipse_183_3092bce_lothal_kaliyuga_decade",
@@ -294,8 +414,8 @@
       "longitude_shift_deg": 325.839,
       "min_separation_deg": 0.04064,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 78197.4,
-      "residual_sec": 3.9
+      "fitted_delta_t_sec": 78154.6,
+      "residual_sec": 46.7
     },
     {
       "claim_id": "a2_eclipse_184_3061bce_rakhigarhi_bullseye",
@@ -306,8 +426,8 @@
       "longitude_shift_deg": 321.687,
       "min_separation_deg": 0.00681,
       "observer": "Rākhīgaṛhī (Sarasvatī)",
-      "fitted_delta_t_sec": 77195.9,
-      "residual_sec": 8.9
+      "fitted_delta_t_sec": 77154.4,
+      "residual_sec": 50.4
     },
     {
       "claim_id": "a2_eclipse_185_3034bce_ujjain_zenith_solstice",
@@ -318,8 +438,8 @@
       "longitude_shift_deg": 318.178,
       "min_separation_deg": 0.01082,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 76349.6,
-      "residual_sec": 13.0
+      "fitted_delta_t_sec": 76309.2,
+      "residual_sec": 53.4
     },
     {
       "claim_id": "a2_eclipse_186_3007bce_lothal_12arcsec",
@@ -330,8 +450,8 @@
       "longitude_shift_deg": 314.572,
       "min_separation_deg": 0.0034,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 75479.9,
-      "residual_sec": 17.3
+      "fitted_delta_t_sec": 75440.5,
+      "residual_sec": 56.7
     },
     {
       "claim_id": "a2_eclipse_187_3001bce_mehrgarh_3rd_millennium",
@@ -342,8 +462,8 @@
       "longitude_shift_deg": 313.884,
       "min_separation_deg": 0.0063,
       "observer": "Mehrgarh (Kacchi Plain)",
-      "fitted_delta_t_sec": 75314.0,
-      "residual_sec": 18.3
+      "fitted_delta_t_sec": 75274.9,
+      "residual_sec": 57.4
     },
     {
       "claim_id": "a2_eclipse_188_2994bce_harappa_ravi_phase",
@@ -354,8 +474,8 @@
       "longitude_shift_deg": 312.892,
       "min_separation_deg": 0.00675,
       "observer": "Harappā (Indus)",
-      "fitted_delta_t_sec": 75074.7,
-      "residual_sec": 19.4
+      "fitted_delta_t_sec": 75035.9,
+      "residual_sec": 58.2
     },
     {
       "claim_id": "a2_eclipse_189_2940bce_mohenjodaro_pre_kotdiji",
@@ -366,8 +486,8 @@
       "longitude_shift_deg": 305.875,
       "min_separation_deg": 0.00634,
       "observer": "Mohenjo-daro (Sindh)",
-      "fitted_delta_t_sec": 73382.5,
-      "residual_sec": 27.5
+      "fitted_delta_t_sec": 73345.8,
+      "residual_sec": 64.2
     },
     {
       "claim_id": "a2_eclipse_190_2926bce_lothal_zenith",
@@ -378,8 +498,8 @@
       "longitude_shift_deg": 304.105,
       "min_separation_deg": 0.01319,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 72955.7,
-      "residual_sec": 29.4
+      "fitted_delta_t_sec": 72919.5,
+      "residual_sec": 65.6
     },
     {
       "claim_id": "a2_eclipse_191_2834bce_mehrgarh_bridge",
@@ -390,8 +510,8 @@
       "longitude_shift_deg": 292.436,
       "min_separation_deg": 0.00574,
       "observer": "Mehrgarh (Kacchi Plain)",
-      "fitted_delta_t_sec": 70141.9,
-      "residual_sec": 42.7
+      "fitted_delta_t_sec": 70109.2,
+      "residual_sec": 75.4
     },
     {
       "claim_id": "a2_eclipse_161_2774bce_mehrgarh_early_harappan",
@@ -402,8 +522,8 @@
       "longitude_shift_deg": 284.887,
       "min_separation_deg": 0.02114,
       "observer": "Mehrgarh (Bolan Pass)",
-      "fitted_delta_t_sec": 68322.1,
-      "residual_sec": 50.8
+      "fitted_delta_t_sec": 68291.6,
+      "residual_sec": 81.3
     },
     {
       "claim_id": "a2_eclipse_162_2734bce_mohenjodaro_early_indus",
@@ -414,8 +534,8 @@
       "longitude_shift_deg": 279.945,
       "min_separation_deg": 0.04976,
       "observer": "Mohenjo-daro (Lower Indus)",
-      "fitted_delta_t_sec": 67130.8,
-      "residual_sec": 56.1
+      "fitted_delta_t_sec": 67101.8,
+      "residual_sec": 85.1
     },
     {
       "claim_id": "a2_eclipse_163_2654bce_mehrgarh_high_sun",
@@ -426,8 +546,8 @@
       "longitude_shift_deg": 270.133,
       "min_separation_deg": 0.01118,
       "observer": "Mehrgarh (Bolan Pass)",
-      "fitted_delta_t_sec": 64765.4,
-      "residual_sec": 66.5
+      "fitted_delta_t_sec": 64739.2,
+      "residual_sec": 92.7
     },
     {
       "claim_id": "a2_eclipse_164_2640bce_mehrgarh_autumn",
@@ -438,8 +558,8 @@
       "longitude_shift_deg": 268.41,
       "min_separation_deg": 0.0123,
       "observer": "Mehrgarh (Bolan Pass)",
-      "fitted_delta_t_sec": 64350.1,
-      "residual_sec": 68.3
+      "fitted_delta_t_sec": 64324.4,
+      "residual_sec": 94.0
     },
     {
       "claim_id": "a2_eclipse_165_2607bce_lothal_maritime",
@@ -450,8 +570,8 @@
       "longitude_shift_deg": 264.525,
       "min_separation_deg": 0.03405,
       "observer": "Lothal (Saurāṣṭra Maritime)",
-      "fitted_delta_t_sec": 63414.0,
-      "residual_sec": 71.9
+      "fitted_delta_t_sec": 63389.4,
+      "residual_sec": 96.5
     },
     {
       "claim_id": "a2_eclipse_166_2578bce_bhirrana_solstice",
@@ -462,8 +582,8 @@
       "longitude_shift_deg": 261.005,
       "min_separation_deg": 0.03858,
       "observer": "Bhirrana (Sarasvatī Horizon)",
-      "fitted_delta_t_sec": 62565.4,
-      "residual_sec": 75.8
+      "fitted_delta_t_sec": 62541.9,
+      "residual_sec": 99.3
     },
     {
       "claim_id": "a2_eclipse_167_2558bce_mehrgarh_karttika",
@@ -474,8 +594,8 @@
       "longitude_shift_deg": 258.582,
       "min_separation_deg": 0.02543,
       "observer": "Mehrgarh (Bolan Pass)",
-      "fitted_delta_t_sec": 61981.6,
-      "residual_sec": 78.0
+      "fitted_delta_t_sec": 61958.8,
+      "residual_sec": 100.8
     },
     {
       "claim_id": "a2_eclipse_168_2535bce_lothal_monsoon",
@@ -486,8 +606,8 @@
       "longitude_shift_deg": 255.883,
       "min_separation_deg": 0.06302,
       "observer": "Lothal (Saurāṣṭra Maritime)",
-      "fitted_delta_t_sec": 61331.4,
-      "residual_sec": 80.6
+      "fitted_delta_t_sec": 61309.3,
+      "residual_sec": 102.7
     },
     {
       "claim_id": "a2_eclipse_169_2525bce_rakhigarhi_sarasvati",
@@ -498,8 +618,8 @@
       "longitude_shift_deg": 254.768,
       "min_separation_deg": 0.06715,
       "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
-      "fitted_delta_t_sec": 61062.7,
-      "residual_sec": 81.6
+      "fitted_delta_t_sec": 61040.9,
+      "residual_sec": 103.4
     },
     {
       "claim_id": "a2_eclipse_170_2518bce_bhirrana_17arcsec",
@@ -510,8 +630,8 @@
       "longitude_shift_deg": 253.874,
       "min_separation_deg": 0.00556,
       "observer": "Bhirrana (Sarasvatī Horizon)",
-      "fitted_delta_t_sec": 60847.2,
-      "residual_sec": 82.5
+      "fitted_delta_t_sec": 60825.6,
+      "residual_sec": 104.1
     },
     {
       "claim_id": "a2_eclipse_171_2480bce_mehrgarh_equinox",
@@ -522,8 +642,8 @@
       "longitude_shift_deg": 249.482,
       "min_separation_deg": 0.02023,
       "observer": "Mehrgarh (Bolan Pass)",
-      "fitted_delta_t_sec": 59788.8,
-      "residual_sec": 86.9
+      "fitted_delta_t_sec": 59768.5,
+      "residual_sec": 107.2
     },
     {
       "claim_id": "a2_eclipse_141_2395bce_harappa_mature_indus",
@@ -534,8 +654,8 @@
       "longitude_shift_deg": 239.685,
       "min_separation_deg": 0.05987,
       "observer": "Harappā (Ravi Valley)",
-      "fitted_delta_t_sec": 57428.5,
-      "residual_sec": 95.8
+      "fitted_delta_t_sec": 57411.0,
+      "residual_sec": 113.3
     },
     {
       "claim_id": "a2_eclipse_142_2365bce_mohenjodaro_zenith",
@@ -546,8 +666,8 @@
       "longitude_shift_deg": 236.224,
       "min_separation_deg": 0.02884,
       "observer": "Mohenjo-daro (Lower Indus)",
-      "fitted_delta_t_sec": 56594.8,
-      "residual_sec": 98.9
+      "fitted_delta_t_sec": 56578.2,
+      "residual_sec": 115.5
     },
     {
       "claim_id": "a2_eclipse_143_2344bce_rakhigarhi_sarasvati",
@@ -558,8 +678,8 @@
       "longitude_shift_deg": 233.863,
       "min_separation_deg": 0.02106,
       "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
-      "fitted_delta_t_sec": 56026.3,
-      "residual_sec": 100.9
+      "fitted_delta_t_sec": 56010.3,
+      "residual_sec": 116.9
     },
     {
       "claim_id": "a2_eclipse_144_2289bce_lothal_15arcsec",
@@ -570,8 +690,8 @@
       "longitude_shift_deg": 227.69,
       "min_separation_deg": 0.00792,
       "observer": "Lothal (Saurāṣṭra Maritime)",
-      "fitted_delta_t_sec": 54539.3,
-      "residual_sec": 106.3
+      "fitted_delta_t_sec": 54525.0,
+      "residual_sec": 120.6
     },
     {
       "claim_id": "a2_eclipse_145_2278bce_kalibangan_27arcsec",
@@ -582,8 +702,8 @@
       "longitude_shift_deg": 226.476,
       "min_separation_deg": 0.01034,
       "observer": "Kalibangan (Dṛṣadvatī-Sarasvatī)",
-      "fitted_delta_t_sec": 54246.8,
-      "residual_sec": 107.4
+      "fitted_delta_t_sec": 54232.8,
+      "residual_sec": 121.4
     },
     {
       "claim_id": "a2_eclipse_146_2257bce_dholavira_zenith",
@@ -594,8 +714,8 @@
       "longitude_shift_deg": 224.111,
       "min_separation_deg": 0.00435,
       "observer": "Dholavira (Kutch)",
-      "fitted_delta_t_sec": 53677.4,
-      "residual_sec": 109.3
+      "fitted_delta_t_sec": 53664.0,
+      "residual_sec": 122.7
     },
     {
       "claim_id": "a2_eclipse_147_2227bce_kalibangan_monsoon",
@@ -606,8 +726,8 @@
       "longitude_shift_deg": 220.817,
       "min_separation_deg": 0.01802,
       "observer": "Kalibangan (Dṛṣadvatī-Sarasvatī)",
-      "fitted_delta_t_sec": 52884.1,
-      "residual_sec": 112.0
+      "fitted_delta_t_sec": 52871.6,
+      "residual_sec": 124.5
     },
     {
       "claim_id": "a2_eclipse_148_2159bce_harappa_18arcsec",
@@ -618,8 +738,8 @@
       "longitude_shift_deg": 213.439,
       "min_separation_deg": 0.00372,
       "observer": "Harappā (Ravi Valley)",
-      "fitted_delta_t_sec": 51107.5,
-      "residual_sec": 117.8
+      "fitted_delta_t_sec": 51097.0,
+      "residual_sec": 128.3
     },
     {
       "claim_id": "a2_eclipse_149_2098bce_mohenjodaro_24arcsec",
@@ -630,8 +750,8 @@
       "longitude_shift_deg": 206.939,
       "min_separation_deg": 0.0156,
       "observer": "Mohenjo-daro (Lower Indus)",
-      "fitted_delta_t_sec": 49542.5,
-      "residual_sec": 122.9
+      "fitted_delta_t_sec": 49533.7,
+      "residual_sec": 131.7
     },
     {
       "claim_id": "a2_eclipse_150_2051bce_rakhigarhi_bridge",
@@ -642,8 +762,8 @@
       "longitude_shift_deg": 201.929,
       "min_separation_deg": 0.00943,
       "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
-      "fitted_delta_t_sec": 48336.7,
-      "residual_sec": 126.3
+      "fitted_delta_t_sec": 48329.2,
+      "residual_sec": 133.8
     },
     {
       "claim_id": "a2_eclipse_121_1999bce_taksasila_early_vedic",
@@ -654,8 +774,8 @@
       "longitude_shift_deg": 196.536,
       "min_separation_deg": 0.02939,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 47038.4,
-      "residual_sec": 130.2
+      "fitted_delta_t_sec": 47032.3,
+      "residual_sec": 136.3
     },
     {
       "claim_id": "a2_eclipse_122_1967bce_mithila_early_vedic",
@@ -666,8 +786,8 @@
       "longitude_shift_deg": 193.21,
       "min_separation_deg": 0.05324,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 46238.0,
-      "residual_sec": 132.5
+      "fitted_delta_t_sec": 46232.8,
+      "residual_sec": 137.7
     },
     {
       "claim_id": "a2_eclipse_123_1938bce_lothal_saurashtra",
@@ -678,8 +798,8 @@
       "longitude_shift_deg": 190.251,
       "min_separation_deg": 0.0196,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 45525.9,
-      "residual_sec": 134.2
+      "fitted_delta_t_sec": 45521.3,
+      "residual_sec": 138.8
     },
     {
       "claim_id": "a2_eclipse_124_1907bce_ujjain_avanti",
@@ -690,8 +810,8 @@
       "longitude_shift_deg": 187.076,
       "min_separation_deg": 0.02094,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 44762.1,
-      "residual_sec": 136.2
+      "fitted_delta_t_sec": 44758.3,
+      "residual_sec": 140.0
     },
     {
       "claim_id": "a2_eclipse_125_1849bce_kuruksetra_sarasvati",
@@ -702,8 +822,8 @@
       "longitude_shift_deg": 181.274,
       "min_separation_deg": 0.01205,
       "observer": "Kurukṣetra (Sarasvatī)",
-      "fitted_delta_t_sec": 43365.9,
-      "residual_sec": 139.8
+      "fitted_delta_t_sec": 43363.6,
+      "residual_sec": 142.1
     },
     {
       "claim_id": "a2_eclipse_126_1808bce_rakhigarhi_zenith",
@@ -714,8 +834,8 @@
       "longitude_shift_deg": 177.236,
       "min_separation_deg": 0.02922,
       "observer": "Rākhīgaṛhī (Sarasvatī Basin)",
-      "fitted_delta_t_sec": 42394.5,
-      "residual_sec": 142.1
+      "fitted_delta_t_sec": 42393.2,
+      "residual_sec": 143.4
     },
     {
       "claim_id": "a2_eclipse_127_1768bce_lothal_winter",
@@ -726,8 +846,8 @@
       "longitude_shift_deg": 173.29,
       "min_separation_deg": 0.01954,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 41445.3,
-      "residual_sec": 144.3
+      "fitted_delta_t_sec": 41444.9,
+      "residual_sec": 144.7
     },
     {
       "claim_id": "a2_eclipse_128_1732bce_mithila_solstice",
@@ -738,8 +858,8 @@
       "longitude_shift_deg": 169.847,
       "min_separation_deg": 0.0163,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 40617.2,
-      "residual_sec": 146.1
+      "fitted_delta_t_sec": 40617.6,
+      "residual_sec": 145.7
     },
     {
       "claim_id": "a2_eclipse_129_1645bce_ujjain_28arcsec",
@@ -750,8 +870,8 @@
       "longitude_shift_deg": 161.588,
       "min_separation_deg": 0.01024,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 38631.2,
-      "residual_sec": 149.8
+      "fitted_delta_t_sec": 38633.6,
+      "residual_sec": 147.4
     },
     {
       "claim_id": "a2_eclipse_130_1558bce_lothal_bridge",
@@ -762,8 +882,8 @@
       "longitude_shift_deg": 153.488,
       "min_separation_deg": 0.04431,
       "observer": "Lothal (Saurāṣṭra)",
-      "fitted_delta_t_sec": 36684.1,
-      "residual_sec": 153.1
+      "fitted_delta_t_sec": 36688.3,
+      "residual_sec": 148.9
     },
     {
       "claim_id": "a2_eclipse_101_1493bce_mithila_vedic",
@@ -774,8 +894,8 @@
       "longitude_shift_deg": 147.629,
       "min_separation_deg": 0.03948,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 35277.6,
-      "residual_sec": 153.4
+      "fitted_delta_t_sec": 35283.1,
+      "residual_sec": 147.9
     },
     {
       "claim_id": "a2_eclipse_102_1483bce_ujjain_vedic",
@@ -786,8 +906,8 @@
       "longitude_shift_deg": 146.731,
       "min_separation_deg": 0.01118,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 35063.4,
-      "residual_sec": 152.1
+      "fitted_delta_t_sec": 35069.0,
+      "residual_sec": 146.5
     },
     {
       "claim_id": "a2_eclipse_103_1464bce_kausambi_10arcsec",
@@ -798,8 +918,8 @@
       "longitude_shift_deg": 144.976,
       "min_separation_deg": 0.00543,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 34645.2,
-      "residual_sec": 148.9
+      "fitted_delta_t_sec": 34651.2,
+      "residual_sec": 142.9
     },
     {
       "claim_id": "a2_eclipse_104_1432bce_kausambi_vedic",
@@ -810,8 +930,8 @@
       "longitude_shift_deg": 142.122,
       "min_separation_deg": 0.01707,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 33968.6,
-      "residual_sec": 140.6
+      "fitted_delta_t_sec": 33975.3,
+      "residual_sec": 133.9
     },
     {
       "claim_id": "a2_eclipse_105_1429bce_taksasila_vedic",
@@ -822,8 +942,8 @@
       "longitude_shift_deg": 141.869,
       "min_separation_deg": 0.03231,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 33908.9,
-      "residual_sec": 139.5
+      "fitted_delta_t_sec": 33915.6,
+      "residual_sec": 132.8
     },
     {
       "claim_id": "a2_eclipse_106_1424bce_taksasila_solstice",
@@ -834,8 +954,8 @@
       "longitude_shift_deg": 141.398,
       "min_separation_deg": 0.02272,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 33797.7,
-      "residual_sec": 137.8
+      "fitted_delta_t_sec": 33804.5,
+      "residual_sec": 131.0
     },
     {
       "claim_id": "a2_eclipse_107_1410bce_ujjain_zenith",
@@ -846,8 +966,8 @@
       "longitude_shift_deg": 140.126,
       "min_separation_deg": 0.02965,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 33497.6,
-      "residual_sec": 132.6
+      "fitted_delta_t_sec": 33504.7,
+      "residual_sec": 125.5
     },
     {
       "claim_id": "a2_eclipse_108_1386bce_kausambi_winter",
@@ -858,8 +978,8 @@
       "longitude_shift_deg": 137.972,
       "min_separation_deg": 0.03256,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 32991.1,
-      "residual_sec": 122.1
+      "fitted_delta_t_sec": 32998.6,
+      "residual_sec": 114.6
     },
     {
       "claim_id": "a2_eclipse_109_1363bce_ujjain_vedic",
@@ -870,8 +990,8 @@
       "longitude_shift_deg": 135.948,
       "min_separation_deg": 0.02201,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 32516.8,
-      "residual_sec": 110.8
+      "fitted_delta_t_sec": 32524.7,
+      "residual_sec": 102.9
     },
     {
       "claim_id": "a2_eclipse_110_1316bce_mithila_vedic",
@@ -882,8 +1002,8 @@
       "longitude_shift_deg": 131.808,
       "min_separation_deg": 0.04331,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 31550.3,
-      "residual_sec": 83.6
+      "fitted_delta_t_sec": 31559.0,
+      "residual_sec": 74.9
     },
     {
       "claim_id": "a2_eclipse_81_1198bce_mithila_videha",
@@ -894,8 +1014,8 @@
       "longitude_shift_deg": 121.596,
       "min_separation_deg": 0.01886,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 29184.4,
-      "residual_sec": -1.3
+      "fitted_delta_t_sec": 29195.1,
+      "residual_sec": -12.0
     },
     {
       "claim_id": "a2_eclipse_82_1183bce_mithila_winter",
@@ -906,8 +1026,8 @@
       "longitude_shift_deg": 120.388,
       "min_separation_deg": 0.01933,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 28905.5,
-      "residual_sec": -12.3
+      "fitted_delta_t_sec": 28916.5,
+      "residual_sec": -23.3
     },
     {
       "claim_id": "a2_eclipse_83_1164bce_kausambi_vatsa",
@@ -918,8 +1038,8 @@
       "longitude_shift_deg": 118.743,
       "min_separation_deg": 0.01555,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 28525.8,
-      "residual_sec": -27.5
+      "fitted_delta_t_sec": 28537.0,
+      "residual_sec": -38.7
     },
     {
       "claim_id": "a2_eclipse_84_1144bce_ujjain_avanti",
@@ -930,8 +1050,8 @@
       "longitude_shift_deg": 117.033,
       "min_separation_deg": 0.01641,
       "observer": "Ujjain (Avanti / Mālava)",
-      "fitted_delta_t_sec": 28131.6,
-      "residual_sec": -43.6
+      "fitted_delta_t_sec": 28143.1,
+      "residual_sec": -55.1
     },
     {
       "claim_id": "a2_eclipse_85_1117bce_ujjain_zenith",
@@ -942,8 +1062,8 @@
       "longitude_shift_deg": 114.819,
       "min_separation_deg": 0.02317,
       "observer": "Ujjain (Avanti / Mālava)",
-      "fitted_delta_t_sec": 27621.0,
-      "residual_sec": -64.4
+      "fitted_delta_t_sec": 27632.9,
+      "residual_sec": -76.3
     },
     {
       "claim_id": "a2_eclipse_86_1117bce_kausambi_doublet",
@@ -954,8 +1074,8 @@
       "longitude_shift_deg": 114.779,
       "min_separation_deg": 0.01034,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 27611.6,
-      "residual_sec": -64.7
+      "fitted_delta_t_sec": 27623.5,
+      "residual_sec": -76.6
     },
     {
       "claim_id": "a2_eclipse_151_1112bce_ayodhya_lunar",
@@ -966,8 +1086,8 @@
       "longitude_shift_deg": 114.387,
       "min_separation_deg": 0.20884,
       "observer": "Ayodhyā (Kośala)",
-      "fitted_delta_t_sec": 27521.5,
-      "residual_sec": -68.5
+      "fitted_delta_t_sec": 27533.5,
+      "residual_sec": -80.5
     },
     {
       "claim_id": "a2_eclipse_87_1070bce_sravasti_kosala",
@@ -978,8 +1098,8 @@
       "longitude_shift_deg": 110.96,
       "min_separation_deg": 0.00437,
       "observer": "Śrāvastī (Kosala)",
-      "fitted_delta_t_sec": 26730.5,
-      "residual_sec": -100.1
+      "fitted_delta_t_sec": 26743.0,
+      "residual_sec": -112.6
     },
     {
       "claim_id": "a2_eclipse_88_1063bce_taksasila_gandhara",
@@ -990,8 +1110,8 @@
       "longitude_shift_deg": 110.382,
       "min_separation_deg": 0.03383,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 26596.9,
-      "residual_sec": -105.3
+      "fitted_delta_t_sec": 26609.6,
+      "residual_sec": -118.0
     },
     {
       "claim_id": "a2_eclipse_89_1062bce_mithila_magha",
@@ -1002,8 +1122,8 @@
       "longitude_shift_deg": 110.342,
       "min_separation_deg": 0.01054,
       "observer": "Mithilā (Videha)",
-      "fitted_delta_t_sec": 26587.8,
-      "residual_sec": -105.7
+      "fitted_delta_t_sec": 26600.4,
+      "residual_sec": -118.3
     },
     {
       "claim_id": "a2_eclipse_90_1030bce_hastinapura_kuru",
@@ -1014,8 +1134,8 @@
       "longitude_shift_deg": 107.741,
       "min_separation_deg": 0.04522,
       "observer": "Hastināpura (Kuru)",
-      "fitted_delta_t_sec": 25986.3,
-      "residual_sec": -128.5
+      "fitted_delta_t_sec": 25999.4,
+      "residual_sec": -141.6
     },
     {
       "claim_id": "a2_eclipse_91_1002bce_hastinapura_kuru",
@@ -1026,8 +1146,8 @@
       "longitude_shift_deg": 105.513,
       "min_separation_deg": 0.01655,
       "observer": "Hastināpura (Kuru)",
-      "fitted_delta_t_sec": 25470.4,
-      "residual_sec": -147.2
+      "fitted_delta_t_sec": 25483.9,
+      "residual_sec": -160.7
     },
     {
       "claim_id": "a2_eclipse_131_978bce_kuruksetra_lunar",
@@ -1038,8 +1158,8 @@
       "longitude_shift_deg": 103.645,
       "min_separation_deg": 0.16322,
       "observer": "Kurukṣetra (Sarasvatī)",
-      "fitted_delta_t_sec": 25036.7,
-      "residual_sec": -161.8
+      "fitted_delta_t_sec": 25050.5,
+      "residual_sec": -175.6
     },
     {
       "claim_id": "a2_eclipse_92_978bce_taksasila_gandhara",
@@ -1050,8 +1170,8 @@
       "longitude_shift_deg": 103.573,
       "min_separation_deg": 0.01088,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 25019.6,
-      "residual_sec": -162.2
+      "fitted_delta_t_sec": 25033.4,
+      "residual_sec": -176.0
     },
     {
       "claim_id": "a2_eclipse_93_955bce_kausambi_equinox",
@@ -1062,8 +1182,8 @@
       "longitude_shift_deg": 101.798,
       "min_separation_deg": 0.02781,
       "observer": "Kauśāmbī (Vatsa)",
-      "fitted_delta_t_sec": 24606.7,
-      "residual_sec": -175.1
+      "fitted_delta_t_sec": 24620.8,
+      "residual_sec": -189.2
     },
     {
       "claim_id": "a2_eclipse_172_873bce_pataliputra_lunar",
@@ -1074,8 +1194,8 @@
       "longitude_shift_deg": 95.611,
       "min_separation_deg": 0.01759,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 23155.9,
-      "residual_sec": -209.2
+      "fitted_delta_t_sec": 23170.9,
+      "residual_sec": -224.2
     },
     {
       "claim_id": "a2_eclipse_132_721bce_ujjain_sulbasutra_lunar",
@@ -1086,8 +1206,8 @@
       "longitude_shift_deg": 84.866,
       "min_separation_deg": 0.15972,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 20574.1,
-      "residual_sec": -206.3
+      "fitted_delta_t_sec": 20590.7,
+      "residual_sec": -222.9
     },
     {
       "claim_id": "a2_eclipse_152_710bce_dvaraka_lunar",
@@ -1098,8 +1218,8 @@
       "longitude_shift_deg": 84.134,
       "min_separation_deg": 0.14798,
       "observer": "Dvārakā (Ānarta)",
-      "fitted_delta_t_sec": 20394.4,
-      "residual_sec": -202.3
+      "fitted_delta_t_sec": 20411.1,
+      "residual_sec": -219.0
     },
     {
       "claim_id": "a2_eclipse_61_549bce_rajagrha_solar",
@@ -1110,8 +1230,8 @@
       "longitude_shift_deg": 73.577,
       "min_separation_deg": 0.07757,
       "observer": "Rājagṛha (Magadha)",
-      "fitted_delta_t_sec": 17828.6,
-      "residual_sec": -170.0
+      "fitted_delta_t_sec": 17846.7,
+      "residual_sec": -188.1
     },
     {
       "claim_id": "a2_eclipse_111_479bce_ujjain_lunar",
@@ -1122,8 +1242,8 @@
       "longitude_shift_deg": 69.17,
       "min_separation_deg": 0.15045,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 16765.5,
-      "residual_sec": -164.8
+      "fitted_delta_t_sec": 16784.0,
+      "residual_sec": -183.3
     },
     {
       "claim_id": "a2_eclipse_62_466bce_ujjain_solar",
@@ -1134,8 +1254,8 @@
       "longitude_shift_deg": 68.379,
       "min_separation_deg": 0.02994,
       "observer": "Ujjain (Avanti / Prime Meridian)",
-      "fitted_delta_t_sec": 16574.9,
-      "residual_sec": -163.9
+      "fitted_delta_t_sec": 16593.5,
+      "residual_sec": -182.5
     },
     {
       "claim_id": "a2_eclipse_63_423bce_pataliputra_solar",
@@ -1146,8 +1266,8 @@
       "longitude_shift_deg": 65.78,
       "min_separation_deg": 0.04092,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 15948.1,
-      "residual_sec": -161.0
+      "fitted_delta_t_sec": 15966.9,
+      "residual_sec": -179.8
     },
     {
       "claim_id": "a2_eclipse_64_402bce_ujjain_solar",
@@ -1158,8 +1278,8 @@
       "longitude_shift_deg": 64.529,
       "min_separation_deg": 0.22333,
       "observer": "Ujjain (Avanti / Prime Meridian)",
-      "fitted_delta_t_sec": 15646.3,
-      "residual_sec": -159.4
+      "fitted_delta_t_sec": 15665.2,
+      "residual_sec": -178.3
     },
     {
       "claim_id": "a2_eclipse_65_340bce_taksasila_solar",
@@ -1170,8 +1290,8 @@
       "longitude_shift_deg": 60.853,
       "min_separation_deg": 0.0517,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 14756.5,
-      "residual_sec": -151.7
+      "fitted_delta_t_sec": 14775.7,
+      "residual_sec": -170.9
     },
     {
       "claim_id": "a2_eclipse_66_331bce_taksasila_lunar",
@@ -1182,8 +1302,8 @@
       "longitude_shift_deg": 60.335,
       "min_separation_deg": 0.37162,
       "observer": "Takṣaśilā (Gandhāra)",
-      "fitted_delta_t_sec": 14630.7,
-      "residual_sec": -150.3
+      "fitted_delta_t_sec": 14650.0,
+      "residual_sec": -169.6
     },
     {
       "claim_id": "a2_eclipse_67_310bce_ujjain_chandragupta",
@@ -1194,8 +1314,8 @@
       "longitude_shift_deg": 59.144,
       "min_separation_deg": 0.1208,
       "observer": "Ujjain (Avanti / Prime Meridian)",
-      "fitted_delta_t_sec": 14340.8,
-      "residual_sec": -146.3
+      "fitted_delta_t_sec": 14360.1,
+      "residual_sec": -165.6
     },
     {
       "claim_id": "a2_eclipse_173_298bce_pataliputra_mauryan_lunar",
@@ -1206,8 +1326,8 @@
       "longitude_shift_deg": 58.475,
       "min_separation_deg": 0.11008,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 14177.9,
-      "residual_sec": -143.8
+      "fitted_delta_t_sec": 14197.3,
+      "residual_sec": -163.2
     },
     {
       "claim_id": "a2_eclipse_112_294bce_maurya_ujjain_lunar",
@@ -1218,8 +1338,8 @@
       "longitude_shift_deg": 58.262,
       "min_separation_deg": 0.24438,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 14125.7,
-      "residual_sec": -142.9
+      "fitted_delta_t_sec": 14145.1,
+      "residual_sec": -162.3
     },
     {
       "claim_id": "a2_eclipse_68_232bce_asoka_pataliputra",
@@ -1230,8 +1350,8 @@
       "longitude_shift_deg": 54.82,
       "min_separation_deg": 0.04366,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 13281.2,
-      "residual_sec": -124.4
+      "fitted_delta_t_sec": 13300.8,
+      "residual_sec": -144.0
     },
     {
       "claim_id": "a2_eclipse_153_201bce_ayodhya_maurya_sunga_lunar",
@@ -1242,8 +1362,8 @@
       "longitude_shift_deg": 53.179,
       "min_separation_deg": 0.55515,
       "observer": "Ayodhyā (Kośala)",
-      "fitted_delta_t_sec": 12874.6,
-      "residual_sec": -111.7
+      "fitted_delta_t_sec": 12894.3,
+      "residual_sec": -131.4
     },
     {
       "claim_id": "a2_eclipse_41_190bce_ujjain_solar",
@@ -1254,8 +1374,8 @@
       "longitude_shift_deg": 52.63,
       "min_separation_deg": 0.51409,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 12738.0,
-      "residual_sec": -106.8
+      "fitted_delta_t_sec": 12757.7,
+      "residual_sec": -126.5
     },
     {
       "claim_id": "a2_eclipse_42_188bce_ujjain_zenith_solar",
@@ -1266,8 +1386,8 @@
       "longitude_shift_deg": 52.508,
       "min_separation_deg": 0.37284,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 12707.5,
-      "residual_sec": -105.6
+      "fitted_delta_t_sec": 12727.2,
+      "residual_sec": -125.3
     },
     {
       "claim_id": "a2_eclipse_43_168bce_ujjain_lunar",
@@ -1278,8 +1398,8 @@
       "longitude_shift_deg": 51.477,
       "min_separation_deg": 0.28786,
       "observer": "Ujjain (Śuṅga Era)",
-      "fitted_delta_t_sec": 12450.0,
-      "residual_sec": -95.5
+      "fitted_delta_t_sec": 12469.7,
+      "residual_sec": -115.2
     },
     {
       "claim_id": "a2_eclipse_44_136bce_pataliputra_solar",
@@ -1290,8 +1410,8 @@
       "longitude_shift_deg": 49.865,
       "min_separation_deg": 0.45324,
       "observer": "Pāṭaliputra (Śuṅga Era)",
-      "fitted_delta_t_sec": 12044.0,
-      "residual_sec": -76.3
+      "fitted_delta_t_sec": 12063.8,
+      "residual_sec": -96.1
     },
     {
       "claim_id": "a2_eclipse_113_117bce_sunga_pataliputra_lunar",
@@ -1302,8 +1422,8 @@
       "longitude_shift_deg": 48.901,
       "min_separation_deg": 0.08744,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 11799.2,
-      "residual_sec": -63.0
+      "fitted_delta_t_sec": 11819.1,
+      "residual_sec": -82.9
     },
     {
       "claim_id": "a2_eclipse_69_115bce_sunga_vidisa",
@@ -1314,8 +1434,8 @@
       "longitude_shift_deg": 48.808,
       "min_separation_deg": 0.03987,
       "observer": "Vidiśā (Śuṅga Capital)",
-      "fitted_delta_t_sec": 11775.5,
-      "residual_sec": -61.6
+      "fitted_delta_t_sec": 11795.3,
+      "residual_sec": -81.4
     },
     {
       "claim_id": "a2_eclipse_70_69bce_ujjain_vikrama",
@@ -1326,8 +1446,8 @@
       "longitude_shift_deg": 46.617,
       "min_separation_deg": 0.02404,
       "observer": "Ujjain (Avanti / Prime Meridian)",
-      "fitted_delta_t_sec": 11212.7,
-      "residual_sec": -24.6
+      "fitted_delta_t_sec": 11232.6,
+      "residual_sec": -44.5
     },
     {
       "claim_id": "a2_eclipse_45_63bce_ujjain_lunar",
@@ -1338,8 +1458,8 @@
       "longitude_shift_deg": 46.303,
       "min_separation_deg": 0.03927,
       "observer": "Ujjain, Avanti",
-      "fitted_delta_t_sec": 11131.3,
-      "residual_sec": -18.5
+      "fitted_delta_t_sec": 11151.1,
+      "residual_sec": -38.3
     },
     {
       "claim_id": "a2_eclipse_71_56ce_satavahana_paithan",
@@ -1350,8 +1470,8 @@
       "longitude_shift_deg": 41.009,
       "min_separation_deg": 0.03937,
       "observer": "Paithan (Pratiṣṭhāna, Sātavāhana)",
-      "fitted_delta_t_sec": 9739.3,
-      "residual_sec": 102.9
+      "fitted_delta_t_sec": 9759.1,
+      "residual_sec": 83.1
     },
     {
       "claim_id": "a2_eclipse_46_69ce_satavahana_paithan_lunar",
@@ -1362,8 +1482,8 @@
       "longitude_shift_deg": 40.461,
       "min_separation_deg": 0.53718,
       "observer": "Pratiṣṭhāna / Paithan",
-      "fitted_delta_t_sec": 9593.9,
-      "residual_sec": 116.8
+      "fitted_delta_t_sec": 9613.7,
+      "residual_sec": 97.0
     },
     {
       "claim_id": "a2_eclipse_114_83ce_saka_ujjain_lunar",
@@ -1374,8 +1494,8 @@
       "longitude_shift_deg": 39.878,
       "min_separation_deg": 0.02288,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 9439.0,
-      "residual_sec": 131.8
+      "fitted_delta_t_sec": 9458.9,
+      "residual_sec": 111.9
     },
     {
       "claim_id": "a2_eclipse_47_118ce_kushana_mathura_solar",
@@ -1386,8 +1506,8 @@
       "longitude_shift_deg": 38.409,
       "min_separation_deg": 0.04606,
       "observer": "Mathurā (Kuṣāṇa Era)",
-      "fitted_delta_t_sec": 9049.1,
-      "residual_sec": 169.0
+      "fitted_delta_t_sec": 9068.8,
+      "residual_sec": 149.3
     },
     {
       "claim_id": "a2_eclipse_174_140ce_ujjain_saka_lunar",
@@ -1398,8 +1518,8 @@
       "longitude_shift_deg": 37.491,
       "min_separation_deg": 0.16484,
       "observer": "Ujjain (Avantī Prime Meridian)",
-      "fitted_delta_t_sec": 8806.1,
-      "residual_sec": 191.8
+      "fitted_delta_t_sec": 8825.8,
+      "residual_sec": 172.1
     },
     {
       "claim_id": "a2_eclipse_133_177ce_saka99_ujjain_lunar",
@@ -1410,8 +1530,8 @@
       "longitude_shift_deg": 36.006,
       "min_separation_deg": 0.02386,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 8414.3,
-      "residual_sec": 227.1
+      "fitted_delta_t_sec": 8433.9,
+      "residual_sec": 207.5
     },
     {
       "claim_id": "a2_eclipse_48_218ce_ujjain_solar",
@@ -1422,8 +1542,8 @@
       "longitude_shift_deg": 34.353,
       "min_separation_deg": 0.2072,
       "observer": "Ujjain, Malwa",
-      "fitted_delta_t_sec": 7982.4,
-      "residual_sec": 262.3
+      "fitted_delta_t_sec": 8001.9,
+      "residual_sec": 242.8
     },
     {
       "claim_id": "a2_eclipse_72_247ce_pataliputra_solar",
@@ -1434,8 +1554,8 @@
       "longitude_shift_deg": 33.225,
       "min_separation_deg": 0.06471,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 7691.2,
-      "residual_sec": 282.7
+      "fitted_delta_t_sec": 7710.6,
+      "residual_sec": 263.3
     },
     {
       "claim_id": "a2_eclipse_154_268ce_kanchipuram_early_pallava_lunar",
@@ -1446,8 +1566,8 @@
       "longitude_shift_deg": 32.401,
       "min_separation_deg": 0.4389,
       "observer": "Kāñcīpuram (Pallava/Chola)",
-      "fitted_delta_t_sec": 7480.8,
-      "residual_sec": 295.4
+      "fitted_delta_t_sec": 7500.1,
+      "residual_sec": 276.1
     },
     {
       "claim_id": "a2_eclipse_49_306ce_early_gupta_pataliputra",
@@ -1458,8 +1578,8 @@
       "longitude_shift_deg": 30.892,
       "min_separation_deg": 0.28672,
       "observer": "Pāṭaliputra (Early Gupta)",
-      "fitted_delta_t_sec": 7101.1,
-      "residual_sec": 312.9
+      "fitted_delta_t_sec": 7120.3,
+      "residual_sec": 293.7
     },
     {
       "claim_id": "a2_eclipse_115_322ce_gupta_ujjain_lunar",
@@ -1470,8 +1590,8 @@
       "longitude_shift_deg": 30.279,
       "min_separation_deg": 0.3244,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 6949.4,
-      "residual_sec": 317.5
+      "fitted_delta_t_sec": 6968.5,
+      "residual_sec": 298.4
     },
     {
       "claim_id": "a2_eclipse_25_346ce_gupta_pataliputra",
@@ -1482,8 +1602,8 @@
       "longitude_shift_deg": 29.331,
       "min_separation_deg": 0.49168,
       "observer": "Pataliputra, Bihar",
-      "fitted_delta_t_sec": 6717.8,
-      "residual_sec": 321.6
+      "fitted_delta_t_sec": 6736.8,
+      "residual_sec": 302.6
     },
     {
       "claim_id": "a2_eclipse_26_393ce_gupta_ujjain",
@@ -1494,8 +1614,8 @@
       "longitude_shift_deg": 27.469,
       "min_separation_deg": 0.30635,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 6275.0,
-      "residual_sec": 317.5
+      "fitted_delta_t_sec": 6293.7,
+      "residual_sec": 298.8
     },
     {
       "claim_id": "a2_eclipse_73_435ce_kumaragupta_pataliputra",
@@ -1506,8 +1626,8 @@
       "longitude_shift_deg": 25.842,
       "min_separation_deg": 0.05944,
       "observer": "Pāṭaliputra (Magadha)",
-      "fitted_delta_t_sec": 5902.3,
-      "residual_sec": 299.7
+      "fitted_delta_t_sec": 5920.8,
+      "residual_sec": 281.2
     },
     {
       "claim_id": "a2_eclipse_01_496ce_ujjain",
@@ -1518,8 +1638,8 @@
       "longitude_shift_deg": 23.402,
       "min_separation_deg": 0.07367,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 5365.7,
-      "residual_sec": 250.8
+      "fitted_delta_t_sec": 5383.8,
+      "residual_sec": 232.7
     },
     {
       "claim_id": "a2_eclipse_27_512ce_aryabhata_ujjain",
@@ -1530,8 +1650,8 @@
       "longitude_shift_deg": 22.784,
       "min_separation_deg": 0.18987,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 5233.2,
-      "residual_sec": 234.9
+      "fitted_delta_t_sec": 5251.2,
+      "residual_sec": 216.9
     },
     {
       "claim_id": "a2_eclipse_116_521ce_aryabhata_ujjain_lunar",
@@ -1542,8 +1662,8 @@
       "longitude_shift_deg": 22.429,
       "min_separation_deg": 0.31675,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 5157.7,
-      "residual_sec": 225.3
+      "fitted_delta_t_sec": 5175.7,
+      "residual_sec": 207.3
     },
     {
       "claim_id": "a2_eclipse_74_547ce_varahamihira_ujjain",
@@ -1554,8 +1674,8 @@
       "longitude_shift_deg": 21.427,
       "min_separation_deg": 0.01741,
       "observer": "Ujjain (Avanti / Prime Meridian)",
-      "fitted_delta_t_sec": 4946.7,
-      "residual_sec": 195.7
+      "fitted_delta_t_sec": 4964.5,
+      "residual_sec": 177.9
     },
     {
       "claim_id": "a2_eclipse_155_571ce_kanchipuram_pallava_lunar",
@@ -1566,8 +1686,8 @@
       "longitude_shift_deg": 20.485,
       "min_separation_deg": 0.08345,
       "observer": "Kāñcīpuram (Pallava/Chola)",
-      "fitted_delta_t_sec": 4750.9,
-      "residual_sec": 165.5
+      "fitted_delta_t_sec": 4768.4,
+      "residual_sec": 148.0
     },
     {
       "claim_id": "a2_eclipse_50_594ce_varahamihira_ujjain",
@@ -1578,8 +1698,8 @@
       "longitude_shift_deg": 19.589,
       "min_separation_deg": 0.43106,
       "observer": "Ujjain (Varāhamihira Legacy)",
-      "fitted_delta_t_sec": 4566.5,
-      "residual_sec": 134.9
+      "fitted_delta_t_sec": 4583.9,
+      "residual_sec": 117.5
     },
     {
       "claim_id": "a2_eclipse_28_594ce_ujjain",
@@ -1590,8 +1710,8 @@
       "longitude_shift_deg": 19.589,
       "min_separation_deg": 0.43106,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 4566.5,
-      "residual_sec": 134.9
+      "fitted_delta_t_sec": 4583.9,
+      "residual_sec": 117.5
     },
     {
       "claim_id": "a2_eclipse_175_611ce_kannauj_harsa_lunar",
@@ -1602,8 +1722,8 @@
       "longitude_shift_deg": 18.954,
       "min_separation_deg": 0.01402,
       "observer": "Kannauj (Kānyakubja)",
-      "fitted_delta_t_sec": 4437.0,
-      "residual_sec": 112.0
+      "fitted_delta_t_sec": 4454.2,
+      "residual_sec": 94.8
     },
     {
       "claim_id": "a2_eclipse_02_627ce_kurtakoti_grant",
@@ -1614,8 +1734,8 @@
       "longitude_shift_deg": 18.343,
       "min_separation_deg": 0.01057,
       "observer": "Kurtakoti, Karnataka",
-      "fitted_delta_t_sec": 4313.0,
-      "residual_sec": 89.4
+      "fitted_delta_t_sec": 4330.1,
+      "residual_sec": 72.3
     },
     {
       "claim_id": "a2_eclipse_134_629ce_brahmagupta_bhinmal_lunar",
@@ -1626,8 +1746,8 @@
       "longitude_shift_deg": 18.272,
       "min_separation_deg": 0.05859,
       "observer": "Bhinmal (Śrīmāla, Brahmagupta)",
-      "fitted_delta_t_sec": 4298.5,
-      "residual_sec": 86.7
+      "fitted_delta_t_sec": 4315.5,
+      "residual_sec": 69.7
     },
     {
       "claim_id": "a2_eclipse_51_639ce_harsha_kannauj_solar",
@@ -1638,8 +1758,8 @@
       "longitude_shift_deg": 17.879,
       "min_separation_deg": 0.23473,
       "observer": "Kānyakubja / Kannauj (Harṣa)",
-      "fitted_delta_t_sec": 4219.0,
-      "residual_sec": 71.9
+      "fitted_delta_t_sec": 4236.0,
+      "residual_sec": 54.9
     },
     {
       "claim_id": "a2_eclipse_176_658ce_nalanda_mahavihara_lunar",
@@ -1650,8 +1770,8 @@
       "longitude_shift_deg": 17.191,
       "min_separation_deg": 0.01186,
       "observer": "Nālandā (Mahāvihāra)",
-      "fitted_delta_t_sec": 4080.6,
-      "residual_sec": 45.3
+      "fitted_delta_t_sec": 4097.4,
+      "residual_sec": 28.5
     },
     {
       "claim_id": "a2_eclipse_52_702ce_chalukya_badami_solar",
@@ -1662,8 +1782,8 @@
       "longitude_shift_deg": 15.569,
       "min_separation_deg": 0.48655,
       "observer": "Bādāmi, Karnataka",
-      "fitted_delta_t_sec": 3755.5,
-      "residual_sec": -18.9
+      "fitted_delta_t_sec": 3771.9,
+      "residual_sec": -35.3
     },
     {
       "claim_id": "a2_eclipse_75_733ce_pallava_kanchipuram",
@@ -1674,8 +1794,8 @@
       "longitude_shift_deg": 14.482,
       "min_separation_deg": 0.16056,
       "observer": "Kāñcīpuram (Pallava)",
-      "fitted_delta_t_sec": 3538.2,
-      "residual_sec": -62.6
+      "fitted_delta_t_sec": 3554.3,
+      "residual_sec": -78.7
     },
     {
       "claim_id": "a2_eclipse_117_745ce_lalla_ujjain_lunar",
@@ -1686,8 +1806,8 @@
       "longitude_shift_deg": 14.073,
       "min_separation_deg": 0.07327,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 3456.5,
-      "residual_sec": -78.9
+      "fitted_delta_t_sec": 3472.5,
+      "residual_sec": -94.9
     },
     {
       "claim_id": "a2_eclipse_03_754ce_badami",
@@ -1698,8 +1818,8 @@
       "longitude_shift_deg": 13.766,
       "min_separation_deg": 0.00397,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 3394.9,
-      "residual_sec": -91.2
+      "fitted_delta_t_sec": 3410.8,
+      "residual_sec": -107.1
     },
     {
       "claim_id": "a2_eclipse_13_761ce_thanjavur",
@@ -1710,8 +1830,8 @@
       "longitude_shift_deg": 13.525,
       "min_separation_deg": 0.42148,
       "observer": "Thanjavur, Tamil Nadu",
-      "fitted_delta_t_sec": 3346.6,
-      "residual_sec": -100.6
+      "fitted_delta_t_sec": 3362.5,
+      "residual_sec": -116.5
     },
     {
       "claim_id": "a2_eclipse_211_810ce_dvaraka_lunar",
@@ -1722,8 +1842,8 @@
       "longitude_shift_deg": 11.928,
       "min_separation_deg": 0.03459,
       "observer": "Dvārakā (Saurāṣṭra)",
-      "fitted_delta_t_sec": 3024.5,
-      "residual_sec": -161.8
+      "fitted_delta_t_sec": 3039.8,
+      "residual_sec": -177.1
     },
     {
       "claim_id": "a2_eclipse_14_817ce_ujjain_lunar",
@@ -1734,8 +1854,8 @@
       "longitude_shift_deg": 11.719,
       "min_separation_deg": 0.18381,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2982.0,
-      "residual_sec": -169.4
+      "fitted_delta_t_sec": 2997.2,
+      "residual_sec": -184.6
     },
     {
       "claim_id": "a2_eclipse_53_822ce_rashtrakuta_manykheta_solar",
@@ -1746,8 +1866,8 @@
       "longitude_shift_deg": 11.556,
       "min_separation_deg": 0.07379,
       "observer": "Mānyakheṭa, Karnataka",
-      "fitted_delta_t_sec": 2948.7,
-      "residual_sec": -175.2
+      "fitted_delta_t_sec": 2963.9,
+      "residual_sec": -190.4
     },
     {
       "claim_id": "a2_eclipse_135_850ce_mahavira_ujjain_lunar",
@@ -1758,8 +1878,8 @@
       "longitude_shift_deg": 10.689,
       "min_separation_deg": 0.34816,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2770.4,
-      "residual_sec": -205.0
+      "fitted_delta_t_sec": 2785.2,
+      "residual_sec": -219.8
     },
     {
       "claim_id": "a2_eclipse_54_873ce_rashtrakuta_solar",
@@ -1770,8 +1890,8 @@
       "longitude_shift_deg": 10.026,
       "min_separation_deg": 0.35955,
       "observer": "Mānyakheṭa, Karnataka",
-      "fitted_delta_t_sec": 2631.7,
-      "residual_sec": -225.6
+      "fitted_delta_t_sec": 2646.3,
+      "residual_sec": -240.2
     },
     {
       "claim_id": "a2_eclipse_29_873ce_rashtrakuta_manyakheta",
@@ -1782,8 +1902,8 @@
       "longitude_shift_deg": 10.026,
       "min_separation_deg": 0.35966,
       "observer": "Manyakheta, Karnataka",
-      "fitted_delta_t_sec": 2631.7,
-      "residual_sec": -225.6
+      "fitted_delta_t_sec": 2646.3,
+      "residual_sec": -240.2
     },
     {
       "claim_id": "a2_eclipse_212_875ce_konark_lunar",
@@ -1794,8 +1914,8 @@
       "longitude_shift_deg": 9.971,
       "min_separation_deg": 0.0143,
       "observer": "Konark (Kaliṅga)",
-      "fitted_delta_t_sec": 2620.3,
-      "residual_sec": -227.2
+      "fitted_delta_t_sec": 2634.8,
+      "residual_sec": -241.7
     },
     {
       "claim_id": "a2_eclipse_213_886ce_hampi_lunar",
@@ -1806,8 +1926,8 @@
       "longitude_shift_deg": 9.664,
       "min_separation_deg": 0.05674,
       "observer": "Hampi (Kiṣkindhā)",
-      "fitted_delta_t_sec": 2555.2,
-      "residual_sec": -235.9
+      "fitted_delta_t_sec": 2569.6,
+      "residual_sec": -250.3
     },
     {
       "claim_id": "a2_eclipse_55_939ce_chola_thanjavur_solar",
@@ -1818,8 +1938,8 @@
       "longitude_shift_deg": 8.261,
       "min_separation_deg": 0.36587,
       "observer": "Thañjāvūr (Parāntaka Chola I)",
-      "fitted_delta_t_sec": 2249.1,
-      "residual_sec": -266.4
+      "fitted_delta_t_sec": 2262.9,
+      "residual_sec": -280.2
     },
     {
       "claim_id": "a2_eclipse_30_939ce_ujjain",
@@ -1830,8 +1950,8 @@
       "longitude_shift_deg": 8.261,
       "min_separation_deg": 0.20463,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2249.1,
-      "residual_sec": -266.4
+      "fitted_delta_t_sec": 2262.9,
+      "residual_sec": -280.2
     },
     {
       "claim_id": "a2_eclipse_192_944ce_varanasi_kasi_lunar",
@@ -1842,8 +1962,8 @@
       "longitude_shift_deg": 8.132,
       "min_separation_deg": 0.19394,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": 2220.1,
-      "residual_sec": -268.3
+      "fitted_delta_t_sec": 2233.8,
+      "residual_sec": -282.0
     },
     {
       "claim_id": "a2_eclipse_214_951ce_manykheta_rashtrakuta_lunar",
@@ -1854,8 +1974,8 @@
       "longitude_shift_deg": 7.971,
       "min_separation_deg": 0.03097,
       "observer": "Mānyakheṭa (Rāṣṭrakūṭa)",
-      "fitted_delta_t_sec": 2183.4,
-      "residual_sec": -270.3
+      "fitted_delta_t_sec": 2197.1,
+      "residual_sec": -284.0
     },
     {
       "claim_id": "a2_eclipse_118_962ce_utpala_ujjain_lunar",
@@ -1866,8 +1986,8 @@
       "longitude_shift_deg": 7.712,
       "min_separation_deg": 0.18759,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 2123.8,
-      "residual_sec": -272.9
+      "fitted_delta_t_sec": 2137.3,
+      "residual_sec": -286.4
     },
     {
       "claim_id": "a2_eclipse_04_993ce_karnataka",
@@ -1878,8 +1998,8 @@
       "longitude_shift_deg": 7.01,
       "min_separation_deg": 0.01917,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 1956.8,
-      "residual_sec": -274.3
+      "fitted_delta_t_sec": 1969.9,
+      "residual_sec": -287.4
     },
     {
       "claim_id": "a2_eclipse_177_1002ce_thanjavur_chola_lunar",
@@ -1890,8 +2010,8 @@
       "longitude_shift_deg": 6.831,
       "min_separation_deg": 0.24618,
       "observer": "Thanjavur (Imperial Chola)",
-      "fitted_delta_t_sec": 1912.5,
-      "residual_sec": -273.1
+      "fitted_delta_t_sec": 1925.4,
+      "residual_sec": -286.0
     },
     {
       "claim_id": "a2_eclipse_94_1007ce_paramara_ujjain",
@@ -1902,8 +2022,8 @@
       "longitude_shift_deg": 6.723,
       "min_separation_deg": 0.00664,
       "observer": "Ujjain (Avanti / Mālava)",
-      "fitted_delta_t_sec": 1885.6,
-      "residual_sec": -272.0
+      "fitted_delta_t_sec": 1898.5,
+      "residual_sec": -284.9
     },
     {
       "claim_id": "a2_eclipse_215_1034ce_kanchipuram_chola_lunar",
@@ -1914,8 +2034,8 @@
       "longitude_shift_deg": 6.195,
       "min_separation_deg": 0.10767,
       "observer": "Kāñcīpuram (Toṇḍaimaṇḍalam)",
-      "fitted_delta_t_sec": 1749.2,
-      "residual_sec": -262.4
+      "fitted_delta_t_sec": 1761.6,
+      "residual_sec": -274.8
     },
     {
       "claim_id": "a2_eclipse_156_1038ce_kanchipuram_chola_lunar",
@@ -1926,8 +2046,8 @@
       "longitude_shift_deg": 6.125,
       "min_separation_deg": 0.16285,
       "observer": "Kāñcīpuram (Pallava/Chola)",
-      "fitted_delta_t_sec": 1730.4,
-      "residual_sec": -260.5
+      "fitted_delta_t_sec": 1742.8,
+      "residual_sec": -272.9
     },
     {
       "claim_id": "a2_eclipse_136_1045ce_sripati_ujjain_lunar",
@@ -1938,8 +2058,8 @@
       "longitude_shift_deg": 5.995,
       "min_separation_deg": 0.03538,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 1695.4,
-      "residual_sec": -256.6
+      "fitted_delta_t_sec": 1707.8,
+      "residual_sec": -269.0
     },
     {
       "claim_id": "a2_eclipse_95_1054ce_varanasi_kasi",
@@ -1950,8 +2070,8 @@
       "longitude_shift_deg": 5.835,
       "min_separation_deg": 0.01064,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": 1651.7,
-      "residual_sec": -251.3
+      "fitted_delta_t_sec": 1663.9,
+      "residual_sec": -263.5
     },
     {
       "claim_id": "a2_eclipse_193_1074ce_ujjain_central_lunar",
@@ -1962,8 +2082,8 @@
       "longitude_shift_deg": 5.49,
       "min_separation_deg": 0.02375,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 1554.5,
-      "residual_sec": -236.9
+      "fitted_delta_t_sec": 1566.5,
+      "residual_sec": -248.9
     },
     {
       "claim_id": "a2_eclipse_96_1087ce_chola_kanchipuram",
@@ -1974,8 +2094,8 @@
       "longitude_shift_deg": 5.285,
       "min_separation_deg": 0.0071,
       "observer": "Kāñcīpuram (Chola/Pāṇḍya)",
-      "fitted_delta_t_sec": 1494.9,
-      "residual_sec": -226.5
+      "fitted_delta_t_sec": 1506.7,
+      "residual_sec": -238.3
     },
     {
       "claim_id": "a2_eclipse_216_1099ce_thanjavur_chola_lunar",
@@ -1986,8 +2106,8 @@
       "longitude_shift_deg": 5.096,
       "min_separation_deg": 0.10346,
       "observer": "Thanjavur (Cōḻa)",
-      "fitted_delta_t_sec": 1438.6,
-      "residual_sec": -215.5
+      "fitted_delta_t_sec": 1450.2,
+      "residual_sec": -227.1
     },
     {
       "claim_id": "a2_eclipse_217_1103ce_ujjain_central_lunar",
@@ -1998,8 +2118,8 @@
       "longitude_shift_deg": 5.039,
       "min_separation_deg": 0.02803,
       "observer": "Ujjain (Avantī)",
-      "fitted_delta_t_sec": 1421.5,
-      "residual_sec": -212.0
+      "fitted_delta_t_sec": 1433.0,
+      "residual_sec": -223.5
     },
     {
       "claim_id": "a2_eclipse_97_1107ce_ujjain_solstice",
@@ -2010,8 +2130,8 @@
       "longitude_shift_deg": 4.977,
       "min_separation_deg": 0.01439,
       "observer": "Ujjain (Avanti / Mālava)",
-      "fitted_delta_t_sec": 1402.4,
-      "residual_sec": -207.9
+      "fitted_delta_t_sec": 1413.8,
+      "residual_sec": -219.3
     },
     {
       "claim_id": "a2_eclipse_218_1121ce_varanasi_gahadavala_lunar",
@@ -2022,8 +2142,8 @@
       "longitude_shift_deg": 4.787,
       "min_separation_deg": 0.07,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": 1343.5,
-      "residual_sec": -194.7
+      "fitted_delta_t_sec": 1354.7,
+      "residual_sec": -205.9
     },
     {
       "claim_id": "a2_eclipse_219_1128ce_alattur_kerala_lunar",
@@ -2034,8 +2154,8 @@
       "longitude_shift_deg": 4.681,
       "min_separation_deg": 0.04117,
       "observer": "Alattur (Kerala School)",
-      "fitted_delta_t_sec": 1310.4,
-      "residual_sec": -186.8
+      "fitted_delta_t_sec": 1321.5,
+      "residual_sec": -197.9
     },
     {
       "claim_id": "a2_eclipse_98_1130ce_pandya_madurai",
@@ -2046,8 +2166,8 @@
       "longitude_shift_deg": 4.656,
       "min_separation_deg": 0.01981,
       "observer": "Madurai (Pāṇḍya)",
-      "fitted_delta_t_sec": 1302.1,
-      "residual_sec": -184.8
+      "fitted_delta_t_sec": 1313.2,
+      "residual_sec": -195.9
     },
     {
       "claim_id": "a2_eclipse_220_1132ce_jaipur_lunar",
@@ -2058,8 +2178,8 @@
       "longitude_shift_deg": 4.636,
       "min_separation_deg": 0.05148,
       "observer": "Jaipur (Jantar Mantar)",
-      "fitted_delta_t_sec": 1296.0,
-      "residual_sec": -183.3
+      "fitted_delta_t_sec": 1307.1,
+      "residual_sec": -194.4
     },
     {
       "claim_id": "a2_eclipse_05_1134ce_deccan",
@@ -2070,8 +2190,8 @@
       "longitude_shift_deg": 4.604,
       "min_separation_deg": 0.00762,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 1285.7,
-      "residual_sec": -180.7
+      "fitted_delta_t_sec": 1296.8,
+      "residual_sec": -191.8
     },
     {
       "claim_id": "a2_eclipse_194_1143ce_pataliputra_bhaskara_era_lunar",
@@ -2082,8 +2202,8 @@
       "longitude_shift_deg": 4.491,
       "min_separation_deg": 0.09134,
       "observer": "Pāṭaliputra (Patna)",
-      "fitted_delta_t_sec": 1249.4,
-      "residual_sec": -171.4
+      "fitted_delta_t_sec": 1260.3,
+      "residual_sec": -182.3
     },
     {
       "claim_id": "a2_eclipse_31_1147ce_bhaskara2_ujjain",
@@ -2094,8 +2214,8 @@
       "longitude_shift_deg": 4.43,
       "min_separation_deg": 0.0306,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 1229.3,
-      "residual_sec": -166.0
+      "fitted_delta_t_sec": 1240.1,
+      "residual_sec": -176.8
     },
     {
       "claim_id": "a2_eclipse_231_1150ce_dvaraka_bhaskara2_lunar",
@@ -2106,8 +2226,8 @@
       "longitude_shift_deg": 4.393,
       "min_separation_deg": 0.04184,
       "observer": "Dvārakā, Gujarat",
-      "fitted_delta_t_sec": 1217.3,
-      "residual_sec": -162.9
+      "fitted_delta_t_sec": 1228.1,
+      "residual_sec": -173.7
     },
     {
       "claim_id": "a2_eclipse_232_1161ce_devagiri_lunar",
@@ -2118,8 +2238,8 @@
       "longitude_shift_deg": 4.257,
       "min_separation_deg": 0.05953,
       "observer": "Devagiri (Daulatabad)",
-      "fitted_delta_t_sec": 1171.9,
-      "residual_sec": -150.3
+      "fitted_delta_t_sec": 1182.5,
+      "residual_sec": -160.9
     },
     {
       "claim_id": "a2_eclipse_76_1163ce_chalukya_kalyani",
@@ -2130,8 +2250,8 @@
       "longitude_shift_deg": 4.233,
       "min_separation_deg": 0.26854,
       "observer": "Kalyāṇī (Western Chālukya)",
-      "fitted_delta_t_sec": 1164.1,
-      "residual_sec": -148.1
+      "fitted_delta_t_sec": 1174.7,
+      "residual_sec": -158.7
     },
     {
       "claim_id": "a2_eclipse_99_1174ce_gahadavala_varanasi",
@@ -2142,8 +2262,8 @@
       "longitude_shift_deg": 4.096,
       "min_separation_deg": 0.0129,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": 1117.7,
-      "residual_sec": -134.6
+      "fitted_delta_t_sec": 1128.1,
+      "residual_sec": -145.0
     },
     {
       "claim_id": "a2_eclipse_56_1176ce_bhaskara2_ujjain_solar",
@@ -2154,8 +2274,8 @@
       "longitude_shift_deg": 4.08,
       "min_separation_deg": 0.3873,
       "observer": "Ujjain (Bhāskara II Era)",
-      "fitted_delta_t_sec": 1112.2,
-      "residual_sec": -133.0
+      "fitted_delta_t_sec": 1122.5,
+      "residual_sec": -143.3
     },
     {
       "claim_id": "a2_eclipse_119_1182ce_bhaskara2_ujjain_lunar",
@@ -2166,8 +2286,8 @@
       "longitude_shift_deg": 4.002,
       "min_separation_deg": 0.06074,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 1085.5,
-      "residual_sec": -124.9
+      "fitted_delta_t_sec": 1095.8,
+      "residual_sec": -135.2
     },
     {
       "claim_id": "a2_eclipse_233_1186ce_ujjain_lunar",
@@ -2178,8 +2298,8 @@
       "longitude_shift_deg": 3.964,
       "min_separation_deg": 0.08844,
       "observer": "Ujjain (Avanti Prime Meridian)",
-      "fitted_delta_t_sec": 1072.3,
-      "residual_sec": -120.8
+      "fitted_delta_t_sec": 1082.5,
+      "residual_sec": -131.0
     },
     {
       "claim_id": "a2_eclipse_234_1190ce_konark_lunar",
@@ -2190,8 +2310,8 @@
       "longitude_shift_deg": 3.916,
       "min_separation_deg": 0.13109,
       "observer": "Konark, Odisha",
-      "fitted_delta_t_sec": 1055.4,
-      "residual_sec": -115.6
+      "fitted_delta_t_sec": 1065.6,
+      "residual_sec": -125.8
     },
     {
       "claim_id": "a2_eclipse_235_1193ce_nalanda_lunar",
@@ -2202,8 +2322,8 @@
       "longitude_shift_deg": 3.879,
       "min_separation_deg": 0.08251,
       "observer": "Nālandā, Bihar",
-      "fitted_delta_t_sec": 1042.4,
-      "residual_sec": -111.6
+      "fitted_delta_t_sec": 1052.5,
+      "residual_sec": -121.7
     },
     {
       "claim_id": "a2_eclipse_236_1197ce_kanchipuram_central_lunar",
@@ -2214,8 +2334,8 @@
       "longitude_shift_deg": 3.842,
       "min_separation_deg": 0.02628,
       "observer": "Kāñcīpuram, Tamil Nadu",
-      "fitted_delta_t_sec": 1029.5,
-      "residual_sec": -107.5
+      "fitted_delta_t_sec": 1039.5,
+      "residual_sec": -117.5
     },
     {
       "claim_id": "a2_eclipse_237_1204ce_varanasi_lunar",
@@ -2226,8 +2346,8 @@
       "longitude_shift_deg": 3.758,
       "min_separation_deg": 0.06546,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": 1000.2,
-      "residual_sec": -98.2
+      "fitted_delta_t_sec": 1010.1,
+      "residual_sec": -108.1
     },
     {
       "claim_id": "a2_eclipse_178_1215ce_madurai_pandya_lunar",
@@ -2238,8 +2358,8 @@
       "longitude_shift_deg": 3.642,
       "min_separation_deg": 0.11023,
       "observer": "Madurai (Pāṇḍya)",
-      "fitted_delta_t_sec": 958.7,
-      "residual_sec": -84.6
+      "fitted_delta_t_sec": 968.4,
+      "residual_sec": -94.3
     },
     {
       "claim_id": "a2_eclipse_32_1221ce_varanasi",
@@ -2250,8 +2370,8 @@
       "longitude_shift_deg": 3.582,
       "min_separation_deg": 0.07747,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": 937.4,
-      "residual_sec": -77.6
+      "fitted_delta_t_sec": 947.0,
+      "residual_sec": -87.2
     },
     {
       "claim_id": "a2_eclipse_195_1244ce_nalanda_central_lunar",
@@ -2262,8 +2382,8 @@
       "longitude_shift_deg": 3.349,
       "min_separation_deg": 0.06356,
       "observer": "Nālandā Mahāvihāra",
-      "fitted_delta_t_sec": 852.5,
-      "residual_sec": -48.8
+      "fitted_delta_t_sec": 861.8,
+      "residual_sec": -58.1
     },
     {
       "claim_id": "a2_eclipse_238_1258ce_devagiri_zenith_lunar",
@@ -2274,8 +2394,8 @@
       "longitude_shift_deg": 3.212,
       "min_separation_deg": 0.11629,
       "observer": "Devagiri (Daulatabad)",
-      "fitted_delta_t_sec": 802.3,
-      "residual_sec": -31.4
+      "fitted_delta_t_sec": 811.4,
+      "residual_sec": -40.5
     },
     {
       "claim_id": "a2_eclipse_77_1267ce_yadava_devagiri",
@@ -2286,8 +2406,8 @@
       "longitude_shift_deg": 3.132,
       "min_separation_deg": 0.19698,
       "observer": "Devagiri (Yādava)",
-      "fitted_delta_t_sec": 772.9,
-      "residual_sec": -21.2
+      "fitted_delta_t_sec": 781.7,
+      "residual_sec": -30.0
     },
     {
       "claim_id": "a2_eclipse_06_1268ce_karnataka",
@@ -2298,8 +2418,8 @@
       "longitude_shift_deg": 3.118,
       "min_separation_deg": 0.01651,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 767.9,
-      "residual_sec": -19.5
+      "fitted_delta_t_sec": 776.7,
+      "residual_sec": -28.3
     },
     {
       "claim_id": "a2_eclipse_100_1296ce_kanchipuram_pandya",
@@ -2310,8 +2430,8 @@
       "longitude_shift_deg": 2.866,
       "min_separation_deg": 0.01774,
       "observer": "Kāñcīpuram (Chola/Pāṇḍya)",
-      "fitted_delta_t_sec": 675.0,
-      "residual_sec": 12.8
+      "fitted_delta_t_sec": 683.3,
+      "residual_sec": 4.5
     },
     {
       "claim_id": "a2_eclipse_239_1302ce_kanchipuram_central_lunar",
@@ -2322,8 +2442,8 @@
       "longitude_shift_deg": 2.816,
       "min_separation_deg": 0.03164,
       "observer": "Kāñcīpuram, Tamil Nadu",
-      "fitted_delta_t_sec": 656.7,
-      "residual_sec": 19.1
+      "fitted_delta_t_sec": 664.9,
+      "residual_sec": 10.9
     },
     {
       "claim_id": "a2_eclipse_07_1322ce_karnataka",
@@ -2334,8 +2454,8 @@
       "longitude_shift_deg": 2.64,
       "min_separation_deg": 0.01534,
       "observer": "Badami, Karnataka",
-      "fitted_delta_t_sec": 592.9,
-      "residual_sec": 40.6
+      "fitted_delta_t_sec": 600.8,
+      "residual_sec": 32.7
     },
     {
       "claim_id": "a2_eclipse_33_1344ce_hampi_early_vijayanagara",
@@ -2346,8 +2466,8 @@
       "longitude_shift_deg": 2.456,
       "min_separation_deg": 0.10019,
       "observer": "Hampi, Karnataka",
-      "fitted_delta_t_sec": 527.7,
-      "residual_sec": 61.8
+      "fitted_delta_t_sec": 535.2,
+      "residual_sec": 54.3
     },
     {
       "claim_id": "a2_eclipse_137_1352ce_narayana_ujjain_lunar",
@@ -2358,8 +2478,8 @@
       "longitude_shift_deg": 2.39,
       "min_separation_deg": 0.28321,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 504.5,
-      "residual_sec": 69.1
+      "fitted_delta_t_sec": 511.8,
+      "residual_sec": 61.8
     },
     {
       "claim_id": "a2_eclipse_57_1361ce_madhava_kerala_solar",
@@ -2370,8 +2490,8 @@
       "longitude_shift_deg": 2.32,
       "min_separation_deg": 0.53597,
       "observer": "Saṅgamagrāma, Kerala (Mādhava)",
-      "fitted_delta_t_sec": 480.3,
-      "residual_sec": 76.5
+      "fitted_delta_t_sec": 487.5,
+      "residual_sec": 69.3
     },
     {
       "claim_id": "a2_eclipse_196_1363ce_kanchipuram_narayana_era_lunar",
@@ -2382,8 +2502,8 @@
       "longitude_shift_deg": 2.301,
       "min_separation_deg": 0.23487,
       "observer": "Kāñcīpuram (Toṇḍaimaṇḍalam)",
-      "fitted_delta_t_sec": 473.6,
-      "residual_sec": 78.6
+      "fitted_delta_t_sec": 480.8,
+      "residual_sec": 71.4
     },
     {
       "claim_id": "a2_eclipse_08_1367ce_ekanathakarana_lunar",
@@ -2394,8 +2514,8 @@
       "longitude_shift_deg": 2.274,
       "min_separation_deg": 0.15116,
       "observer": "Paithan, Maharashtra",
-      "fitted_delta_t_sec": 464.4,
-      "residual_sec": 81.3
+      "fitted_delta_t_sec": 471.5,
+      "residual_sec": 74.2
     },
     {
       "claim_id": "a2_eclipse_09_1369ce_ekanathakarana_solar",
@@ -2406,8 +2526,8 @@
       "longitude_shift_deg": 2.254,
       "min_separation_deg": 0.20103,
       "observer": "Paithan, Maharashtra",
-      "fitted_delta_t_sec": 457.8,
-      "residual_sec": 83.3
+      "fitted_delta_t_sec": 464.9,
+      "residual_sec": 76.2
     },
     {
       "claim_id": "a2_eclipse_240_1374ce_madurai_madhava_era_lunar",
@@ -2418,8 +2538,8 @@
       "longitude_shift_deg": 2.212,
       "min_separation_deg": 0.24441,
       "observer": "Madurai, Tamil Nadu",
-      "fitted_delta_t_sec": 443.6,
-      "residual_sec": 87.3
+      "fitted_delta_t_sec": 450.5,
+      "residual_sec": 80.4
     },
     {
       "claim_id": "a2_eclipse_157_1388ce_kozhikode_madhava_lunar",
@@ -2430,8 +2550,20 @@
       "longitude_shift_deg": 2.102,
       "min_separation_deg": 0.44707,
       "observer": "Kozhikode (Kerala School)",
-      "fitted_delta_t_sec": 406.8,
-      "residual_sec": 97.6
+      "fitted_delta_t_sec": 413.5,
+      "residual_sec": 90.9
+    },
+    {
+      "claim_id": "a2_eclipse_251_1389ce_alattur_madhava_lunar",
+      "title": "1389 CE May 18 Mādhava-Era Total Lunar Eclipse at Alattur, Kerala (Alt 58.8°) — DE441",
+      "year_ce": 1389.38,
+      "u_centuries_from_1820": -4.3062,
+      "delta_t_sec": 502.6,
+      "longitude_shift_deg": 2.094,
+      "min_separation_deg": 0.24121,
+      "observer": "Alattur (Kerala School)",
+      "fitted_delta_t_sec": 411.0,
+      "residual_sec": 91.6
     },
     {
       "claim_id": "a2_eclipse_15_1408ce_paramesvara_solar",
@@ -2442,8 +2574,8 @@
       "longitude_shift_deg": 1.939,
       "min_separation_deg": 0.24079,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 354.6,
-      "residual_sec": 110.9
+      "fitted_delta_t_sec": 360.9,
+      "residual_sec": 104.6
     },
     {
       "claim_id": "a2_eclipse_16_1414ce_paramesvara_lunar",
@@ -2454,8 +2586,8 @@
       "longitude_shift_deg": 1.891,
       "min_separation_deg": 0.38464,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 339.3,
-      "residual_sec": 114.4
+      "fitted_delta_t_sec": 345.5,
+      "residual_sec": 108.2
     },
     {
       "claim_id": "a2_eclipse_17_1418ce_paramesvara_lunar",
@@ -2466,8 +2598,20 @@
       "longitude_shift_deg": 1.864,
       "min_separation_deg": 0.30067,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 331.2,
-      "residual_sec": 116.2
+      "fitted_delta_t_sec": 337.3,
+      "residual_sec": 110.1
+    },
+    {
+      "claim_id": "a2_eclipse_252_1421ce_tirur_paramesvara_zenith_lunar",
+      "title": "1421 CE Feb 26 Parameśvara-Era Near-Zenith Total Lunar Eclipse at Tirur (Alt 81.7°) — DE441",
+      "year_ce": 1421.15,
+      "u_centuries_from_1820": -3.9885,
+      "delta_t_sec": 442.1,
+      "longitude_shift_deg": 1.842,
+      "min_separation_deg": 0.20354,
+      "observer": "Tirur (Trikkandiyur, Kerala)",
+      "fitted_delta_t_sec": 330.4,
+      "residual_sec": 111.7
     },
     {
       "claim_id": "a2_eclipse_10_1422ce_paramesvara_malabar",
@@ -2478,8 +2622,8 @@
       "longitude_shift_deg": 1.835,
       "min_separation_deg": 0.47094,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 322.1,
-      "residual_sec": 118.2
+      "fitted_delta_t_sec": 328.2,
+      "residual_sec": 112.1
     },
     {
       "claim_id": "a2_eclipse_34_1422ce_paramesvara_lunar",
@@ -2490,8 +2634,8 @@
       "longitude_shift_deg": 1.831,
       "min_separation_deg": 0.49757,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 320.8,
-      "residual_sec": 118.5
+      "fitted_delta_t_sec": 326.9,
+      "residual_sec": 112.4
     },
     {
       "claim_id": "a2_eclipse_18_1425ce_paramesvara_lunar",
@@ -2502,8 +2646,8 @@
       "longitude_shift_deg": 1.804,
       "min_separation_deg": 0.3617,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 312.9,
-      "residual_sec": 120.2
+      "fitted_delta_t_sec": 318.9,
+      "residual_sec": 114.2
     },
     {
       "claim_id": "a2_eclipse_19_1432ce_paramesvara_solar",
@@ -2514,8 +2658,8 @@
       "longitude_shift_deg": 1.756,
       "min_separation_deg": 0.50596,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 298.3,
-      "residual_sec": 123.1
+      "fitted_delta_t_sec": 304.2,
+      "residual_sec": 117.2
     },
     {
       "claim_id": "a2_eclipse_197_1450ce_alattur_paramesvara_lunar",
@@ -2526,8 +2670,44 @@
       "longitude_shift_deg": 1.61,
       "min_separation_deg": 0.14387,
       "observer": "Alattur (Kerala School)",
-      "fitted_delta_t_sec": 256.2,
-      "residual_sec": 130.3
+      "fitted_delta_t_sec": 261.7,
+      "residual_sec": 124.8
+    },
+    {
+      "claim_id": "a2_eclipse_253_1461ce_tirur_nilakantha_lunar",
+      "title": "1461 CE Jul 01 Nīlakaṇṭha-Era Central Total Lunar Eclipse at Tirur (sep 0.072°) — DE441",
+      "year_ce": 1461.5,
+      "u_centuries_from_1820": -3.585,
+      "delta_t_sec": 365.8,
+      "longitude_shift_deg": 1.524,
+      "min_separation_deg": 0.07228,
+      "observer": "Tirur (Trikkandiyur, Kerala)",
+      "fitted_delta_t_sec": 237.7,
+      "residual_sec": 128.1
+    },
+    {
+      "claim_id": "a2_eclipse_254_1465ce_kanchipuram_lunar",
+      "title": "1465 CE Oct 13 Vijayanagara-Era Total Lunar Eclipse at Kāñcīpuram (Alt 57.6°) — DE441",
+      "year_ce": 1465.78,
+      "u_centuries_from_1820": -3.5422,
+      "delta_t_sec": 357.7,
+      "longitude_shift_deg": 1.49,
+      "min_separation_deg": 0.24317,
+      "observer": "Kāñcīpuram, Tamil Nadu",
+      "fitted_delta_t_sec": 228.5,
+      "residual_sec": 129.2
+    },
+    {
+      "claim_id": "a2_eclipse_255_1472ce_dvaraka_lunar",
+      "title": "1472 CE Nov 24 Total Lunar Eclipse at Dvārakā (Alt 58.7°) — DE441",
+      "year_ce": 1472.9,
+      "u_centuries_from_1820": -3.471,
+      "delta_t_sec": 344.2,
+      "longitude_shift_deg": 1.434,
+      "min_separation_deg": 0.28434,
+      "observer": "Dvārakā, Gujarat",
+      "fitted_delta_t_sec": 213.4,
+      "residual_sec": 130.8
     },
     {
       "claim_id": "a2_eclipse_78_1498ce_vijayanagara_hampi",
@@ -2538,8 +2718,8 @@
       "longitude_shift_deg": 1.226,
       "min_separation_deg": 0.02471,
       "observer": "Hampi (Vijayanagara)",
-      "fitted_delta_t_sec": 156.6,
-      "residual_sec": 137.7
+      "fitted_delta_t_sec": 161.1,
+      "residual_sec": 133.2
     },
     {
       "claim_id": "a2_eclipse_20_1502ce_vijayanagara_hampi",
@@ -2550,8 +2730,8 @@
       "longitude_shift_deg": 1.196,
       "min_separation_deg": 0.08801,
       "observer": "Hampi, Karnataka",
-      "fitted_delta_t_sec": 149.4,
-      "residual_sec": 137.6
+      "fitted_delta_t_sec": 153.9,
+      "residual_sec": 133.1
     },
     {
       "claim_id": "a2_eclipse_138_1504ce_nilakantha_alattur_lunar",
@@ -2562,8 +2742,8 @@
       "longitude_shift_deg": 1.18,
       "min_separation_deg": 0.33167,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 145.9,
-      "residual_sec": 137.4
+      "fitted_delta_t_sec": 150.3,
+      "residual_sec": 133.0
     },
     {
       "claim_id": "a2_eclipse_158_1519ce_kozhikode_nilakantha_lunar",
@@ -2574,8 +2754,20 @@
       "longitude_shift_deg": 1.058,
       "min_separation_deg": 0.1821,
       "observer": "Kozhikode (Kerala School)",
-      "fitted_delta_t_sec": 118.3,
-      "residual_sec": 135.6
+      "fitted_delta_t_sec": 122.4,
+      "residual_sec": 131.5
+    },
+    {
+      "claim_id": "a2_eclipse_256_1523ce_tirur_jyesthadeva_lunar",
+      "title": "1523 CE Mar 11 Jyeṣṭhadeva-Era Total Lunar Eclipse at Tirur, Kerala (Alt 75.4°) — DE441",
+      "year_ce": 1523.19,
+      "u_centuries_from_1820": -2.9681,
+      "delta_t_sec": 247.5,
+      "longitude_shift_deg": 1.031,
+      "min_separation_deg": 0.29735,
+      "observer": "Tirur (Trikkandiyur, Kerala)",
+      "fitted_delta_t_sec": 116.6,
+      "residual_sec": 130.9
     },
     {
       "claim_id": "a2_eclipse_139_1530ce_yuktibhasa_alattur_lunar",
@@ -2586,8 +2778,20 @@
       "longitude_shift_deg": 0.974,
       "min_separation_deg": 0.19437,
       "observer": "Alattur, Kerala",
-      "fitted_delta_t_sec": 100.3,
-      "residual_sec": 133.4
+      "fitted_delta_t_sec": 104.2,
+      "residual_sec": 129.5
+    },
+    {
+      "claim_id": "a2_eclipse_257_1537ce_alattur_sankara_variyar_lunar",
+      "title": "1537 CE Jun 03 Śaṅkara-Vāriyar-Era Central Total Lunar Eclipse at Alattur (sep 0.061°) — DE441",
+      "year_ce": 1537.42,
+      "u_centuries_from_1820": -2.8258,
+      "delta_t_sec": 220.1,
+      "longitude_shift_deg": 0.917,
+      "min_separation_deg": 0.06111,
+      "observer": "Alattur (Kerala School)",
+      "fitted_delta_t_sec": 92.2,
+      "residual_sec": 127.9
     },
     {
       "claim_id": "a2_eclipse_159_1547ce_hampi_vijayanagara_lunar",
@@ -2598,8 +2802,8 @@
       "longitude_shift_deg": 0.835,
       "min_separation_deg": 0.50851,
       "observer": "Hampi (Vijayanagara)",
-      "fitted_delta_t_sec": 71.6,
-      "residual_sec": 128.7
+      "fitted_delta_t_sec": 75.1,
+      "residual_sec": 125.2
     },
     {
       "claim_id": "a2_eclipse_198_1559ce_indraprastha_ganesa_era_lunar",
@@ -2610,8 +2814,20 @@
       "longitude_shift_deg": 0.743,
       "min_separation_deg": 0.20287,
       "observer": "Indraprastha (Delhi)",
-      "fitted_delta_t_sec": 53.3,
-      "residual_sec": 124.9
+      "fitted_delta_t_sec": 56.6,
+      "residual_sec": 121.6
+    },
+    {
+      "claim_id": "a2_eclipse_258_1566ce_varanasi_ganesa_daivajna_lunar",
+      "title": "1566 CE Nov 07 Grahalāghava-Era Total Lunar Eclipse at Vārāṇasī (Alt 50.2°) — DE441",
+      "year_ce": 1566.85,
+      "u_centuries_from_1820": -2.5315,
+      "delta_t_sec": 165.3,
+      "longitude_shift_deg": 0.689,
+      "min_separation_deg": 0.17151,
+      "observer": "Vārāṇasī (Kāśī)",
+      "fitted_delta_t_sec": 46.0,
+      "residual_sec": 119.3
     },
     {
       "claim_id": "a2_eclipse_58_1567ce_akbar_agra_solar",
@@ -2622,8 +2838,20 @@
       "longitude_shift_deg": 0.685,
       "min_separation_deg": 0.27277,
       "observer": "Āgrā / Fatehpur Sikri (Akbar)",
-      "fitted_delta_t_sec": 42.2,
-      "residual_sec": 122.3
+      "fitted_delta_t_sec": 45.3,
+      "residual_sec": 119.2
+    },
+    {
+      "claim_id": "a2_eclipse_259_1573ce_dvaraka_zenith_87deg_lunar",
+      "title": "1573 CE Dec 18 87.5° Near-Exact-Zenith Total Lunar Eclipse at Dvārakā — DE441",
+      "year_ce": 1573.96,
+      "u_centuries_from_1820": -2.4604,
+      "delta_t_sec": 152.7,
+      "longitude_shift_deg": 0.636,
+      "min_separation_deg": 0.16114,
+      "observer": "Dvārakā, Gujarat",
+      "fitted_delta_t_sec": 35.7,
+      "residual_sec": 117.0
     },
     {
       "claim_id": "a2_eclipse_11_1580ce_ujjain_lunar",
@@ -2634,8 +2862,20 @@
       "longitude_shift_deg": 0.591,
       "min_separation_deg": 0.39455,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": 24.1,
-      "residual_sec": 117.9
+      "fitted_delta_t_sec": 27.0,
+      "residual_sec": 115.0
+    },
+    {
+      "claim_id": "a2_eclipse_260_1581ce_dvaraka_krsna_daivajna_lunar",
+      "title": "1581 CE Jan 29 Kṛṣṇa-Daivajña-Era Total Lunar Eclipse at Dvārakā (Alt 64.7°) — DE441",
+      "year_ce": 1581.08,
+      "u_centuries_from_1820": -2.3892,
+      "delta_t_sec": 140.3,
+      "longitude_shift_deg": 0.585,
+      "min_separation_deg": 0.23304,
+      "observer": "Dvārakā, Gujarat",
+      "fitted_delta_t_sec": 25.7,
+      "residual_sec": 114.6
     },
     {
       "claim_id": "a2_eclipse_179_1602ce_varanasi_krsna_lunar",
@@ -2646,8 +2886,8 @@
       "longitude_shift_deg": 0.439,
       "min_separation_deg": 0.08306,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": -4.7,
-      "residual_sec": 110.0
+      "fitted_delta_t_sec": -2.3,
+      "residual_sec": 107.6
     },
     {
       "claim_id": "a2_eclipse_199_1635ce_jaipur_amber_lunar",
@@ -2658,8 +2898,8 @@
       "longitude_shift_deg": 0.25,
       "min_separation_deg": 0.17055,
       "observer": "Jaipur (Jantar Mantar)",
-      "fitted_delta_t_sec": -41.1,
-      "residual_sec": 101.1
+      "fitted_delta_t_sec": -39.4,
+      "residual_sec": 99.4
     },
     {
       "claim_id": "a2_eclipse_79_1644ce_agra_solar",
@@ -2670,8 +2910,8 @@
       "longitude_shift_deg": 0.206,
       "min_separation_deg": 0.02763,
       "observer": "Āgrā (Mughal)",
-      "fitted_delta_t_sec": -50.3,
-      "residual_sec": 99.7
+      "fitted_delta_t_sec": -48.8,
+      "residual_sec": 98.2
     },
     {
       "claim_id": "a2_eclipse_35_1645ce_amber_jaipur",
@@ -2682,8 +2922,8 @@
       "longitude_shift_deg": 0.201,
       "min_separation_deg": 0.21333,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -51.2,
-      "residual_sec": 99.5
+      "fitted_delta_t_sec": -49.8,
+      "residual_sec": 98.1
     },
     {
       "claim_id": "a2_eclipse_59_1661ce_kamalakara_varanasi_solar",
@@ -2694,8 +2934,8 @@
       "longitude_shift_deg": 0.142,
       "min_separation_deg": 0.44532,
       "observer": "Vārāṇasī (Siddhāntatattvaviveka)",
-      "fitted_delta_t_sec": -65.0,
-      "residual_sec": 99.0
+      "fitted_delta_t_sec": -63.9,
+      "residual_sec": 97.9
     },
     {
       "claim_id": "a2_eclipse_36_1661ce_varanasi_kamalakara",
@@ -2706,8 +2946,8 @@
       "longitude_shift_deg": 0.142,
       "min_separation_deg": 0.44532,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": -65.0,
-      "residual_sec": 99.0
+      "fitted_delta_t_sec": -63.9,
+      "residual_sec": 97.9
     },
     {
       "claim_id": "a2_eclipse_120_1671ce_siddhanta_ujjain_lunar",
@@ -2718,8 +2958,8 @@
       "longitude_shift_deg": 0.11,
       "min_separation_deg": 0.09799,
       "observer": "Ujjain, India",
-      "fitted_delta_t_sec": -73.3,
-      "residual_sec": 99.8
+      "fitted_delta_t_sec": -72.5,
+      "residual_sec": 99.0
     },
     {
       "claim_id": "a2_eclipse_60_1706ce_delhi_solar",
@@ -2730,8 +2970,8 @@
       "longitude_shift_deg": 0.054,
       "min_separation_deg": 0.57678,
       "observer": "Delhi (Early Jai Singh II)",
-      "fitted_delta_t_sec": -95.8,
-      "residual_sec": 108.7
+      "fitted_delta_t_sec": -95.7,
+      "residual_sec": 108.6
     },
     {
       "claim_id": "a2_eclipse_37_1727ce_jaipur_jantar_mantar",
@@ -2742,8 +2982,8 @@
       "longitude_shift_deg": 0.053,
       "min_separation_deg": 0.58026,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -105.7,
-      "residual_sec": 118.4
+      "fitted_delta_t_sec": -106.1,
+      "residual_sec": 118.8
     },
     {
       "claim_id": "a2_eclipse_200_1729ce_madurai_bicentennial_lunar",
@@ -2754,8 +2994,8 @@
       "longitude_shift_deg": 0.054,
       "min_separation_deg": 0.1038,
       "observer": "Madurai (Pāṇḍya)",
-      "fitted_delta_t_sec": -106.2,
-      "residual_sec": 119.0
+      "fitted_delta_t_sec": -106.7,
+      "residual_sec": 119.5
     },
     {
       "claim_id": "a2_eclipse_140_1732ce_jaipur_jantar_mantar_lunar",
@@ -2766,8 +3006,8 @@
       "longitude_shift_deg": 0.056,
       "min_separation_deg": 0.05448,
       "observer": "Jaipur (Jantar Mantar)",
-      "fitted_delta_t_sec": -107.6,
-      "residual_sec": 121.0
+      "fitted_delta_t_sec": -108.2,
+      "residual_sec": 121.6
     },
     {
       "claim_id": "a2_eclipse_21_1734ce_jaipur_jantar_mantar",
@@ -2778,8 +3018,8 @@
       "longitude_shift_deg": 0.057,
       "min_separation_deg": 0.13593,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -108.1,
-      "residual_sec": 121.7
+      "fitted_delta_t_sec": -108.7,
+      "residual_sec": 122.3
     },
     {
       "claim_id": "a2_eclipse_22_1748ce_jaipur_observatory",
@@ -2790,8 +3030,8 @@
       "longitude_shift_deg": 0.069,
       "min_separation_deg": 0.14127,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -112.5,
-      "residual_sec": 129.1
+      "fitted_delta_t_sec": -113.4,
+      "residual_sec": 130.0
     },
     {
       "claim_id": "a2_eclipse_38_1760ce_jaipur",
@@ -2802,8 +3042,8 @@
       "longitude_shift_deg": 0.08,
       "min_separation_deg": 0.35995,
       "observer": "Jaipur, Rajasthan",
-      "fitted_delta_t_sec": -115.0,
-      "residual_sec": 134.1
+      "fitted_delta_t_sec": -116.2,
+      "residual_sec": 135.3
     },
     {
       "claim_id": "a2_eclipse_160_1768ce_jaipur_jantar_mantar_lunar",
@@ -2814,8 +3054,8 @@
       "longitude_shift_deg": 0.086,
       "min_separation_deg": 0.06158,
       "observer": "Jaipur (Jantar Mantar)",
-      "fitted_delta_t_sec": -116.3,
-      "residual_sec": 136.8
+      "fitted_delta_t_sec": -117.7,
+      "residual_sec": 138.2
     },
     {
       "claim_id": "a2_eclipse_39_1807ce_kanchipuram",
@@ -2826,8 +3066,8 @@
       "longitude_shift_deg": 0.066,
       "min_separation_deg": 0.35139,
       "observer": "Kanchipuram, Tamil Nadu",
-      "fitted_delta_t_sec": -116.1,
-      "residual_sec": 132.0
+      "fitted_delta_t_sec": -118.5,
+      "residual_sec": 134.4
     },
     {
       "claim_id": "a2_eclipse_80_1814ce_pune_maratha",
@@ -2838,8 +3078,8 @@
       "longitude_shift_deg": 0.068,
       "min_separation_deg": 0.22876,
       "observer": "Pune (Maratha)",
-      "fitted_delta_t_sec": -115.0,
-      "residual_sec": 131.3
+      "fitted_delta_t_sec": -117.5,
+      "residual_sec": 133.8
     },
     {
       "claim_id": "a2_eclipse_180_1823ce_varanasi_lunar",
@@ -2850,8 +3090,8 @@
       "longitude_shift_deg": 0.064,
       "min_separation_deg": 0.07549,
       "observer": "Vārāṇasī (Kāśī)",
-      "fitted_delta_t_sec": -113.3,
-      "residual_sec": 128.6
+      "fitted_delta_t_sec": -116.0,
+      "residual_sec": 131.3
     },
     {
       "claim_id": "a2_eclipse_40_1857ce_varanasi_annular",
@@ -2862,8 +3102,8 @@
       "longitude_shift_deg": 0.04,
       "min_separation_deg": 0.04297,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": -101.2,
-      "residual_sec": 110.8
+      "fitted_delta_t_sec": -104.8,
+      "residual_sec": 114.4
     },
     {
       "claim_id": "a2_eclipse_12_1868ce_guntur_helium",
@@ -2874,8 +3114,8 @@
       "longitude_shift_deg": 0.017,
       "min_separation_deg": 0.00691,
       "observer": "Guntur, Andhra Pradesh",
-      "fitted_delta_t_sec": -95.8,
-      "residual_sec": 99.9
+      "fitted_delta_t_sec": -99.6,
+      "residual_sec": 103.7
     },
     {
       "claim_id": "a2_eclipse_23_1871ce_ooty_nilgiri",
@@ -2886,8 +3126,8 @@
       "longitude_shift_deg": 0.002,
       "min_separation_deg": 0.02006,
       "observer": "Ooty, Tamil Nadu",
-      "fitted_delta_t_sec": -94.0,
-      "residual_sec": 94.6
+      "fitted_delta_t_sec": -97.9,
+      "residual_sec": 98.5
     },
     {
       "claim_id": "a2_eclipse_24_1898ce_varanasi",
@@ -2898,8 +3138,8 @@
       "longitude_shift_deg": -0.016,
       "min_separation_deg": 0.00938,
       "observer": "Varanasi, India",
-      "fitted_delta_t_sec": -77.2,
-      "residual_sec": 73.4
+      "fitted_delta_t_sec": -81.8,
+      "residual_sec": 78.0
     }
   ]
 }

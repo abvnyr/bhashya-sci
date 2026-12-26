@@ -4,7 +4,7 @@
 - **Formulation:** *mūrcchita-tila-taila-saṃskāra* (Taila Mūrcchana Snehapāka (Thermal Lignan-Acetal Antioxidant Stabilization))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[1.0, 1.0]` (Entropies: `{'tila': -0.0, 'mañjiṣṭhā': -0.0, 'haridrā': -0.0, 'lodhra': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `8ecc64b3f19a1f95e818e5a8571b8cceeb94de1725ee826df93399dbd8f2ff71`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `c7f3540d952da4891f4d666f599d1ba2a1f455878689bfc14321d51ecc91c49e`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Sū. 6.23 (Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#23) & Bhaiṣajyaratnāvalī (Tila Taila Mūrcchana — Thermal Lignan-Acetal Cleavage of Sesamolin → Sesamol) (`AHS Sū. 6.23 / Bhaiṣajyaratnāvalī Taila Mūrcchana / Aṣṭāṅgahṛdayasaṃhitā-0005-AHS, Sū., 6-310.conllu#23`)

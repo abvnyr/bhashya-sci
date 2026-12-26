@@ -231,6 +231,20 @@ def run_live_watcher_sweep(
             )
         )
         alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "glucoraphenin sulforaphene Raphanus sativus myrosinase",
+                max_results=2,
+                extra_keywords=["glucoraphenin", "sulforaphene", "Raphanus", "NFE2L2", "KEAP1"],
+            )
+        )
+        alerts.extend(
+            watcher.fetch_live_pubmed_alerts(
+                "naringin naringenin Citrus medica deglycosylation aromatase",
+                max_results=2,
+                extra_keywords=["naringin", "naringenin", "Citrus", "CYP19A1", "hesperetin"],
+            )
+        )
+        alerts.extend(
             watcher.fetch_live_arxiv_alerts(
                 "ti:Madhava OR ti:Aryabhata OR ti:Yuktibhasa OR ti:Brahmagupta",
                 max_results=3,
@@ -367,7 +381,7 @@ def export_engine_a_benchmark(
         json.dumps(dt_report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    span_str = "3906 BCE – 1898 CE"
+    span_str = "4318 BCE – 1898 CE"
     fit_line = ""
     if dt_report.get("fit_available"):
         y0, y1 = dt_report["year_span_ce"]

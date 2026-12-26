@@ -178,6 +178,17 @@ DRAVYA_LEXICON: dict[str, tuple[str, ...]] = {
     "sirisa": ("śirīṣ",),
     "nyagrodha": ("nyagrodh",),
     "bhumyamalaki": ("bhūmyāmalak", " tāmalak", "tāmalakī", "bhūdhātr"),
+    # Wave 14 dravyas (136–145 — 6-Millennium, 180-Theorem, Complete 5/5 Pañcavalkala & 21-Mechanism Edition!)
+    "masa": ("māṣaḥ", "māṣāḥ", "māṣān", "māṣayūṣ", "māṣatail", "māṣādi", "mudgamāṣ", "māṣasya", "māṣaiḥ", "māṣam ", " māṣa "),
+    "matulunga": ("mātuluṅg", "bījapūr"),
+    "mulaka": (" mūlak", "mūlakaṃ", "mūlakaḥ", "mūlakam", "bālamūlak", "śuṣkamūlak", "mūlakasya", "mūlakāni", "mūlakaiḥ"),
+    "kusmanda": ("kūṣmāṇḍ", "kuṣmāṇḍ"),
+    "karpasa": ("kārpās", "karpās"),
+    "udumbara": ("udumbar",),
+    "asvattha": ("aśvatth",),
+    "plaksa": ("plakṣ",),
+    "parisa": ("pārīṣ", "gardabhāṇḍ"),
+    "paribhadra": ("pāribhadr", "paribhadr"),
 }
 
 # Classical Ayurvedic disease-indication domains (Rogādhikāra) for herb × indication BH-FDR enrichment
@@ -483,7 +494,7 @@ def mine_corpora(
         "fdr_01_significant_indications": ind_fdr_sig_01,
         "fdr_05_significant_indications": ind_fdr_sig_05,
         "indication_totals": dict(indication_counts.most_common()),
-        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(135)],
+        "top_dravyas": [{"dravya": h, "mentions": c} for h, c in herb_counts.most_common(145)],
         "top_herb_pairs": raw_pairs[:40],
         "top_rogadhikara_enrichments": raw_indications[:40],
         "top_anupana_associations": top_anupana,
@@ -638,6 +649,11 @@ def run_corpus_mining_and_cocktail_optimization(output_dir: Path | None = None) 
         ("Śirīṣādi Viṣaghna Anti-Envenomation Core (Śirīṣa-Haridrā-Dāruharidrā-Mañjiṣṭhā-Pippalī-Marica)", ["sirisa", "haridra", "daruharidra", "manjistha", "pippali", "marica"]),
         ("Nyagrodhādi–Śālmalī Hemostatic & Wound Core (Nyagrodha-Śālmalī-Lodhra-Khadira-Āmalakī-Yaṣṭīmadhu)", ["nyagrodha", "salmali", "lodhra", "khadira", "amalaki", "yastimadhu"]),
         ("Kulattha–Yava–Mudga–Bhūmyāmalakī Renal/Hepatic Core (Kulattha-Yava-Mudga-Bhūmyāmalakī-Pāṣāṇabheda-Gokṣura)", ["kulattha", "yava", "mudga", "bhumyamalaki", "pasanabheda", "goksura"]),
+        # Wave 14 portfolios (53–56 — Complete 5/5 Pañcavalkala & 56 Minimal Synergistic Cocktails!)
+        ("Complete 5-Bark Pañcavalkala Vraṇa Core (Nyagrodha-Udumbara-Aśvattha-Plakṣa-Pārīṣa)", ["nyagrodha", "udumbara", "asvattha", "plaksa", "parisa"]),
+        ("Mātuluṅga–Mūlaka–Śuṇṭhī Dīpana-Nrf2 Core (Mātuluṅga-Mūlaka-Śuṇṭhī-Pippalī-Yavānī)", ["matulunga", "mulaka", "sunthi", "pippali", "yavani"]),
+        ("Kūṣmāṇḍa–Māṣa–Āmalakī Medhya-Bṛṃhaṇa Rasāyana Core (Kūṣmāṇḍa-Māṣa-Āmalakī-Mudga-Tila-Yaṣṭīmadhu)", ["kusmanda", "masa", "amalaki", "mudga", "tila", "yastimadhu"]),
+        ("Pāribhadra–Kārpāsa–Nimba–Khadira Kṛmi-Kuṣṭha Core (Pāribhadra-Kārpāsa-Nimba-Khadira-Kuṭaja)", ["paribhadra", "karpasa", "nimba", "khadira", "kutaja"]),
     ]
     cocktails = [
         optimize_minimal_cocktail(name, herbs, coverage_threshold=0.85)

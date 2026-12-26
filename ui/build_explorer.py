@@ -106,11 +106,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1 min-w-0">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v1.3 (Wave 13 — Century-Dossier, 165-Theorem &amp; 19-Mechanism Edition)</span>
-          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">165 Lean 4 Proofs · 240 DE441 Eclipses · 135 Dravyas · 1,612 BH-FDR Pairs · 104 Dossiers · 18/18 Traps Pruned</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">bhashya-sci v1.4 (Wave 14 — 6-Millennium, 180-Theorem, Pañcavalkala &amp; 21-Mechanism Edition)</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold text-[var(--success)] border border-[var(--border)]">180 Lean 4 Proofs · 260 DE441 Eclipses · 145 Dravyas · 1,686 BH-FDR Pairs · 112 Dossiers · 18/18 Traps Pruned</span>
         </div>
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Living Bhāṣya Engine — Discovery &amp; Value Ledger + Provenance Explorer</h1>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 165 zero-axiom Lean 4 proofs (full 10-order quadrature decade &amp; 20-case Cakravāla), 5,802-year NASA JPL DE441 ΔT(t) eclipses (240 Pre-Indus Rākhīgaṛhī 3906 BCE [ΔT &gt; 106,352 s / 443.1°!] to modern records), 605-file DCS BH-FDR &amp; Rogādhikāra mining (135 dravyas, 1,612 pairs q&lt;0.01, 52 cocktails), and 104 RDKit PAINS/ChEMBL v37 + 19-mechanism / 6-reaction-class Śodhana Chemistry Atlas dossiers.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Continuously updated scientific knowledge graph &amp; valuation ledger spanning 180 zero-axiom Lean 4 proofs (1θ–10θ Nīlakaṇṭha &amp; Orders 1–10 Nārāyaṇa decades, 22-case Cakravāla, all primes ≤ 17 Pell towers &amp; 24·∑k¹¹), 6,214.6-year NASA JPL DE441 ΔT(t) eclipses (260 records from 4318 BCE Lothal [ΔT = 122,260.3 s / 509.42°!] to 1898 CE), 605-file DCS BH-FDR &amp; Rogādhikāra mining (145 dravyas, 1,686 pairs q&lt;0.01, 56 cocktails, 402 STRING PPI edges), and 112 RDKit PAINS/ChEMBL v37 + 21-mechanism / 6-class Śodhana Chemistry Atlas dossiers (completing 5/5 Pañcavalkala).</p>
       </div>
       <div class="text-xs font-mono text-[var(--muted-foreground)] shrink-0" id="generated-at"></div>
     </header>

@@ -239,6 +239,30 @@ SHODHANA_ATLAS_SPECS: tuple[dict[str, str], ...] = (
         "pharmacological_direction": "bioactivation",
         "detoxification_rationale": "5th classical Saṃskāra bio-activation & 5th acetal cleavage proof: thermal Mūrcchana cleaves the phenoxy-tetrahydrofuran acetal center of sesamolin (-232.235 Da, -1 acetal, -3 HBA) into lipophilic radical-scavenging phenol sesamol (100% PAINS-clean CLEAN_LEAD → CLEAN_LEAD, QED 0.823 → 0.583), providing the exact chemical basis for classical Taila Mūrcchana oxidative rancidity stabilization.",
     },
+    {
+        "mechanism_id": "shodhana_20_mulaka_glucoraphenin",
+        "dossier_claim_id": "b2_dossier_105_mulaka_kalka_myrosinase_sulforaphene",
+        "dravya_iast": "Mūlaka",
+        "species": "Raphanus sativus",
+        "classical_source": "Aṣṭāṅgahṛdaya Sū. 6.102–103 (Bālamūlaka fresh Kalka / Svarasa) & Caraka Saṃhitā Sū. 27.167",
+        "medium_and_thermal_protocol": "Mechanical crushing of fresh Raphanus sativus root/seed (Kalka/Svarasa) at ambient–tepid 35–40°C preserving endogenous myrosinase to cleave thioglycoside glucoraphenin",
+        "parent_compound": "glucoraphenin",
+        "product_compound": "sulforaphene",
+        "pharmacological_direction": "bioactivation",
+        "detoxification_rationale": "2nd verified thioglycoside_isothiocyanate_activation & 6th classical Saṃskāra bio-activation: endogenous myrosinase cleaves the S-glycoside anomeric bond of inactive glucosinolate glucoraphenin (-260.220 Da, -1 thioglycoside, +1 -N=C=S via Lossen rearrangement) into unsaturated isothiocyanate sulforaphene (live ChEMBL CHEMBL49659, 2 human hits, max pChEMBL 5.19; PAINS-free CLEAN_LEAD with explicit Brenk electrophile/Nrf2 covalent-activator disclosure).",
+    },
+    {
+        "mechanism_id": "shodhana_21_matulunga_naringin",
+        "dossier_claim_id": "b2_dossier_106_matulunga_sandhana_naringenin_bioactivation",
+        "dravya_iast": "Mātuluṅga",
+        "species": "Citrus medica",
+        "classical_source": "Aṣṭāṅgahṛdaya Ci. 1.119 (Mātuluṅga Kesara) & Ci. 10.22 (Bījapūra Svarasa / Sandhāna Śukta fermentation)",
+        "medium_and_thermal_protocol": "Acidic Sandhāna/Śukta fermentation & enzymatic α-L-rhamnosidase/β-glucosidase hydrolysis (30–40°C) cleaving neohesperidose disaccharide acetal linkages of naringin",
+        "parent_compound": "naringin",
+        "product_compound": "naringenin",
+        "pharmacological_direction": "bioactivation",
+        "detoxification_rationale": "7th classical Saṃskāra bio-activation & 6th acetal_deglycosylation proof with >1,700x experimental ChEMBL bio-activation: disaccharide acetal cleavage (-308.283 Da, -2 cyclic acetals, -6 HBD, -9 HBA) converts bulky low-bioavailability flavanone glycoside naringin (QED 0.202, 3 Lipinski violations, live ChEMBL CHEMBL451532 max pChEMBL 5.30 / 5,012 nM) into 100% PAINS-clean oral/BBB-friendly flavanone aglycone naringenin (QED 0.742, 0 Lipinski violations, live ChEMBL CHEMBL9352 31 human hits, max pChEMBL 8.54 / 2.88 nM on CYP19A1!).",
+    },
 )
 
 
@@ -250,7 +274,7 @@ def _find_compound(species: str, compound_name: str) -> dict[str, Any]:
 
 
 def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str, Any]:
-    """Verify all 19 classical Śodhana/Saṃskāra chemical transformations across 6 reaction classes via RDKit + ChEMBL v37."""
+    """Verify all 21 classical Śodhana/Saṃskāra chemical transformations across 6 reaction classes via RDKit + ChEMBL v37."""
     verifier = ChemoVerifier()
     entries: list[dict[str, Any]] = []
     transformation_counts: dict[str, int] = {}
@@ -327,7 +351,7 @@ def build_shodhana_chemistry_atlas(output_path: Path | None = None) -> dict[str,
         for e in entries
     )
     atlas = {
-        "atlas_version": "bhashya-sci-shodhana-atlas-v3.4",
+        "atlas_version": "bhashya-sci-shodhana-atlas-v3.5",
         "mechanisms_verified": sum(1 for e in entries if str(e["rdkit_status"]).upper() == "PASSED"),
         "mechanisms_total": len(entries),
         "reaction_classes_total": len(transformation_counts),

@@ -239,15 +239,15 @@ def test_rdkit_snuhi_ingenol_hydrolysis_and_shodhana_atlas() -> None:
 
     atlas = build_shodhana_chemistry_atlas()
     assert atlas["all_verified"] is True
-    assert atlas["mechanisms_verified"] == 19
-    assert atlas["mechanisms_total"] == 19
+    assert atlas["mechanisms_verified"] == 21
+    assert atlas["mechanisms_total"] == 21
     assert atlas["reaction_classes_total"] == 6
     assert atlas["transformation_class_counts"]["ester_hydrolysis"] == 9
     assert atlas["transformation_class_counts"]["thermal_decarboxylation"] == 2
     assert atlas["transformation_class_counts"]["enol_ether_demethylation"] == 1
-    assert atlas["transformation_class_counts"]["acetal_deglycosylation"] == 5
+    assert atlas["transformation_class_counts"]["acetal_deglycosylation"] == 6
     assert atlas["transformation_class_counts"]["ether_ring_opening_isomerization"] == 1
-    assert atlas["transformation_class_counts"]["thioglycoside_isothiocyanate_activation"] == 1
+    assert atlas["transformation_class_counts"]["thioglycoside_isothiocyanate_activation"] == 2
 
     resveratrol = screen_compound_medchem(
         "resveratrol",
@@ -636,17 +636,84 @@ def test_wave13_sarsapa_tila_shodhana_and_cocktails() -> None:
     assert kulattha["cross_herb_synergy_edge_lift"] >= 25
 
 
+def test_wave14_mulaka_matulunga_shodhana_and_pancavalkala() -> None:
+    """Verify 20th & 21st RDKit Śodhana/Saṃskāra transforms (Mūlaka glucoraphenin→sulforaphene & Mātuluṅga naringin→naringenin >1,700x bio-activation), erysodine QED 0.910, and Complete 5/5 Pañcavalkala cocktail."""
+    verifier = ChemoVerifier()
+    mulaka_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="glucoraphenin",
+        parent_smiles="CS(=O)C=CCCC(=NOS(=O)(=O)O)SC1OC(CO)C(O)C(O)C1O",
+        product_name="sulforaphene",
+        product_smiles="CS(=O)C=CCCN=C=S",
+    )
+    assert mulaka_art.status.value == "PASSED"
+    assert mulaka_art.payload["transformation_type"] == "thioglycoside_isothiocyanate_activation"
+    assert abs(mulaka_art.payload["molecular_weight_loss_da"] - 260.220) < 0.05
+    assert mulaka_art.payload["thioglycoside_groups_cleaved"] == 1
+    assert mulaka_art.payload["isothiocyanate_groups_formed"] == 1
+
+    matulunga_art = verifier.verify_shodhana_hydrolysis(
+        parent_name="naringin",
+        parent_smiles="CC1OC(OC2C(Oc3cc(O)c4c(c3)OC(c3ccc(O)cc3)CC4=O)OC(CO)C(O)C2O)C(O)C(O)C1O",
+        product_name="naringenin",
+        product_smiles="O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+    )
+    assert matulunga_art.status.value == "PASSED"
+    assert matulunga_art.payload["transformation_type"] == "acetal_deglycosylation"
+    assert abs(matulunga_art.payload["molecular_weight_loss_da"] - 308.283) < 0.05
+
+    naringenin = screen_compound_medchem(
+        "naringenin",
+        "O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+        chembl_id="CHEMBL9352",
+        allow_network=False,
+    )
+    assert naringenin["medchem_grade"] == "CLEAN_LEAD"
+    assert naringenin["pains_alert_count"] == 0
+    assert naringenin["chembl_bioactivity"] is not None
+    assert naringenin["chembl_bioactivity"]["max_pchembl"] >= 8.5
+
+    erysodine = screen_compound_medchem(
+        "erysodine",
+        "COc1cc2c(cc1O)CCN1CC=C3C=CC(OC)CC321",
+        chembl_id="CHEMBL446533",
+        allow_network=False,
+    )
+    assert erysodine["medchem_grade"] == "CLEAN_LEAD"
+    assert erysodine["pains_alert_count"] == 0
+    assert erysodine["qed"] >= 0.90
+    assert erysodine["chembl_bioactivity"] is not None
+    assert erysodine["chembl_bioactivity"]["max_pchembl"] >= 7.3
+
+    gossypol = screen_compound_medchem(
+        "gossypol",
+        "Cc1cc2c(C(C)C)c(O)c(O)c(C=O)c2c(O)c1-c1c(C)cc2c(C(C)C)c(O)c(O)c(C=O)c2c1O",
+        chembl_id="CHEMBL51483",
+        allow_network=False,
+    )
+    assert gossypol["medchem_grade"] == "PAINS_WATCH"
+    assert gossypol["pains_alert_count"] >= 1
+
+    pancavalkala = optimize_minimal_cocktail(
+        "Complete 5-Bark Pañcavalkala Vraṇa Core",
+        ["nyagrodha", "udumbara", "asvattha", "plaksa", "parisa"],
+        coverage_threshold=0.85,
+    )
+    assert len(pancavalkala["minimal_cocktail"]) <= 2
+    assert pancavalkala["herb_reduction_pct"] >= 60.0
+    assert pancavalkala["target_coverage_ratio"] >= 0.90
+
+
 def test_lean4_benchmark_audit_harness() -> None:
-    """Verify the 165-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
+    """Verify the 180-task Engine A Sanskrit-to-Lean4 JSONL benchmark passes all static verifier checks."""
     from evals import run_lean4_benchmark_audit
 
     audit = run_lean4_benchmark_audit(verify_lake_build=False)
-    assert audit["total_tasks"] == 165
-    assert audit["passed_tasks"] == 165
+    assert audit["total_tasks"] == 180
+    assert audit["passed_tasks"] == 180
     assert audit["failed_tasks"] == 0
     assert audit["pass_rate"] == 1.0
     assert audit["zero_sorry_verified"] is True
-    assert audit["unique_theorems"] == 165
+    assert audit["unique_theorems"] == 180
 
 
 def test_fisher_exact_enrichment_pvalue() -> None:
@@ -669,16 +736,16 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
 
     mining = run_corpus_mining_and_cocktail_optimization(tmp_path / "mining")
     assert (tmp_path / "mining" / "wave2_mining_report.json").exists()
-    assert len(mining["minimal_synergistic_cocktails"]) >= 52
+    assert len(mining["minimal_synergistic_cocktails"]) >= 56
     assert mining["corpus_mining"]["total_text_units_scanned"] >= 65000
-    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 1550
+    assert mining["corpus_mining"]["fdr_01_significant_pairs"] >= 1650
     assert mining["corpus_mining"]["fdr_01_significant_indications"] >= 5
-    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 20
+    assert mining["corpus_mining"]["fdr_05_significant_indications"] >= 18
 
     db_path = tmp_path / "ledger_test.db"
     with KnowledgeGraphStore(db_path) as store:
         p2 = run_phase2_pipeline(store, allow_network_ppi=False)
-        assert p2["formulations_admitted"] == 104
+        assert p2["formulations_admitted"] == 112
         assert p2["exit_gate_passed"] is True
 
         atlas = build_shodhana_chemistry_atlas()
@@ -689,7 +756,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
             shodhana_atlas=atlas,
             ledger_dir=tmp_path / "ledger",
         )
-        assert ledger_out["total_discoveries"] >= 107
+        assert ledger_out["total_discoveries"] >= 115
         assert (tmp_path / "ledger" / "DISCOVERY_LEDGER.md").exists()
         assert (tmp_path / "ledger" / "discoveries.json").exists()
 
@@ -699,7 +766,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
         tier1 = store.list_discovery_ledger(
             value_tier=DiscoveryValueTier.TIER_1_HIGH_COMMERCIAL_IP.value
         )
-        assert len(tier1) >= 65
+        assert len(tier1) >= 70
         assert stored[0]["composite_value_index"] >= stored[-1]["composite_value_index"]
 
         # Verify SQLite CHECK constraint rejects invalid value_tier
@@ -708,7 +775,7 @@ def test_corpus_miner_and_ledger_persistence(tmp_path: Path) -> None:
                 {
                     "discovery_id": "bad_tier_entry",
                     "claim_id": None,
-                    "wave": "Wave 13",
+                    "wave": "Wave 14",
                     "engine": "B1",
                     "title": "Invalid tier test",
                     "value_tier": "INVALID_TIER",

@@ -4,7 +4,7 @@
 - **Formulation:** *sarṣapa-vacā-karañja-kalka-pralepa* (Tepid Aqueous Kalka Saṃskāra (Enzymatic Thioglycoside → Isothiocyanate Bio-Activation))
 - **Composite Discovery Score:** `1.0000`
 - **Species Uncertainty Bounds:** `[0.35, 0.65]` (Entropies: `{'sarṣapa': 0.9341, 'vacā': -0.0, 'karañja': -0.0}`)
-- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `4ae99ec7adeefc236f8b9c8160bc84b6fbd3011f72a4742d7bc1c7b51b9c666a`
+- **Pūrvapakṣa Verdict:** `SIDDHANTA` | **Provenance Digest:** `3db25269769e5692dd9016082023dacd804a20189acda8f3d83852cdfb25c9a3`
 
 ## Classical Text & Lineage
 - **Edition:** DCS CC-BY-4.0 Aṣṭāṅgahṛdayasaṃhitā Sū. 15.1 (Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#1) & Caraka Sū. 3 (Sarṣapa / Brassica juncea Warm-Water Kalka Myrosinase Thioglycoside Bio-Activation) (`AHS Sū. 15.1 / Caraka Sū. 3 / Aṣṭāṅgahṛdayasaṃhitā-0014-AHS, Sū., 15-1245.conllu#1`)
